@@ -1,0 +1,163 @@
+// Scores an athlete's metrics against the sport's benchmarks and writes the interpretation.
+import Anthropic from "@anthropic-ai/sdk";
+import type { AthleteData } from "./parse";
+import { ASYM_METRICS, TESTS, asymBenchmark, type Benchmark, type SportDef } from "./sports";
+
+export type Status = "strength" | "ok" | "monitor" | "address";
+export const STATUS_LABEL: Record<Status, string> = { strength: "Strength", ok: "On benchmark", monitor: "Monitor", address: "Address" };
+
+export interface Row {
+  id: string;
+  label: string;
+  value: number;
+  shown: string;
+  benchmark: string;
+  source: string;
+  status: Status;
+}
+
+export interface Interpretation {
+  summary: string;
+  strengths: string[];
+  priorities: string[];
+  test_notes: { test_id: string; note: string }[];
+  recommendations: string[];
+  data_quality_notes: string[];
+  written_by: "claude" | "rules";
+}
+
+const dp = (unit: string, v: number) => (unit === "s" ? v.toFixed(2) : unit === "" || unit === "×BW" ? v.toFixed(2) : v.toFixed(1));
+
+export function status(b: Benchmark, v: number): Status {
+  if (b.better === "asym") {
+    const a = Math.abs(v);
+    return a < 10 ? "ok" : a < 15 ? "monitor" : "address";
+  }
+  if (b.better === "lower") {
+    if (b.lo !== undefined && v <= b.lo) return "strength";
+    if (b.hi === undefined || v <= b.hi) return "ok";
+    return v <= b.hi * 1.05 ? "monitor" : "address";
+  }
+  if (b.hi !== undefined && v >= b.hi) return "strength";
+  if (b.lo === undefined || v >= b.lo) return "ok";
+  return v >= b.lo * 0.9 ? "monitor" : "address";
+}
+
+export function buildRows(a: AthleteData, sport: SportDef): Row[] {
+  const rows: Row[] = [];
+  for (const [id, b] of Object.entries(sport.benchmarks)) {
+    const v = a.metrics[id];
+    if (v === undefined || Number.isNaN(v)) continue;
+    rows.push({
+      id, label: b.label, value: v, shown: `${dp(b.unit, v)} ${b.unit}`.trim(),
+      benchmark: b.better === "lower" ? `≤ ${b.hi} ${b.unit}` : b.hi ? `${b.lo} – ${b.hi} ${b.unit}` : `≥ ${b.lo} ${b.unit}`,
+      source: b.source, status: status(b, v),
+    });
+  }
+  for (const id of Object.keys(ASYM_METRICS)) {
+    const v = a.metrics[id];
+    if (v === undefined || Number.isNaN(v)) continue;
+    const b = asymBenchmark(id);
+    rows.push({ id, label: b.label, value: v, shown: `${Math.abs(v).toFixed(0)}% ${v > 0 ? "L" : "R"}`, benchmark: "< 10%", source: b.source, status: status(b, v) });
+  }
+  return rows;
+}
+
+// ---------------- rule-based fallback ----------------
+const REC: Record<string, string> = {
+  cmj: "Plyometrics and jump training with maximal intent, 2×/week.",
+  dj: "Short-contact plyometrics (pogo hops, hurdle hops, low drop jumps), building contacts gradually.",
+  imtp: "Heavy strength work (trap-bar deadlift, split squat), 2×/week, away from key sessions.",
+  soleus: "Heavy seated and single-leg calf raises, 3×/week.",
+  hamstring: "Nordic curls, single-leg RDLs and isometric bridge holds, 2–3×/week.",
+  slcmj: "Single-leg strength and landing work (step-ups, split squats, hop-and-stick), weaker side first.",
+  grip: "General strength work; recheck grip as a recovery marker.",
+  sprint: "Acceleration drills and short sprints (10–20 m) with full recovery.",
+  fly: "Max-velocity work: flying 20–30 m runs with full recovery.",
+};
+const testOf = (metricId: string) =>
+  metricId.startsWith("cmj") ? "cmj" : metricId.startsWith("slcmj") ? "slcmj" : metricId.startsWith("dj") ? "dj" : metricId.startsWith("imtp") ? "imtp" :
+  metricId.startsWith("sol") ? "soleus" : metricId.startsWith("ham") ? "hamstring" : metricId.startsWith("grip") ? "grip" : metricId.startsWith("fly") ? "fly" : metricId.startsWith("sprint") ? "sprint" : metricId;
+
+export function ruleInterpretation(a: AthleteData, sport: SportDef, rows: Row[]): Interpretation {
+  const good = rows.filter((r) => r.status === "strength");
+  const bad = rows.filter((r) => r.status === "address").concat(rows.filter((r) => r.status === "monitor"));
+  const first = a.name.split(" ")[0];
+  const summary = rows.length
+    ? `${first} tested on ${rows.length} measures. ${good.length ? `Strengths: ${good.map((r) => r.label).join(", ")}. ` : ""}${bad.length ? `To work on: ${bad.slice(0, 3).map((r) => r.label).join(", ")}.` : "Everything tested is on benchmark."}`
+    : `No scored results were found for ${first}. Check the file names and the backup file.`;
+  const recs = Array.from(new Set(bad.map((r) => REC[testOf(r.id)]).filter(Boolean)));
+  recs.push("Retest in 6–8 weeks to track progress.");
+  return {
+    summary,
+    strengths: good.map((r) => `${r.label}: ${r.shown}`),
+    priorities: bad.map((r) => `${r.label}: ${r.shown} (benchmark ${r.benchmark})`),
+    test_notes: [],
+    recommendations: recs,
+    data_quality_notes: a.notes,
+    written_by: "rules",
+  };
+}
+
+// ---------------- Claude ----------------
+export async function claudeInterpretation(
+  a: AthleteData, sport: SportDef, rows: Row[], images: { data: Buffer; mediaType: string; label: string }[],
+): Promise<Interpretation> {
+  const fallback = ruleInterpretation(a, sport, rows);
+  if (!process.env.ANTHROPIC_API_KEY) return fallback;
+
+  const client = new Anthropic();
+  const tests = sport.tests.map((t) => ({ id: t.id, name: TESTS[t.id].name, why: t.why }));
+  const content: any[] = [];
+  for (const img of images.slice(0, 12)) {
+    content.push({ type: "text", text: `Screenshot: ${img.label}` });
+    content.push({ type: "image", source: { type: "base64", media_type: img.mediaType, data: img.data.toString("base64") } });
+  }
+  content.push({
+    type: "text",
+    text: [
+      `You are writing the interpretation for an athlete testing report from ${"Tasmanian Sports Performance"}, a strength and conditioning testing service.`,
+      `Sport: ${sport.name}. Athlete: ${a.name}. Body mass: ${a.massKg ?? "unknown"} kg. Test date: ${a.date ?? "unknown"}.`,
+      `Coaching model: three layers, 1 movement, 2 strength & power, 3 sport skill & speed.`,
+      `Tests in this sport's battery: ${JSON.stringify(tests)}`,
+      `Scored results (status already worked out against benchmarks, asymmetry positive = left side higher): ${JSON.stringify(rows)}`,
+      `Other raw metrics: ${JSON.stringify(a.metrics)}`,
+      `Parser data-quality notes: ${JSON.stringify(a.notes)}`,
+      "Use the screenshots to read any values the scored results miss and to comment on curve shape or left–right differences, but never contradict the scored numbers.",
+      "Write for the athlete, a parent or a coach: plain Australian English, short sentences, no jargon without a brief explanation.",
+      "Do not diagnose injuries or give medical advice; frame findings as strength screening that supports injury prevention. Mention provisional benchmarks with appropriate caution.",
+      "Keep the summary under 90 words, at most 4 strengths, 4 priorities, 5 recommendations. Recommendations must be specific exercises with a frequency.",
+    ].join("\n"),
+  });
+
+  try {
+    const msg = await client.messages.create({
+      model: process.env.ANTHROPIC_MODEL || "claude-sonnet-5-5",
+      max_tokens: 3000,
+      tools: [{
+        name: "write_report",
+        description: "Write the interpretation sections of the athlete report.",
+        input_schema: {
+          type: "object",
+          properties: {
+            summary: { type: "string" },
+            strengths: { type: "array", items: { type: "string" } },
+            priorities: { type: "array", items: { type: "string" } },
+            test_notes: { type: "array", items: { type: "object", properties: { test_id: { type: "string" }, note: { type: "string" } }, required: ["test_id", "note"] } },
+            recommendations: { type: "array", items: { type: "string" } },
+            data_quality_notes: { type: "array", items: { type: "string" } },
+          },
+          required: ["summary", "strengths", "priorities", "test_notes", "recommendations", "data_quality_notes"],
+        },
+      }],
+      tool_choice: { type: "tool", name: "write_report" },
+      messages: [{ role: "user", content }],
+    } as any);
+    const block: any = (msg as any).content.find((b: any) => b.type === "tool_use");
+    if (!block) return fallback;
+    return { ...block.input, written_by: "claude" } as Interpretation;
+  } catch (err) {
+    console.error("Claude interpretation failed, using rules:", err);
+    return { ...fallback, data_quality_notes: [...fallback.data_quality_notes, "Automatic write-up unavailable for this report; wording is rule-based."] };
+  }
+}
