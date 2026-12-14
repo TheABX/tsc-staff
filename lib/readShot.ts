@@ -1,0 +1,45 @@
+// Reads a Fight Tech screenshot: whose profile, which exercise, which side, the status-bar clock,
+// and whether a result is actually on screen. iPhone screenshots don't carry their time in the file,
+// but the app shows all of this on every screen.
+import Anthropic from "@anthropic-ai/sdk";
+
+export interface ScreenRead {
+  has_result: boolean;      // false = empty/zeroed screen taken before a trial
+  athlete: string | null;   // profile name shown in the app
+  exercise: string | null;  // exercise/test name shown in the app
+  side: "L" | "R" | null;   // only if the screen shows a side
+  clock: string | null;     // status-bar time, "HH:MM" 24-hour if it can be told, else as shown
+  rep: number | null;       // rep/trial number shown (e.g. "-2-")
+}
+
+export async function readShot(png: Buffer, mediaType: "image/png" | "image/jpeg"): Promise<ScreenRead | null> {
+  if (!process.env.ANTHROPIC_API_KEY) return null;
+  const client = new Anthropic();
+  const msg = await client.messages.create({
+    model: process.env.ANTHROPIC_VISION_MODEL || "claude-haiku-5-5",
+    max_tokens: 300,
+    tools: [{
+      name: "screen",
+      description: "What this Fight Tech app screenshot shows.",
+      input_schema: {
+        type: "object",
+        properties: {
+          has_result: { type: "boolean", description: "True only if a completed or in-progress test result with non-zero values is shown." },
+          athlete: { type: ["string", "null"], description: "Athlete/profile name exactly as shown, without the body weight." },
+          exercise: { type: ["string", "null"], description: "Exercise or test name exactly as shown, e.g. IMTP, Soleus, Ham 90, Counter movement jump." },
+          side: { type: ["string", "null"], enum: ["L", "R", null], description: "Left or right leg, only if the screen shows it." },
+          clock: { type: ["string", "null"], description: "Time in the phone status bar, as HH:MM." },
+          rep: { type: ["integer", "null"], description: "Rep or trial number shown, if any." },
+        },
+        required: ["has_result", "athlete", "exercise", "side", "clock", "rep"],
+      },
+    }],
+    tool_choice: { type: "tool", name: "screen" },
+    messages: [{ role: "user", content: [
+      { type: "image", source: { type: "base64", media_type: mediaType, data: png.toString("base64") } },
+      { type: "text", text: "Read this force-plate app screenshot. Report only what is visible; use null when something isn't shown." },
+    ] }],
+  });
+  const use = msg.content.find((c) => c.type === "tool_use");
+  return use && use.type === "tool_use" ? (use.input as ScreenRead) : null;
+}

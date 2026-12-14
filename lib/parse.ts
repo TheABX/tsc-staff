@@ -8,7 +8,7 @@ export interface Screenshot {
   name: string;
   testId: string | null; // null = code not recognised
   side?: "L" | "R";
-  how?: "name" | "time" | "manual"; // how it was matched to the athlete and test
+  how?: "name" | "screen" | "time" | "manual"; // how it was matched to the athlete and test
 }
 
 /** One trial in the Fight Tech backup, with the moment it was saved (ms since 1970). */
@@ -59,6 +59,15 @@ const asym = (l: number, r: number) => {
 };
 const mean = (xs: number[]) => xs.reduce((a, b) => a + b, 0) / xs.length;
 const num = (v: unknown) => (typeof v === "number" ? v : parseFloat(String(v ?? "")));
+
+/** Which test an exercise name shown in the app (or read off a screenshot) is. */
+export function testFromExercise(ex: string): string | null {
+  const e = ex.toLowerCase();
+  if (/drop/.test(e)) return "dj";
+  if (/single|sl.?cmj|one.?leg/.test(e)) return "slcmj";
+  if (/counter|cmj/.test(e)) return "cmj";
+  return isoTestFromExercise(ex);
+}
 
 /** Which test an isometric "basic" capture is, from the exercise name typed in the app. */
 function isoTestFromExercise(ex: string): string | null {

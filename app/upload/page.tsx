@@ -5,12 +5,13 @@ import { upload } from "@vercel/blob/client";
 import { SPORTS, TESTS } from "@/lib/sports";
 import { photoTakenAt } from "@/lib/photoTime";
 import type { AthleteReview, Override, SessionFile, ShotReview } from "@/lib/pipeline";
+import type { ScreenRead } from "@/lib/readShot";
 
 type Kind = "image" | "export" | "csv";
 type Status = "ready" | "reading" | "uploading" | "done" | "failed";
 interface Item {
   id: string; file: File; kind: Kind; status: Status; note?: string;
-  hash?: string; pathname?: string; takenAt?: number; timeFrom?: "photo" | "file"; url?: string;
+  hash?: string; pathname?: string; takenAt?: number; timeFrom?: "photo" | "file"; url?: string; screen?: ScreenRead | null;
 }
 
 const kindOf = (name: string): Kind | null =>
@@ -54,6 +55,7 @@ export default function UploadPage() {
   const [over, setOver] = useState(false);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
+  const [stage, setStage] = useState("");
   const [sessionId] = useState(() => `${new Date().toISOString().slice(0, 10)}-${Math.random().toString(36).slice(2, 8)}`);
   const [review, setReview] = useState<{ athletes: AthleteReview[]; shots: ShotReview[]; log: string[] } | null>(null);
   const [fixes, setFixes] = useState<Record<string, Override>>({});
@@ -152,7 +154,7 @@ export default function UploadPage() {
       }
       const failed = todo.filter((it) => after[it.pathname!] !== it.file.size).length;
       if (failed) setError(`${failed} file${failed > 1 ? "s" : ""} didn't upload. Press Upload again and only those will be sent.`);
-      else await analyse(ready, {});
+      else await analyse(await readScreens(ready.map((it) => ({ ...it, status: "done" as Status }))), {});
     } catch (e: any) {
       setError(e.message);
     } finally {
@@ -160,8 +162,31 @@ export default function UploadPage() {
     }
   }
 
+  /** Has each screenshot read: whose profile, which exercise and the clock on screen. Cached on the server. */
+  async function readScreens(list: Item[]): Promise<Item[]> {
+    const todo = list.filter((i) => i.kind === "image" && i.screen === undefined);
+    let done = 0, noKey = false;
+    const out = new Map<string, ScreenRead | null>();
+    const queue = [...todo];
+    const worker = async () => {
+      while (queue.length && !noKey) {
+        const it = queue.shift()!;
+        setStage(`Reading screenshots ${done + 1} of ${todo.length}…`);
+        const r = await fetch("/api/read-shot", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ pathname: it.pathname }) });
+        if (r.status === 503) { noKey = true; break; }
+        const d = await r.json().catch(() => ({}));
+        out.set(it.id, r.ok ? d.read ?? null : null);
+        patch(it.id, { screen: r.ok ? d.read ?? null : null });
+        done++;
+      }
+    };
+    await Promise.all([worker(), worker(), worker(), worker()]);
+    setStage(noKey ? "Screenshots matched by time only (add the Anthropic key in Vercel to read them)." : "");
+    return list.map((i) => (out.has(i.id) ? { ...i, screen: out.get(i.id) } : i));
+  }
+
   const sessionFiles = (list: Item[]): SessionFile[] =>
-    list.filter((i) => i.pathname).map((i) => ({ pathname: i.pathname!, name: i.file.name, size: i.file.size, takenAt: i.takenAt, timeFrom: i.timeFrom }));
+    list.filter((i) => i.pathname).map((i) => ({ pathname: i.pathname!, name: i.file.name, size: i.file.size, takenAt: i.takenAt, timeFrom: i.timeFrom, screen: i.screen }));
 
   async function analyse(list: Item[], fx: Record<string, Override>, exclude: string[] = []) {
     const d = await post("/api/session", { sessionId, sport, files: sessionFiles(list), options: { tzOffsetMin: new Date().getTimezoneOffset(), overrides: fx, exclude } });
@@ -202,12 +227,12 @@ export default function UploadPage() {
   const urlFor = (pathname: string) => items.find((i) => i.pathname === pathname)?.url;
   const athleteNames = review?.athletes.map((a) => a.name) ?? [];
   const unmatched = review?.shots.filter((s) => s.how === "unmatched") ?? [];
-  const guessedTimes = items.filter((i) => i.kind === "image" && i.timeFrom === "file").length;
+  const guessedTimes = items.filter((i) => i.kind === "image" && i.timeFrom === "file" && !i.screen?.athlete).length;
 
   return (
     <>
       <h1>Upload results</h1>
-      <p className="lead">Add the session&apos;s screenshots and the Fight Tech export, straight from your phone. Screenshots are matched to each athlete and test by the time you took them, so there&apos;s no renaming. Everything you upload is kept for good.</p>
+      <p className="lead">Add the session&apos;s screenshots and the Fight Tech export, straight from your phone. The site reads each screenshot (athlete, exercise, time) and matches it to the export, so there&apos;s no renaming. Everything you upload is kept for good.</p>
 
       <div className="card" style={{ marginBottom: 16 }}>
         <label><strong>Sport</strong>{" "}
@@ -250,6 +275,7 @@ export default function UploadPage() {
             <span><strong>{counts.done} of {items.length}</strong> uploaded{counts.failed ? <span style={{ color: "#b91c1c" }}> · {counts.failed} failed</span> : null}</span>
             {!busy ? <button className="btn ghost" type="button" onClick={() => { setItems([]); setReview(null); setFixes({}); setSkip({}); setReports({}); setError(""); }}>Clear list</button> : null}
           </p>
+          {stage ? <p className="muted">{stage}</p> : null}
           {error ? <div className="card" style={{ borderColor: "#fca5a5", background: "#fef2f2", marginBottom: 12 }}>{error}</div> : null}
           <details open={!allUploaded} className="card" style={{ padding: 12 }}>
             <summary style={{ cursor: "pointer" }}><strong>Files</strong> <span className="muted">(tick = stored safely)</span></summary>
@@ -272,7 +298,7 @@ export default function UploadPage() {
       {review ? (
         <>
           <h2>Check before making reports</h2>
-          {guessedTimes ? <div className="card" style={{ marginBottom: 12, background: "#fffbeb", borderColor: "#fcd34d" }}>{guessedTimes} screenshot{guessedTimes > 1 ? "s" : ""} had no time saved in the photo, so the file date was used. Check those matches below.</div> : null}
+          {guessedTimes ? <div className="card" style={{ marginBottom: 12, background: "#fffbeb", borderColor: "#fcd34d" }}>{guessedTimes} screenshot{guessedTimes > 1 ? "s" : ""} couldn&apos;t be read and had no time saved in the photo, so the file date was used. Check those matches below.</div> : null}
           <div style={{ overflowX: "auto" }}><table style={{ minWidth: 560 }}>
             <thead><tr><th>Report</th><th>Athlete</th><th>Tests in export</th><th>Screenshots</th><th>Missing screenshots</th><th>PDF</th></tr></thead>
             <tbody>
@@ -309,7 +335,7 @@ export default function UploadPage() {
       <div className="card">
         <ol style={{ margin: 0, paddingLeft: 20 }}>
           <li>Select the athlete&apos;s profile in Fight Tech before they start.</li>
-          <li>Screenshot the result straight after each trial (within 10 minutes, before the next trial).</li>
+          <li>Screenshot each result with the athlete&apos;s name and the exercise showing at the top (the site reads them). Blank screens are skipped.</li>
           <li>After the session, export the Fight Tech data and save it to Files.</li>
           <li>Here: add the screenshots and the export, press Upload, check the list, make reports.</li>
         </ol>
@@ -339,7 +365,7 @@ function ShotCard({ shot, url, athletes, tests, busy, onFix, fixed }: {
       {url ? <img src={url} alt="" style={{ width: "100%", height: 150, objectFit: "contain", background: "#f3f4f6", borderRadius: 6 }} /> : null}
       <div style={{ marginTop: 6 }}><strong>{shot.how === "ignored" ? "Left out" : shot.athlete ?? "Not matched"}</strong></div>
       {shot.athlete ? <div>{testLabel(shot.testId, shot.side)}</div> : null}
-      <div className="muted">{time(shot.takenAt)} · {shot.how === "time" ? "matched by time" : shot.how === "name" ? "matched by name" : shot.how === "manual" ? "set by you" : shot.reason ?? ""}</div>
+      <div className="muted">{time(shot.takenAt)} · {shot.how === "screen" ? "read from screen" : shot.how === "time" ? "matched by time" : shot.how === "name" ? "matched by name" : shot.how === "manual" ? "set by you" : shot.reason ?? ""}</div>
       {shot.reason && shot.how !== "unmatched" ? <div style={{ color: "#b45309" }}>{shot.reason}</div> : null}
       {editing ? (
         <div style={{ display: "grid", gap: 4, marginTop: 6 }}>

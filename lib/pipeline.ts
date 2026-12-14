@@ -1,11 +1,13 @@
 // Storage-agnostic pipeline: the API routes pass Vercel Blob readers, the test script passes the local disk.
-import { addMatchedScreenshot, addScreenshot, keyOf, parseFightTech, parseManualCsv, trialForScreenshot, type AthleteData, type Trial } from "./parse";
+import { addMatchedScreenshot, addScreenshot, keyOf, parseFightTech, parseManualCsv, testFromExercise, trialForScreenshot, type AthleteData, type Trial } from "./parse";
+import type { ScreenRead } from "./readShot";
 import { renderReport } from "./pdf";
 import { buildRows, claudeInterpretation } from "./report";
 import { TESTS, type SportDef } from "./sports";
 
 /** takenAt: when the photo was taken (ms), read from the image itself by the upload page. */
-export interface SessionFile { pathname: string; name: string; size?: number; takenAt?: number; timeFrom?: "photo" | "file" }
+/** screen: what Claude read off the screenshot (profile, exercise, clock). */
+export interface SessionFile { pathname: string; name: string; size?: number; takenAt?: number; timeFrom?: "photo" | "file"; screen?: ScreenRead | null }
 export type Reader = (pathname: string) => Promise<Buffer>;
 /** A fix made on the review screen: which athlete and test a screenshot is, or leave it out. */
 export type Override = { athlete: string; testId: string | null; side?: "L" | "R" } | "ignore";
@@ -14,7 +16,7 @@ export interface SessionOptions { tzOffsetMin?: number; overrides?: Record<strin
 export interface ShotReview {
   pathname: string; name: string; takenAt?: number;
   athlete: string | null; testId: string | null; side?: "L" | "R";
-  how: "name" | "time" | "manual" | "ignored" | "unmatched";
+  how: "name" | "screen" | "time" | "manual" | "ignored" | "unmatched";
   reason?: string;
 }
 export interface AthleteReview { key: string; name: string; trials: number; tests: string[]; missing: string[]; screenshots: number; metrics: number }
@@ -64,6 +66,20 @@ export async function buildSession(files: SessionFile[], read: Reader, opts: Ses
       shots.push({ ...base, athlete: a.name, testId: s.testId, side: s.side, how: "name" });
       continue;
     }
+    // What's on the screen: the profile name, exercise and status-bar clock.
+    const sc = f.screen;
+    if (sc && !sc.has_result) { shots.push({ ...base, athlete: null, testId: null, how: "ignored", reason: "Blank screen (no result yet), left out" }); continue; }
+    if (sc?.athlete && sc.exercise) {
+      const known = Array.from(map.values()).find((a) => a.key === keyOf(sc.athlete!));
+      const athleteName = known?.name ?? sc.athlete;
+      const testId = testFromExercise(sc.exercise);
+      const t = pickTrial(trials, keyOf(athleteName), testId, sc, f.takenAt, opts.tzOffsetMin ?? 0);
+      const side = (sc.side ?? t?.side ?? undefined) as "L" | "R" | undefined;
+      addMatchedScreenshot(map, athleteName, { pathname: f.pathname, name: f.name, testId, side, how: "screen" });
+      shots.push({ ...base, athlete: athleteName, testId, side, how: "screen",
+        reason: !testId ? `Exercise "${sc.exercise}" isn't a known test` : !known ? "Name on screen isn't in the export" : t ? undefined : "No matching trial in the export" });
+      continue;
+    }
     if (!f.takenAt) { shots.push({ ...base, athlete: null, testId: null, how: "unmatched", reason: "No time on the photo" }); continue; }
     if (!trials.length) { shots.push({ ...base, athlete: null, testId: null, how: "unmatched", reason: "No Fight Tech export to match against" }); continue; }
     const t = trialForScreenshot(trials, f.takenAt);
@@ -96,6 +112,24 @@ export async function buildSession(files: SessionFile[], read: Reader, opts: Ses
 }
 
 export { keyOf };
+
+/** The export trial a read screenshot belongs to: same athlete and test, closest to the status-bar clock. */
+function pickTrial(trials: Trial[], athleteKey: string, testId: string | null, sc: ScreenRead, takenAt: number | undefined, tzOffsetMin: number): Trial | null {
+  let cands = trials.filter((t) => t.athleteKey === athleteKey && (!testId || t.testId === testId) && (!sc.side || !t.side || t.side === sc.side));
+  if (!cands.length) return null;
+  const m = sc.clock?.match(/(\d{1,2}):(\d{2})/);
+  if (m) {
+    // The status bar may be 12-hour, so compare on a 12-hour dial. Trial saved at or a few minutes before the screenshot.
+    const shot = ((+m[1] % 12) * 60 + +m[2]);
+    const localMin = (t: Trial) => Math.floor((t.at - tzOffsetMin * 60_000) / 60_000) % 720;
+    const gap = (t: Trial) => { const d = (shot - localMin(t) + 720) % 720; return d > 360 ? d - 720 : d; }; // minutes after the trial
+    const near = cands.filter((t) => gap(t) >= -1 && gap(t) <= 10);
+    if (near.length) cands = near;
+    return cands.reduce((b, t) => (Math.abs(gap(t)) < Math.abs(gap(b)) || (gap(t) === gap(b) && t.at > b.at) ? t : b));
+  }
+  if (takenAt) return cands.reduce((b, t) => (Math.abs(t.at - takenAt) < Math.abs(b.at - takenAt) ? t : b));
+  return cands[cands.length - 1];
+}
 
 export async function buildReport(a: AthleteData, sport: SportDef, read: Reader) {
   const images: { data: Buffer; format: "png" | "jpg"; mediaType: string; label: string; testId: string | null }[] = [];
