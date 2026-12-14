@@ -126,15 +126,15 @@ export interface Benchmark {
 export const TIERS = {
   squad: {
     name: "Squad screen",
-    time: "5–6 min per athlete · 8–10 athletes an hour",
+    time: "Groups of 4–6 rotating · about 60 min per group",
     price: "$50 per athlete",
-    blurb: "For club squads. Power, the key injury-risk muscle for the sport, and grip. Catches the big flags fast.",
+    blurb: "For club squads. Movement quality plus strength and force: enough to set each athlete's program and flag injury risk. Athletes rotate, so one rests while the next tests.",
   },
   full: {
     name: "Full profile",
-    time: "25–30 min · one-on-one",
+    time: "45–60 min · one-on-one",
     price: "$120–150 per athlete",
-    blurb: "For serious athletes, parents and return from injury. Every test on this page across all three layers.",
+    blurb: "For serious athletes, parents and return from injury. Everything in the squad screen plus speed and sport skill on the timing gates and the secondary strength tests: all three layers.",
   },
 };
 
@@ -152,7 +152,7 @@ const ASYM: Benchmark = { label: "", unit: "%", better: "asym", hi: 10, source: 
 
 export const SPORTS: SportDef[] = [
   {
-    squad: ["cmj", "hamstring", "grip"],
+    squad: ["movement_screen", "landing", "cmj", "slcmj", "dj", "imtp", "hamstring", "soleus"],
     slug: "sprinting",
     name: "Sprinting",
     intro: "Sprinting is decided by how much force an athlete can put into the ground in very short contacts, and how evenly.",
@@ -185,7 +185,7 @@ export const SPORTS: SportDef[] = [
     },
   },
   {
-    squad: ["cmj", "soleus", "grip"],
+    squad: ["movement_screen", "sl_balance", "cmj", "slcmj", "hops", "imtp", "soleus"],
     slug: "middle-distance",
     name: "Middle Distance Running",
     intro: "Middle-distance running rewards a stiff, springy lower leg and a strong calf that can take thousands of single-leg landings.",
@@ -212,7 +212,7 @@ export const SPORTS: SportDef[] = [
     },
   },
   {
-    squad: ["cmj", "hamstring", "grip"],
+    squad: ["movement_screen", "landing", "cmj", "slcmj", "imtp", "hamstring", "soleus"],
     slug: "afl",
     name: "AFL",
     intro: "Aussie rules asks for power in contests, repeat sprints and change of direction, with hamstrings that can stand up to it.",
