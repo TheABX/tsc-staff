@@ -37,7 +37,16 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                 </div>
               </div>
               <Link href="/upload">Upload results</Link>
-              <Link href="/athletes">Athletes</Link>
+              <Link href="/athletes">Reports</Link>
+              <Link href="/crm">CRM</Link>
+              <div className="dd">
+                <button type="button">Bookings ▾</button>
+                <div className="menu">
+                  <Link href="/schedule">Schedule & trips</Link>
+                  <Link href="/bookings">All bookings</Link>
+                  <Link href="/club-sessions">Club sessions</Link>
+                </div>
+              </div>
             </nav>
           </div>
         </header>

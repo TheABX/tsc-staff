@@ -16,7 +16,7 @@ export default function SourcesPage({ searchParams }: { searchParams: { sport?: 
         Every publication opened for the philosophy, with what was read and what it found. Nothing is listed that wasn&apos;t opened.
       </p>
 
-      <div className="stats">
+      <div className="pstats">
         <div className="card"><div className="big">{fmt(s.total)}</div><div className="muted">publications, {s.yearMin}–{s.yearMax} ({s.since2015} since 2015)</div></div>
         <div className="card"><div className="big">{fmt(s.reviews)}</div><div className="muted">meta-analyses and systematic reviews</div></div>
         <div className="card"><div className="big">{fmt(s.studiesPooled)}</div><div className="muted">studies pooled inside those reviews</div></div>

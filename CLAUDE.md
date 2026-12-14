@@ -11,3 +11,14 @@ Next.js 14 (App Router) app deployed on Vercel. Whole site behind HTTP basic aut
 - Storage: Vercel Blob, private access only (`lib/blob.ts`). Never make blobs public: reports hold juniors' data.
 - Test locally without Vercel: `npm run test:pipeline -- <folder> <sport-slug>`.
 - Asymmetry convention: (L − R) / max × 100, positive = left higher.
+
+## Bookings, schedule & CRM (shared database)
+- This is the primary staff site. The public TSP site (repo TheABX/TSP) handles customer booking, payment, manage links,
+  club sign-up pages, the Stripe webhook, reminder cron, unsubscribe and the calendar feed.
+- Both talk to the Supabase project "TSP" (`bwmnzuzskiofuoqaeenm`). Env: SUPABASE_URL + SUPABASE_API_KEY (secret key, server only).
+  Links to public pages use PUBLIC_SITE_URL. Booking rules are enforced in the database (`tsp_check_slot` etc.).
+- `lib/bk/` is shared logic copied from TSP (`engine.ts` = src/domain/booking-engine.ts, `booking.ts`, `crm.ts`, `db.ts`,
+  `email.ts`, `stripe.ts`). Keep them in step with TSP when changing booking rules. `lib/bk/actions.ts` = all staff actions.
+- Pages: /schedule, /bookings, /club-sessions (+ invoice), /crm, /crm/clubs[/id], /crm/athletes[/id]. Styles in globals.css.
+- Every report made by /api/process is recorded in `reports` against the shared athlete (`lib/bk/reports.ts`), so it shows in the CRM.
+- Refunds (Stripe) and emails (Resend) from this site need STRIPE_SECRET_KEY and RESEND_API_KEY / EMAIL_FROM here too.

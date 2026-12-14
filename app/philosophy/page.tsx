@@ -14,7 +14,7 @@ export default function PhilosophyOverview() {
         conditioning, then athlete development by age, then each sport, with age tables, example programs and key challenges.
       </p>
 
-      <div className="stats">
+      <div className="pstats">
         <div className="card"><div className="big">{fmt(s.total)}</div><div className="muted">publications opened and read</div></div>
         <div className="card"><div className="big">{fmt(s.byEvidence.A ?? 0)}</div><div className="muted">grade A: position stands, consensus statements, meta-analyses, systematic reviews</div></div>
         <div className="card"><div className="big">{fmt(s.studiesPooled)}</div><div className="muted">studies pooled inside the {s.reviews} reviews (with overlap; not read one by one)</div></div>
