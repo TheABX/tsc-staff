@@ -51,6 +51,7 @@ async function filesFromDrop(e: React.DragEvent): Promise<File[]> {
 
 export default function UploadPage() {
   const [sport, setSport] = useState(SPORTS[0].slug);
+  const [day, setDay] = useState(() => { const d = new Date(); return new Date(d.getTime() - d.getTimezoneOffset() * 60000).toISOString().slice(0, 10); });
   const [items, setItems] = useState<Item[]>([]);
   const [over, setOver] = useState(false);
   const [busy, setBusy] = useState(false);
@@ -189,7 +190,7 @@ export default function UploadPage() {
     list.filter((i) => i.pathname).map((i) => ({ pathname: i.pathname!, name: i.file.name, size: i.file.size, takenAt: i.takenAt, timeFrom: i.timeFrom, screen: i.screen }));
 
   async function analyse(list: Item[], fx: Record<string, Override>, exclude: string[] = []) {
-    const d = await post("/api/session", { sessionId, sport, files: sessionFiles(list), options: { tzOffsetMin: new Date().getTimezoneOffset(), overrides: fx, exclude } });
+    const d = await post("/api/session", { sessionId, sport, files: sessionFiles(list), options: { tzOffsetMin: new Date().getTimezoneOffset(), overrides: fx, exclude, sessionDate: day } });
     setReview({ athletes: d.review, shots: d.shots, log: d.log });
     return d as { athletes: string[] };
   }
@@ -239,7 +240,11 @@ export default function UploadPage() {
           <select value={sport} onChange={(e) => setSport(e.target.value)} disabled={busy}>
             {SPORTS.map((s) => <option key={s.slug} value={s.slug}>{s.name}</option>)}
           </select>
+        </label>{" "}
+        <label style={{ marginLeft: 12 }}><strong>Session date</strong>{" "}
+          <input type="date" value={day} onChange={(e) => setDay(e.target.value)} disabled={busy} />
         </label>
+        <p className="muted" style={{ margin: "8px 0 0", fontSize: 13 }}>The Fight Tech export holds everything ever recorded; only this day&apos;s trials are used.</p>
       </div>
 
       <div className={`drop${over ? " over" : ""}`}

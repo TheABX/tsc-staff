@@ -1,5 +1,5 @@
 // Storage-agnostic pipeline: the API routes pass Vercel Blob readers, the test script passes the local disk.
-import { addMatchedScreenshot, addScreenshot, keyOf, parseFightTech, parseManualCsv, testFromExercise, trialForScreenshot, type AthleteData, type Trial } from "./parse";
+import { addIsoPeak, addMatchedScreenshot, addScreenshot, keyOf, parseFightTech, parseManualCsv, testFromExercise, trialForScreenshot, updateAsymmetry, type AthleteData, type Trial } from "./parse";
 import type { ScreenRead } from "./readShot";
 import { renderReport } from "./pdf";
 import { buildRows, claudeInterpretation } from "./report";
@@ -11,7 +11,8 @@ export interface SessionFile { pathname: string; name: string; size?: number; ta
 export type Reader = (pathname: string) => Promise<Buffer>;
 /** A fix made on the review screen: which athlete and test a screenshot is, or leave it out. */
 export type Override = { athlete: string; testId: string | null; side?: "L" | "R" } | "ignore";
-export interface SessionOptions { tzOffsetMin?: number; overrides?: Record<string, Override>; exclude?: string[] }
+/** sessionDate: "YYYY-MM-DD" (default: the most recent day in the export). */
+export interface SessionOptions { tzOffsetMin?: number; overrides?: Record<string, Override>; exclude?: string[]; sessionDate?: string }
 
 export interface ShotReview {
   pathname: string; name: string; takenAt?: number;
@@ -30,14 +31,53 @@ export async function buildSession(files: SessionFile[], read: Reader, opts: Ses
   const trials: Trial[] = [];
   const overrides = opts.overrides ?? {};
 
+  // Exports are read twice: once to find each screenshot's trial, then again with any left/right
+  // corrected from the screenshots (the app sometimes saves a set under the wrong side).
+  const exports: { name: string; text: string }[] = [];
   for (const f of files.filter((f) => /\.(fighttech|json)$/i.test(f.name))) {
     try {
-      trials.push(...parseFightTech((await read(f.pathname)).toString("utf8"), map, opts.tzOffsetMin ?? 0));
-      log.push(`Read Fight Tech export: ${f.name} (${trials.length} trials)`);
+      exports.push({ name: f.name, text: (await read(f.pathname)).toString("utf8") });
     } catch (e: any) {
       log.push(`Could not read ${f.name}: ${e.message}`);
     }
   }
+  const parseAll = (into: Map<string, AthleteData>, fix: Record<string, "L" | "R">, say: boolean) => {
+    const out: Trial[] = [];
+    for (const x of exports) {
+      try {
+        const day = opts.sessionDate || "latest";
+        const t = parseFightTech(x.text, into, opts.tzOffsetMin ?? 0, fix, day);
+        out.push(...t);
+        if (say) log.push(`Read Fight Tech export: ${x.name} (${t.length} trials from ${day === "latest" ? "its most recent day" : day}; older trials in the backup ignored)`);
+      } catch (e: any) {
+        if (say) log.push(`Could not read ${x.name}: ${e.message}`);
+      }
+    }
+    return out.sort((p, q) => p.at - q.at);
+  };
+  const images0 = files.filter((f) => IMAGE.test(f.name) && !overrides[f.pathname]);
+  const firstPass = parseAll(new Map(), {}, false);
+  const sideFix: Record<string, "L" | "R"> = {};
+  const screenTrial = new Map<string, Trial | null>();
+  const sidesSeen = new Map<string, Set<"L" | "R">>();
+  for (const f of images0) {
+    const sc = f.screen;
+    if (!sc?.has_result || !sc.athlete || !sc.exercise) continue;
+    const t = pickTrial(firstPass, keyOf(sc.athlete), testFromExercise(sc.exercise), sc, f.takenAt, opts.tzOffsetMin ?? 0);
+    screenTrial.set(f.pathname, t);
+    if (t && sc.side) sidesSeen.set(t.id, (sidesSeen.get(t.id) ?? new Set()).add(sc.side));
+  }
+  // Only correct a side when every screenshot of that set agrees; if they disagree, leave it and flag it.
+  const sideConflict = new Set<string>();
+  for (const t of firstPass) {
+    const seen = sidesSeen.get(t.id);
+    if (!seen) continue;
+    if (seen.size > 1) sideConflict.add(t.id);
+    else { const [s1] = Array.from(seen); if (t.side && s1 !== t.side) sideFix[t.id] = s1; }
+  }
+  const fixedSides = Object.keys(sideFix).length;
+  if (fixedSides) log.push(`Left/right corrected from the screenshots for ${fixedSides} trial${fixedSides > 1 ? "s" : ""}`);
+  trials.push(...parseAll(map, sideFix, true));
   trials.sort((a, b) => a.at - b.at);
   for (const f of files.filter((f) => /\.csv$/i.test(f.name))) {
     try {
@@ -50,6 +90,7 @@ export async function buildSession(files: SessionFile[], read: Reader, opts: Ses
 
   // Screenshots: a fix from the review screen wins, then a First-Last_CODE name, then the time it was taken.
   const shots: ShotReview[] = [];
+  const fromScreen = new Set<string>();
   const images = files.filter((f) => IMAGE.test(f.name)).sort((a, b) => (a.takenAt ?? 0) - (b.takenAt ?? 0));
   for (const f of images) {
     const base = { pathname: f.pathname, name: f.name, takenAt: f.takenAt };
@@ -73,11 +114,30 @@ export async function buildSession(files: SessionFile[], read: Reader, opts: Ses
       const known = Array.from(map.values()).find((a) => a.key === keyOf(sc.athlete!));
       const athleteName = known?.name ?? sc.athlete;
       const testId = testFromExercise(sc.exercise);
-      const t = pickTrial(trials, keyOf(athleteName), testId, sc, f.takenAt, opts.tzOffsetMin ?? 0);
-      const side = (sc.side ?? t?.side ?? undefined) as "L" | "R" | undefined;
+      const t0 = screenTrial.get(f.pathname) ?? null;
+      const t = t0 ? trials.find((x) => x.id === t0.id) ?? t0 : null;
+      const side = (t0 && sideConflict.has(t0.id) ? t?.side : sc.side ?? t?.side ?? undefined) as "L" | "R" | undefined;
       addMatchedScreenshot(map, athleteName, { pathname: f.pathname, name: f.name, testId, side, how: "screen" });
-      shots.push({ ...base, athlete: athleteName, testId, side, how: "screen",
-        reason: !testId ? `Exercise "${sc.exercise}" isn't a known test` : !known ? "Name on screen isn't in the export" : t ? undefined : "No matching trial in the export" });
+      let reason: string | undefined;
+      if (sc.mode && !/standard|jump|cmj/i.test(sc.mode)) reason = `${sc.mode} isn't scored in reports yet`;
+      else if (!testId) reason = `Exercise "${sc.exercise}" isn't a known test`;
+      else if (!known) reason = "Name on screen isn't in the export";
+      else if (t0 && sideConflict.has(t0.id)) reason = "Screenshots of this set show different sides (L/R was changed during the set). Check and set the side";
+      else if (t0 && sc.side && t0.side && t0.side !== sc.side) reason = `Export had this as ${t0.side === "L" ? "left" : "right"}; corrected to ${sc.side === "L" ? "left" : "right"} from the screen`;
+      else if (!t) {
+        // The set never saved to the export (e.g. changed exercise or side during the rest countdown): use the screen's numbers.
+        const mass = known?.massKg || sc.body_kg || 0;
+        const pk = sc.rep_peak_kg || sc.peak_kg;
+        if (testId && pk && mass && ["imtp", "soleus", "hamstring", "knee_ext", "grip"].includes(testId)) {
+          const a = known ?? Array.from(map.values()).find((x) => x.key === keyOf(athleteName))!;
+          if (!a.massKg) a.massKg = mass;
+          addIsoPeak(a, testId, side, pk, mass);
+          fromScreen.add(a.key);
+          a.notes.push(`${TESTS[testId]?.name ?? testId}${side ? ` (${side === "L" ? "left" : "right"})` : ""}: not in the Fight Tech export, so the peak (${pk} kg) was read from the screenshot.`);
+          reason = "Not in the export; peak read from the screenshot";
+        } else reason = "No matching trial in the export";
+      }
+      shots.push({ ...base, athlete: athleteName, testId, side, how: "screen", reason });
       continue;
     }
     if (!f.takenAt) { shots.push({ ...base, athlete: null, testId: null, how: "unmatched", reason: "No time on the photo" }); continue; }
@@ -88,6 +148,7 @@ export async function buildSession(files: SessionFile[], read: Reader, opts: Ses
     shots.push({ ...base, athlete: t.athlete, testId: t.testId, side: t.side, how: "time", reason: t.testId ? undefined : `Exercise "${t.exercise}" isn't a known test` });
   }
 
+  if (fromScreen.size) updateAsymmetry(map);
   const unmatched = shots.filter((s) => s.how === "unmatched").length;
   log.push(`Screenshots: ${shots.length - unmatched} matched, ${unmatched} not matched`);
 
@@ -115,18 +176,32 @@ export { keyOf };
 
 /** The export trial a read screenshot belongs to: same athlete and test, closest to the status-bar clock. */
 function pickTrial(trials: Trial[], athleteKey: string, testId: string | null, sc: ScreenRead, takenAt: number | undefined, tzOffsetMin: number): Trial | null {
-  let cands = trials.filter((t) => t.athleteKey === athleteKey && (!testId || t.testId === testId) && (!sc.side || !t.side || t.side === sc.side));
+  // Side is not used to filter: the export's side can be wrong, and the screen's side is used to correct it.
+  if (!testId) return null; // not a scored test: don't borrow a nearby trial
+  let cands = trials.filter((t) => t.athleteKey === athleteKey && t.testId === testId);
   if (!cands.length) return null;
   const m = sc.clock?.match(/(\d{1,2}):(\d{2})/);
+  const gap = (t: Trial) => {
+    if (!m) return 0;
+    // The status bar may be 12-hour, so compare on a 12-hour dial (minutes after the trial was saved).
+    const shot = (+m[1] % 12) * 60 + +m[2];
+    const local = Math.floor((t.at - tzOffsetMin * 60_000) / 60_000) % 720;
+    const d = (shot - local + 720) % 720;
+    return d > 360 ? d - 720 : d;
+  };
   if (m) {
-    // The status bar may be 12-hour, so compare on a 12-hour dial. Trial saved at or a few minutes before the screenshot.
-    const shot = ((+m[1] % 12) * 60 + +m[2]);
-    const localMin = (t: Trial) => Math.floor((t.at - tzOffsetMin * 60_000) / 60_000) % 720;
-    const gap = (t: Trial) => { const d = (shot - localMin(t) + 720) % 720; return d > 360 ? d - 720 : d; }; // minutes after the trial
-    const near = cands.filter((t) => gap(t) >= -1 && gap(t) <= 10);
-    if (near.length) cands = near;
-    return cands.reduce((b, t) => (Math.abs(gap(t)) < Math.abs(gap(b)) || (gap(t) === gap(b) && t.at > b.at) ? t : b));
+    const near = cands.filter((t) => gap(t) >= -2 && gap(t) <= 10);
+    if (!near.length) return null; // nothing saved around that time: the set probably didn't save
+    cands = near;
   }
+  // Best: a trial with a rep whose peak matches the number on screen.
+  const shown = [sc.rep_peak_kg, sc.peak_kg].filter((v): v is number => !!v);
+  if (shown.length) {
+    const hit = cands.filter((t) => t.peaks.some((p) => shown.some((v) => Math.abs(p - v) < 0.02)));
+    if (hit.length) return hit[hit.length - 1];
+    if (m) return null; // trials nearby, but none with this result: this set didn't save
+  }
+  if (m) return cands.reduce((b, t) => (Math.abs(gap(t)) < Math.abs(gap(b)) || (gap(t) === gap(b) && t.at > b.at) ? t : b));
   if (takenAt) return cands.reduce((b, t) => (Math.abs(t.at - takenAt) < Math.abs(b.at - takenAt) ? t : b));
   return cands[cands.length - 1];
 }

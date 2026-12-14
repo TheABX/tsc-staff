@@ -13,6 +13,8 @@ export interface Screenshot {
 
 /** One trial in the Fight Tech backup, with the moment it was saved (ms since 1970). */
 export interface Trial {
+  id: string;               // the app's file_name for the trial
+  peaks: number[];          // peak force (kg) or jump height (cm) of each rep, to match against a screenshot
   athleteKey: string;
   athlete: string;
   testId: string | null;
@@ -81,7 +83,10 @@ function isoTestFromExercise(ex: string): string | null {
 }
 
 // ---------------- Fight Tech backup ----------------
-export function parseFightTech(text: string, map: Map<string, AthleteData>, tzOffsetMin = 0): Trial[] {
+/** sideFix: corrected left/right for trials (by file_name), taken from the screenshots. */
+/** onlyDate: "YYYY-MM-DD" to use just that day's trials, or "latest" for the most recent day in the export
+ *  (the export is a full backup of everything ever recorded). */
+export function parseFightTech(text: string, map: Map<string, AthleteData>, tzOffsetMin = 0, sideFix: Record<string, "L" | "R"> = {}, onlyDate?: string): Trial[] {
   const trials: Trial[] = [];
   const root = JSON.parse(text);
   const data = root?.data ?? root;
@@ -100,10 +105,19 @@ export function parseFightTech(text: string, map: Map<string, AthleteData>, tzOf
   const jumps: Jump[] = [];
   const isos: { a: AthleteData; d: any; test: string | null; side?: "L" | "R"; weight: number; exercise: string }[] = [];
 
+  const dayOf = (t: any) => String(t?.date ?? "").slice(0, 10);
+  let day = onlyDate;
+  if (day === "latest") day = lists.flatMap((l) => l.items.map(dayOf)).filter(Boolean).sort().pop();
   for (const { items } of lists) {
     for (const t of items) {
-      const d = t?.data?.[0];
-      if (!d || !t.name) continue;
+      if (day && dayOf(t) !== day) continue;
+      // A record can hold several reps (force block sets); use the best one and remember them all.
+      const reps: any[] = Array.isArray(t?.data) ? t.data.filter((x: any) => x && typeof x === "object") : [];
+      if (!reps.length || !t.name) continue;
+      const isJump = reps[0].jump_height !== undefined;
+      const score = (x: any) => num(isJump ? x.jump_height : x.peak_force) || 0;
+      const d = reps.reduce((b, x) => (score(x) > score(b) ? x : b));
+      const id = String(t.file_name ?? "");
       const a = athlete(map, String(t.name));
       a.trialCount++;
       const w = num(t.weight);
@@ -113,23 +127,24 @@ export function parseFightTech(text: string, map: Map<string, AthleteData>, tzOf
       }
       if (!a.massKg && w > 0) a.massKg = w;
       const ex = String(t.exercise ?? t.exercise_object?.name ?? "");
-      const side = t.left_right === "L" || t.left_right === "R" ? t.left_right : undefined;
+      const side: "L" | "R" | undefined = sideFix[id] ?? (t.left_right === "L" || t.left_right === "R" ? t.left_right : undefined);
+      const peaks = reps.map(score);
 
       if (d.jump_height !== undefined) {
         const exl = ex.toLowerCase();
         const singleLeg = String(t.exercise_object?.leg ?? "2") === "1" || /single/.test(exl);
         const kind = /drop/.test(exl) ? "dj" : singleLeg ? "slcmj" : /counter|cmj/.test(exl) || t.exercise_object?.type === "CMJ" ? "cmj" : "other";
         jumps.push({ a, d, kind, side, date: t.date ?? "", w });
-        trials.push({ athleteKey: a.key, athlete: a.name, testId: kind === "other" ? null : kind, side, exercise: ex, at: trialTime(t, tzOffsetMin) });
+        trials.push({ id, peaks, athleteKey: a.key, athlete: a.name, testId: kind === "other" ? null : kind, side, exercise: ex, at: trialTime(t, tzOffsetMin) });
       } else if (d.peak_force !== undefined) {
         isos.push({ a, d, test: isoTestFromExercise(ex), side, weight: w, exercise: ex });
         // Peak force right at the end of the test window: the effort was still building, so it may not be a true max.
-        const ttp = num(d.time_to_peak_force), win = num(t.test_time) * 1000;
+        const ttp = Math.max(...reps.map((x) => num(x.time_to_peak_force) || 0)), win = num(t.test_time) * 1000;
         if (ttp && win && ttp >= win * 0.9) {
           const msg = `${ex || "Isometric"}${side ? ` ${side}` : ""}: peak force came at the very end of the ${num(t.test_time)} s test (${(ttp / 1000).toFixed(1)} s). The effort may not have reached a true max; consider a longer test time or a re-test.`;
           if (!a.notes.includes(msg)) a.notes.push(msg);
         }
-        trials.push({ athleteKey: a.key, athlete: a.name, testId: isoTestFromExercise(ex), side, exercise: ex, at: trialTime(t, tzOffsetMin) });
+        trials.push({ id, peaks, athleteKey: a.key, athlete: a.name, testId: isoTestFromExercise(ex), side, exercise: ex, at: trialTime(t, tzOffsetMin) });
       }
     }
   }
@@ -181,36 +196,42 @@ export function parseFightTech(text: string, map: Map<string, AthleteData>, tzOf
   // Isometrics: best peak per test (and side).
   for (const { a, d, test, side, weight } of isos) {
     const mass = weight || a.massKg || 0;
-    const pk = num(d.peak_force); // kg-force
-    if (!test || !mass || !pk) continue;
-    const set = (k: string, v: number) => {
-      if (!(k in a.metrics) || v > a.metrics[k]) a.metrics[k] = v;
-    };
-    if (test === "imtp") {
-      set("imtp_rel", pk / mass);
-      set("imtp_net", ((pk - mass) * G) / mass);
-      set("imtp_pf", pk * G);
-    } else if (test === "soleus" || test === "hamstring" || test === "grip" || test === "knee_ext") {
-      const pfx = test === "soleus" ? "sol" : test === "hamstring" ? "ham" : test === "knee_ext" ? "knee" : "grip";
-      const val = (kg: number) => (test === "soleus" ? kg / mass : test === "hamstring" || test === "knee_ext" ? (kg * G) / mass : kg);
-      if (side) set(`${pfx}_${side}`, val(pk));
-      else if (d.peak_force_l !== undefined) {
-        set(`${pfx}_L`, val(num(d.peak_force_l)));
-        set(`${pfx}_R`, val(num(d.peak_force_r)));
-      }
+    if (!test || !mass) continue;
+    if (side || d.peak_force_l === undefined) addIsoPeak(a, test, side, num(d.peak_force), mass);
+    else {
+      addIsoPeak(a, test, "L", num(d.peak_force_l), mass);
+      addIsoPeak(a, test, "R", num(d.peak_force_r), mass);
     }
   }
-  for (const a of Array.from(map.values())) {
-    for (const p of ["sol", "ham", "grip", "knee"]) {
-      if (a.metrics[`${p}_L`] && a.metrics[`${p}_R`]) a.metrics[`${p}_asym`] = asym(a.metrics[`${p}_L`], a.metrics[`${p}_R`]);
-    }
-  }
+  updateAsymmetry(map);
   const unnamed = isos.filter((i) => !i.test);
   if (unnamed.length)
     for (const i of unnamed)
       if (!i.a.notes.some((n) => n.startsWith("Isometric")))
         i.a.notes.push(`Isometric captures named "${i.exercise || "unnamed"}" could not be matched to a test. Name the exercise in the app (e.g. "IMTP", "Soleus L") or add it to the manual sheet.`);
   return trials.filter((t) => Number.isFinite(t.at)).sort((x, y) => x.at - y.at);
+}
+
+/** Records one isometric peak (kg-force) as the athlete's result for that test, keeping the best. */
+export function addIsoPeak(a: AthleteData, test: string, side: "L" | "R" | undefined, pk: number, mass: number) {
+  if (!pk || !mass) return;
+  const set = (k: string, v: number) => {
+    if (!(k in a.metrics) || v > a.metrics[k]) a.metrics[k] = v;
+  };
+  if (test === "imtp") {
+    set("imtp_rel", pk / mass);
+    set("imtp_net", ((pk - mass) * G) / mass);
+    set("imtp_pf", pk * G);
+  } else if (side && (test === "soleus" || test === "hamstring" || test === "grip" || test === "knee_ext")) {
+    const pfx = test === "soleus" ? "sol" : test === "hamstring" ? "ham" : test === "knee_ext" ? "knee" : "grip";
+    set(`${pfx}_${side}`, test === "soleus" ? pk / mass : test === "grip" ? pk : (pk * G) / mass);
+  }
+}
+
+export function updateAsymmetry(map: Map<string, AthleteData>) {
+  for (const a of Array.from(map.values()))
+    for (const p of ["sol", "ham", "grip", "knee"])
+      if (a.metrics[`${p}_L`] && a.metrics[`${p}_R`]) a.metrics[`${p}_asym`] = asym(a.metrics[`${p}_L`], a.metrics[`${p}_R`]);
 }
 
 // ---------------- Manual CSV: athlete,metric,value ----------------
