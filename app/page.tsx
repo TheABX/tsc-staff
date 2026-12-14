@@ -26,6 +26,12 @@ export default function Home() {
         ))}
       </div>
 
+      <h2>Conditioning philosophy</h2>
+      <Link href="/philosophy" className="card" style={{ display: "block", textDecoration: "none", color: "inherit" }}>
+        <strong>How we train and test, from the evidence</strong>
+        <p className="muted" style={{ margin: "6px 0 0" }}>General strength and conditioning, athlete development by age, then each sport, with age tables, example programs and the full source database.</p>
+      </Link>
+
       <h2>After a session</h2>
       <div className="card">
         <ol style={{ margin: 0, paddingLeft: 20 }}>

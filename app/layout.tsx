@@ -2,6 +2,7 @@ import "./globals.css";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { BRAND, SPORTS } from "@/lib/sports";
+import { PHILOSOPHY_PAGES } from "@/lib/philosophy";
 
 export const metadata: Metadata = { title: `${BRAND.name} · Staff`, robots: { index: false, follow: false } };
 
@@ -22,6 +23,17 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                   {SPORTS.map((s) => (
                     <Link key={s.slug} href={`/sports/${s.slug}`}>{s.name}</Link>
                   ))}
+                </div>
+              </div>
+              <div className="dd">
+                <button type="button">Philosophy ▾</button>
+                <div className="menu">
+                  <Link href="/philosophy"><strong>Overview</strong></Link>
+                  {PHILOSOPHY_PAGES.filter((p) => p.group !== "extra").map((p) => (
+                    <Link key={p.slug} href={`/philosophy/${p.slug}`}>{p.title}</Link>
+                  ))}
+                  <Link href="/philosophy/sources">Source database</Link>
+                  <Link href="/philosophy/missed">What you might have missed</Link>
                 </div>
               </div>
               <Link href="/upload">Upload results</Link>
