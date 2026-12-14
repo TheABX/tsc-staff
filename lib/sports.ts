@@ -128,13 +128,13 @@ export const TIERS = {
     name: "Squad screen",
     time: "Groups of 4–6 rotating · about 60 min per group",
     price: "$50 per athlete",
-    blurb: "For club squads. Movement quality plus strength and force: enough to set each athlete's program and flag injury risk. Athletes rotate, so one rests while the next tests.",
+    blurb: "For club squads. All three layers at screening depth: movement quality, strength and force, and one sprint to show whether that strength is turning into speed. Athletes rotate, so one rests while the next tests; the sprint runs as a side station.",
   },
   full: {
     name: "Full profile",
     time: "45–60 min · one-on-one",
     price: "$120–150 per athlete",
-    blurb: "For serious athletes, parents and return from injury. Everything in the squad screen plus speed and sport skill on the timing gates and the secondary strength tests: all three layers.",
+    blurb: "For serious athletes, parents and return from injury. Everything in the squad screen, plus the full speed and sport-skill tests, the secondary strength tests, extra trials for reliable baselines and one-on-one time going through the report.",
   },
 };
 
@@ -152,7 +152,7 @@ const ASYM: Benchmark = { label: "", unit: "%", better: "asym", hi: 10, source: 
 
 export const SPORTS: SportDef[] = [
   {
-    squad: ["movement_screen", "landing", "cmj", "slcmj", "dj", "imtp", "hamstring", "soleus"],
+    squad: ["movement_screen", "landing", "cmj", "slcmj", "dj", "imtp", "hamstring", "soleus", "sprint"],
     slug: "sprinting",
     name: "Sprinting",
     intro: "Sprinting is decided by how much force an athlete can put into the ground in very short contacts, and how evenly.",
@@ -185,7 +185,7 @@ export const SPORTS: SportDef[] = [
     },
   },
   {
-    squad: ["movement_screen", "sl_balance", "cmj", "slcmj", "hops", "imtp", "soleus"],
+    squad: ["movement_screen", "sl_balance", "cmj", "slcmj", "hops", "imtp", "soleus", "speed_reserve"],
     slug: "middle-distance",
     name: "Middle Distance Running",
     intro: "Middle-distance running rewards a stiff, springy lower leg and a strong calf that can take thousands of single-leg landings.",
@@ -212,7 +212,7 @@ export const SPORTS: SportDef[] = [
     },
   },
   {
-    squad: ["movement_screen", "landing", "cmj", "slcmj", "imtp", "hamstring", "soleus"],
+    squad: ["movement_screen", "landing", "cmj", "slcmj", "imtp", "hamstring", "soleus", "sprint"],
     slug: "afl",
     name: "AFL",
     intro: "Aussie rules asks for power in contests, repeat sprints and change of direction, with hamstrings that can stand up to it.",
