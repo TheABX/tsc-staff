@@ -138,3 +138,14 @@ select,input[type=text]{font-family:inherit;font-size:14px;padding:8px 10px;bord
 .small{font-size:12px}
 .grade{display:inline-block;width:22px;height:22px;line-height:22px;text-align:center;border-radius:6px;font-size:12px;font-weight:700;color:#fff}
 .grade.gA{background:#1f7a3f}.grade.gB{background:#b7791f}.grade.gC{background:#6b7280}
+.pchat{max-width:820px}
+.pchat-bar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:14px}
+.pchat-starters{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:16px}
+.pchat-starters button{text-align:left;font-family:inherit;font-size:14px;cursor:pointer;line-height:1.4}
+.pchat-log{display:flex;flex-direction:column;gap:12px;margin-bottom:14px}
+.pchat-q{align-self:flex-end;max-width:80%;background:var(--brand);color:#fff;border-radius:12px 12px 2px 12px;padding:10px 14px;white-space:pre-wrap}
+.pchat-a{background:#fff;border:1px solid var(--line);border-radius:12px 12px 12px 2px;padding:4px 18px}
+.pchat-a h2{border-top:0;margin-top:18px}
+.pchat-form{display:flex;gap:10px;align-items:flex-end;position:sticky;bottom:0;background:var(--bg);padding:8px 0}
+.pchat-form textarea{flex:1;resize:vertical;line-height:1.5}
+@media(max-width:700px){.pchat-starters{grid-template-columns:1fr}}

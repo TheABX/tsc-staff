@@ -53,6 +53,10 @@ export default function PhilosophyOverview() {
           <strong>What you might have missed</strong>
           <p className="muted" style={{ margin: "6px 0 0" }}>What the evidence says TSP could do differently, tests worth adding, and the gaps to research next.</p>
         </Link>
+        <Link href="/philosophy/chat" className="card cardlink">
+          <strong>Feedback chat</strong>
+          <p className="muted" style={{ margin: "6px 0 0" }}>Ask Claude for high-level feedback on the philosophy: gaps, contradictions, weak evidence and what to change first.</p>
+        </Link>
       </div>
     </>
   );

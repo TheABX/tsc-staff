@@ -10,6 +10,7 @@ Next.js 14 (App Router) app deployed on Vercel. Whole site behind HTTP basic aut
 - PDF: `lib/pdf.tsx` (@react-pdf/renderer, server only; listed in serverComponentsExternalPackages).
 - Storage: Vercel Blob, private access only (`lib/blob.ts`). Never make blobs public: reports hold juniors' data.
 - Test locally without Vercel: `npm run test:pipeline -- <folder> <sport-slug>`.
+- Philosophy feedback chat: /philosophy/chat → `/api/philosophy-chat` (streams; every philosophy page + compact source index as a cached system prompt, `lib/philosophyChat.ts`; model ANTHROPIC_CHAT_MODEL, default claude-opus-5-5). History kept in the browser only.
 - Asymmetry convention: (L − R) / max × 100, positive = left higher.
 
 ## Bookings, schedule & CRM (shared database)
