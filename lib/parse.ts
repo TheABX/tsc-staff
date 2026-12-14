@@ -76,6 +76,7 @@ function isoTestFromExercise(ex: string): string | null {
   if (/(soleus|calf|plantar)/.test(e)) return "soleus";
   if (/(ham|90.?90|posterior)/.test(e)) return "hamstring";
   if (/grip/.test(e)) return "grip";
+  if (/knee|quad/.test(e)) return "knee_ext";
   return null;
 }
 
@@ -122,6 +123,12 @@ export function parseFightTech(text: string, map: Map<string, AthleteData>, tzOf
         trials.push({ athleteKey: a.key, athlete: a.name, testId: kind === "other" ? null : kind, side, exercise: ex, at: trialTime(t, tzOffsetMin) });
       } else if (d.peak_force !== undefined) {
         isos.push({ a, d, test: isoTestFromExercise(ex), side, weight: w, exercise: ex });
+        // Peak force right at the end of the test window: the effort was still building, so it may not be a true max.
+        const ttp = num(d.time_to_peak_force), win = num(t.test_time) * 1000;
+        if (ttp && win && ttp >= win * 0.9) {
+          const msg = `${ex || "Isometric"}${side ? ` ${side}` : ""}: peak force came at the very end of the ${num(t.test_time)} s test (${(ttp / 1000).toFixed(1)} s). The effort may not have reached a true max; consider a longer test time or a re-test.`;
+          if (!a.notes.includes(msg)) a.notes.push(msg);
+        }
         trials.push({ athleteKey: a.key, athlete: a.name, testId: isoTestFromExercise(ex), side, exercise: ex, at: trialTime(t, tzOffsetMin) });
       }
     }
@@ -183,9 +190,9 @@ export function parseFightTech(text: string, map: Map<string, AthleteData>, tzOf
       set("imtp_rel", pk / mass);
       set("imtp_net", ((pk - mass) * G) / mass);
       set("imtp_pf", pk * G);
-    } else if (test === "soleus" || test === "hamstring" || test === "grip") {
-      const pfx = test === "soleus" ? "sol" : test === "hamstring" ? "ham" : "grip";
-      const val = (kg: number) => (test === "soleus" ? kg / mass : test === "hamstring" ? (kg * G) / mass : kg);
+    } else if (test === "soleus" || test === "hamstring" || test === "grip" || test === "knee_ext") {
+      const pfx = test === "soleus" ? "sol" : test === "hamstring" ? "ham" : test === "knee_ext" ? "knee" : "grip";
+      const val = (kg: number) => (test === "soleus" ? kg / mass : test === "hamstring" || test === "knee_ext" ? (kg * G) / mass : kg);
       if (side) set(`${pfx}_${side}`, val(pk));
       else if (d.peak_force_l !== undefined) {
         set(`${pfx}_L`, val(num(d.peak_force_l)));
@@ -194,7 +201,7 @@ export function parseFightTech(text: string, map: Map<string, AthleteData>, tzOf
     }
   }
   for (const a of Array.from(map.values())) {
-    for (const p of ["sol", "ham", "grip"]) {
+    for (const p of ["sol", "ham", "grip", "knee"]) {
       if (a.metrics[`${p}_L`] && a.metrics[`${p}_R`]) a.metrics[`${p}_asym`] = asym(a.metrics[`${p}_L`], a.metrics[`${p}_R`]);
     }
   }
@@ -222,7 +229,7 @@ export function parseManualCsv(text: string, map: Map<string, AthleteData>) {
     else a.metrics[metric] = v;
   }
   for (const a of Array.from(map.values()))
-    for (const p of ["sol", "ham", "grip"])
+    for (const p of ["sol", "ham", "grip", "knee"])
       if (a.metrics[`${p}_L`] && a.metrics[`${p}_R`]) a.metrics[`${p}_asym`] = asym(a.metrics[`${p}_L`], a.metrics[`${p}_R`]);
 }
 

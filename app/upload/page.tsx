@@ -359,7 +359,7 @@ function ShotCard({ shot, url, athletes, tests, busy, onFix, fixed }: {
   const [athlete, setAthlete] = useState(shot.athlete ?? athletes[0] ?? "");
   const [test, setTest] = useState(`${shot.testId ?? tests[0]}|${shot.side ?? ""}`);
   const bad = shot.how === "unmatched";
-  const options = tests.flatMap((id) => (["slcmj", "soleus", "hamstring", "grip"].includes(id) ? [`${id}|L`, `${id}|R`] : [`${id}|`]));
+  const options = tests.flatMap((id) => (["slcmj", "soleus", "hamstring", "grip", "knee_ext"].includes(id) ? [`${id}|L`, `${id}|R`] : [`${id}|`]));
   return (
     <div className="card" style={{ padding: 8, fontSize: 12, borderColor: bad ? "#fca5a5" : undefined, background: bad ? "#fef2f2" : shot.how === "ignored" ? "#f3f4f6" : undefined }}>
       {url ? <img src={url} alt="" style={{ width: "100%", height: 150, objectFit: "contain", background: "#f3f4f6", borderRadius: 6 }} /> : null}

@@ -133,7 +133,10 @@ function pickTrial(trials: Trial[], athleteKey: string, testId: string | null, s
 
 export async function buildReport(a: AthleteData, sport: SportDef, read: Reader) {
   const images: { data: Buffer; format: "png" | "jpg"; mediaType: string; label: string; testId: string | null }[] = [];
-  for (const sh of a.screenshots.slice(0, 16)) {
+  // One screenshot per test and side (the last one taken, i.e. after the final rep); unlinked ones are all kept.
+  const last = new Map<string, (typeof a.screenshots)[number]>();
+  a.screenshots.forEach((s, i) => last.set(s.testId ? `${s.testId}|${s.side ?? ""}` : `?${i}`, s));
+  for (const sh of Array.from(last.values()).slice(0, 16)) {
     try {
       const data = await read(sh.pathname);
       const jpg = /\.jpe?g$/i.test(sh.name);

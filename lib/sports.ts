@@ -75,8 +75,12 @@ export const TESTS: Record<string, TestDef> = {
     measures: "Calf strength of each leg, knee bent. Key for running load and Achilles health.",
   },
   hamstring: {
-    id: "hamstring", name: "Isometric hamstring (90:90)", layer: "strength", equipment: ["Force plates"], code: "HAM",
+    id: "hamstring", name: "Isometric hamstring (90:90)", layer: "strength", equipment: ["Force plates", "Isometric rig"], code: "HAM",
     measures: "Hamstring strength of each leg. Widely used to screen hamstring strain risk.",
+  },
+  knee_ext: {
+    id: "knee_ext", name: "Isometric knee extension", layer: "strength", equipment: ["Isometric rig"], code: "KNEE",
+    measures: "Quad strength of each leg. Useful for kicking, landing and return from knee injury.",
   },
   grip: {
     id: "grip", name: "Grip strength", layer: "strength", equipment: ["Grip dynamometer"], code: "GRIP",
@@ -198,6 +202,7 @@ export const SPORTS: SportDef[] = [
       { id: "imtp", why: "Strength for tackling, contests and acceleration." },
       { id: "hamstring", why: "Hamstring strains are the most common injury in the game." },
       { id: "soleus", why: "Calf capacity for acceleration and repeat sprints." },
+      { id: "knee_ext", why: "Quad strength for kicking and landing; key after knee injury." },
       { id: "grip", why: "Tackling and marking strength." },
       { id: "sprint", why: "Acceleration over the first 5–20 m." },
       { id: "cod", why: "Turning speed off each foot." },
@@ -223,6 +228,7 @@ export const ASYM_METRICS: Record<string, string> = {
   slcmj_asym: "Single-leg CMJ asymmetry",
   sol_asym: "Soleus asymmetry",
   ham_asym: "Hamstring asymmetry",
+  knee_asym: "Knee extension asymmetry",
   grip_asym: "Grip asymmetry",
 };
 export function asymBenchmark(id: string): Benchmark {

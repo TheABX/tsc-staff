@@ -72,6 +72,7 @@ const REC: Record<string, string> = {
   hamstring: "Nordic curls, single-leg RDLs and isometric bridge holds, 2–3×/week.",
   slcmj: "Single-leg strength and landing work (step-ups, split squats, hop-and-stick), weaker side first.",
   grip: "General strength work; recheck grip as a recovery marker.",
+  knee_ext: "Quad strength work (split squats, leg extension holds, Spanish squats), weaker leg first.",
   sprint: "Acceleration drills and short sprints (10–20 m) with full recovery.",
   fly: "Max-velocity work: flying 20–30 m runs with full recovery.",
 };
