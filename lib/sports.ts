@@ -122,7 +122,25 @@ export interface Benchmark {
   source: "Published · runners" | "Published · athletes" | "Published · Aussie rules" | "Published · AFL (elite ref.)" | "Published · soccer" | "Practitioner · field sports" | "Common practice" | "Provisional";
 }
 
+/** The two ways TSP sells testing. Squad screen tests are listed per sport in SportDef.squad. */
+export const TIERS = {
+  squad: {
+    name: "Squad screen",
+    time: "5–6 min per athlete · 8–10 athletes an hour",
+    price: "$50 per athlete",
+    blurb: "For club squads. Power, the key injury-risk muscle for the sport, and grip. Catches the big flags fast.",
+  },
+  full: {
+    name: "Full profile",
+    time: "25–30 min · one-on-one",
+    price: "$120–150 per athlete",
+    blurb: "For serious athletes, parents and return from injury. Every test on this page across all three layers.",
+  },
+};
+
 export interface SportDef {
+  /** Test ids in the squad screen (everything in tests is the full profile). */
+  squad: string[];
   slug: string;
   name: string;
   intro: string;
@@ -134,6 +152,7 @@ const ASYM: Benchmark = { label: "", unit: "%", better: "asym", hi: 10, source: 
 
 export const SPORTS: SportDef[] = [
   {
+    squad: ["cmj", "hamstring", "grip"],
     slug: "sprinting",
     name: "Sprinting",
     intro: "Sprinting is decided by how much force an athlete can put into the ground in very short contacts, and how evenly.",
@@ -146,6 +165,7 @@ export const SPORTS: SportDef[] = [
       { id: "imtp", why: "Maximal strength underpins acceleration." },
       { id: "hamstring", why: "Hamstring strains are the most common sprint injury." },
       { id: "soleus", why: "The calf carries the biggest load at top speed." },
+      { id: "grip", why: "A quick marker of overall strength and recovery." },
       { id: "sprint", why: "Acceleration over 10, 20 and 30 m." },
       { id: "fly", why: "Maximum velocity." },
       { id: "sprint60", why: "Holding speed to the line." },
@@ -165,6 +185,7 @@ export const SPORTS: SportDef[] = [
     },
   },
   {
+    squad: ["cmj", "soleus", "grip"],
     slug: "middle-distance",
     name: "Middle Distance Running",
     intro: "Middle-distance running rewards a stiff, springy lower leg and a strong calf that can take thousands of single-leg landings.",
@@ -191,6 +212,7 @@ export const SPORTS: SportDef[] = [
     },
   },
   {
+    squad: ["cmj", "hamstring", "grip"],
     slug: "afl",
     name: "AFL",
     intro: "Aussie rules asks for power in contests, repeat sprints and change of direction, with hamstrings that can stand up to it.",
