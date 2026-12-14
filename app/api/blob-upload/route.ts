@@ -10,12 +10,12 @@ export async function POST(request: Request) {
       body,
       request,
       onBeforeGenerateToken: async (pathname) => {
-        if (!pathname.startsWith("uploads/")) throw new Error("Bad path");
+        if (!/^uploads\/files\/[a-f0-9]{64}\.(png|jpe?g|csv|json|fighttech)$/.test(pathname)) throw new Error("Bad path");
         return {
           allowedContentTypes: ["image/png", "image/jpeg", "text/csv", "application/json", "application/octet-stream"],
           maximumSizeInBytes: 25 * 1024 * 1024,
           addRandomSuffix: false,
-          allowOverwrite: true,
+          allowOverwrite: true, // same name = same content, so overwriting a half-sent copy is safe
         };
       },
     });

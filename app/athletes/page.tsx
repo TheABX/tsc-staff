@@ -38,10 +38,11 @@ export default async function AthletesPage() {
               const reps = byAthlete.get(n)!.sort((a, b) => b.date.localeCompare(a.date));
               const [latest, ...rest] = reps;
               const link = (r: typeof latest) => <a href={`/api/file?p=${encodeURIComponent(r.path)}`} target="_blank">{r.date} · {sportName(r.sport)}</a>;
+              const originals = (r: typeof latest) => <a className="muted" style={{ fontSize: 12 }} href={`/athletes/originals?r=${encodeURIComponent(r.path.replace(/\.pdf$/, ".json"))}`}>originals</a>;
               return (
                 <tr key={n}>
                   <td><strong>{n}</strong></td>
-                  <td>{link(latest)}</td>
+                  <td>{link(latest)} · {originals(latest)}</td>
                   <td>{rest.length ? rest.map((r, i) => <span key={r.path}>{i ? ", " : ""}{link(r)}</span>) : <span className="muted">—</span>}</td>
                 </tr>
               );

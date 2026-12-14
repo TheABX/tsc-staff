@@ -8,6 +8,26 @@ export interface Screenshot {
   name: string;
   testId: string | null; // null = code not recognised
   side?: "L" | "R";
+  how?: "name" | "time" | "manual"; // how it was matched to the athlete and test
+}
+
+/** One trial in the Fight Tech backup, with the moment it was saved (ms since 1970). */
+export interface Trial {
+  athleteKey: string;
+  athlete: string;
+  testId: string | null;
+  side?: "L" | "R";
+  exercise: string;
+  at: number;
+}
+
+/** "2026-12-12 18:05" is the phone's local time; tzOffsetMin is the browser's getTimezoneOffset(). */
+function trialTime(t: any, tzOffsetMin: number): number {
+  const id = String(t.file_name ?? "");
+  if (/^\d{13}$/.test(id)) return Number(id); // the app names each trial file by its save time
+  const m = String(t.date ?? "").match(/(\d{4})-(\d{2})-(\d{2})[ T](\d{2}):(\d{2})(?::(\d{2}))?/);
+  if (!m) return NaN;
+  return Date.UTC(+m[1], +m[2] - 1, +m[3], +m[4], +m[5], +(m[6] ?? 0)) + tzOffsetMin * 60_000;
 }
 
 export interface AthleteData {
@@ -51,7 +71,8 @@ function isoTestFromExercise(ex: string): string | null {
 }
 
 // ---------------- Fight Tech backup ----------------
-export function parseFightTech(text: string, map: Map<string, AthleteData>) {
+export function parseFightTech(text: string, map: Map<string, AthleteData>, tzOffsetMin = 0): Trial[] {
+  const trials: Trial[] = [];
   const root = JSON.parse(text);
   const data = root?.data ?? root;
   const lists: { key: string; items: any[] }[] = [];
@@ -89,8 +110,10 @@ export function parseFightTech(text: string, map: Map<string, AthleteData>) {
         const singleLeg = String(t.exercise_object?.leg ?? "2") === "1" || /single/.test(exl);
         const kind = /drop/.test(exl) ? "dj" : singleLeg ? "slcmj" : /counter|cmj/.test(exl) || t.exercise_object?.type === "CMJ" ? "cmj" : "other";
         jumps.push({ a, d, kind, side, date: t.date ?? "", w });
+        trials.push({ athleteKey: a.key, athlete: a.name, testId: kind === "other" ? null : kind, side, exercise: ex, at: trialTime(t, tzOffsetMin) });
       } else if (d.peak_force !== undefined) {
         isos.push({ a, d, test: isoTestFromExercise(ex), side, weight: w, exercise: ex });
+        trials.push({ athleteKey: a.key, athlete: a.name, testId: isoTestFromExercise(ex), side, exercise: ex, at: trialTime(t, tzOffsetMin) });
       }
     }
   }
@@ -171,6 +194,7 @@ export function parseFightTech(text: string, map: Map<string, AthleteData>) {
     for (const i of unnamed)
       if (!i.a.notes.some((n) => n.startsWith("Isometric")))
         i.a.notes.push(`Isometric captures named "${i.exercise || "unnamed"}" could not be matched to a test. Name the exercise in the app (e.g. "IMTP", "Soleus L") or add it to the manual sheet.`);
+  return trials.filter((t) => Number.isFinite(t.at)).sort((x, y) => x.at - y.at);
 }
 
 // ---------------- Manual CSV: athlete,metric,value ----------------
@@ -205,10 +229,25 @@ export function parseScreenshotName(fileName: string): { athlete: string; testId
   return { athlete: parts[0], testId: CODE_TO_TEST[rawCode] ?? null, side };
 }
 
+/** Only names that follow the convention with a known test code count (so "IMG_1234.PNG" is not an athlete called Img). */
 export function addScreenshot(map: Map<string, AthleteData>, pathname: string, fileName: string) {
   const p = parseScreenshotName(fileName);
-  if (!p) return false;
+  if (!p || !p.testId) return false;
   const a = athlete(map, p.athlete);
-  a.screenshots.push({ pathname, name: fileName, testId: p.testId, side: p.side });
+  a.screenshots.push({ pathname, name: fileName, testId: p.testId, side: p.side, how: "name" });
   return true;
+}
+
+export function addMatchedScreenshot(map: Map<string, AthleteData>, athleteName: string, s: Screenshot) {
+  athlete(map, athleteName).screenshots.push(s);
+}
+
+/**
+ * The trial a screenshot belongs to: the last trial saved before it was taken.
+ * Screenshots are taken straight after each trial, so anything more than 10 minutes later is left unmatched.
+ */
+export function trialForScreenshot(trials: Trial[], takenAt: number, maxGapMs = 10 * 60_000, slackMs = 5_000): Trial | null {
+  let best: Trial | null = null;
+  for (const t of trials) if (t.at <= takenAt + slackMs) best = t; else break;
+  return best && takenAt - best.at <= maxGapMs ? best : null;
 }
