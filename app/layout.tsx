@@ -38,6 +38,13 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                   <Link href="/philosophy/updates">Proposed updates</Link>
                 </div>
               </div>
+              <div className="dd">
+                <button type="button">Creative Studio ▾</button>
+                <div className="menu">
+                  <Link href="/studio/instagram/stills">Instagram · Stills</Link>
+                  <Link href="/studio/instagram/reels">Instagram · Reels</Link>
+                </div>
+              </div>
               <Link href="/upload">Upload results</Link>
               <Link href="/athletes">Reports</Link>
               <Link href="/crm">CRM</Link>

@@ -99,7 +99,7 @@ export function sportPage(sport: string | null | undefined): string | null {
 const pageText = (slug: string, title: string) => `<page slug="${slug}" title="${title}">\n${readPhilosophyMarkdown(slug)}\n</page>`;
 
 /** The philosophy pages that drive programming: the foundations, plus the athlete's sport page. Stable per sport, so it caches. */
-function context(sportSlug: string | null): string {
+export function context(sportSlug: string | null): string {
   const pages = [pageText("overview", "Overview")];
   for (const slug of ["general", "development", "load"]) {
     const p = PHILOSOPHY_PAGES.find((x) => x.slug === slug);

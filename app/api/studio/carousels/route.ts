@@ -1,0 +1,39 @@
+import { NextResponse } from "next/server";
+import { SPORT_SCOPES, generateImage, writeCarousel, type Carousel } from "@/lib/studio";
+import { listCarousels, newCarouselId, saveCarousel, saveImage } from "@/lib/studioStore";
+
+export const runtime = "nodejs";
+export const maxDuration = 300;
+
+export async function GET() {
+  const list = await listCarousels().catch(() => []);
+  return NextResponse.json(list.map(({ id, created, scope, topic, hook }) => ({ id, created, scope, topic, hook })));
+}
+
+// Writes a new carousel from the philosophy, then makes its hook photo. The site is behind the staff login.
+export async function POST(req: Request) {
+  const b = await req.json().catch(() => ({}));
+  const scope = b.scope === "general" || SPORT_SCOPES.some((s) => s.slug === b.scope) ? String(b.scope) : "general";
+  const topic = String(b.topic ?? "").trim().slice(0, 300);
+  const angle = String(b.angle ?? "").trim().slice(0, 1000);
+  const count = Math.min(8, Math.max(3, Math.round(Number(b.count) || 6)));
+  if (!topic) return NextResponse.json({ error: "Choose or type a topic." }, { status: 400 });
+
+  let written;
+  try {
+    written = await writeCarousel(scope, topic, angle, count);
+  } catch (e: any) {
+    console.error("Carousel writing failed:", e);
+    return NextResponse.json({ error: `Couldn't write the post: ${e.message ?? e}` }, { status: 500 });
+  }
+  const now = new Date().toISOString();
+  const c: Carousel = { id: newCarouselId(), created: now, updated: now, scope, topic, angle, image: null, ...written };
+  try {
+    c.image = await saveImage(c.id, await generateImage(c.image_prompt));
+  } catch (e: any) {
+    console.error("Hook image failed:", e);
+    c.image_error = String(e.message ?? e).slice(0, 400);
+  }
+  await saveCarousel(c);
+  return NextResponse.json({ id: c.id });
+}

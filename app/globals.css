@@ -199,3 +199,18 @@ details.pchat-status{padding:0}details.pchat-status summary{cursor:pointer}detai
 .pp-list { list-style: none; margin: 0; padding: 0; }
 .pp-list li { padding: 5px 0; border-bottom: 1px solid var(--line); }
 .pp-list li:last-child { border-bottom: 0; }
+
+/* Creative Studio */
+.studio { display: grid; grid-template-columns: 230px 1fr; gap: 20px; align-items: start; }
+.studio-side { display: flex; flex-direction: column; gap: 6px; position: sticky; top: 12px; }
+.studio-side h4 { margin: 14px 0 2px; font-size: 12px; text-transform: uppercase; letter-spacing: .05em; color: var(--grey); }
+.studio-item { text-align: left; background: none; border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; cursor: pointer; display: flex; flex-direction: column; gap: 2px; font: inherit; }
+.studio-item.on, .studio-item:hover { border-color: var(--brand); }
+.studio-item strong { font-size: 13px; }
+.studio-item .muted { font-size: 12px; }
+.slides { display: flex; gap: 12px; overflow-x: auto; padding: 12px 0; scroll-snap-type: x mandatory; }
+.slides figure { margin: 0; flex: 0 0 260px; scroll-snap-align: start; }
+.slides img { width: 260px; height: 325px; object-fit: cover; display: block; border-radius: 6px; background: #000; }
+.slides figcaption { display: flex; justify-content: space-between; font-size: 12px; margin-top: 4px; color: var(--grey); }
+.studio-save { position: sticky; bottom: 12px; background: var(--bg); padding: 8px 0; }
+@media (max-width: 800px) { .studio { grid-template-columns: 1fr; } .studio-side { position: static; } }
