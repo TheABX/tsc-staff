@@ -8,6 +8,7 @@ export default function PhilosophyLayout({ children }: { children: React.ReactNo
       <aside className="philo-nav">
         <Link href="/philosophy"><strong>Overview</strong></Link>
         <Link href="/philosophy/chat">Feedback chat</Link>
+        <Link href="/philosophy/updates">Proposed updates</Link>
         <div className="philo-nav-h">Foundations</div>
         {group("foundation").map((p) => <Link key={p.slug} href={`/philosophy/${p.slug}`}>{p.title}</Link>)}
         <div className="philo-nav-h">Sports</div>

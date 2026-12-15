@@ -8,8 +8,8 @@ export default function PhilosophyChatPage() {
     <>
       <h1>Feedback chat</h1>
       <p className="lead">
-        Ask Claude for high-level feedback on the philosophy. It has read every page and the source index, so it can point out gaps,
-        contradictions, weak evidence and what to change first. Pick a page to focus on, or ask about the whole thing.
+        Ask questions or for high-level feedback. Claude has read every page and the source index. If a question isn&apos;t covered
+        well, it researches the literature, answers, and proposes an update to the philosophy that you can approve or reject.
       </p>
       <PhilosophyChat pages={PHILOSOPHY_PAGES.map(({ slug, title }) => ({ slug, title }))} />
     </>

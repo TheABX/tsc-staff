@@ -35,6 +35,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                   <Link href="/philosophy/sources">Source database</Link>
                   <Link href="/philosophy/missed">What you might have missed</Link>
                   <Link href="/philosophy/chat">Feedback chat</Link>
+                  <Link href="/philosophy/updates">Proposed updates</Link>
                 </div>
               </div>
               <Link href="/upload">Upload results</Link>

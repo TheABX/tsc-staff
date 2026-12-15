@@ -55,7 +55,7 @@ export default function PhilosophyOverview() {
         </Link>
         <Link href="/philosophy/chat" className="card cardlink">
           <strong>Feedback chat</strong>
-          <p className="muted" style={{ margin: "6px 0 0" }}>Ask Claude for high-level feedback on the philosophy: gaps, contradictions, weak evidence and what to change first.</p>
+          <p className="muted" style={{ margin: "6px 0 0" }}>Ask questions or for feedback. When the philosophy doesn't cover something well, Claude researches it and proposes an update for you to approve.</p>
         </Link>
       </div>
     </>
