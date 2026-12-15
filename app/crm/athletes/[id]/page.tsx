@@ -2,6 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ActivityForm } from "@/components/activity-form";
 import { EmailComposer } from "@/components/email-composer";
+import { ProgramPanel } from "@/components/ProgramPanel";
 import { ActionForm } from "@/components/forms";
 import { Timeline, type TimelineItem } from "@/components/timeline";
 import { Badge, PageHeader, Panel, Stat } from "@/components/ui";
@@ -10,6 +11,8 @@ import { catalog, when } from "@/lib/bk/booking";
 import { ATHLETE_STAGES, RETEST_WEEKS, athleteTemplates, followUpLabel, fullName, getAthlete, retestDue, summarise, today } from "@/lib/bk/crm";
 import { select } from "@/lib/bk/db";
 import { ageOn, money } from "@/lib/bk/engine";
+import { EQUIPMENT, PHASES } from "@/lib/program";
+import { listPrograms } from "@/lib/programStore";
 
 export const dynamic = "force-dynamic";
 export const metadata = { title: "CRM · Athlete" };
@@ -20,6 +23,7 @@ export default async function AthletePage({ params }: { params: { id: string } }
   const [data, cat, orgs] = await Promise.all([getAthlete(params.id), catalog(), select<{ id: string; name: string }>("crm_orgs", "order=name", "id,name")]);
   if (!data) notFound();
   const { athlete: a, bookings, reports, activities, org } = data;
+  const programs = await listPrograms(a.id).catch(() => []);
   const s = summarise(bookings).get(a.id);
   const t = today();
   const svc = (sid: string) => cat.services.find((x) => x.id === sid)?.name ?? sid;
@@ -34,6 +38,7 @@ export default async function AthletePage({ params }: { params: { id: string } }
     ...bookings.map((b) => ({ at: b.start_at, key: b.id, icon: "📅", title: <>{b.club_session_id ? "Club squad testing" : svc(b.service_id)} · {town(b.location_id)}</>, body: b.notes,
       meta: <>{when(b, cat)} · {b.ref} · {b.status.replace("_", " ")}{b.paid_cents ? ` · ${money(b.paid_cents)} paid` : ""}{b.refund_cents ? ` · ${money(b.refund_cents)} refunded` : ""}</> })),
     ...reports.map((r) => ({ at: `${r.test_date}T12:00:00Z`, key: r.id, icon: "📊", title: <a href={`/api/file?p=${encodeURIComponent(r.pdf_path)}`} target="_blank">Test report · {r.sport ?? ""}</a>, meta: <>{r.test_date}</> })),
+    ...programs.map((p) => ({ at: p.created, key: p.id, icon: "🏋️", title: <a href={`/api/file?p=${encodeURIComponent(p.pdf)}`} target="_blank">Training program · {p.title}</a>, meta: null })),
   ];
   const f = followUpLabel(a.next_follow_up);
 
@@ -50,6 +55,10 @@ export default async function AthletePage({ params }: { params: { id: string } }
       </div>
       <div className="cols">
         <div className="stack">
+          <Panel title="Reports & programs">
+            <ProgramPanel athleteId={a.id} programs={programs} phases={PHASES} equipment={EQUIPMENT} hasDob={!!a.dob} hasSport={!!a.sport}
+              reports={reports.map((r) => ({ path: r.pdf_path, label: `${r.test_date} · ${r.sport ?? "Test"}` }))} />
+          </Panel>
           <Panel title="Email">
             <EmailComposer athleteId={a.id} to={to} templates={athleteTemplates(a, s)} blocked={blocked} />
             {!blocked && !a.marketing_opt_in && <p className="muted">They haven&apos;t ticked the opt-in box, but they&apos;re an existing customer, so a relevant follow-up is fine. An unsubscribe link is added automatically.</p>}

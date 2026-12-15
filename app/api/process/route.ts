@@ -22,7 +22,7 @@ export async function POST(req: Request) {
   const folder = athleteFolder(a.name);
   const base = `reports/${folder}/${date}_${sport.slug}`;
   await writeBlob(`${base}.pdf`, pdf, "application/pdf");
-  await writeBlob(`${base}.json`, JSON.stringify({ name: a.name, sport: sport.name, sessionId, date, rows, interp, metrics: a.metrics, screenshots: a.screenshots }), "application/json");
+  await writeBlob(`${base}.json`, JSON.stringify({ name: a.name, sport: sport.name, sessionId, date, massKg: a.massKg ?? null, rows, interp, metrics: a.metrics, screenshots: a.screenshots }), "application/json");
   await recordReport(a.name, sport.name, date, `${base}.pdf`, `${base}.json`);
   return NextResponse.json({ ok: true, pdf: `/api/file?p=${encodeURIComponent(`${base}.pdf`)}`, writtenBy: interp.written_by });
 }
