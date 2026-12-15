@@ -8016,5 +8016,351 @@
    "training load"
   ],
   "label": "Zouhal 2021"
+ },
+ {
+  "authors": "Meeusen R, Duclos M, Foster C, et al.",
+  "year": 2013,
+  "title": "Prevention, diagnosis, and treatment of the overtraining syndrome: joint consensus statement of the European College of Sport Science and the American College of Sports Medicine",
+  "journal": "Medicine and Science in Sports and Exercise 45(1):186-205",
+  "type": "consensus statement",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/23247672/",
+  "doi": "10.1249/MSS.0b013e318279a10a",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "A",
+  "key_findings": "Training must combine overload with adequate recovery. Functional overreaching is a short-term performance decrement that leads to improvement after recovery; non-functional overreaching (NFOR) follows when load and recovery are out of balance; overtraining syndrome (OTS) is the severe form, distinguished from NFOR mainly by clinical outcome and exclusion diagnosis ('prolonged maladaptation'). No single marker reliably diagnoses OTS; exclude illness, infection and low energy intake.",
+  "id": "meeusen2013-overtraining-consensus",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "overtraining",
+   "overreaching",
+   "fatigue",
+   "load management",
+   "consensus"
+  ],
+  "label": "Meeusen 2013"
+ },
+ {
+  "authors": "Aubry A, Hausswirth C, Louis J, Coutts AJ, Le Meur Y",
+  "year": 2014,
+  "title": "Functional overreaching: the key to peak performance during the taper?",
+  "journal": "Medicine and Science in Sports and Exercise 46(9):1769-1777",
+  "type": "controlled trial",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/25134000/",
+  "doi": "10.1249/MSS.0000000000000301",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "B",
+  "key_findings": "33 trained male triathletes: 3-week overload then 4-week taper. 11 of 23 overloaded became functionally overreached (performance fell, high perceived fatigue); 12 were only acutely fatigued (performance held). The acutely fatigued group had a small-to-large greater peak supercompensation than the overreached (2.6%) and control (2.6%) groups; VO2max rose only in control and acutely fatigued groups. Infections: 70% overreached vs 20% acutely fatigued vs 10% control. Heavy load before a taper helps, but not when it causes functional overreaching.",
+  "id": "aubry2014-functional-overreaching",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "overreaching",
+   "taper",
+   "load management",
+   "endurance"
+  ],
+  "label": "Aubry 2014"
+ },
+ {
+  "authors": "Saw AE, Main LC, Gastin PB",
+  "year": 2016,
+  "title": "Monitoring the athlete training response: subjective self-reported measures trump commonly used objective measures: a systematic review",
+  "journal": "British Journal of Sports Medicine 50(5):281-291",
+  "type": "systematic review",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/26423706/",
+  "doi": "10.1136/bjsports-2015-094758",
+  "read": "abstract",
+  "studies_pooled": 56,
+  "participants_pooled": null,
+  "evidence": "A",
+  "key_findings": "56 studies with concurrent subjective and objective measures of athlete well-being. Subjective and objective measures generally did not correlate. Subjective measures (mood, perceived stress, fatigue, recovery) reflected acute and chronic training load with better sensitivity and consistency than objective measures (blood markers, heart rate). Well-being fell with acute load increases and with chronic training, and improved when load was reduced.",
+  "id": "saw2016-subjective-measures",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "monitoring",
+   "wellness",
+   "load management",
+   "questionnaires"
+  ],
+  "label": "Saw 2016"
+ },
+ {
+  "authors": "Foster C, Florhaug JA, Franklin J, et al.",
+  "year": 2001,
+  "title": "A new approach to monitoring exercise training",
+  "journal": "Journal of Strength and Conditioning Research 15(1):109-115",
+  "type": "validation study",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/11708692/",
+  "doi": null,
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "C",
+  "key_findings": "Session RPE (rating of the whole session x duration) was compared with a heart-rate-based load during steady and interval cycling and basketball practice. The two methods related consistently (session RPE gave higher absolute scores), supporting session RPE as a simple load measure across exercise types, including high-intensity and team-sport training.",
+  "id": "foster2001-session-rpe",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "monitoring",
+   "session RPE",
+   "load management"
+  ],
+  "label": "Foster 2001"
+ },
+ {
+  "authors": "Zourdos MC, Klemp A, Dolan C, et al.",
+  "year": 2016,
+  "title": "Novel resistance training-specific rating of perceived exertion scale measuring repetitions in reserve",
+  "journal": "Journal of Strength and Conditioning Research 30(1):267-275",
+  "type": "cross-sectional",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/26049792/",
+  "doi": "10.1519/JSC.0000000000001049",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "C",
+  "key_findings": "29 adults (15 experienced, 14 novice squatters) rated RPE on an RIR-based scale (RPE 10 = 0 RIR, RPE 9 = 1 RIR). Strong inverse relation between bar velocity and RPE: r = -0.88 in experienced, r = -0.77 in novices. Experienced lifters were slower and rated higher at 1RM. The RIR-based scale is a practical way to gauge effort and adjust load.",
+  "id": "zourdos2016-rir-rpe",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "RPE",
+   "reps in reserve",
+   "autoregulation",
+   "velocity"
+  ],
+  "label": "Zourdos 2016"
+ },
+ {
+  "authors": "Hickmott LM, Chilibeck PD, Shaw KA, Butcher SJ",
+  "year": 2022,
+  "title": "The effect of load and volume autoregulation on muscular strength and hypertrophy: a systematic review and meta-analysis",
+  "journal": "Sports Medicine - Open 8(1):9",
+  "type": "meta-analysis",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/35038063/",
+  "doi": "10.1186/s40798-021-00404-9",
+  "read": "abstract",
+  "studies_pooled": 15,
+  "participants_pooled": null,
+  "evidence": "A",
+  "key_findings": "15 studies (6 load autoregulation, 9 volume autoregulation). Autoregulated (RPE/RIR or velocity) vs standardised load prescription: no significant difference in 1RM (MD 2.07 kg, SMD 0.21). Velocity-loss thresholds <=25% gave greater 1RM (SMD 0.23) and less hypertrophy (SMD 0.28) than >25%; thresholds >25% gave more hypertrophy than <=20% (SMD 0.34).",
+  "id": "hickmott2022-autoregulation",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "autoregulation",
+   "velocity loss",
+   "RPE",
+   "strength",
+   "hypertrophy"
+  ],
+  "label": "Hickmott 2022"
+ },
+ {
+  "authors": "Halson SL",
+  "year": 2014,
+  "title": "Monitoring training load to understand fatigue in athletes",
+  "journal": "Sports Medicine 44(Suppl 2):S139-S147",
+  "type": "narrative review",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/25200666/",
+  "doi": "10.1007/s40279-014-0253-z",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "C",
+  "key_findings": "Reviews external and internal load measures (power, time-motion, RPE, heart rate, lactate, TRIMP) and fatigue markers (HR recovery, neuromuscular function, biochemical markers, questionnaires, sleep). Very few markers have strong evidence and no single definitive marker exists; a mismatch between external and internal load can reveal fatigue. Use a mix of simple measures suited to the sport.",
+  "id": "halson2014-monitoring-load",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "monitoring",
+   "fatigue",
+   "load management"
+  ],
+  "label": "Halson 2014"
+ },
+ {
+  "authors": "Bourdon PC, Cardinale M, Murray A, et al.",
+  "year": 2017,
+  "title": "Monitoring athlete training loads: consensus statement",
+  "journal": "International Journal of Sports Physiology and Performance 12(Suppl 2):S2161-S2170",
+  "type": "consensus statement",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/28463642/",
+  "doi": "10.1123/IJSPP.2017-0208",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "A",
+  "key_findings": "Consensus from the 2016 Doha conference on monitoring training load. Provides a shared framework: measure external load (what the athlete did) and internal load (how they responded, e.g. session RPE, heart rate), with wellness and performance measures; choose valid, practical tools, compare each athlete with themselves and use the data to inform, not replace, coaching decisions.",
+  "id": "bourdon2017-monitoring-consensus",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "monitoring",
+   "load management",
+   "consensus"
+  ],
+  "label": "Bourdon 2017"
+ },
+ {
+  "authors": "Spiering BA, Mujika I, Sharp MA, Foulis SA",
+  "year": 2021,
+  "title": "Maintaining physical performance: the minimal dose of exercise needed to preserve endurance and strength over time",
+  "journal": "Journal of Strength and Conditioning Research 35(5):1449-1458",
+  "type": "narrative review",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/33629972/",
+  "doi": "10.1519/JSC.0000000000003964",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "C",
+  "key_findings": "Endurance maintained up to 15 weeks with as few as 2 sessions/week or 33-66% less volume (13-26 min per session) if intensity is kept. Strength and muscle size maintained up to 32 weeks with 1 session/week and 1 set per exercise if relative load is kept (younger adults); older adults may need 2 sessions/week and 2-3 sets. Intensity is the key variable for maintenance. Insufficient data for athletes.",
+  "id": "spiering2021-minimal-dose",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "maintenance",
+   "minimal dose",
+   "detraining",
+   "in-season",
+   "load management"
+  ],
+  "label": "Spiering 2021"
+ },
+ {
+  "authors": "Kiely J",
+  "year": 2018,
+  "title": "Periodization theory: confronting an inconvenient truth",
+  "journal": "Sports Medicine 48(4):753-764",
+  "type": "narrative review",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/29189930/",
+  "doi": "10.1007/s40279-017-0823-y",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "C",
+  "key_findings": "Periodisation theory rests on the assumption (from early stress research) that training stress is mainly biological and predictable. Stress responses are also shaped by psychological, emotional and life factors, so individual responses to the same plan vary. Plans should be flexible and adjusted to the athlete's response rather than followed rigidly.",
+  "id": "kiely2018-periodization-truth",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "periodisation",
+   "individual response",
+   "load management"
+  ],
+  "label": "Kiely 2018"
+ },
+ {
+  "authors": "Bell L, Strafford BW, Coleman M, Androulakis Korakakis P, Nolan D",
+  "year": 2023,
+  "title": "Integrating deloading into strength and physique sports training programmes: an international Delphi consensus approach",
+  "journal": "Sports Medicine - Open 9(1):87",
+  "type": "expert consensus (Delphi)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/37730925/",
+  "doi": "10.1186/s40798-023-00633-0",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "C",
+  "key_findings": "International Delphi of strength and physique coaches. Consensus definition: 'Deloading is a period of reduced training stress designed to mitigate physiological and psychological fatigue, promote recovery, and enhance preparedness for subsequent training.' Produces design principles for planning deloads.",
+  "id": "bell2023-deload-delphi",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "deload",
+   "recovery",
+   "load management"
+  ],
+  "label": "Bell 2023"
+ },
+ {
+  "authors": "Rogerson D, Nolan D, Androulakis Korakakis P, et al.",
+  "year": 2024,
+  "title": "Deloading practices in strength and physique sports: a cross-sectional survey",
+  "journal": "Sports Medicine - Open 10(1):26",
+  "type": "cross-sectional",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/38499934/",
+  "doi": "10.1186/s40798-024-00691-y",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "C",
+  "key_findings": "Survey of strength and physique athletes: all deloaded, mainly for energy and fatigue management. Typical deload 6.4 +/- 1.7 days every 5.6 +/- 2.3 weeks, pre-planned or combined with autoregulation (when performance stalled, or with soreness and joint aches). Volume and load were reduced and effort lowered (more reps in reserve); frequency and exercise selection were usually kept.",
+  "id": "rogerson2024-deload-survey",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "deload",
+   "recovery",
+   "load management"
+  ],
+  "label": "Rogerson 2024"
+ },
+ {
+  "authors": "Coleman M, Burke R, Augustin F, et al.",
+  "year": 2024,
+  "title": "Gaining more from doing less? The effects of a one-week deload period during supervised resistance training on muscular adaptations",
+  "journal": "PeerJ 12:e16777",
+  "type": "randomised controlled trial",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/38274324/",
+  "doi": "10.7717/peerj.16777",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "B",
+  "key_findings": "39 resistance-trained young adults, 9-week high-volume program. Taking 1 week completely off at the midpoint gave similar gains in muscle size, local endurance and power, but smaller gains in lower-body isometric and dynamic strength than training continuously.",
+  "id": "coleman2024-deload-trial",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "deload",
+   "strength",
+   "hypertrophy"
+  ],
+  "label": "Coleman 2024"
+ },
+ {
+  "authors": "Manresa-Rocamora A, Sarabia JM, Javaloyes A, Flatt AA, Moya-Ramon M",
+  "year": 2021,
+  "title": "Heart rate variability-guided training for enhancing cardiac-vagal modulation, aerobic fitness, and endurance performance: a methodological systematic review with meta-analysis",
+  "journal": "International Journal of Environmental Research and Public Health 18(19):10299",
+  "type": "meta-analysis",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/34639599/",
+  "doi": "10.3390/ijerph181910299",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "A",
+  "key_findings": "HRV-guided training improved vagal HRV indices more than predefined training (SMD 0.50) but not resting HR. Small, non-significant advantages for VO2max (SMD 0.20), aerobic capacity at the second threshold (0.26) and endurance performance (0.20). HRV guidance may reduce negative responses but improves group fitness by a small margin at most.",
+  "id": "manresarocamora2021-hrv-guided",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "HRV",
+   "monitoring",
+   "endurance",
+   "autoregulation"
+  ],
+  "label": "Manresa-Rocamora 2021"
  }
 ]

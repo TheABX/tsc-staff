@@ -10,6 +10,7 @@ Next.js 14 (App Router) app deployed on Vercel. Whole site behind HTTP basic aut
 - PDF: `lib/pdf.tsx` (@react-pdf/renderer, server only; listed in serverComponentsExternalPackages).
 - Storage: Vercel Blob, private access only (`lib/blob.ts`). Never make blobs public: reports hold juniors' data.
 - Test locally without Vercel: `npm run test:pipeline -- <folder> <sport-slug>`.
+- Philosophy diagrams: a Markdown line `[[figure:<name>]]` inserts trusted HTML from `lib/figures.ts` (styles in globals.css `.fig`).
 - Philosophy feedback chat: /philosophy/chat → `/api/philosophy-chat` (NDJSON stream; every philosophy page + compact source index as a cached system prompt; model ANTHROPIC_CHAT_MODEL, default claude-opus-5-5). Claude researches questions the philosophy doesn't cover (web search/fetch) and calls `propose_update` (`lib/philosophyChat.ts`: find/replace edits on content/philosophy/*.md + new sources). Chats and proposals are saved in Blob (`philosophy/chats/`, `philosophy/proposals/`, `lib/philosophyStore.ts`). /philosophy/updates lists proposals; approving commits the change to GitHub (`lib/github.ts`, env GITHUB_TOKEN, GITHUB_REPO, GITHUB_BRANCH) so Vercel redeploys; locally without a token it writes the files.
 - Asymmetry convention: (L − R) / max × 100, positive = left higher.
 

@@ -2,6 +2,8 @@
 // It only needs what those pages use: headings, paragraphs, nested lists,
 // tables, bold, italics, inline code, links and horizontal rules.
 // Everything is HTML-escaped first, and links are limited to site paths and https.
+// A line "[[figure:<name>]]" inserts a diagram from lib/figures.ts.
+import { FIGURES } from "@/lib/figures";
 
 function esc(s: string) {
   return s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -68,6 +70,9 @@ export function renderMarkdown(md: string): { html: string; headings: Heading[] 
       i++;
       continue;
     }
+
+    const fig = /^\s*\[\[figure:([a-z0-9-]+)\]\]\s*$/.exec(line);
+    if (fig) { flushPara(); if (FIGURES[fig[1]]) out.push(FIGURES[fig[1]]); i++; continue; }
 
     if (/^\s*(-{3,}|\*{3,})\s*$/.test(line)) { flushPara(); out.push("<hr/>"); i++; continue; }
 

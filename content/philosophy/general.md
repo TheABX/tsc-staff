@@ -234,6 +234,7 @@ Practical position:
 - Avoid large week-to-week spikes.
 - Build high chronic fitness. Better physical qualities were associated with lower risk.
 - Do not sell ACWR traffic lights as injury prediction.
+- For the week-to-week decision (progress, hold or pull back) and what to cut first, see [Managing training load](/philosophy/load).
 
 Sources: [Soligard 2016](/philosophy/sources#soligard2016-ioc-load), [Gabbett 2016](/philosophy/sources#gabbett2016-training-injury-paradox), [Impellizzeri 2020](/philosophy/sources#impellizzeri2020-acwr-pitfalls), [Impellizzeri 2021](/philosophy/sources#impellizzeri2021-acwr-dismiss), [Zouhal 2021](/philosophy/sources#zouhal2021-acwr-editorial)
 - Confidence: strong that gradual progression is sensible; contested for ACWR as a tool

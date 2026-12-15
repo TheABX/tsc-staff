@@ -41,6 +41,8 @@ export const PHILOSOPHY_PAGES: PhilosophyPage[] = [
     blurb: "Dose for strength, power, plyometrics and speed; periodisation; concurrent training; injury reduction; testing and monitoring." },
   { slug: "development", title: "Athlete development by age", group: "foundation", sportTag: "youth",
     blurb: "Under 10 to masters: maturation, growth, what to train and test at each stage, with example weeks." },
+  { slug: "load", title: "Managing training load", group: "foundation",
+    blurb: "When to progress, hold or pull back an athlete, what to monitor, and what to cut first when load has to come down." },
   { slug: "sprinting", title: "Sprinting", group: "sport", sportTag: "sprinting",
     blurb: "Speed is trained directly; strength, reactive strength and hamstrings support it." },
   { slug: "middle-distance", title: "Middle distance running", group: "sport", sportTag: "middle-distance",
