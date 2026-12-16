@@ -4,6 +4,7 @@ import { athleteFolder, buildReport } from "@/lib/pipeline";
 import { listAll, readBlob, writeBlob } from "@/lib/blob";
 import { getSport } from "@/lib/sports";
 import { SAMPLE_AGES, SAMPLE_PREFIX, sampleAthlete } from "@/lib/samples";
+import { costScope } from "@/lib/costs";
 import { writeProgram, type ProgramAthlete, type ProgramRecord, type ProgramRequest } from "@/lib/program";
 import { renderProgram } from "@/lib/programPdf";
 
@@ -24,7 +25,7 @@ export async function POST(req: Request) {
   const base = `reports/${athleteFolder(a.name)}/${date}_${sport.slug}`;
 
   if (part === "report") {
-    const { pdf, rows, interp } = await buildReport(a, sport, readBlob);
+    const { pdf, rows, interp } = await costScope({ kind: "samples", ref: `sample-${slug}` }, () => buildReport(a, sport, readBlob));
     await writeBlob(`${base}.pdf`, pdf, "application/pdf");
     await writeBlob(`${base}.json`, JSON.stringify({ name: a.name, sport: sport.name, sessionId: "sample", date, massKg: a.massKg, rows, interp, metrics: a.metrics, screenshots: [] }), "application/json");
     return NextResponse.json({ ok: true, writtenBy: interp.written_by });
@@ -37,7 +38,7 @@ export async function POST(req: Request) {
     growth: a.growth ? { brief: a.growth.brief, line: a.growth.line, fast: /growth spurt/.test(a.growth.brief) } : null,
     test: { date, sport: sport.name, rows: j.rows ?? [], interp: j.interp ?? null, massKg: a.massKg ?? null },
   };
-  const program = await writeProgram(athlete, request);
+  const program = await costScope({ kind: "samples", ref: `sample-${slug}` }, () => writeProgram(athlete, request));
   const rec: ProgramRecord = { id: `sample-${slug}`, athleteId: "sample", created: new Date().toISOString(), request, athlete, program, pdf: `${base}.program.pdf` };
   await writeBlob(`${base}.program.pdf`, await renderProgram(rec), "application/pdf");
   return NextResponse.json({ ok: true, writtenBy: program.written_by });

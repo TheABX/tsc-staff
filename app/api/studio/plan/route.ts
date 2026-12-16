@@ -1,4 +1,5 @@
 import Anthropic from "@anthropic-ai/sdk";
+import { logClaude } from "@/lib/costs";
 import { NextResponse } from "next/server";
 import { SPORT_SCOPES, scopeLabel, topicsFor } from "@/lib/studio";
 import { listCarousels } from "@/lib/studioStore";
@@ -52,6 +53,7 @@ ${done || "- none yet"}`,
       }],
     } as any);
     const msg: any = await stream.finalMessage();
+    await logClaude("content", `Batch plan (${n} posts)`, msg, { ref: "batch-plan" });
     const p = JSON.parse(msg.content.filter((x: any) => x.type === "text").map((x: any) => x.text).join(""));
     const posts = (p.posts ?? [])
       .map((x: any) => ({ scope: scopes.includes(x.scope) ? x.scope : scopes[0], topic: String(x.topic ?? "").slice(0, 300), angle: String(x.angle ?? "").slice(0, 600) }))

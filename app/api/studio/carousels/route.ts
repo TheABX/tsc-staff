@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import { SPORT_SCOPES, generateImage, writeCarousel, type Carousel } from "@/lib/studio";
+import { costScope } from "@/lib/costs";
 import { listCarousels, newCarouselId, saveCarousel, saveImage } from "@/lib/studioStore";
 
 export const runtime = "nodejs";
@@ -19,6 +20,8 @@ export async function POST(req: Request) {
   const count = Math.min(8, Math.max(3, Math.round(Number(b.count) || 6)));
   if (!topic) return NextResponse.json({ error: "Choose or type a topic." }, { status: 400 });
 
+  const id = newCarouselId();
+  return costScope({ ref: id, label: topic.slice(0, 60) }, async () => {
   let written;
   try {
     written = await writeCarousel(scope, topic, angle, count);
@@ -27,7 +30,7 @@ export async function POST(req: Request) {
     return NextResponse.json({ error: `Couldn't write the post: ${e.message ?? e}` }, { status: 500 });
   }
   const now = new Date().toISOString();
-  const c: Carousel = { id: newCarouselId(), created: now, updated: now, scope, topic, angle, image: null, ...written };
+  const c: Carousel = { id, created: now, updated: now, scope, topic, angle, image: null, ...written };
   try {
     c.image = await saveImage(c.id, await generateImage(c.image_prompt));
   } catch (e: any) {
@@ -36,4 +39,5 @@ export async function POST(req: Request) {
   }
   await saveCarousel(c);
   return NextResponse.json({ id: c.id });
+  });
 }

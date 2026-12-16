@@ -1,5 +1,6 @@
 // Creative Studio · Instagram stills: carousel posts written by Claude from the TSP philosophy.
 // Slide 1 is a hook over an AI-generated photo; the rest are white text on black (rendered by /api/studio/slide).
+import { logClaude, logCost, imageCost } from "@/lib/costs";
 import Anthropic from "@anthropic-ai/sdk";
 import { getVercelOidcToken } from "@vercel/oidc";
 import { PHILOSOPHY_PAGES, SOURCES, readPhilosophyMarkdown } from "@/lib/philosophy";
@@ -99,6 +100,7 @@ export async function writeCarousel(scope: string, topic: string, angle: string,
     }],
   } as any);
   const msg: any = await stream.finalMessage();
+  await logClaude("content", "Post text", msg);
   if (msg.stop_reason === "refusal" || msg.stop_reason === "max_tokens") throw new Error(`Claude stopped early (${msg.stop_reason}).`);
   const p = JSON.parse(msg.content.filter((b: any) => b.type === "text").map((b: any) => b.text).join(""));
   const s = (v: unknown) => (typeof v === "string" ? v.trim() : "");
@@ -141,6 +143,10 @@ export async function generateImage(prompt: string): Promise<Buffer> {
       continue;
     }
     const j = await res.json();
+    if (j.data?.[0]?.b64_json || j.data?.[0]?.url) {
+      const c = imageCost(model, j);
+      await logCost("content", { usd: c.usd, model, what: "Hook photo", estimated: c.estimated, usage: j.usage });
+    }
     const b64 = j.data?.[0]?.b64_json;
     if (b64) return Buffer.from(b64, "base64");
     const url = j.data?.[0]?.url;

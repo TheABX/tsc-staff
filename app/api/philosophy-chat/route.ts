@@ -1,4 +1,5 @@
 import Anthropic from "@anthropic-ai/sdk";
+import { logClaude } from "@/lib/costs";
 import { NextResponse } from "next/server";
 import { SOURCES, readPhilosophyMarkdown } from "@/lib/philosophy";
 import { CHAT_INSTRUCTIONS, PROPOSE_TOOL, checkProposal, philosophyContext, type Proposal } from "@/lib/philosophyChat";
@@ -101,6 +102,7 @@ export async function POST(req: Request) {
             }
           });
           const msg: any = await stream.finalMessage();
+          await logClaude("philosophy", "Chat reply", msg, { ref: body.chatId, label: history.find((m) => m.role === "user")?.content.slice(0, 60) ?? "" });
           if (msg.container?.id) container = msg.container.id;
           if (reply && !reply.endsWith("\n")) { reply += "\n\n"; send({ type: "text", text: "\n\n" }); }
 

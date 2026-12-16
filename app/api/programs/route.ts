@@ -14,6 +14,7 @@ async function growthFor(id: string, dob: string | null, sex: Sex | null) {
   const line = g.rate ? `${g.rate.cmPerYear.toFixed(1)} cm/yr${g.fast ? " (growth spurt)" : ""}` : g.latest ? `${g.latest.height_cm} cm` : "Not measured yet";
   return { brief, line: g.stage ? `${line} · ${STAGE_LABEL[g.stage].split(" (")[0].toLowerCase()}` : line, fast: g.fast };
 }
+import { costScope } from "@/lib/costs";
 import { EQUIPMENT, PHASES, writeProgram, type Phase, type ProgramAthlete, type ProgramRecord, type ProgramRequest } from "@/lib/program";
 import { renderProgram } from "@/lib/programPdf";
 import { deleteProgram, newProgramId, saveProgram } from "@/lib/programStore";
@@ -68,8 +69,8 @@ export async function POST(req: Request) {
   };
 
   try {
-    const program = await writeProgram(athlete, request);
     const id = newProgramId(today());
+    const program = await costScope({ ref: id, label: athlete.name }, () => writeProgram(athlete, request));
     const pdf = `programs/${athleteId}/${id}.pdf`;
     const rec: ProgramRecord = { id, athleteId, created: new Date().toISOString(), request, athlete, program, pdf };
     await saveProgram(rec, await renderProgram(rec));

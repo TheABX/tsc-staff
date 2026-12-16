@@ -19,6 +19,8 @@ Next.js 14 (App Router) app deployed on Vercel. Whole site behind HTTP basic aut
 - Sample reports (/athletes → Make sample reports, `lib/samples.ts`, `/api/samples`): one made-up "Sample <Name>" per sport, each a report plus a separate program PDF (`reports/Sample-<Name>/<date>_<sport>.pdf` and `.program.pdf`).
 - Asymmetry convention: (L − R) / max × 100, positive = left higher.
 
+- Admin → Finance (/admin/finance; nav order ends Creative Studio, Admin): every paid AI call is logged by `lib/costs.ts` (`logClaude` from `msg.usage` at list prices incl. cache + web search; `logCost` for AI Gateway hook photos, from reported usage or list price "est."). One private blob per call, fields in the name: `costs/<YYYY-MM>/<ms>~<kind>~<microUSD>~<ref>~<model>~<b64 what|label>.json`, so the page only lists. `costScope({kind?, ref, label}, fn)` (AsyncLocalStorage) ties calls to a post id / program id / sample; routes wrap their work in it. Update the price table in lib/costs.ts when prices change. AUD rate: FINANCE_AUD_PER_USD (default 1.55).
+
 ## Bookings, schedule & CRM (shared database)
 - This is the primary staff site. The public TSP site (repo TheABX/TSP) handles customer booking, payment, manage links,
   club sign-up pages, the Stripe webhook, reminder cron, unsubscribe and the calendar feed.

@@ -2,6 +2,7 @@
 // and whether a result is actually on screen. iPhone screenshots don't carry their time in the file,
 // but the app shows all of this on every screen.
 import Anthropic from "@anthropic-ai/sdk";
+import { logClaude } from "@/lib/costs";
 
 export interface ScreenRead {
   has_result: boolean;      // false = empty/zeroed screen taken before a trial
@@ -56,6 +57,7 @@ export async function readShot(png: Buffer, mediaType: "image/png" | "image/jpeg
       { type: "text", text: "Read this force-plate app screenshot. Report only what is visible; use null when something isn't shown." },
     ] }],
   } as any);
+  await logClaude("screenshot", "Screenshot read", msg);
   const text = (msg.content ?? []).filter((b: any) => b.type === "text").map((b: any) => b.text).join("");
   try {
     return text ? (JSON.parse(text) as ScreenRead) : null;
