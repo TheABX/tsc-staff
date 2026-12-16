@@ -289,3 +289,10 @@ details.pchat-status{padding:0}details.pchat-status summary{cursor:pointer}detai
 .creel-bar > div { height: 100%; background: #E4572E; transition: width .3s; }
 .lib-card.creel-card { position: relative; }
 .creel-badge { position: absolute; top: 8px; left: 8px; background: #E4572E; color: #fff; font-size: 11px; font-weight: 700; padding: 2px 7px; border-radius: 10px; z-index: 1; }
+
+/* Infographic stills */
+.ig-wrap { display: flex; gap: 16px; align-items: flex-start; margin-top: 12px; }
+.ig-preview { width: 420px; max-width: 45%; aspect-ratio: 4 / 5; border-radius: 8px; background: #000; flex-shrink: 0; }
+.ig-item { display: grid; grid-template-columns: 1fr 90px 100px; gap: 6px; border-top: 1px solid var(--line); padding-top: 8px; }
+.ig-item textarea { grid-column: 1 / -1; }
+@media (max-width: 800px) { .ig-wrap { flex-direction: column; } .ig-preview { max-width: 100%; width: 100%; } }

@@ -4,6 +4,7 @@ import { listAll } from "@/lib/blob";
 import { KIND_LABEL, parseCostPath, type CostKind } from "@/lib/costs";
 import { listCarousels } from "@/lib/studioStore";
 import { listReels } from "@/lib/reelStore";
+import { listInfographics } from "@/lib/infographic";
 
 export const dynamic = "force-dynamic";
 export const metadata = { title: "Finance" };
@@ -45,6 +46,7 @@ export default async function Finance({ searchParams }: { searchParams: { m?: st
   const content = period.filter((e) => e.kind === "content");
   const planning = content.filter((e) => e.ref === "batch-plan");
   const carousels = new Map((await listCarousels().catch(() => [])).map((c) => [c.id, { title: c.hook.title || c.topic, href: `/studio/instagram/stills?id=${c.id}`, type: c.reel?.export ? "Carousel + Carousel Reel" : "Carousel" }]));
+  for (const g of await listInfographics().catch(() => [])) carousels.set(g.id, { title: g.title || g.topic, href: `/studio/instagram/infographics?id=${g.id}`, type: "Infographic" });
   for (const r of await listReels().catch(() => [])) carousels.set(r.id, { title: r.title || r.topic, href: `/studio/instagram/reels/info?id=${r.id}`, type: "Info Reel (Founder Led)" });
   const postRows = Array.from(group(content.filter((e) => e.ref !== "batch-plan"), (e) => e.ref || "unknown").entries()).map(([ref, xs]) => {
     const photos = xs.filter(isPhoto);
@@ -103,7 +105,7 @@ export default async function Finance({ searchParams }: { searchParams: { m?: st
               {postRows.map((r) => (
                 <tr key={r.ref}>
                   <td>{r.c ? <Link href={r.c.href}>{r.c.title}</Link> : <>{r.label || r.ref} <span className="muted">(deleted)</span></>}</td>
-                  <td>{r.c?.type ?? (r.ref.startsWith("reel-") ? "Info Reel (Founder Led)" : "Carousel")}</td>
+                  <td>{r.c?.type ?? (r.ref.startsWith("reel-") ? "Info Reel (Founder Led)" : r.ref.startsWith("ig-") ? "Infographic" : "Carousel")}</td>
                   <td>{day(r.at)}</td>
                   <td>{r.text ? usd(r.text) : "—"}</td>
                   <td>{r.nPhotos ? <>{usd(r.photos)} <span className="muted">· {r.nPhotos} image{r.nPhotos > 1 ? "s" : ""}{r.est ? " (est.)" : ""}</span></> : "—"}</td>

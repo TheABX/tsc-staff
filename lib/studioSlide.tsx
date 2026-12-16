@@ -32,7 +32,7 @@ function loadLogo(): string | null {
   return logo;
 }
 
-const Brand = ({ right }: { right?: string }) => {
+export const Brand = ({ right }: { right?: string }) => {
   const l = loadLogo();
   return (
     <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", width: "100%" }}>

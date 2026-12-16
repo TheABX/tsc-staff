@@ -5,6 +5,7 @@ import { scopeLabel, type Carousel } from "@/lib/studio";
 import { listCarousels } from "@/lib/studioStore";
 import { REEL_CATEGORY, REEL_CATEGORY_LABEL, scriptText, type Reel } from "@/lib/reel";
 import { listReels } from "@/lib/reelStore";
+import { listInfographics, type Infographic } from "@/lib/infographic";
 
 import { CAROUSEL_REEL_CATEGORY, CAROUSEL_REEL_LABEL } from "@/lib/carouselReel";
 
@@ -98,4 +99,43 @@ export async function recordReelInLibrary(r: Reel): Promise<string> {
 export async function listReelLibrary(): Promise<ReelLibraryItem[]> {
   return (await listReels()).filter((r) => r.saved_at).sort((a, b) => b.saved_at!.localeCompare(a.saved_at!))
     .map((r) => ({ id: r.id, title: r.title, topic: r.topic, sport: scopeLabel(r.scope), saved_at: r.saved_at!, has_export: !!r.export }));
+}
+
+// ---------------------------------------------------------------- infographic stills
+
+/** Library row for an infographic: format "infographic", category = audience (general or a sport). */
+export async function recordInfographicInLibrary(g: Infographic): Promise<string> {
+  if (!dbConfigured) return "not saved to Supabase: the database key isn't set in Vercel (it is saved in Blob)";
+  const category = g.category ?? g.scope;
+  try {
+    await upsert("studio_posts", {
+      id: g.id, platform: "instagram", format: "infographic", category, category_label: scopeLabel(category), topic: g.topic,
+      title: g.title, caption: g.caption, hashtags: g.hashtags, content: g, image_path: null,
+      saved_at: g.saved_at, created_at: g.created, updated_at: g.updated,
+    }, "id");
+    return "saved";
+  } catch (e: any) {
+    console.error("studio_posts upsert (infographic) failed:", e);
+    return `not saved to Supabase: ${String(e.message ?? e).slice(0, 200)}`;
+  }
+}
+
+export interface InfographicLibraryItem { id: string; category: string; category_label: string; topic: string; title: string; saved_at: string }
+
+/** Saved infographics, newest first. From Supabase when connected, else from Blob. */
+export async function listInfographicLibrary(): Promise<{ items: InfographicLibraryItem[]; source: "supabase" | "blob" }> {
+  if (dbConfigured) {
+    try {
+      return { source: "supabase", items: await select<InfographicLibraryItem>("studio_posts", "format=eq.infographic&order=saved_at.desc", "id,category,category_label,topic,title,saved_at") };
+    } catch (e) {
+      console.error("studio_posts read (infographics) failed, using Blob:", e);
+    }
+  }
+  const all = await listInfographics();
+  return {
+    source: "blob",
+    items: all.filter((g) => g.saved_at).sort((a, b) => b.saved_at!.localeCompare(a.saved_at!)).map((g) => ({
+      id: g.id, category: g.category ?? g.scope, category_label: scopeLabel(g.category ?? g.scope), topic: g.topic, title: g.title, saved_at: g.saved_at!,
+    })),
+  };
 }
