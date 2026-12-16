@@ -119,13 +119,18 @@ export async function writeCarousel(scope: string, topic: string, angle: string,
 // ---------------------------------------------------------------- hook image (Vercel AI Gateway)
 
 /** Generates the hook photo through Vercel AI Gateway. Auth: AI_GATEWAY_API_KEY, else the deployment's OIDC token. */
-export async function generateImage(prompt: string): Promise<Buffer> {
+export async function gatewayToken(): Promise<string> {
   let token = process.env.AI_GATEWAY_API_KEY;
   if (!token) {
     try { token = await getVercelOidcToken(); } catch { token = undefined; }
   }
   if (!token) throw new Error("No AI Gateway access: deploy on Vercel (uses its OIDC token) or set AI_GATEWAY_API_KEY.");
-  const full = `${prompt}\n\nPortrait 4:5 framing. Photorealistic. Absolutely no text, letters, numbers, logos or watermarks.`;
+  return token;
+}
+
+export async function generateImage(prompt: string, style = "Portrait 4:5 framing. Photorealistic.", what = "Hook photo"): Promise<Buffer> {
+  const token = await gatewayToken();
+  const full = `${prompt}\n\n${style} Absolutely no text, letters, numbers, logos or watermarks.`;
   // Try the chosen model first, then fallbacks (a model can be refused, e.g. one tied to a provider key needing paid credits).
   const models = Array.from(new Set([process.env.STUDIO_IMAGE_MODEL || "openai/gpt-image-2", "bfl/flux-3.1-image", "bytedance/seedream-5.5"]));
   const errors: string[] = [];
@@ -145,7 +150,7 @@ export async function generateImage(prompt: string): Promise<Buffer> {
     const j = await res.json();
     if (j.data?.[0]?.b64_json || j.data?.[0]?.url) {
       const c = imageCost(model, j);
-      await logCost("content", { usd: c.usd, model, what: "Hook photo", estimated: c.estimated, usage: j.usage });
+      await logCost("content", { usd: c.usd, model, what, estimated: c.estimated, usage: j.usage });
     }
     const b64 = j.data?.[0]?.b64_json;
     if (b64) return Buffer.from(b64, "base64");

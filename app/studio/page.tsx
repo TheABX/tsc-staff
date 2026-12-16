@@ -10,7 +10,7 @@ export default function StudioPage() {
       <div className="grid2">
         <Link href="/studio/instagram" className="card cardlink">
           <h3 style={{ margin: 0 }}>Instagram</h3>
-          <p className="muted" style={{ margin: "6px 0 0" }}>Carousel stills now; reels to come.</p>
+          <p className="muted" style={{ margin: "6px 0 0" }}>Carousel stills and founder-led info reels.</p>
         </Link>
       </div>
     </>

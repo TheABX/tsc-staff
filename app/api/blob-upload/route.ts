@@ -1,5 +1,6 @@
 import { handleUpload, type HandleUploadBody } from "@vercel/blob/client";
 import { NextResponse } from "next/server";
+import { REEL_MEDIA } from "@/lib/reelStore";
 
 // Issues short-lived upload tokens so the browser can send files straight to Blob storage
 // (avoids Vercel's 4.5 MB request limit). The whole site sits behind the staff login.
@@ -10,6 +11,15 @@ export async function POST(request: Request) {
       body,
       request,
       onBeforeGenerateToken: async (pathname) => {
+        // Info reel media: the founder's video, its extracted audio and the rendered reel (private, up to 1 GB).
+        if (REEL_MEDIA.test(pathname)) {
+          return {
+            allowedContentTypes: ["video/mp4", "video/quicktime", "video/x-m4v", "video/webm", "audio/wav", "audio/x-wav", "application/octet-stream"],
+            maximumSizeInBytes: 1024 * 1024 * 1024,
+            addRandomSuffix: false,
+            allowOverwrite: true,
+          };
+        }
         if (!/^uploads\/files\/[a-f0-9]{64}\.(png|jpe?g|csv|json|fighttech)$/.test(pathname)) throw new Error("Bad path");
         return {
           allowedContentTypes: ["image/png", "image/jpeg", "text/csv", "application/json", "application/octet-stream"],
