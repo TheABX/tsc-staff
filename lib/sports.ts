@@ -25,7 +25,7 @@ export const LAYERS: Record<Layer, { title: string; blurb: string }> = {
   },
 };
 
-export type Equipment = "Force plates" | "Isometric rig" | "Timing gates" | "Grip dynamometer" | "VBT device" | "Stopwatch" | "Coach observation";
+export type Equipment = "Force plates" | "Isometric load cell" | "Timing gates" | "Grip dynamometer" | "VBT device" | "Stopwatch" | "Coach observation";
 
 export interface TestDef {
   id: string;
@@ -67,19 +67,19 @@ export const TESTS: Record<string, TestDef> = {
     measures: "Ankle stiffness and reactive strength over repeated short contacts.",
   },
   imtp: {
-    id: "imtp", name: "Isometric mid-thigh pull", layer: "strength", equipment: ["Force plates", "Isometric rig"], code: "IMTP",
+    id: "imtp", name: "Isometric mid-thigh pull", layer: "strength", equipment: ["Isometric load cell"], code: "IMTP",
     measures: "Maximal whole-body strength and how fast it is produced.",
   },
   soleus: {
-    id: "soleus", name: "Isometric soleus push", layer: "strength", equipment: ["Force plates", "Isometric rig"], code: "SOL",
+    id: "soleus", name: "Isometric soleus push", layer: "strength", equipment: ["Isometric load cell"], code: "SOL",
     measures: "Calf strength of each leg, knee bent. Key for running load and Achilles health.",
   },
   hamstring: {
-    id: "hamstring", name: "Isometric hamstring (90:90)", layer: "strength", equipment: ["Force plates", "Isometric rig"], code: "HAM",
+    id: "hamstring", name: "Isometric hamstring (90:90)", layer: "strength", equipment: ["Isometric load cell"], code: "HAM",
     measures: "Hamstring strength of each leg. Widely used to screen hamstring strain risk.",
   },
   knee_ext: {
-    id: "knee_ext", name: "Isometric knee extension", layer: "strength", equipment: ["Isometric rig"], code: "KNEE",
+    id: "knee_ext", name: "Isometric knee extension", layer: "strength", equipment: ["Isometric load cell"], code: "KNEE",
     measures: "Quad strength of each leg. Useful for kicking, landing and return from knee injury.",
   },
   grip: {
@@ -111,11 +111,11 @@ export const TESTS: Record<string, TestDef> = {
     measures: "Top speed relative to race pace. More speed in reserve makes race pace feel easier.",
   },
   iso_squat: {
-    id: "iso_squat", name: "Isometric squat", layer: "strength", equipment: ["Force plates", "Isometric rig"], code: "ISQ",
+    id: "iso_squat", name: "Isometric squat", layer: "strength", equipment: ["Force plates", "Isometric load cell"], code: "ISQ",
     measures: "Maximal leg drive, bar strapped to the plates, and how it's shared between legs.",
   },
   split_squat: {
-    id: "split_squat", name: "Isometric split squat", layer: "strength", equipment: ["Force plates", "Isometric rig"], code: "SSQ",
+    id: "split_squat", name: "Isometric split squat", layer: "strength", equipment: ["Force plates", "Isometric load cell"], code: "SSQ",
     measures: "Single-leg strength in the lunge position, front foot on the plate, each side.",
   },
   cmj_fatigue: {

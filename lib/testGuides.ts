@@ -22,6 +22,8 @@ export interface TestGuide {
 
 const PLATES = ["Plates on a flat, hard floor, not on rubber matting that moves", "Fight Tech app open, athlete selected, body weight entered", "Zero the plates with nobody on them"];
 const RIG = "Isometric rig attached to the plates and strap/chain tight with no slack";
+/** The inline pull load cell (grey box, eye bolt each end): IMTP, soleus, hamstring and knee extension. */
+const CELL = ["Load cell charged and connected in the Fight Tech app, athlete selected, body weight entered", "Zero the load cell with no tension on it", "Load cell clipped inline by its eye bolts between the anchor and the bar/strap, in a straight line, chain tight with no slack"];
 
 export const TEST_GUIDES: Record<string, TestGuide> = {
   movement_screen: {
@@ -92,36 +94,36 @@ export const TEST_GUIDES: Record<string, TestGuide> = {
   },
   imtp: {
     purpose: "Maximal whole-body strength and how fast it's produced.",
-    setup: [...PLATES, RIG, "Bar height at mid-thigh: knee 125–145°, hip 140–150°, trunk upright", "Lifting straps or chalk if grip limits the pull"],
-    steps: ["Athlete stands on the plates, bar against mid-thigh, arms straight", "Take the slack out without pulling", "On the count, pull as hard and fast as possible for 5 s", "Rest 2 min between pulls"],
+    setup: [...CELL, "Anchor on the floor directly under the bar", "Bar height at mid-thigh: knee 125–145°, hip 140–150°, trunk upright", "Lifting straps or chalk if grip limits the pull"],
+    steps: ["Athlete stands over the anchor, bar against mid-thigh, arms straight", "Take the slack out without pulling", "On the count, pull as hard and fast as possible for 5 s", "Rest 2 min between pulls"],
     say: ["“Take the slack out but don't pull yet.”", "“3, 2, 1, PULL! As hard and as fast as you can… keep going… and relax.”", "“Push your feet through the floor while you pull.”"],
-    watch: ["A dip or jerk before the pull", "Pulling before the count (no stable baseline)", "Peak force at the very end of the window: the app's test time may be too short (the report flags this)", "Back pain: stop"],
-    record: ["Name the exercise 'IMTP' in the app", "Note bar height and strap length so the retest is identical", "Screenshot: First-Last_IMTP_1.png"],
+    watch: ["A dip or jerk before the pull", "Pulling before the count (no stable baseline)", "Chain at an angle (the cell reads less than the true pull)", "Peak force at the very end of the window: the app's test time may be too short (the report flags this)", "Back pain: stop"],
+    record: ["Name the exercise 'IMTP' in the app", "Note bar height and chain length so the retest is identical", "The report adds body weight to the pull so it compares with force-plate norms", "Screenshot: First-Last_IMTP_1.png"],
     safety: ["Stop with any back pain"],
     trials: "3 pulls, 2 min rest",
   },
   soleus: {
     purpose: "Calf (soleus) strength of each leg, knee bent: key for running load and Achilles health.",
-    setup: [...PLATES, RIG, "Athlete seated, knee at 90°, foot on the plate, bar over the thigh just above the knee"],
+    setup: [...CELL, "Athlete seated, knee at 90°, ball of the foot on a block, bar or belt over the thigh just above the knee", "Load cell between the bar and a floor anchor directly below it"],
     steps: ["Set the leg in the app", "Take the slack out", "Push up through the ball of the foot as hard as possible for 3–5 s", "Swap legs"],
-    say: ["“Drive the ball of your foot into the plate and push the bar up with your knee… 3, 2, 1, PUSH… and relax.”"],
-    watch: ["Heel lifting off the plate early", "Hips lifting off the seat", "Using the hands on the bar"],
+    say: ["“Drive the ball of your foot into the block and push the bar up with your knee… 3, 2, 1, PUSH… and relax.”"],
+    watch: ["Heel lifting off the block early", "Hips lifting off the seat", "Using the hands on the bar"],
     record: ["Name the exercise 'Soleus' in the app and set the leg", "Screenshots: First-Last_SOL-L_1.png / _SOL-R_1.png"],
     safety: ["Not with current Achilles symptoms"],
     trials: "3 per leg, 60 s rest",
   },
   hamstring: {
     purpose: "Hamstring strength of each leg (90:90).",
-    setup: [...PLATES, "Plate raised on a box so the athlete lies on their back with hip and knee at 90°", "Mat to lie on"],
-    steps: ["Heel on the plate, hips on the floor, arms by the sides", "Set the leg in the app", "Drive the heel down as hard as possible for 3–5 s", "Swap legs"],
-    say: ["“Heel on the plate, hips down. 3, 2, 1, PUSH your heel down… and relax.”"],
+    setup: [...CELL, "Athlete lies on their back with hip and knee at 90°, on a mat", "Strap around the heel, load cell anchored at heel height beyond the foot so the line is straight"],
+    steps: ["Strap on the heel, hips on the floor, arms by the sides", "Take the slack out", "Set the leg in the app", "Pull the heel down and back towards the hips as hard as possible for 3–5 s", "Swap legs"],
+    say: ["“Hips down. 3, 2, 1, PULL your heel down and back… and relax.”"],
     watch: ["Hips lifting (turns it into a bridge)", "Cramping: rest and retry", "Hamstring pain: stop"],
     record: ["Name the exercise 'Hamstring' or '90:90' in the app, leg set", "Screenshots: First-Last_HAM-L_1.png / _HAM-R_1.png"],
     trials: "3 per leg, 60 s rest",
   },
   knee_ext: {
     purpose: "Quad strength of each leg; useful for kicking, landing and return from knee injury.",
-    setup: [RIG, "Athlete seated, knee at 90°, thigh supported", "Strap just above the ankle"],
+    setup: [...CELL, "Athlete seated, knee at 90°, thigh supported", "Strap just above the ankle, load cell anchored behind the leg so the line is straight"],
     steps: ["Set the leg in the app", "Take the slack out", "Kick out against the strap as hard as possible for 3–5 s", "Swap legs"],
     say: ["“Kick out into the strap… 3, 2, 1, KICK… and relax.”"],
     watch: ["Hips lifting off the seat", "Strap slipping on the shin"],
