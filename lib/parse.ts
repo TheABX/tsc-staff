@@ -66,6 +66,7 @@ const num = (v: unknown) => (typeof v === "number" ? v : parseFloat(String(v ?? 
 export function testFromExercise(ex: string): string | null {
   const e = ex.toLowerCase();
   if (/drop/.test(e)) return "dj";
+  if (/fatigue/.test(e)) return "cmj_fatigue";
   if (/single|sl.?cmj|one.?leg/.test(e)) return "slcmj";
   if (/counter|cmj/.test(e)) return "cmj";
   return isoTestFromExercise(ex);
@@ -75,6 +76,8 @@ export function testFromExercise(ex: string): string | null {
 function isoTestFromExercise(ex: string): string | null {
   const e = ex.toLowerCase();
   if (/(mid.?thigh|imtp|pull)/.test(e)) return "imtp";
+  if (/(split|lunge)/.test(e)) return "split_squat";
+  if (/squat/.test(e)) return "iso_squat";
   if (/(soleus|calf|plantar)/.test(e)) return "soleus";
   if (/(ham|90.?90|posterior)/.test(e)) return "hamstring";
   if (/grip/.test(e)) return "grip";
@@ -101,7 +104,7 @@ export function parseFightTech(text: string, map: Map<string, AthleteData>, tzOf
     }
   }
 
-  type Jump = { a: AthleteData; d: any; kind: "cmj" | "slcmj" | "dj" | "other"; side?: "L" | "R"; date: string; w: number };
+  type Jump = { a: AthleteData; d: any; kind: "cmj" | "slcmj" | "dj" | "cmj_fatigue" | "other"; side?: "L" | "R"; date: string; w: number };
   const jumps: Jump[] = [];
   const isos: { a: AthleteData; d: any; test: string | null; side?: "L" | "R"; weight: number; exercise: string }[] = [];
 
@@ -133,7 +136,7 @@ export function parseFightTech(text: string, map: Map<string, AthleteData>, tzOf
       if (d.jump_height !== undefined) {
         const exl = ex.toLowerCase();
         const singleLeg = String(t.exercise_object?.leg ?? "2") === "1" || /single/.test(exl);
-        const kind = /drop/.test(exl) ? "dj" : singleLeg ? "slcmj" : /counter|cmj/.test(exl) || t.exercise_object?.type === "CMJ" ? "cmj" : "other";
+        const kind = /drop/.test(exl) ? "dj" : singleLeg ? "slcmj" : /fatigue/.test(exl) ? "cmj_fatigue" : /counter|cmj/.test(exl) || t.exercise_object?.type === "CMJ" ? "cmj" : "other";
         jumps.push({ a, d, kind, side, date: t.date ?? "", w });
         trials.push({ id, peaks, athleteKey: a.key, athlete: a.name, testId: kind === "other" ? null : kind, side, exercise: ex, at: trialTime(t, tzOffsetMin) });
       } else if (d.peak_force !== undefined) {
@@ -179,6 +182,15 @@ export function parseFightTech(text: string, map: Map<string, AthleteData>, tzOf
       a.notes.push(`Best CMJ: jump height ${a.metrics.cmj_jh.toFixed(1)} cm vs flight-time height ${fh.toFixed(1)} cm. Check the athlete stood still before jumping.`);
   });
 
+  // Jump power under fatigue: CMJs named "CMJ fatigue" in the app, after the fatigue bout.
+  // The fresh CMJ (above) is the 'before' value.
+  byAthlete(jumps.filter((j) => j.kind === "cmj_fatigue")).forEach((list) => {
+    const a = list[0].a;
+    a.metrics.cmjf_post = Math.max(...list.map((j) => num(j.d.jump_height)));
+    if (a.metrics.cmj_jh) a.metrics.cmjf_drop = ((a.metrics.cmj_jh - a.metrics.cmjf_post) / a.metrics.cmj_jh) * 100;
+    else a.notes.push("Jump power under fatigue: no fresh CMJ found to compare with, so the drop couldn't be worked out.");
+  });
+
   byAthlete(jumps.filter((j) => j.kind === "slcmj")).forEach((list) => {
     const a = list[0].a;
     for (const s of ["L", "R"] as const) {
@@ -197,6 +209,15 @@ export function parseFightTech(text: string, map: Map<string, AthleteData>, tzOf
   for (const { a, d, test, side, weight } of isos) {
     const mass = weight || a.massKg || 0;
     if (!test || !mass) continue;
+    if (test === "iso_squat") {
+      // Total force is the result; per-plate force gives the left–right split.
+      addIsoPeak(a, test, undefined, num(d.peak_force), mass);
+      if (d.peak_force_l !== undefined) {
+        addIsoPeak(a, test, "L", num(d.peak_force_l), mass);
+        addIsoPeak(a, test, "R", num(d.peak_force_r), mass);
+      }
+      continue;
+    }
     if (side || d.peak_force_l === undefined) addIsoPeak(a, test, side, num(d.peak_force), mass);
     else {
       addIsoPeak(a, test, "L", num(d.peak_force_l), mass);
@@ -222,15 +243,18 @@ export function addIsoPeak(a: AthleteData, test: string, side: "L" | "R" | undef
     set("imtp_rel", pk / mass);
     set("imtp_net", ((pk - mass) * G) / mass);
     set("imtp_pf", pk * G);
-  } else if (side && (test === "soleus" || test === "hamstring" || test === "grip" || test === "knee_ext")) {
-    const pfx = test === "soleus" ? "sol" : test === "hamstring" ? "ham" : test === "knee_ext" ? "knee" : "grip";
-    set(`${pfx}_${side}`, test === "soleus" ? pk / mass : test === "grip" ? pk : (pk * G) / mass);
+  } else if (test === "iso_squat" && !side) {
+    set("isq_rel", pk / mass);
+    set("isq_pf", pk * G);
+  } else if (side && (test === "soleus" || test === "hamstring" || test === "grip" || test === "knee_ext" || test === "iso_squat" || test === "split_squat")) {
+    const pfx = ({ soleus: "sol", hamstring: "ham", knee_ext: "knee", grip: "grip", iso_squat: "isq", split_squat: "ssq" } as Record<string, string>)[test];
+    set(`${pfx}_${side}`, test === "soleus" || test === "iso_squat" || test === "split_squat" ? pk / mass : test === "grip" ? pk : (pk * G) / mass);
   }
 }
 
 export function updateAsymmetry(map: Map<string, AthleteData>) {
   for (const a of Array.from(map.values()))
-    for (const p of ["sol", "ham", "grip", "knee"])
+    for (const p of ["sol", "ham", "grip", "knee", "isq", "ssq"])
       if (a.metrics[`${p}_L`] && a.metrics[`${p}_R`]) a.metrics[`${p}_asym`] = asym(a.metrics[`${p}_L`], a.metrics[`${p}_R`]);
 }
 
@@ -249,8 +273,10 @@ export function parseManualCsv(text: string, map: Map<string, AthleteData>) {
     if (metric === "body_mass") a.massKg = v;
     else a.metrics[metric] = v;
   }
+  // VBT estimated 1RM (kg) entered by hand: also report it relative to body mass.
+  for (const a of Array.from(map.values())) if (a.metrics.vbt_e1rm && a.massKg) a.metrics.vbt_rel = a.metrics.vbt_e1rm / a.massKg;
   for (const a of Array.from(map.values()))
-    for (const p of ["sol", "ham", "grip", "knee"])
+    for (const p of ["sol", "ham", "grip", "knee", "isq", "ssq"])
       if (a.metrics[`${p}_L`] && a.metrics[`${p}_R`]) a.metrics[`${p}_asym`] = asym(a.metrics[`${p}_L`], a.metrics[`${p}_R`]);
 }
 

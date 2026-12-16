@@ -6,7 +6,7 @@ import { STATUS_LABEL } from "./report";
 import { BRAND, LAYERS, TESTS, type SportDef } from "./sports";
 
 const C = { ink: "#111418", grey: "#5F6670", line: "#E3E6EA", brand: "#0B5D6B", row: "#F3F5F7" };
-const STATUS_COLOR: Record<Status, string> = { strength: "#1E7A46", ok: "#2E9E5B", monitor: "#C98A00", address: "#D64545" };
+const STATUS_COLOR: Record<Status, string> = { strength: "#1E7A46", ok: "#2E9E5B", monitor: "#C98A00", address: "#D64545", baseline: "#5F6670" };
 
 const s = StyleSheet.create({
   page: { paddingTop: 34, paddingBottom: 46, paddingHorizontal: 34, fontSize: 9, color: C.ink, fontFamily: "Helvetica" },

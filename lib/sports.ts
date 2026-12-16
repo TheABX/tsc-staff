@@ -25,7 +25,7 @@ export const LAYERS: Record<Layer, { title: string; blurb: string }> = {
   },
 };
 
-export type Equipment = "Force plates" | "Isometric rig" | "Timing gates" | "Grip dynamometer" | "Coach observation";
+export type Equipment = "Force plates" | "Isometric rig" | "Timing gates" | "Grip dynamometer" | "VBT device" | "Stopwatch" | "Coach observation";
 
 export interface TestDef {
   id: string;
@@ -110,6 +110,26 @@ export const TESTS: Record<string, TestDef> = {
     id: "speed_reserve", name: "Flying 30 m speed reserve", layer: "skill", equipment: ["Timing gates"], code: "FLY30",
     measures: "Top speed relative to race pace. More speed in reserve makes race pace feel easier.",
   },
+  iso_squat: {
+    id: "iso_squat", name: "Isometric squat", layer: "strength", equipment: ["Force plates", "Isometric rig"], code: "ISQ",
+    measures: "Maximal leg drive, bar strapped to the plates, and how it's shared between legs.",
+  },
+  split_squat: {
+    id: "split_squat", name: "Isometric split squat", layer: "strength", equipment: ["Force plates", "Isometric rig"], code: "SSQ",
+    measures: "Single-leg strength in the lunge position, front foot on the plate, each side.",
+  },
+  cmj_fatigue: {
+    id: "cmj_fatigue", name: "Jump power under fatigue", layer: "strength", equipment: ["Force plates"], code: "CMJF",
+    measures: "How much CMJ height drops after a standardised hard effort (wall balls, lunges, burpee broad jumps).",
+  },
+  vbt: {
+    id: "vbt", name: "Velocity-based strength profile", layer: "strength", equipment: ["VBT device"], code: "VBT",
+    measures: "Estimated max from bar speed at 4 loads (trap-bar deadlift or squat), without a max lift.",
+  },
+  run_1km: {
+    id: "run_1km", name: "1 km run time trial", layer: "skill", equipment: ["Stopwatch"], code: "RUN1K",
+    measures: "Running baseline at Hyrox segment distance.",
+  },
 };
 
 export type Better = "higher" | "lower" | "asym";
@@ -117,9 +137,10 @@ export interface Benchmark {
   label: string; // metric label shown in reports
   unit: string;
   better: Better;
+  /** No lo or hi: no benchmark yet. The result is reported as a baseline, not scored. */
   lo?: number; // minimum on-benchmark value (higher) or fastest "strength" time (lower)
   hi?: number; // strength threshold (higher) or slowest on-benchmark time (lower)
-  source: "Published · runners" | "Published · athletes" | "Published · Aussie rules" | "Published · AFL (elite ref.)" | "Published · soccer" | "Practitioner · field sports" | "Common practice" | "Provisional";
+  source: "Published · runners" | "Published · athletes" | "Published · Aussie rules" | "Published · AFL (elite ref.)" | "Published · soccer" | "Practitioner · field sports" | "Common practice" | "Provisional" | "Baseline";
 }
 
 /** The two ways TSP sells testing. Squad screen tests are listed per sport in SportDef.squad. */
@@ -241,6 +262,44 @@ export const SPORTS: SportDef[] = [
       sol_R: { label: "Soleus push, right", unit: "×BW", better: "higher", lo: 2.0, hi: 2.6, source: "Practitioner · field sports" },
     },
   },
+  {
+    squad: ["movement_screen", "cmj", "slcmj", "imtp", "iso_squat", "split_squat", "cmj_fatigue"],
+    slug: "hyrox",
+    name: "Hyrox",
+    intro: "Hyrox is eight 1 km runs, each followed by a station: SkiErg, sled push, sled pull, burpee broad jumps, row, farmers carry, sandbag lunges and wall balls. It rewards leg strength and power that hold up under fatigue.",
+    tests: [
+      { id: "movement_screen", why: "Lunge and wall-ball form is what breaks down when tired: squat, lunge, hinge and single-leg control." },
+      { id: "cmj", why: "Leg power, and the fresh 'before' value for the fatigue test." },
+      { id: "slcmj", why: "Left–right power for 100 m of lunges and 8 km of running." },
+      { id: "imtp", why: "Whole-body strength: the sled push and pull are strength tests in disguise." },
+      { id: "iso_squat", why: "Leg drive for the sled push and wall balls, and how evenly the legs share it." },
+      { id: "split_squat", why: "Single-leg strength in the lunge position, each side." },
+      { id: "hamstring", why: "Hamstring strength for running and the sled pull." },
+      { id: "soleus", why: "Calf capacity for 8 km of running between stations." },
+      { id: "vbt", why: "Estimated max without a max lift; precise to track over a training block." },
+      { id: "grip", why: "Grip is a common limiter in the farmers carry and sled pull." },
+      { id: "cmj_fatigue", why: "Hyrox is won by the athlete whose legs fade least. Run this last." },
+      { id: "run_1km", why: "Running baseline at race-segment distance (separate visit or track)." },
+    ],
+    // No Hyrox benchmarks yet: results are reported as baselines and compared with the athlete's own retests.
+    benchmarks: {
+      cmj_jh: { label: "CMJ jump height", unit: "cm", better: "higher", source: "Baseline" },
+      cmj_wkg: { label: "CMJ peak power", unit: "W/kg", better: "higher", source: "Baseline" },
+      imtp_rel: { label: "Mid-thigh pull, relative", unit: "×BW", better: "higher", source: "Baseline" },
+      isq_rel: { label: "Isometric squat, relative", unit: "×BW", better: "higher", source: "Baseline" },
+      ssq_L: { label: "Split squat, left (front leg)", unit: "×BW", better: "higher", source: "Baseline" },
+      ssq_R: { label: "Split squat, right (front leg)", unit: "×BW", better: "higher", source: "Baseline" },
+      ham_L: { label: "Hamstring 90:90, left", unit: "N/kg", better: "higher", source: "Baseline" },
+      ham_R: { label: "Hamstring 90:90, right", unit: "N/kg", better: "higher", source: "Baseline" },
+      sol_L: { label: "Soleus push, left", unit: "×BW", better: "higher", source: "Baseline" },
+      sol_R: { label: "Soleus push, right", unit: "×BW", better: "higher", source: "Baseline" },
+      vbt_rel: { label: "VBT estimated 1RM, relative", unit: "×BW", better: "higher", source: "Baseline" },
+      grip_L: { label: "Grip, left", unit: "kg", better: "higher", source: "Baseline" },
+      grip_R: { label: "Grip, right", unit: "kg", better: "higher", source: "Baseline" },
+      cmjf_drop: { label: "Jump height drop under fatigue", unit: "%", better: "lower", source: "Baseline" },
+      run_1km: { label: "1 km run", unit: "s", better: "lower", source: "Baseline" },
+    },
+  },
 ];
 
 // Asymmetry metrics use the same bands in every sport.
@@ -252,6 +311,8 @@ export const ASYM_METRICS: Record<string, string> = {
   ham_asym: "Hamstring asymmetry",
   knee_asym: "Knee extension asymmetry",
   grip_asym: "Grip asymmetry",
+  isq_asym: "Isometric squat asymmetry",
+  ssq_asym: "Split squat asymmetry",
 };
 export function asymBenchmark(id: string): Benchmark {
   return { ...ASYM, label: ASYM_METRICS[id] ?? id };

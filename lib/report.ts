@@ -3,8 +3,8 @@ import Anthropic from "@anthropic-ai/sdk";
 import type { AthleteData } from "./parse";
 import { ASYM_METRICS, TESTS, asymBenchmark, type Benchmark, type SportDef } from "./sports";
 
-export type Status = "strength" | "ok" | "monitor" | "address";
-export const STATUS_LABEL: Record<Status, string> = { strength: "Strength", ok: "On benchmark", monitor: "Monitor", address: "Address" };
+export type Status = "strength" | "ok" | "monitor" | "address" | "baseline";
+export const STATUS_LABEL: Record<Status, string> = { strength: "Strength", ok: "On benchmark", monitor: "Monitor", address: "Address", baseline: "Baseline" };
 
 export interface Row {
   id: string;
@@ -29,6 +29,7 @@ export interface Interpretation {
 const dp = (unit: string, v: number) => (unit === "s" ? v.toFixed(2) : unit === "" || unit === "×BW" ? v.toFixed(2) : v.toFixed(1));
 
 export function status(b: Benchmark, v: number): Status {
+  if (b.better !== "asym" && b.lo === undefined && b.hi === undefined) return "baseline";
   if (b.better === "asym") {
     const a = Math.abs(v);
     return a < 10 ? "ok" : a < 15 ? "monitor" : "address";
@@ -50,7 +51,7 @@ export function buildRows(a: AthleteData, sport: SportDef): Row[] {
     if (v === undefined || Number.isNaN(v)) continue;
     rows.push({
       id, label: b.label, value: v, shown: `${dp(b.unit, v)} ${b.unit}`.trim(),
-      benchmark: b.better === "lower" ? `≤ ${b.hi} ${b.unit}` : b.hi ? `${b.lo} – ${b.hi} ${b.unit}` : `≥ ${b.lo} ${b.unit}`,
+      benchmark: b.lo === undefined && b.hi === undefined ? "No benchmark yet" : b.better === "lower" ? `≤ ${b.hi} ${b.unit}` : b.hi ? `${b.lo} – ${b.hi} ${b.unit}` : `≥ ${b.lo} ${b.unit}`,
       source: b.source, status: status(b, v),
     });
   }
@@ -75,9 +76,13 @@ const REC: Record<string, string> = {
   knee_ext: "Quad strength work (split squats, leg extension holds, Spanish squats), weaker leg first.",
   sprint: "Acceleration drills and short sprints (10–20 m) with full recovery.",
   fly: "Max-velocity work: flying 20–30 m runs with full recovery.",
+  iso_squat: "Heavy squat-pattern strength (back squat, trap-bar deadlift, heavy sled push), 2×/week.",
+  split_squat: "Single-leg strength (split squats, rear-foot-elevated split squats, step-ups), weaker side first.",
+  cmj_fatigue: "Strength endurance and power under fatigue: lunges and wall balls into short jumps, building volume gradually.",
 };
 const testOf = (metricId: string) =>
-  metricId.startsWith("cmj") ? "cmj" : metricId.startsWith("slcmj") ? "slcmj" : metricId.startsWith("dj") ? "dj" : metricId.startsWith("imtp") ? "imtp" :
+  metricId.startsWith("cmjf") ? "cmj_fatigue" : metricId.startsWith("cmj") ? "cmj" : metricId.startsWith("slcmj") ? "slcmj" : metricId.startsWith("dj") ? "dj" : metricId.startsWith("imtp") ? "imtp" :
+  metricId.startsWith("cmjf") ? "cmj_fatigue" : metricId.startsWith("isq") ? "iso_squat" : metricId.startsWith("ssq") ? "split_squat" :
   metricId.startsWith("sol") ? "soleus" : metricId.startsWith("ham") ? "hamstring" : metricId.startsWith("grip") ? "grip" : metricId.startsWith("fly") ? "fly" : metricId.startsWith("sprint") ? "sprint" : metricId;
 
 export function ruleInterpretation(a: AthleteData, sport: SportDef, rows: Row[]): Interpretation {
@@ -126,7 +131,7 @@ export async function claudeInterpretation(
       `Parser data-quality notes: ${JSON.stringify(a.notes)}`,
       "Use the screenshots to read any values the scored results miss and to comment on curve shape or left–right differences, but never contradict the scored numbers.",
       "Write for the athlete, a parent or a coach: plain Australian English, short sentences, no jargon without a brief explanation.",
-      "Do not diagnose injuries or give medical advice; frame findings as strength screening that supports injury prevention. Mention provisional benchmarks with appropriate caution.",
+      "Do not diagnose injuries or give medical advice; frame findings as strength screening that supports injury prevention. Mention provisional benchmarks with appropriate caution. Results with status 'baseline' have no benchmark yet: describe them as the starting point to retest against, never as good or poor.",
       "Keep the summary under 90 words, at most 4 strengths, 4 priorities, 5 recommendations. Recommendations must be specific exercises with a frequency.",
     ].join("\n"),
   });

@@ -45,6 +45,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                   <Link href="/studio/instagram/reels">Instagram · Reels</Link>
                 </div>
               </div>
+              <Link href="/tests">Test guides</Link>
               <Link href="/upload">Upload results</Link>
               <Link href="/athletes">Reports</Link>
               <Link href="/crm">CRM</Link>

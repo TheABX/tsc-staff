@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { notFound } from "next/navigation";
 import { LAYERS, SPORTS, TESTS, TIERS, getSport, type Layer } from "@/lib/sports";
 
@@ -29,7 +30,7 @@ export default function SportPage({ params }: { params: { slug: string } }) {
               <div className="muted" style={{ fontSize: 13 }}>{tier.time}</div>
               <p style={{ fontSize: 14 }}>{tier.blurb}</p>
               <ol style={{ margin: 0, paddingLeft: 20, fontSize: 14 }}>
-                {list.map((id) => <li key={id}>{TESTS[id]?.name ?? id}</li>)}
+                {list.map((id) => <li key={id}><Link href={`/tests/${id}`}>{TESTS[id]?.name ?? id}</Link></li>)}
               </ol>
             </div>
           );
@@ -55,7 +56,7 @@ export default function SportPage({ params }: { params: { slug: string } }) {
                   const t = TESTS[id];
                   return (
                     <tr key={id}>
-                      <td><strong>{t.name}</strong>{sport.squad.includes(id) ? <> <span className="tag" style={{ background: "#ccfbf1", color: "#0f766e" }}>Squad</span></> : null}<div className="muted">File code: <code>{t.code}</code></div></td>
+                      <td><Link href={`/tests/${id}`}><strong>{t.name}</strong></Link>{sport.squad.includes(id) ? <> <span className="tag" style={{ background: "#ccfbf1", color: "#0f766e" }}>Squad</span></> : null}<div className="muted">File code: <code>{t.code}</code></div></td>
                       <td>{t.measures}</td>
                       <td>{why}</td>
                       <td>{t.equipment.map((e) => <span key={e} className="tag">{e}</span>)}</td>
@@ -75,8 +76,14 @@ export default function SportPage({ params }: { params: { slug: string } }) {
           {Object.values(sport.benchmarks).map((b) => (
             <tr key={b.label}>
               <td>{b.label}</td>
-              <td>{b.better === "lower" ? `≤ ${b.hi} ${b.unit}` : `≥ ${b.lo} ${b.unit}`}</td>
-              <td>{b.better === "lower" ? `≤ ${b.lo} ${b.unit}` : `≥ ${b.hi} ${b.unit}`}</td>
+              {b.lo === undefined && b.hi === undefined ? (
+                <td colSpan={2} className="muted">No benchmark yet: reported as a baseline ({b.unit}) and compared with retests</td>
+              ) : (
+                <>
+                  <td>{b.better === "lower" ? `≤ ${b.hi} ${b.unit}` : `≥ ${b.lo} ${b.unit}`}</td>
+                  <td>{b.better === "lower" ? `≤ ${b.lo} ${b.unit}` : `≥ ${b.hi} ${b.unit}`}</td>
+                </>
+              )}
               <td><span className="tag">{b.source}</span></td>
             </tr>
           ))}
