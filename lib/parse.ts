@@ -197,7 +197,10 @@ export function parseFightTech(text: string, map: Map<string, AthleteData>, tzOf
   for (const { a, d, test, side, weight } of isos) {
     const mass = weight || a.massKg || 0;
     if (!test || !mass) continue;
-    if (side || d.peak_force_l === undefined) addIsoPeak(a, test, side, num(d.peak_force), mass);
+    // Isometrics are done on the inline pull load cell (one channel, tension only). A capture with
+    // left/right channels came off the force plates instead, so its peak includes body weight.
+    const plates = d.peak_force_l !== undefined;
+    if (side || !plates || test === "imtp") addIsoPeak(a, test, side, num(d.peak_force), mass, plates ? "plates" : "loadcell");
     else {
       addIsoPeak(a, test, "L", num(d.peak_force_l), mass);
       addIsoPeak(a, test, "R", num(d.peak_force_r), mass);
@@ -212,16 +215,20 @@ export function parseFightTech(text: string, map: Map<string, AthleteData>, tzOf
   return trials.filter((t) => Number.isFinite(t.at)).sort((x, y) => x.at - y.at);
 }
 
-/** Records one isometric peak (kg-force) as the athlete's result for that test, keeping the best. */
-export function addIsoPeak(a: AthleteData, test: string, side: "L" | "R" | undefined, pk: number, mass: number) {
+/** Records one isometric peak (kg-force) as the athlete's result for that test, keeping the best.
+ *  source "loadcell" (default): the inline pull device, which reads the pull only, without body weight.
+ *  source "plates": force plates, whose peak is ground reaction force and so includes body weight. */
+export function addIsoPeak(a: AthleteData, test: string, side: "L" | "R" | undefined, pk: number, mass: number, source: "loadcell" | "plates" = "loadcell") {
   if (!pk || !mass) return;
   const set = (k: string, v: number) => {
     if (!(k in a.metrics) || v > a.metrics[k]) a.metrics[k] = v;
   };
   if (test === "imtp") {
-    set("imtp_rel", pk / mass);
-    set("imtp_net", ((pk - mass) * G) / mass);
-    set("imtp_pf", pk * G);
+    // Work in gross force (pull + body weight, as a force plate reads it) so the ×BW and N/kg benchmarks hold for both.
+    const gross = source === "plates" ? pk : pk + mass;
+    set("imtp_rel", gross / mass);
+    set("imtp_net", ((gross - mass) * G) / mass);
+    set("imtp_pf", gross * G);
   } else if (side && (test === "soleus" || test === "hamstring" || test === "grip" || test === "knee_ext")) {
     const pfx = test === "soleus" ? "sol" : test === "hamstring" ? "ham" : test === "knee_ext" ? "knee" : "grip";
     set(`${pfx}_${side}`, test === "soleus" ? pk / mass : test === "grip" ? pk : (pk * G) / mass);
