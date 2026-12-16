@@ -8,6 +8,7 @@ interface Props {
   topics: Record<string, string[]>;
 }
 type Summary = { id: string; created: string; scope: string; topic: string; hook: { title: string } };
+type BatchItem = { scope: string; topic: string; angle: string; status: "waiting" | "writing" | "done" | "failed"; id?: string; title?: string; error?: string };
 type LibItem = { id: string; category: string; category_label: string; topic: string; title: string; saved_at: string; has_image: boolean };
 
 const slideUrl = (c: Carousel, n: number, dl = false) => `/api/studio/slide?id=${c.id}&n=${n}&v=${encodeURIComponent(c.updated)}${dl ? "&dl=1" : ""}`;
@@ -30,6 +31,9 @@ export default function StillsStudio({ scopes, topics }: Props) {
   const [libCat, setLibCat] = useState("all");
   const [saveCat, setSaveCat] = useState("general");
   const [note, setNote] = useState("");
+  const [mode, setMode] = useState<"one" | "batch">("one");
+  const [howMany, setHowMany] = useState(4);
+  const [batch, setBatch] = useState<{ planning: boolean; items: BatchItem[]; error?: string } | null>(null);
   const label = (s: string) => (s === "general" ? "General training" : scopes.find((x) => x.slug === s)?.title ?? s);
 
   const loadList = useCallback(() => {
@@ -57,8 +61,41 @@ export default function StillsStudio({ scopes, topics }: Props) {
     return () => clearInterval(t);
   }, [busy]);
 
+  /** Plans a varied set of posts, then writes them two at a time. */
+  async function createBatch() {
+    setErr(""); setBatch({ planning: true, items: [] });
+    let items: BatchItem[] = [];
+    try {
+      const r = await fetch("/api/studio/plan", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ scope, n: howMany, angle }) });
+      const j = await r.json().catch(() => ({ error: `The server stopped responding (${r.status}).` }));
+      if (!r.ok || j.error) throw new Error(j.error);
+      items = j.posts.map((p: any) => ({ ...p, status: "waiting" }));
+    } catch (e: any) { return setBatch({ planning: false, items: [], error: e.message }); }
+    setBatch({ planning: false, items: [...items] });
+    const update = (i: number, patch: Partial<BatchItem>) => { items[i] = { ...items[i], ...patch }; setBatch((b) => b && { ...b, items: [...items] }); };
+    let next = 0;
+    const worker = async () => {
+      while (next < items.length) {
+        const i = next++;
+        update(i, { status: "writing" });
+        try {
+          const it = items[i];
+          const r = await fetch("/api/studio/carousels", { method: "POST", headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ scope: it.scope, topic: it.topic, angle: [it.angle, angle].filter(Boolean).join("\n"), count }) });
+          const j = await r.json().catch(() => ({ error: `The server stopped responding (${r.status}).` }));
+          if (!r.ok || j.error) throw new Error(j.error);
+          const c2 = await fetch(`/api/studio/carousels/${j.id}`).then((x) => x.json()).catch(() => null);
+          update(i, { status: "done", id: j.id, title: c2?.hook?.title });
+          loadList();
+        } catch (e: any) { update(i, { status: "failed", error: e.message }); }
+      }
+    };
+    await Promise.all([worker(), worker()]);
+  }
+
   async function create(e: React.FormEvent) {
     e.preventDefault();
+    if (mode === "batch") return createBatch();
     const t = (topic === "__custom" ? custom : topic === "__auto" ? "Choose the single most valuable, practical idea in the philosophy for this audience that most athletes get wrong." : topic).trim();
     if (!t) return setErr("Choose a topic or type your own.");
     setBusy("write"); setErr("");
@@ -124,11 +161,40 @@ export default function StillsStudio({ scopes, topics }: Props) {
       </aside>
 
       <section className="studio-main">
+        {batch && (
+          <div className="card batch">
+            <div className="row" style={{ justifyContent: "space-between", alignItems: "baseline" }}>
+              <h3 style={{ margin: 0 }}>Batch {batch.planning ? "· planning a varied set…" : `· ${batch.items.filter((x) => x.status === "done").length} of ${batch.items.length} done`}</h3>
+              {!batch.planning && !batch.items.some((x) => x.status === "waiting" || x.status === "writing") && <button className="chip" onClick={() => setBatch(null)}>Close</button>}
+            </div>
+            {batch.error && <p className="errmsg">{batch.error}</p>}
+            {batch.items.some((x) => x.status === "writing") && <p className="muted" style={{ margin: "4px 0" }}>Writing two at a time, about 1–2 minutes each. Keep this page open; you can open finished posts meanwhile.</p>}
+            <ol className="batch-list">
+              {batch.items.map((x, i) => (
+                <li key={i} className={x.status}>
+                  <span className="batch-st">{x.status === "done" ? "✓" : x.status === "failed" ? "✕" : x.status === "writing" ? "…" : "·"}</span>
+                  <div>
+                    {x.id ? <a href="#" onClick={(e) => { e.preventDefault(); open(x.id!); }}><strong>{x.title || x.topic}</strong></a> : <strong>{x.topic}</strong>}
+                    <div className="muted">{label(x.scope)} · {x.angle}</div>
+                    {x.error && <div className="errmsg" style={{ margin: 0 }}>{x.error}</div>}
+                  </div>
+                </li>
+              ))}
+            </ol>
+          </div>
+        )}
         {!c ? (
           <form onSubmit={create} className="card form two">
-            <h3 className="full" style={{ margin: 0 }}>New carousel</h3>
+            <div className="full row" style={{ justifyContent: "space-between", alignItems: "center" }}>
+              <h3 style={{ margin: 0 }}>New carousel</h3>
+              <div className="filters">
+                <button type="button" className={mode === "one" ? "on" : ""} onClick={() => { setMode("one"); if (scope === "mix") setScope("general"); }}>One post</button>
+                <button type="button" className={mode === "batch" ? "on" : ""} onClick={() => setMode("batch")}>Several varied posts</button>
+              </div>
+            </div>
             <label><span>Audience</span>
               <select value={scope} onChange={(e) => { setScope(e.target.value); setTopic(""); }}>
+                {mode === "batch" && <option value="mix">Mix: general and every sport</option>}
                 <option value="general">General training (any sport)</option>
                 {scopes.map((s) => <option key={s.slug} value={s.slug}>{s.title}</option>)}
               </select>
@@ -136,18 +202,21 @@ export default function StillsStudio({ scopes, topics }: Props) {
             <label><span>Text slides after the hook</span>
               <select value={count} onChange={(e) => setCount(Number(e.target.value))}>{[3, 4, 5, 6, 7, 8].map((n) => <option key={n}>{n}</option>)}</select>
             </label>
-            <label className="full"><span>Topic, from the philosophy</span>
+            {mode === "batch" && <label className="full"><span>How many posts?</span><input type="number" min={2} max={10} value={howMany} onChange={(e) => setHowMany(Math.min(10, Math.max(2, Number(e.target.value) || 2)))} /></label>}
+            {mode === "one" && <label className="full"><span>Topic, from the philosophy</span>
               <select value={topic} onChange={(e) => setTopic(e.target.value)}>
                 <option value="">Choose a topic…</option>
                 <option value="__auto">Surprise me: Claude picks a high-value topic</option>
                 {opts.map((t) => <option key={t} value={t}>{t}</option>)}
                 <option value="__custom">My own topic…</option>
               </select>
-            </label>
-            {topic === "__custom" && <label className="full"><span>Your topic</span><input value={custom} onChange={(e) => setCustom(e.target.value)} placeholder="e.g. Why young runners should lift weights" /></label>}
+            </label>}
+            {mode === "one" && topic === "__custom" && <label className="full"><span>Your topic</span><input value={custom} onChange={(e) => setCustom(e.target.value)} placeholder="e.g. Why young runners should lift weights" /></label>}
             <label className="full"><span>Angle or notes (optional)</span><textarea rows={2} value={angle} onChange={(e) => setAngle(e.target.value)} placeholder="e.g. Aim at parents of 13–16-year-olds. Bust the 'weights stunt growth' myth." /></label>
             <div className="full">
-              <button className="btn" disabled={!!busy}>{busy === "write" ? `Writing slides and making the photo… ${secs}s` : "Create carousel"}</button>
+              {mode === "one"
+                ? <button className="btn" disabled={!!busy}>{busy === "write" ? `Writing slides and making the photo… ${secs}s` : "Create carousel"}</button>
+                : <button className="btn" disabled={!!batch && (batch.planning || batch.items.some((x) => x.status === "waiting" || x.status === "writing"))}>Create {howMany} varied posts</button>}
               {busy === "write" && <span className="muted"> Usually 1–2 minutes.</span>}
             </div>
             {err && <p className="errmsg full">{err}</p>}
