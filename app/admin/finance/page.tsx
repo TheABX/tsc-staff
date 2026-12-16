@@ -3,6 +3,7 @@ import { Empty, PageHeader, Panel, Stat, Warning } from "@/components/ui";
 import { listAll } from "@/lib/blob";
 import { KIND_LABEL, parseCostPath, type CostKind } from "@/lib/costs";
 import { listCarousels } from "@/lib/studioStore";
+import { listReels } from "@/lib/reelStore";
 
 export const dynamic = "force-dynamic";
 export const metadata = { title: "Finance" };
@@ -17,7 +18,7 @@ const both = (n: number) => <>{usd(n)} <span className="muted">≈ {aud(n)}</spa
 const sum = (xs: { usd: number }[]) => xs.reduce((n, e) => n + e.usd, 0);
 const day = (ms: number) => new Date(ms).toLocaleDateString("en-AU", { timeZone: "Australia/Hobart", day: "numeric", month: "short", year: "numeric" });
 const monthName = (m: string) => new Date(`${m}-01T00:00:00Z`).toLocaleDateString("en-AU", { timeZone: "UTC", month: "long", year: "numeric" });
-const isPhoto = (e: Entry) => (e.what ?? "").startsWith("Hook photo");
+const isPhoto = (e: Entry) => /^(Hook photo|Overlay illustration)/.test(e.what ?? "");
 
 function group(xs: Entry[], key: (e: Entry) => string) {
   const m = new Map<string, Entry[]>();
@@ -43,7 +44,8 @@ export default async function Finance({ searchParams }: { searchParams: { m?: st
   // Content creation, per post (text + every hook photo made for it, regenerations included).
   const content = period.filter((e) => e.kind === "content");
   const planning = content.filter((e) => e.ref === "batch-plan");
-  const carousels = new Map((await listCarousels().catch(() => [])).map((c) => [c.id, c]));
+  const carousels = new Map((await listCarousels().catch(() => [])).map((c) => [c.id, { title: c.hook.title || c.topic, href: `/studio/instagram/stills?id=${c.id}`, type: "Carousel" }]));
+  for (const r of await listReels().catch(() => [])) carousels.set(r.id, { title: r.title || r.topic, href: `/studio/instagram/reels/info?id=${r.id}`, type: "Info Reel (Founder Led)" });
   const postRows = Array.from(group(content.filter((e) => e.ref !== "batch-plan"), (e) => e.ref || "unknown").entries()).map(([ref, xs]) => {
     const photos = xs.filter(isPhoto);
     return {
@@ -96,19 +98,20 @@ export default async function Finance({ searchParams }: { searchParams: { m?: st
       <Panel title={`Content creation per post · ${periodName}`}>
         {postRows.length === 0 && planning.length === 0 ? <Empty>No Instagram posts made in this period.</Empty> : (
           <table>
-            <thead><tr><th>Post</th><th>Made</th><th>Text</th><th>Hook photos</th><th>Total</th></tr></thead>
+            <thead><tr><th>Post</th><th>Type</th><th>Made</th><th>Writing &amp; transcription</th><th>Images</th><th>Total</th></tr></thead>
             <tbody>
               {postRows.map((r) => (
                 <tr key={r.ref}>
-                  <td>{r.c ? <Link href={`/studio/instagram/stills?id=${r.c.id}`}>{r.c.hook.title || r.c.topic}</Link> : <>{r.label || r.ref} <span className="muted">(deleted)</span></>}</td>
+                  <td>{r.c ? <Link href={r.c.href}>{r.c.title}</Link> : <>{r.label || r.ref} <span className="muted">(deleted)</span></>}</td>
+                  <td>{r.c?.type ?? (r.ref.startsWith("reel-") ? "Info Reel (Founder Led)" : "Carousel")}</td>
                   <td>{day(r.at)}</td>
                   <td>{r.text ? usd(r.text) : "—"}</td>
-                  <td>{r.nPhotos ? <>{usd(r.photos)} <span className="muted">· {r.nPhotos} photo{r.nPhotos > 1 ? "s" : ""}{r.est ? " (est.)" : ""}</span></> : "—"}</td>
+                  <td>{r.nPhotos ? <>{usd(r.photos)} <span className="muted">· {r.nPhotos} image{r.nPhotos > 1 ? "s" : ""}{r.est ? " (est.)" : ""}</span></> : "—"}</td>
                   <td><strong>{both(r.total)}</strong></td>
                 </tr>
               ))}
               {planning.length > 0 && (
-                <tr><td>Batch planning <span className="muted">(picking topics for &quot;several varied posts&quot;, {planning.length}×)</span></td><td /><td>{usd(sum(planning))}</td><td>—</td><td><strong>{both(sum(planning))}</strong></td></tr>
+                <tr><td>Batch planning <span className="muted">(picking topics for &quot;several varied posts&quot;, {planning.length}×)</span></td><td>Carousel</td><td /><td>{usd(sum(planning))}</td><td>—</td><td><strong>{both(sum(planning))}</strong></td></tr>
               )}
             </tbody>
           </table>
@@ -147,8 +150,8 @@ export default async function Finance({ searchParams }: { searchParams: { m?: st
       </Panel>
 
       <p className="muted" style={{ fontSize: 13 }}>
-        Claude costs are worked out from the tokens each reply used, at Anthropic&apos;s list prices (cache reads and writes and web searches included).
-        Hook photos use the usage the image service reports, or its list price when it reports none (marked &quot;est.&quot;).
+        Claude costs are worked out from the tokens each reply used; video transcription is charged per second of audio, at Anthropic&apos;s list prices (cache reads and writes and web searches included).
+        Images (hook photos, reel illustrations) use the usage the image service reports, or its list price when it reports none (marked &quot;est.&quot;).
         Prices are in US dollars; the A$ figure uses {AUD} A$ per US$ (set FINANCE_AUD_PER_USD in Vercel to change it).
         Logging started with this page, so earlier use isn&apos;t included. Not tracked here: Vercel hosting, Blob storage, Supabase, email (Resend) and Stripe fees. Check those on their own bills.
       </p>

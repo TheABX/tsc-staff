@@ -12,7 +12,7 @@ export const W = 1080;
 export const H = 1350;
 
 let fonts: { name: string; data: Buffer; weight: 400 | 700 | 900; style: "normal" }[] | null = null;
-function loadFonts() {
+export function loadFonts() {
   if (!fonts) {
     const dir = path.join(process.cwd(), "assets", "fonts");
     fonts = ([400, 700, 900] as const).map((w) => ({ name: "Inter", data: fs.readFileSync(path.join(dir, `Inter-${w}.ttf`)), weight: w, style: "normal" as const }));

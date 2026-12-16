@@ -14,7 +14,7 @@ export default function InstagramPage() {
         </Link>
         <Link href="/studio/instagram/reels" className="card cardlink">
           <h3 style={{ margin: 0 }}>Reels</h3>
-          <p className="muted" style={{ margin: "6px 0 0" }}>Coming soon.</p>
+          <p className="muted" style={{ margin: "6px 0 0" }}>Info Reels (founder led): a script to film, then overlays timed to your video.</p>
         </Link>
       </div>
     </>
