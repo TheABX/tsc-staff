@@ -1,9 +1,32 @@
-// Made-up results for "Sample Athlete" (70 kg), one set per sport, so staff can see how a screening report looks.
+// Made-up results for one "Sample …" athlete per sport (70 kg; the AFL one is a 54 kg 14-year-old), so staff can see how a screening report looks.
 import type { AthleteData } from "./parse";
 import { STAGE_LABEL, growthBrief, summariseGrowth, type GrowthRow } from "./growth";
 
-export const SAMPLE_NAME = "Sample Athlete";
-export const SAMPLE_FOLDER = "Sample-Athlete";
+/** One made-up athlete per sport; "Sample" in front so they can't be mistaken for real people. */
+export const SAMPLE_NAMES: Record<string, string> = {
+  sprinting: "Sample Mia Taylor",
+  "middle-distance": "Sample Darren Jones",
+  afl: "Sample Sam Carter",
+  hyrox: "Sample John Smith",
+};
+export const SAMPLE_AGES: Record<string, number> = { sprinting: 17, "middle-distance": 24, afl: 14, hyrox: 32 };
+
+/** Example Fight Tech screens (force curves) bundled in assets/samples, cropped to the results and graph.
+ *  They are example captures for the layout, not this athlete's numbers. */
+const SHOTS = [
+  { file: "Sample_SOL-L_1.png", testId: "soleus", side: "L" as const },
+  { file: "Sample_SOL-R_1.png", testId: "soleus", side: "R" as const },
+  { file: "Sample_KNEE-L_1.png", testId: "knee_ext", side: "L" as const },
+  { file: "Sample_KNEE-R_1.png", testId: "knee_ext", side: "R" as const },
+];
+function sampleShots(sport: string) {
+  return SHOTS.filter((x) => x.testId !== "knee_ext" || sport === "afl")
+    .map((x) => ({ pathname: `assets/samples/${x.file}`, name: x.file, testId: x.testId, side: x.side, how: "name" as const }));
+}
+export const isSampleAsset = (p: string) => /^assets\/samples\/Sample_[A-Z]+-[LR]_1\.png$/.test(p);
+
+/** Every sample's report folder starts with this (reports/Sample-...). */
+export const SAMPLE_PREFIX = "Sample-";
 
 const cmj = { cmj_jh: 38.2, cmj_rsi: 0.52, cmj_wkg: 55.4, cmj_asym_push: 6.5, cmj_asym_land: 9.0, slcmj_L: 18.4, slcmj_R: 16.1, slcmj_asym: 12.5 };
 
@@ -31,13 +54,13 @@ export function sampleAthlete(sport: string): AthleteData | null {
   if (!m) return null;
   const today = new Date().toISOString().slice(0, 10);
   if (sport === "afl") return {
-    key: "sampleathlete", name: SAMPLE_NAME, massKg: 54, date: today, metrics: { ...m, cmj_jh: 33.5, cmj_wkg: 46.2 }, screenshots: [], trialCount: 0,
-    notes: ["SAMPLE REPORT: made-up results to show the layout. Not a real athlete. This sample is a 14-year-old in a growth spurt."],
+    key: SAMPLE_NAMES[sport].toLowerCase().replace(/[^a-z]/g, ""), name: SAMPLE_NAMES[sport], massKg: 54, date: today, metrics: { ...m, cmj_jh: 33.5, cmj_wkg: 46.2 }, screenshots: sampleShots(sport), trialCount: 0,
+    notes: ["SAMPLE REPORT: made-up results to show the layout. Not a real athlete. This sample is a 14-year-old in a growth spurt. The graphs are example load-cell captures, not this athlete's numbers."],
     growth: sampleGrowth(today),
   };
   return {
-    key: "sampleathlete", name: SAMPLE_NAME, massKg: 70, date: new Date().toISOString().slice(0, 10),
-    metrics: { ...m }, screenshots: [], trialCount: 0,
-    notes: ["SAMPLE REPORT: made-up results to show the layout. Not a real athlete."],
+    key: SAMPLE_NAMES[sport].toLowerCase().replace(/[^a-z]/g, ""), name: SAMPLE_NAMES[sport], massKg: 70, date: new Date().toISOString().slice(0, 10),
+    metrics: { ...m }, screenshots: sampleShots(sport), trialCount: 0,
+    notes: ["SAMPLE REPORT: made-up results to show the layout. Not a real athlete. The graphs are example load-cell captures, not this athlete's numbers."],
   };
 }
