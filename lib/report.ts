@@ -1,5 +1,6 @@
 // Scores an athlete's metrics against the sport's benchmarks and writes the interpretation.
 import Anthropic from "@anthropic-ai/sdk";
+import { logClaude } from "@/lib/costs";
 import type { AthleteData } from "./parse";
 import { ASYM_METRICS, TESTS, asymBenchmark, type Benchmark, type SportDef } from "./sports";
 
@@ -164,6 +165,7 @@ export async function claudeInterpretation(
       messages: [{ role: "user", content }],
     } as any);
     const msg: any = await stream.finalMessage();
+    await logClaude("report", `Report write-up · ${sport.name}`, msg, { label: a.name });
     if (msg.stop_reason === "refusal" || msg.stop_reason === "max_tokens") throw new Error(`stopped: ${msg.stop_reason}`);
     const text = msg.content.filter((b: any) => b.type === "text").map((b: any) => b.text).join("");
     return { ...JSON.parse(text), written_by: "claude" } as Interpretation;

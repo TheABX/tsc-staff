@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { del } from "@vercel/blob";
 import { CATEGORIES, generateImage } from "@/lib/studio";
+import { costScope } from "@/lib/costs";
 import { recordInLibrary, removeFromLibrary } from "@/lib/studioLibrary";
 import { deleteCarousel, getCarousel, saveCarousel, saveImage } from "@/lib/studioStore";
 
@@ -43,7 +44,7 @@ export async function POST(req: Request, { params }: { params: { id: string } })
   if (typeof b.image_prompt === "string" && b.image_prompt.trim()) c.image_prompt = t(b.image_prompt, 2000);
   try {
     const old = c.image;
-    c.image = await saveImage(c.id, await generateImage(c.image_prompt));
+    c.image = await saveImage(c.id, await costScope({ ref: c.id, label: c.topic.slice(0, 60) }, () => generateImage(c.image_prompt)));
     delete c.image_error;
     if (old) await del(old).catch(() => {});
   } catch (e: any) {

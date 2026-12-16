@@ -1,6 +1,7 @@
 // Athlete training programs: the inputs staff choose, the program Claude writes from the TSP philosophy,
 // and a rule-based fallback when Claude is unavailable. Rendered by lib/programPdf.tsx.
 import Anthropic from "@anthropic-ai/sdk";
+import { logClaude } from "@/lib/costs";
 import { PHILOSOPHY_PAGES, SOURCES, readPhilosophyMarkdown } from "@/lib/philosophy";
 import type { Interpretation, Row } from "@/lib/report";
 
@@ -208,6 +209,7 @@ export async function writeProgram(a: ProgramAthlete, r: ProgramRequest): Promis
       messages: [{ role: "user", content: brief(a, r) }],
     } as any);
     const msg: any = await stream.finalMessage();
+    await logClaude("program", "Program", msg, { label: a.name });
     if (msg.stop_reason === "refusal" || msg.stop_reason === "max_tokens") throw new Error(`stopped: ${msg.stop_reason}`);
     const text = msg.content.filter((b: any) => b.type === "text").map((b: any) => b.text).join("");
     const p = clean(JSON.parse(text));
