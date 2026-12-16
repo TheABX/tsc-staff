@@ -12,7 +12,11 @@ export async function GET(req: Request) {
   if (!c || !Number.isInteger(n) || n < 0 || n > c.slides.length) return new Response("Not found", { status: 404 });
   let photo: string | null = null;
   if (n === 0 && c.image) {
-    try { photo = `data:image/png;base64,${(await readBlob(c.image)).toString("base64")}`; } catch { photo = null; }
+    try {
+      const buf = await readBlob(c.image);
+      const mime = buf[0] === 0xff && buf[1] === 0xd8 ? "image/jpeg" : "image/png"; // models return PNG or JPEG
+      photo = `data:${mime};base64,${buf.toString("base64")}`;
+    } catch { photo = null; }
   }
   const img = renderSlide(c, n, photo);
   const png = await img.arrayBuffer();

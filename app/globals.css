@@ -214,3 +214,23 @@ details.pchat-status{padding:0}details.pchat-status summary{cursor:pointer}detai
 .slides figcaption { display: flex; justify-content: space-between; font-size: 12px; margin-top: 4px; color: var(--grey); }
 .studio-save { position: sticky; bottom: 12px; background: var(--bg); padding: 8px 0; }
 @media (max-width: 800px) { .studio { grid-template-columns: 1fr; } .studio-side { position: static; } }
+.studio-main { min-width: 0; }
+.studio-save { display: flex; flex-direction: column; gap: 8px; }
+.studio-lib { grid-column: 1 / -1; border-top: 1px solid var(--line); padding-top: 18px; margin-top: 10px; min-width: 0; }
+.studio-lib .filters { display: flex; flex-wrap: wrap; gap: 6px; }
+.lib-h { margin: 18px 0 8px; font-size: 15px; }
+.lib-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 12px; }
+.lib-card { display: flex; flex-direction: column; gap: 4px; text-align: left; background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 8px; cursor: pointer; font: inherit; }
+.lib-card.on, .lib-card:hover { border-color: var(--brand); }
+.lib-card img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 4px; background: #000; }
+.lib-card strong { font-size: 13px; line-height: 1.3; }
+.lib-card .muted { font-size: 12px; }
+.batch { margin-bottom: 14px; }
+.batch-list { list-style: none; padding: 0; margin: 8px 0 0; }
+.batch-list li { display: flex; gap: 10px; padding: 7px 0; border-bottom: 1px solid var(--line); }
+.batch-list li:last-child { border-bottom: 0; }
+.batch-list .muted { font-size: 12px; }
+.batch-st { width: 18px; font-weight: 700; color: var(--grey); }
+.batch-list li.done .batch-st { color: var(--ok); }
+.batch-list li.failed .batch-st { color: var(--bad); }
+.batch-list li.writing .batch-st { color: var(--brand); }

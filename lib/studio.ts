@@ -22,9 +22,14 @@ export interface Carousel {
   image_error?: string;
   evidence: string[];
   written_by: "claude" | "rules";
+  /** Set when staff save it to the content library. */
+  saved_at?: string;
+  category?: string;
 }
 
 export const SPORT_SCOPES = PHILOSOPHY_PAGES.filter((p) => p.group === "sport").map((p) => ({ slug: p.slug, title: p.title }));
+/** Content-library categories: general training plus each researched sport. */
+export const CATEGORIES = [{ slug: "general", title: "General training" }, ...SPORT_SCOPES];
 export const scopeLabel = (scope: string) => (scope === "general" ? "General training" : SPORT_SCOPES.find((s) => s.slug === scope)?.title ?? scope);
 
 // ---------------------------------------------------------------- topics
@@ -118,20 +123,29 @@ export async function generateImage(prompt: string): Promise<Buffer> {
     try { token = await getVercelOidcToken(); } catch { token = undefined; }
   }
   if (!token) throw new Error("No AI Gateway access: deploy on Vercel (uses its OIDC token) or set AI_GATEWAY_API_KEY.");
-  const res = await fetch("https://ai-gateway.vercel.sh/v1/images/generations", {
-    method: "POST",
-    headers: { Authorization: `Bearer ${token}`, "Content-Type": "application/json" },
-    body: JSON.stringify({
-      model: process.env.STUDIO_IMAGE_MODEL || "openai/gpt-image-2",
-      prompt: `${prompt}\n\nPortrait 4:5 framing. Photorealistic. Absolutely no text, letters, numbers, logos or watermarks.`,
-      n: 1,
-      size: "1024x1536",
-      response_format: "b64_json",
-    }),
-  });
-  if (!res.ok) throw new Error(`Image generation failed (${res.status}): ${(await res.text()).slice(0, 300)}`);
-  const j = await res.json();
-  const b64 = j.data?.[0]?.b64_json;
-  if (!b64) throw new Error("Image generation returned no image.");
-  return Buffer.from(b64, "base64");
+  const full = `${prompt}\n\nPortrait 4:5 framing. Photorealistic. Absolutely no text, letters, numbers, logos or watermarks.`;
+  // Try the chosen model first, then fallbacks (a model can be refused, e.g. one tied to a provider key needing paid credits).
+  const models = Array.from(new Set([process.env.STUDIO_IMAGE_MODEL || "openai/gpt-image-2", "bfl/flux-3.1-image", "bytedance/seedream-5.5"]));
+  const errors: string[] = [];
+  for (const model of models) {
+    const openai = model.startsWith("openai/");
+    const res = await fetch("https://ai-gateway.vercel.sh/v1/images/generations", {
+      method: "POST",
+      headers: { Authorization: `Bearer ${token}`, "Content-Type": "application/json" },
+      body: JSON.stringify({ model, prompt: full, n: 1, ...(openai ? { size: "1024x1536", response_format: "b64_json" } : {}),
+        ...(model.startsWith("bfl/") ? { providerOptions: { blackForestLabs: { outputFormat: "jpeg" } } } : {}) }),
+    });
+    if (!res.ok) {
+      errors.push(`${model}: ${res.status} ${(await res.text()).slice(0, 160)}`);
+      if (res.status === 401) break; // no gateway access at all; other models won't help
+      continue;
+    }
+    const j = await res.json();
+    const b64 = j.data?.[0]?.b64_json;
+    if (b64) return Buffer.from(b64, "base64");
+    const url = j.data?.[0]?.url;
+    if (url) return Buffer.from(await (await fetch(url)).arrayBuffer());
+    errors.push(`${model}: no image returned`);
+  }
+  throw new Error(`Image generation failed. ${errors.join(" | ")}`);
 }
