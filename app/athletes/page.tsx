@@ -1,5 +1,7 @@
 import { listAll } from "@/lib/blob";
 import { SPORTS } from "@/lib/sports";
+import SampleReports from "@/components/SampleReports";
+import { SAMPLE_FOLDER } from "@/lib/samples";
 
 export const dynamic = "force-dynamic";
 
@@ -28,6 +30,7 @@ export default async function AthletesPage() {
     <>
       <h1>Athletes</h1>
       <p className="lead">Every athlete with a report, newest report first.</p>
+      {!error ? <SampleReports hasSamples={blobs.some((b) => b.pathname.startsWith(`reports/${SAMPLE_FOLDER}/`))} /> : null}
       {error ? <div className="card">Storage isn&apos;t connected yet ({error}). Connect a Blob store in Vercel, then redeploy.</div> : null}
       {!error && !names.length ? <div className="card">No reports yet. Upload a session to make the first ones.</div> : null}
       {names.length ? (
