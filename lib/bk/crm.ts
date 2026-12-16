@@ -44,6 +44,7 @@ export interface AthleteRow {
   id: string; first_name: string; last_name: string; dob: string | null; sport: string | null; email: string | null; phone: string | null;
   guardian_name: string | null; guardian_email: string | null; org_id: string | null; stage: AthleteStage; marketing_opt_in: boolean;
   opt_in_at: string | null; do_not_contact: boolean; next_follow_up: string | null; notes: string | null; unsub_token: string; created_at: string;
+  sex?: "female" | "male" | null; // staff site only, for growth estimates
 }
 
 export interface ActivityRow {

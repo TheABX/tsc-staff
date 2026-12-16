@@ -1,5 +1,6 @@
 // Made-up results for "Sample Athlete" (70 kg), one set per sport, so staff can see how a screening report looks.
 import type { AthleteData } from "./parse";
+import { STAGE_LABEL, growthBrief, summariseGrowth, type GrowthRow } from "./growth";
 
 export const SAMPLE_NAME = "Sample Athlete";
 export const SAMPLE_FOLDER = "Sample-Athlete";
@@ -15,9 +16,25 @@ const BY_SPORT: Record<string, Record<string, number>> = {
 
 export const sampleSports = Object.keys(BY_SPORT);
 
+/** The AFL sample is a 14-year-old boy in a growth spurt, to show how growth shows up in a report. */
+function sampleGrowth(today: string) {
+  const back = (days: number) => new Date(Date.parse(`${today}T00:00:00Z`) - days * 86_400_000).toISOString().slice(0, 10);
+  const dob = back(Math.round(14.2 * 365.25));
+  const row = (id: string, d: number, h: number, sh: number, kg: number): GrowthRow => ({ id, athlete_id: "sample", measured_on: back(d), height_cm: h, sitting_height_cm: sh, mass_kg: kg, note: null });
+  const g = summariseGrowth(dob, "male", [row("1", 182, 163.0, 83.0, 50.5), row("2", 91, 164.9, 84.0, 52.0), row("3", 0, 167.0, 85.1, 54.0)], today);
+  const line = `${g.rate!.cmPerYear.toFixed(1)} cm/yr${g.fast ? " (spurt)" : ""}${g.stage ? ` · ${STAGE_LABEL[g.stage].split(" (")[0].replace("the growth spurt", "spurt").toLowerCase()}` : ""}`;
+  return { brief: growthBrief(g), line };
+}
+
 export function sampleAthlete(sport: string): AthleteData | null {
   const m = BY_SPORT[sport];
   if (!m) return null;
+  const today = new Date().toISOString().slice(0, 10);
+  if (sport === "afl") return {
+    key: "sampleathlete", name: SAMPLE_NAME, massKg: 54, date: today, metrics: { ...m, cmj_jh: 33.5, cmj_wkg: 46.2 }, screenshots: [], trialCount: 0,
+    notes: ["SAMPLE REPORT: made-up results to show the layout. Not a real athlete. This sample is a 14-year-old in a growth spurt."],
+    growth: sampleGrowth(today),
+  };
   return {
     key: "sampleathlete", name: SAMPLE_NAME, massKg: 70, date: new Date().toISOString().slice(0, 10),
     metrics: { ...m }, screenshots: [], trialCount: 0,

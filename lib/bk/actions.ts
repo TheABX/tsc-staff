@@ -322,7 +322,11 @@ export async function updateAthlete(id: string, _p: StaffState, fd: FormData): P
   const optIn = fd.get("marketing_opt_in") === "on";
   const email = s(fd, "email", 200).toLowerCase();
   if (email && !EMAIL.test(email)) return { error: "Check the email." };
+  const dob = s(fd, "dob", 10);
+  if (dob && (!DATE.test(dob) || dob > today())) return { error: "Check the date of birth." };
+  const sex = s(fd, "sex", 10);
   await update("athletes", `id=eq.${id}`, {
+    dob: dob || before.dob, sex: sex === "female" || sex === "male" ? sex : null,
     email: orNull(email), phone: orNull(s(fd, "phone", 40)), sport: orNull(s(fd, "sport", 60)), guardian_name: orNull(s(fd, "guardian_name", 120)),
     org_id: UUID.test(s(fd, "org_id", 40)) ? s(fd, "org_id", 40) : null, stage, next_follow_up: orNull(follow), notes: orNull(s(fd, "notes", 4000)),
     marketing_opt_in: optIn, opt_in_at: optIn ? before.opt_in_at ?? new Date().toISOString() : null,
@@ -332,6 +336,34 @@ export async function updateAthlete(id: string, _p: StaffState, fd: FormData): P
   if (before.marketing_opt_in !== optIn) await log({ athlete_id: id }, "note", optIn ? "Marked as opted in to marketing emails" : "Opted out of marketing emails");
   refresh(`/crm/athletes/${id}`, "/crm/athletes");
   return { ok: true, message: "Saved." };
+}
+
+// ---------------------------------------------------------------------------
+// Growth checks (junior athletes): height, sitting height, mass every 3 months
+// ---------------------------------------------------------------------------
+
+export async function addGrowth(athleteId: string, _p: StaffState, fd: FormData): Promise<StaffState> {
+  if (!UUID.test(athleteId)) return { error: "Not found." };
+  const on = s(fd, "measured_on", 10);
+  const num = (k: string) => { const v = parseFloat(s(fd, k, 10)); return Number.isFinite(v) ? Math.round(v * 10) / 10 : null; };
+  const height = num("height_cm"), sitting = num("sitting_height_cm"), mass = num("mass_kg");
+  if (!DATE.test(on) || on > today()) return { error: "Choose the date measured." };
+  if (!height || height < 80 || height > 230) return { error: "Height should be in cm (80–230)." };
+  if (sitting !== null && (sitting < 40 || sitting > 130 || sitting >= height)) return { error: "Sitting height should be in cm and less than standing height." };
+  if (mass !== null && (mass < 15 || mass > 200)) return { error: "Body mass should be in kg (15–200)." };
+  try {
+    await insert("athlete_growth", { athlete_id: athleteId, measured_on: on, height_cm: height, sitting_height_cm: sitting, mass_kg: mass, note: orNull(s(fd, "note", 300)) });
+  } catch (e) {
+    return { error: e instanceof Error ? e.message : "Couldn't save." };
+  }
+  refresh(`/crm/athletes/${athleteId}`);
+  return { ok: true, message: "Growth check saved." };
+}
+
+export async function deleteGrowth(id: string, athleteId: string): Promise<void> {
+  if (!UUID.test(id) || !UUID.test(athleteId)) return;
+  await remove("athlete_growth", `id=eq.${id}&athlete_id=eq.${athleteId}`);
+  refresh(`/crm/athletes/${athleteId}`);
 }
 
 // ---------------------------------------------------------------------------

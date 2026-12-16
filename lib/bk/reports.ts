@@ -21,3 +21,18 @@ export async function recordReport(name: string, sportName: string, date: string
     console.error("recordReport", e);
   }
 }
+
+/** The CRM athlete for a report name (Fight Tech name or first + last), for growth lookups. Null when not found or no DB. */
+export async function findAthlete(name: string): Promise<{ id: string; dob: string | null; sex: "female" | "male" | null } | null> {
+  if (!dbConfigured) return null;
+  try {
+    const cols = "id,dob,sex";
+    const byFt = await select<{ id: string; dob: string | null; sex: "female" | "male" | null }>("athletes", `fight_tech_name=ilike.${enc(name.trim())}&order=updated_at.desc&limit=1`, cols);
+    if (byFt[0]) return byFt[0];
+    const [first, ...rest] = name.trim().split(/\s+/);
+    const m = await select<{ id: string; dob: string | null; sex: "female" | "male" | null }>("athletes", `first_name=ilike.${enc(first)}&last_name=ilike.${enc(rest.join(" ") || "-")}&order=updated_at.desc&limit=1`, cols);
+    return m[0] ?? null;
+  } catch {
+    return null;
+  }
+}

@@ -26,6 +26,21 @@ const RIG = "Isometric rig attached to the plates and strap/chain tight with no 
 const CELL = ["Load cell charged and connected in the Fight Tech app, athlete selected, body weight entered", "Zero the load cell with no tension on it", "Load cell clipped inline by its eye bolts between the anchor and the bar/strap, in a straight line, chain tight with no slack"];
 
 export const TEST_GUIDES: Record<string, TestGuide> = {
+  growth: {
+    purpose: "Track how fast a junior (9–17) is growing, so training load is adjusted during a growth spurt. Do it every 3 months, before the other tests.",
+    setup: ["Stadiometer or a tape fixed flat to a wall, with a set square or book for the head", "A firm box or bench of known height for sitting height (write the height on it)", "Scales on a hard floor", "Athlete in light clothing, shoes and socks off", "Same time of day as last time if you can (people are up to 1 cm shorter in the evening)"],
+    steps: [
+      "Standing height: heels, buttocks and upper back against the wall, feet together, looking straight ahead. Ask for a deep breath in and stand tall; bring the square down onto the crown. Read to 0.1 cm.",
+      "Sitting height: sit on the box, back against the wall, hands on thighs, sitting tall. Measure the top of the head and subtract the box height.",
+      "Body mass to 0.1 kg.",
+      "Measure each twice. If the two heights differ by more than 0.4 cm, take a third and use the middle value.",
+      "Enter it on the athlete's CRM page under Growth & maturation. The site works out the growth rate and flags a spurt.",
+    ],
+    say: ["“Shoes off, heels against the wall. Big breath in and stand as tall as you can… and relax.”"],
+    watch: ["Heels lifting or chin tipped up (adds height)", "Hair buns or thick hair under the square: press down firmly", "Slouching on the sitting box", "A change of more than about 2 cm in 3 months: re-measure before trusting it"],
+    record: ["CRM → athlete → Growth & maturation: date, height, sitting height, mass", "Date of birth and sex must be in the athlete's Details for the maturity estimate", "Growth faster than 7.2 cm/yr shows a 'growth spurt' flag; reports and programs then cut jump volume"],
+    trials: "2 measures each (3 if they differ), every 3 months",
+  },
   movement_screen: {
     purpose: "See how well the athlete moves before loading them: the base of the pyramid.",
     setup: ["Clear 3 m of space", "Dowel or broomstick for the overhead squat", "Phone on a stand to film front and side (optional, but it helps scoring)"],

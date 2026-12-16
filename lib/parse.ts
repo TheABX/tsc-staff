@@ -41,6 +41,7 @@ export interface AthleteData {
   screenshots: Screenshot[];
   trialCount: number;
   notes: string[]; // data-quality notes found while parsing
+  growth?: { brief: string; line: string } | null; // junior growth & maturation, from the CRM (lib/growth.ts)
 }
 
 export const keyOf = (name: string) => name.toLowerCase().replace(/[^a-z0-9]/g, "");

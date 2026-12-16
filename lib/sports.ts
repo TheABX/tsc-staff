@@ -3,7 +3,7 @@
 export const BRAND = {
   name: "Tasmanian Sports Performance",
   short: "TSP",
-  tagline: "Athlete testing · Force plate diagnostics",
+  tagline: "Athlete testing · Force plate & load cell diagnostics",
   reviewer: "Deon Kenzie · Australian Paralympian · Registered Coach, Athletics Australia",
 };
 
@@ -25,7 +25,7 @@ export const LAYERS: Record<Layer, { title: string; blurb: string }> = {
   },
 };
 
-export type Equipment = "Force plates" | "Isometric load cell" | "Timing gates" | "Grip dynamometer" | "VBT device" | "Stopwatch" | "Coach observation";
+export type Equipment = "Force plates" | "Isometric load cell" | "Timing gates" | "Grip dynamometer" | "VBT device" | "Stopwatch" | "Coach observation" | "Stadiometer & scales";
 
 export interface TestDef {
   id: string;
@@ -38,6 +38,10 @@ export interface TestDef {
 }
 
 export const TESTS: Record<string, TestDef> = {
+  growth: {
+    id: "growth", name: "Growth check (juniors 9–17)", layer: "movement", equipment: ["Stadiometer & scales"], code: "GROW",
+    measures: "Standing height, sitting height and body mass every 3 months. Growth rate (cm/yr) and maturity guide training load; faster than 7.2 cm/yr is a growth spurt.",
+  },
   movement_screen: {
     id: "movement_screen", name: "Movement screen", layer: "movement", equipment: ["Coach observation"], code: "MOVE",
     measures: "Overhead squat, single-leg squat, lunge and hinge, each scored 0–3 by the coach.",
@@ -173,11 +177,12 @@ const ASYM: Benchmark = { label: "", unit: "%", better: "asym", hi: 10, source: 
 
 export const SPORTS: SportDef[] = [
   {
-    squad: ["movement_screen", "landing", "cmj", "slcmj", "dj", "imtp", "hamstring", "soleus", "sprint"],
+    squad: ["growth", "movement_screen", "landing", "cmj", "slcmj", "dj", "imtp", "hamstring", "soleus", "sprint"],
     slug: "sprinting",
     name: "Sprinting",
     intro: "Sprinting is decided by how much force an athlete can put into the ground in very short contacts, and how evenly.",
     tests: [
+      { id: "growth", why: "Juniors only: growing faster than 7.2 cm a year roughly doubles growth-related injury, so training load is adjusted." },
       { id: "movement_screen", why: "Hip and ankle range for clean sprint mechanics." },
       { id: "landing", why: "Every stride is a single-leg landing at several times body weight." },
       { id: "cmj", why: "Explosive power and the weekly readiness check." },
@@ -206,11 +211,12 @@ export const SPORTS: SportDef[] = [
     },
   },
   {
-    squad: ["movement_screen", "sl_balance", "cmj", "slcmj", "hops", "imtp", "soleus", "speed_reserve"],
+    squad: ["growth", "movement_screen", "sl_balance", "cmj", "slcmj", "hops", "imtp", "soleus", "speed_reserve"],
     slug: "middle-distance",
     name: "Middle Distance Running",
     intro: "Middle-distance running rewards a stiff, springy lower leg and a strong calf that can take thousands of single-leg landings.",
     tests: [
+      { id: "growth", why: "Juniors only: growing faster than 7.2 cm a year roughly doubles growth-related injury, so training load is adjusted." },
       { id: "movement_screen", why: "Running posture, hip and ankle control." },
       { id: "sl_balance", why: "Ankle and hip control on each leg." },
       { id: "cmj", why: "Overall power and the go-to fatigue check in heavy blocks." },
@@ -233,11 +239,12 @@ export const SPORTS: SportDef[] = [
     },
   },
   {
-    squad: ["movement_screen", "landing", "cmj", "slcmj", "imtp", "hamstring", "soleus", "sprint"],
+    squad: ["growth", "movement_screen", "landing", "cmj", "slcmj", "imtp", "hamstring", "soleus", "sprint"],
     slug: "afl",
     name: "AFL",
     intro: "Aussie rules asks for power in contests, repeat sprints and change of direction, with hamstrings that can stand up to it.",
     tests: [
+      { id: "growth", why: "Juniors only: growing faster than 7.2 cm a year roughly doubles growth-related injury, so training load is adjusted." },
       { id: "movement_screen", why: "Squat, lunge and hinge patterns that carry heavy training loads." },
       { id: "landing", why: "Marking contests end in single-leg landings." },
       { id: "cmj", why: "Power for contests, and the 48-hour post-game recovery check." },

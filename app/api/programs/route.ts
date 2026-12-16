@@ -3,6 +3,17 @@ import { readBlob } from "@/lib/blob";
 import { fullName, getAthlete, today } from "@/lib/bk/crm";
 import { dbConfigured, insert } from "@/lib/bk/db";
 import { ageOn } from "@/lib/bk/engine";
+import { STAGE_LABEL, growthBrief, summariseGrowth, type Sex } from "@/lib/growth";
+import { listGrowth } from "@/lib/growthStore";
+
+/** Growth & maturation for juniors, for the program brief and PDF. */
+async function growthFor(id: string, dob: string | null, sex: Sex | null) {
+  const g = summariseGrowth(dob, sex, await listGrowth(id).catch(() => []), today());
+  const brief = growthBrief(g);
+  if (!brief) return null;
+  const line = g.rate ? `${g.rate.cmPerYear.toFixed(1)} cm/yr${g.fast ? " (growth spurt)" : ""}` : g.latest ? `${g.latest.height_cm} cm` : "Not measured yet";
+  return { brief, line: g.stage ? `${line} · ${STAGE_LABEL[g.stage].split(" (")[0].toLowerCase()}` : line, fast: g.fast };
+}
 import { EQUIPMENT, PHASES, writeProgram, type Phase, type ProgramAthlete, type ProgramRecord, type ProgramRequest } from "@/lib/program";
 import { renderProgram } from "@/lib/programPdf";
 import { deleteProgram, newProgramId, saveProgram } from "@/lib/programStore";
@@ -52,6 +63,7 @@ export async function POST(req: Request) {
     sport: a.sport ?? report?.sport ?? null,
     club: org?.name ?? null,
     guardian: a.guardian_name ?? null,
+    growth: await growthFor(a.id, a.dob, a.sex ?? null),
     test,
   };
 

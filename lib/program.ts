@@ -38,6 +38,8 @@ export interface ProgramAthlete {
   sport: string | null;
   club: string | null;
   guardian: string | null;
+  /** Growth & maturation brief for juniors (lib/growth.ts growthBrief), with a short line for the PDF. */
+  growth?: { brief: string; line: string; fast: boolean } | null;
   test: { date: string; sport: string; rows: Row[]; interp: Interpretation | null; massKg?: number | null } | null;
 }
 
@@ -163,8 +165,9 @@ function brief(a: ProgramAthlete, r: ProgramRequest): string {
           t.interp ? `Report summary: ${t.interp.summary}\nStrengths: ${t.interp.strengths.join("; ")}\nPriorities: ${t.interp.priorities.join("; ")}` : "",
         ].join("\n")
       : "No test results are linked. Program from the sport, age and phase, and recommend a test.",
+    a.growth?.brief ? `${a.growth.brief}\nFollow the development page's growth rules: adjust jump and sprint volume to the growth rate and maturity stage, and say so in the program (in "phase_explained" or the recommendations) in plain words.` : "",
     r.notes ? `Staff notes (goals, injuries, availability, competition dates):\n${r.notes}` : "No staff notes.",
-  ].join("\n\n");
+  ].filter(Boolean).join("\n\n");
 }
 
 /** Keeps only what the PDF can use, and drops evidence ids that aren't in the source database. */
@@ -241,7 +244,7 @@ export function ruleProgram(a: ProgramAthlete, r: ProgramRequest): Program {
   ];
   const B: Exercise[] = [
     ex(minimal ? "Dumbbell Romanian deadlift" : "Back squat", sets, heavy.split(",")[0], heavy.split(",")[1]?.trim() ?? "", "2–3 min", "A second heavy lower-body lift to build strength."),
-    ex("Pogo hops", "3", "10–15 contacts", "Short, stiff contacts", "60 s", weak("dj") || weak("cmj") ? "Your reactive strength was a priority; short contacts train the springy lower leg." : "Keeps the lower leg stiff and springy."),
+    ex("Pogo hops", a.growth?.fast ? "2" : "3", a.growth?.fast ? "8–10 low contacts" : "10–15 contacts", "Short, stiff contacts", "60 s", weak("dj") || weak("cmj") ? "Your reactive strength was a priority; short contacts train the springy lower leg." : "Keeps the lower leg stiff and springy."),
     ex("Push-up or dumbbell bench press", sets, "6–10", "2–3 RIR", "90 s", "Upper-body strength for contact and a balanced body."),
     ex("Single-arm dumbbell row", sets, "8–10 each arm", "2–3 RIR", "90 s", "Upper-back strength and posture."),
     ex("Copenhagen adductor side plank", "2–3", "20–30 s each side", "Short lever to start", "60 s", "Groin strength; the Copenhagen exercise cut groin problems in footballers."),
@@ -266,7 +269,7 @@ export function ruleProgram(a: ProgramAthlete, r: ProgramRequest): Program {
       hold: ["You are tired but still performing: keep the same loads this week."],
       pull_back: ["You are sore for more than 2 days, sleeping badly or sport performance drops: cut a set from each exercise and tell your coach."],
     },
-    recommendations: ["Sleep 8–10 hours a night (juniors) or at least 7–9 (adults).", "Eat enough to fuel training; don't train on an empty tank.", "Tell your coach about any pain that changes how you move."],
+    recommendations: [...(a.growth?.fast ? ["You are growing fast right now, so jump work is halved and kept low. Tell your coach about any knee or heel pain."] : []), "Sleep 8–10 hours a night (juniors) or at least 7–9 (adults).", "Eat enough to fuel training; don't train on an empty tank.", "Tell your coach about any pain that changes how you move."],
     retest: "Retest in 6–8 weeks to see what has changed.",
     why_this_way: "",
     evidence: ["suchomel2016-importance-strength", "lauersen2014-injury-prevention", "lloyd2014-intl-consensus"].filter((id) => SOURCES.some((s) => s.id === id)),

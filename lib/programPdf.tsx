@@ -58,6 +58,7 @@ function ProgramDoc({ rec }: { rec: ProgramRecord }) {
     ["BLOCK", `${r.weeks} weeks · ${r.sessions}× gym / week`],
     ["CLUB", a.club ?? "—"],
     ["BASED ON TEST", a.test ? `${a.test.date} · ${a.test.sport}` : "No test linked"],
+    ...(a.growth?.line ? ([["GROWTH", a.growth.line]] as [string, string][]) : []),
   ];
 
   const Header = () => (

@@ -3,7 +3,9 @@ import { athleteFolder, buildReport } from "@/lib/pipeline";
 import { readBlob, writeBlob } from "@/lib/blob";
 import { getSport } from "@/lib/sports";
 import type { AthleteData } from "@/lib/parse";
-import { recordReport } from "@/lib/bk/reports";
+import { findAthlete, recordReport } from "@/lib/bk/reports";
+import { STAGE_LABEL, growthBrief, summariseGrowth } from "@/lib/growth";
+import { listGrowth } from "@/lib/growthStore";
 
 export const runtime = "nodejs";
 export const maxDuration = 300;
@@ -18,6 +20,16 @@ export async function POST(req: Request) {
   const a = session.athletes.find((x) => x.key === athleteKey);
   if (!a) return NextResponse.json({ error: "Athlete not in session" }, { status: 404 });
 
+  // Juniors: bring in their growth checks from the CRM so the report factors growth in.
+  const crm = await findAthlete(a.name);
+  if (crm) {
+    const g = summariseGrowth(crm.dob, crm.sex, await listGrowth(crm.id).catch(() => []), (a.date ?? new Date().toISOString()).slice(0, 10));
+    const brief = growthBrief(g);
+    if (brief) {
+      const line = g.rate ? `${g.rate.cmPerYear.toFixed(1)} cm/yr${g.fast ? " (spurt)" : ""}` : g.latest ? `${g.latest.height_cm} cm` : "Not measured";
+      a.growth = { brief, line: g.stage ? `${line} · ${STAGE_LABEL[g.stage].split(" (")[0].replace("the growth spurt", "spurt").toLowerCase()}` : line };
+    }
+  }
   const { pdf, date, rows, interp } = await buildReport(a, sport, readBlob);
   const folder = athleteFolder(a.name);
   const base = `reports/${folder}/${date}_${sport.slug}`;

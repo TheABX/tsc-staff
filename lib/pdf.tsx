@@ -90,7 +90,7 @@ function ReportDoc({ athlete: a, sport, rows, interp, images, reportId }: PdfInp
       <Page size="A4" style={s.page}>
         <Header />
         <View style={s.info}>
-          {[["ATHLETE", a.name], ["SPORT", sport.name], ["TEST DATE", date], ["BODY MASS", a.massKg ? `${a.massKg.toFixed(1)} kg` : "—"]].map(([k, v]) => (
+          {[["ATHLETE", a.name], ["SPORT", sport.name], ["TEST DATE", date], ["BODY MASS", a.massKg ? `${a.massKg.toFixed(1)} kg` : "—"], ...(a.growth?.line ? [["GROWTH", a.growth.line]] : [])].map(([k, v]) => (
             <View key={k} style={s.infoCell}><Text style={s.k}>{k}</Text><Text style={s.v}>{v}</Text></View>
           ))}
         </View>

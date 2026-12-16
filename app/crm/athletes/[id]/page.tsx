@@ -3,6 +3,9 @@ import { notFound } from "next/navigation";
 import { ActivityForm } from "@/components/activity-form";
 import { EmailComposer } from "@/components/email-composer";
 import { ProgramPanel } from "@/components/ProgramPanel";
+import { GrowthPanel } from "@/components/GrowthPanel";
+import { summariseGrowth } from "@/lib/growth";
+import { listGrowth } from "@/lib/growthStore";
 import { ActionForm } from "@/components/forms";
 import { Timeline, type TimelineItem } from "@/components/timeline";
 import { Badge, PageHeader, Panel, Stat } from "@/components/ui";
@@ -23,7 +26,7 @@ export default async function AthletePage({ params }: { params: { id: string } }
   const [data, cat, orgs] = await Promise.all([getAthlete(params.id), catalog(), select<{ id: string; name: string }>("crm_orgs", "order=name", "id,name")]);
   if (!data) notFound();
   const { athlete: a, bookings, reports, activities, org } = data;
-  const programs = await listPrograms(a.id).catch(() => []);
+  const [programs, growth] = await Promise.all([listPrograms(a.id).catch(() => []), listGrowth(a.id).catch(() => [])]);
   const s = summarise(bookings).get(a.id);
   const t = today();
   const svc = (sid: string) => cat.services.find((x) => x.id === sid)?.name ?? sid;
@@ -41,11 +44,13 @@ export default async function AthletePage({ params }: { params: { id: string } }
     ...programs.map((p) => ({ at: p.created, key: p.id, icon: "🏋️", title: <a href={`/api/file?p=${encodeURIComponent(p.pdf)}`} target="_blank">Training program · {p.title}</a>, meta: null })),
   ];
   const f = followUpLabel(a.next_follow_up);
+  const g = summariseGrowth(a.dob, a.sex ?? null, growth, t);
+  const showGrowth = g.applies || growth.length > 0 || !a.dob;
 
   return (
     <>
       <PageHeader back={{ href: "/crm/athletes", label: "Athletes" }}
-        title={<>{fullName(a)} <Badge tone="brand">{ATHLETE_STAGES.find(([k]) => k === a.stage)?.[1]}</Badge>{retestDue(s) && <> <Badge tone="warn">retest due</Badge></>}{a.marketing_opt_in && <> <Badge tone="good">opted in</Badge></>}{a.do_not_contact && <> <Badge tone="bad">do not contact</Badge></>}{f && <> <Badge tone={f.tone}>follow up {f.text}</Badge></>}</>}
+        title={<>{fullName(a)} <Badge tone="brand">{ATHLETE_STAGES.find(([k]) => k === a.stage)?.[1]}</Badge>{retestDue(s) && <> <Badge tone="warn">retest due</Badge></>}{g.fast && <> <Badge tone="bad">growth spurt</Badge></>}{g.applies && g.due && <> <Badge tone="warn">growth check due</Badge></>}{a.marketing_opt_in && <> <Badge tone="good">opted in</Badge></>}{a.do_not_contact && <> <Badge tone="bad">do not contact</Badge></>}{f && <> <Badge tone={f.tone}>follow up {f.text}</Badge></>}</>}
         sub={<>{[a.sport, a.dob ? `age ${ageOn(a.dob, t)}` : null, a.guardian_name ? `parent/guardian ${a.guardian_name}` : null].filter(Boolean).join(" · ")}{org && <> · <Link href={`/crm/clubs/${org.id}`}>{org.name}</Link></>}</>} />
       <div className="stats">
         <Stat label="Tests" value={Math.max(s?.tests ?? 0, reports.length)} />
@@ -59,6 +64,11 @@ export default async function AthletePage({ params }: { params: { id: string } }
             <ProgramPanel athleteId={a.id} programs={programs} phases={PHASES} equipment={EQUIPMENT} hasDob={!!a.dob} hasSport={!!a.sport}
               reports={reports.map((r) => ({ path: r.pdf_path, label: `${r.test_date} · ${r.sport ?? "Test"}` }))} />
           </Panel>
+          {showGrowth && (
+            <Panel title="Growth & maturation">
+              <GrowthPanel athleteId={a.id} rows={growth} g={g} hasDob={!!a.dob} hasSex={!!a.sex} today={t} />
+            </Panel>
+          )}
           <Panel title="Email">
             <EmailComposer athleteId={a.id} to={to} templates={athleteTemplates(a, s)} blocked={blocked} />
             {!blocked && !a.marketing_opt_in && <p className="muted">They haven&apos;t ticked the opt-in box, but they&apos;re an existing customer, so a relevant follow-up is fine. An unsubscribe link is added automatically.</p>}
@@ -74,6 +84,8 @@ export default async function AthletePage({ params }: { params: { id: string } }
               <label><span>Email</span><input type="email" name="email" defaultValue={a.email ?? ""} /></label>
               <label><span>Phone</span><input name="phone" defaultValue={a.phone ?? ""} /></label>
               <label><span>Sport</span><input name="sport" defaultValue={a.sport ?? ""} /></label>
+              <label><span>Date of birth</span><input type="date" name="dob" defaultValue={a.dob ?? ""} max={t} /></label>
+              <label><span>Sex (for growth estimates)</span><select name="sex" defaultValue={a.sex ?? ""}><option value="">—</option><option value="female">Female</option><option value="male">Male</option></select></label>
               <label><span>Parent / guardian</span><input name="guardian_name" defaultValue={a.guardian_name ?? ""} /></label>
               <label className="full"><span>Club</span><select name="org_id" defaultValue={a.org_id ?? ""}><option value="">—</option>{orgs.map((o) => <option key={o.id} value={o.id}>{o.name}</option>)}</select></label>
               <label className="full"><span>Notes</span><textarea name="notes" rows={4} defaultValue={a.notes ?? ""} /></label>

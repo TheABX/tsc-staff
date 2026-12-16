@@ -92,8 +92,12 @@ export function ruleInterpretation(a: AthleteData, sport: SportDef, rows: Row[])
   const summary = rows.length
     ? `${first} tested on ${rows.length} measures. ${good.length ? `Strengths: ${good.map((r) => r.label).join(", ")}. ` : ""}${bad.length ? `To work on: ${bad.slice(0, 3).map((r) => r.label).join(", ")}.` : "Everything tested is on benchmark."}`
     : `No scored results were found for ${first}. Check the file names and the backup file.`;
-  const recs = Array.from(new Set(bad.map((r) => REC[testOf(r.id)]).filter(Boolean)));
-  recs.push("Retest in 6–8 weeks to track progress.");
+  let recs = Array.from(new Set(bad.map((r) => REC[testOf(r.id)]).filter(Boolean)));
+  // In a growth spurt: no heavy plyometrics; growth advice first.
+  const spurt = /growth spurt/.test(a.growth?.brief ?? "");
+  if (spurt) recs = ["Growing fast right now: halve jump and plyometric work and keep jumps low; keep the strength work. Tell your coach about knee or heel pain.", ...recs.filter((x) => !/plyometric|jump training/i.test(x))];
+  if (a.growth?.brief && !spurt) recs.push("Keep measuring height, sitting height and body mass every 3 months.");
+  recs.push(spurt ? "Measure height again in 3 months; retest in 6–8 weeks, expecting jump and sprint scores to stall while growing." : "Retest in 6–8 weeks to track progress.");
   return {
     summary,
     strengths: good.map((r) => `${r.label}: ${r.shown}`),
@@ -129,6 +133,7 @@ export async function claudeInterpretation(
       `Scored results (status already worked out against benchmarks, asymmetry positive = left side higher): ${JSON.stringify(rows)}`,
       `Other raw metrics: ${JSON.stringify(a.metrics)}`,
       `Parser data-quality notes: ${JSON.stringify(a.notes)}`,
+      a.growth?.brief ? `${a.growth.brief}\nFactor growth into the interpretation: during a spurt or around peak growth, treat dips in jump, sprint or coordination as expected, and put the growth advice in the recommendations.` : "",
       "Use the screenshots to read any values the scored results miss and to comment on curve shape or left–right differences, but never contradict the scored numbers.",
       "Write for the athlete, a parent or a coach: plain Australian English, short sentences, no jargon without a brief explanation.",
       "Do not diagnose injuries or give medical advice; frame findings as strength screening that supports injury prevention. Mention provisional benchmarks with appropriate caution. Results with status 'baseline' have no benchmark yet: describe them as the starting point to retest against, never as good or poor.",
