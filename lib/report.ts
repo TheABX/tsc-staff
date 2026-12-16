@@ -137,31 +137,31 @@ export async function claudeInterpretation(
   });
 
   try {
-    const msg = await client.messages.create({
-      model: process.env.ANTHROPIC_MODEL || "claude-sonnet-5-5",
-      max_tokens: 3000,
-      tools: [{
-        name: "write_report",
-        description: "Write the interpretation sections of the athlete report.",
-        input_schema: {
-          type: "object",
-          properties: {
-            summary: { type: "string" },
-            strengths: { type: "array", items: { type: "string" } },
-            priorities: { type: "array", items: { type: "string" } },
-            test_notes: { type: "array", items: { type: "object", properties: { test_id: { type: "string" }, note: { type: "string" } }, required: ["test_id", "note"] } },
-            recommendations: { type: "array", items: { type: "string" } },
-            data_quality_notes: { type: "array", items: { type: "string" } },
-          },
-          required: ["summary", "strengths", "priorities", "test_notes", "recommendations", "data_quality_notes"],
-        },
-      }],
-      tool_choice: { type: "tool", name: "write_report" },
+    // Structured output (JSON schema): newer models refuse a forced tool_choice.
+    const str = { type: "string" };
+    const list = { type: "array", items: str };
+    const schema = {
+      type: "object",
+      additionalProperties: false,
+      properties: {
+        summary: str, strengths: list, priorities: list,
+        test_notes: { type: "array", items: { type: "object", additionalProperties: false, properties: { test_id: str, note: str }, required: ["test_id", "note"] } },
+        recommendations: list, data_quality_notes: list,
+      },
+      required: ["summary", "strengths", "priorities", "test_notes", "recommendations", "data_quality_notes"],
+    };
+    const stream = client.beta.messages.stream({
+      model: process.env.ANTHROPIC_MODEL || process.env.ANTHROPIC_CHAT_MODEL || "claude-opus-5-5",
+      max_tokens: 8000,
+      betas: ["server-side-fallback-2026-07-01"],
+      fallbacks: "default",
+      output_config: { effort: "low", format: { type: "json_schema", schema } },
       messages: [{ role: "user", content }],
     } as any);
-    const block: any = (msg as any).content.find((b: any) => b.type === "tool_use");
-    if (!block) return fallback;
-    return { ...block.input, written_by: "claude" } as Interpretation;
+    const msg: any = await stream.finalMessage();
+    if (msg.stop_reason === "refusal" || msg.stop_reason === "max_tokens") throw new Error(`stopped: ${msg.stop_reason}`);
+    const text = msg.content.filter((b: any) => b.type === "text").map((b: any) => b.text).join("");
+    return { ...JSON.parse(text), written_by: "claude" } as Interpretation;
   } catch (err) {
     console.error("Claude interpretation failed, using rules:", err);
     return { ...fallback, data_quality_notes: [...fallback.data_quality_notes, "Automatic write-up unavailable for this report; wording is rule-based."] };
