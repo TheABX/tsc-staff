@@ -1,5 +1,6 @@
 import React from "react";
-import { Document, Image, Page, StyleSheet, Text, View, renderToBuffer } from "@react-pdf/renderer";
+import { Document, Page, StyleSheet, Text, View, renderToBuffer } from "@react-pdf/renderer";
+import { ForceTime, SideBySide } from "./pdfCharts";
 import type { AthleteData } from "./parse";
 import type { Interpretation, Row, Status } from "./report";
 import { STATUS_LABEL } from "./report";
@@ -58,10 +59,16 @@ export interface PdfInput {
 
 function ReportDoc({ athlete: a, sport, rows, interp, images, reportId }: PdfInput) {
   const date = (a.date ?? new Date().toISOString()).slice(0, 10);
-  const testsWithContent = sport.tests
-    .map((t) => t.id)
-    .filter((id) => images.some((im) => im.testId === id) || interp.test_notes.some((n) => n.test_id === id));
-  const otherImages = images.filter((im) => !im.testId || !sport.tests.some((t) => t.id === im.testId));
+  // Screenshots are read for the numbers but not printed: the report draws its own graphs.
+  void images;
+  const curves = a.curves ?? [];
+  const testIds = Array.from(new Set([...sport.tests.map((t) => t.id), ...curves.map((c) => c.testId)]));
+  const testsWithContent = testIds.filter((id) => TESTS[id] && (curves.some((c) => c.testId === id) || interp.test_notes.some((n) => n.test_id === id)));
+  const PAIRS: [string, string, string][] = [["slcmj", "Single-leg CMJ", "cm"], ["sol", "Soleus push", "×BW"], ["ham", "Hamstring 90:90", "N/kg"], ["knee", "Knee extension", "N/kg"], ["isq", "Isometric squat", "×BW"], ["ssq", "Split squat (front leg)", "×BW"], ["grip", "Grip", "kg"]];
+  const pairs = PAIRS.filter(([p]) => a.metrics[`${p}_L`] && a.metrics[`${p}_R`]).map(([p, label, unit]) => {
+    const u = sport.benchmarks[`${p}_L`]?.unit ?? unit;
+    return { label, unit: u, L: a.metrics[`${p}_L`], R: a.metrics[`${p}_R`], dp: u === "×BW" ? 2 : 1 };
+  });
 
   const Header = () => (
     <>
@@ -124,6 +131,13 @@ function ReportDoc({ athlete: a, sport, rows, interp, images, reportId }: PdfInp
           <Text style={s.p}>No scored results for this athlete in this session.</Text>
         )}
 
+        {pairs.length ? (
+          <View wrap={false}>
+            <Text style={s.h3}>LEFT VS RIGHT</Text>
+            <SideBySide pairs={pairs} />
+          </View>
+        ) : null}
+
         <View style={s.cols} wrap={false}>
           <View style={s.col}><Text style={[s.boxTitle, { color: "#1E7A46" }]}>Strengths</Text><Bullets items={interp.strengths.length ? interp.strengths : ["None flagged this session."]} /></View>
           <View style={s.col}><Text style={[s.boxTitle, { color: "#D64545" }]}>Priorities</Text><Bullets items={interp.priorities.length ? interp.priorities : ["Nothing below benchmark."]} /></View>
@@ -132,36 +146,16 @@ function ReportDoc({ athlete: a, sport, rows, interp, images, reportId }: PdfInp
         {testsWithContent.map((id) => {
           const t = TESTS[id];
           const note = interp.test_notes.find((n) => n.test_id === id)?.note;
-          const shots = images.filter((im) => im.testId === id);
+          const tc = curves.filter((c) => c.testId === id);
           return (
             <View key={id} wrap={false}>
               <Text style={s.h3}>{t.name.toUpperCase()} · {LAYERS[t.layer].title.replace(/^\d · /, "").toUpperCase()}</Text>
               <Text style={[s.p, { color: C.grey, marginBottom: 3 }]}>{t.measures}</Text>
-              {note ? <Text style={s.p}>{note}</Text> : null}
-              {shots.length ? (
-                <View style={s.shots}>
-                  {shots.slice(0, 4).map((im, i) => (
-                    <View key={i} style={s.shot}>
-                      <Image src={{ data: im.data, format: im.format }} />
-                      <Text style={s.cap}>{im.label}</Text>
-                    </View>
-                  ))}
-                </View>
-              ) : null}
+              {note ? <Text style={[s.p, { marginBottom: 4 }]}>{note}</Text> : null}
+              {tc.length ? <ForceTime curves={tc} /> : null}
             </View>
           );
         })}
-
-        {otherImages.length ? (
-          <View wrap={false}>
-            <Text style={s.h3}>OTHER SCREENSHOTS</Text>
-            <View style={s.shots}>
-              {otherImages.slice(0, 4).map((im, i) => (
-                <View key={i} style={s.shot}><Image src={{ data: im.data, format: im.format }} /><Text style={s.cap}>{im.label}</Text></View>
-              ))}
-            </View>
-          </View>
-        ) : null}
 
         <View wrap={false}>
           <Text style={s.h3}>NEXT STEPS</Text>

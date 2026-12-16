@@ -1,5 +1,5 @@
 // Made-up results for one "Sample …" athlete per sport (70 kg; the AFL one is a 54 kg 14-year-old), so staff can see how a screening report looks.
-import type { AthleteData } from "./parse";
+import type { AthleteData, Curve } from "./parse";
 import { STAGE_LABEL, growthBrief, summariseGrowth, type GrowthRow } from "./growth";
 
 /** One made-up athlete per sport; "Sample" in front so they can't be mistaken for real people. */
@@ -11,19 +11,17 @@ export const SAMPLE_NAMES: Record<string, string> = {
 };
 export const SAMPLE_AGES: Record<string, number> = { sprinting: 17, "middle-distance": 24, afl: 14, hyrox: 32 };
 
-/** Example Fight Tech screens (force curves) bundled in assets/samples, cropped to the results and graph.
- *  They are example captures for the layout, not this athlete's numbers. */
-const SHOTS = [
-  { file: "Sample_SOL-L_1.png", testId: "soleus", side: "L" as const },
-  { file: "Sample_SOL-R_1.png", testId: "soleus", side: "R" as const },
-  { file: "Sample_KNEE-L_1.png", testId: "knee_ext", side: "L" as const },
-  { file: "Sample_KNEE-R_1.png", testId: "knee_ext", side: "R" as const },
+/** Force-time readings (force at 0.1/0.2/0.3 s and the peak) taken from real load-cell captures, for the report graphs.
+ *  Example captures for the layout, not this athlete's numbers. */
+const pt = (f100: number, f200: number, f300: number, ttp: number, peak: number) =>
+  ({ peakKg: peak, points: [{ ms: 0, kg: 0 }, { ms: 100, kg: f100 }, { ms: 200, kg: f200 }, { ms: 300, kg: f300 }, { ms: ttp, kg: peak }] });
+const CURVES: Curve[] = [
+  { testId: "soleus", side: "L", ...pt(4.57, 7.84, 10.76, 436, 12.32) },
+  { testId: "soleus", side: "R", ...pt(4.33, 4.41, 4.57, 3444, 11.16) },
+  { testId: "knee_ext", side: "L", ...pt(4.07, 6.32, 8.85, 1612, 17.31) },
+  { testId: "knee_ext", side: "R", ...pt(5.05, 7.77, 10.53, 1876, 15.18) },
 ];
-function sampleShots(sport: string) {
-  return SHOTS.filter((x) => x.testId !== "knee_ext" || sport === "afl")
-    .map((x) => ({ pathname: `assets/samples/${x.file}`, name: x.file, testId: x.testId, side: x.side, how: "name" as const }));
-}
-export const isSampleAsset = (p: string) => /^assets\/samples\/Sample_[A-Z]+-[LR]_1\.png$/.test(p);
+const sampleCurves = (sport: string) => CURVES.filter((c) => c.testId !== "knee_ext" || sport === "afl");
 
 /** Every sample's report folder starts with this (reports/Sample-...). */
 export const SAMPLE_PREFIX = "Sample-";
@@ -54,13 +52,13 @@ export function sampleAthlete(sport: string): AthleteData | null {
   if (!m) return null;
   const today = new Date().toISOString().slice(0, 10);
   if (sport === "afl") return {
-    key: SAMPLE_NAMES[sport].toLowerCase().replace(/[^a-z]/g, ""), name: SAMPLE_NAMES[sport], massKg: 54, date: today, metrics: { ...m, cmj_jh: 33.5, cmj_wkg: 46.2 }, screenshots: sampleShots(sport), trialCount: 0,
-    notes: ["SAMPLE REPORT: made-up results to show the layout. Not a real athlete. This sample is a 14-year-old in a growth spurt. The graphs are example load-cell captures, not this athlete's numbers."],
+    key: SAMPLE_NAMES[sport].toLowerCase().replace(/[^a-z]/g, ""), name: SAMPLE_NAMES[sport], massKg: 54, date: today, metrics: { ...m, cmj_jh: 33.5, cmj_wkg: 46.2 }, screenshots: [], curves: sampleCurves(sport), trialCount: 0,
+    notes: ["SAMPLE REPORT: made-up results to show the layout. Not a real athlete. This sample is a 14-year-old in a growth spurt. The force-time graphs use example load-cell readings, not this athlete's numbers."],
     growth: sampleGrowth(today),
   };
   return {
     key: SAMPLE_NAMES[sport].toLowerCase().replace(/[^a-z]/g, ""), name: SAMPLE_NAMES[sport], massKg: 70, date: new Date().toISOString().slice(0, 10),
-    metrics: { ...m }, screenshots: sampleShots(sport), trialCount: 0,
-    notes: ["SAMPLE REPORT: made-up results to show the layout. Not a real athlete. The graphs are example load-cell captures, not this athlete's numbers."],
+    metrics: { ...m }, screenshots: [], curves: sampleCurves(sport), trialCount: 0,
+    notes: ["SAMPLE REPORT: made-up results to show the layout. Not a real athlete. The force-time graphs use example load-cell readings, not this athlete's numbers."],
   };
 }

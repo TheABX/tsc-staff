@@ -7,7 +7,7 @@ const nextConfig = {
     outputFileTracingIncludes: {
       "/api/studio/slide": ["./assets/**/*"],
       "/api/process": ["./node_modules/pdfkit/js/standard-fonts/**/*"],
-      "/api/samples": ["./node_modules/pdfkit/js/standard-fonts/**/*", "./assets/samples/**/*"],
+      "/api/samples": ["./node_modules/pdfkit/js/standard-fonts/**/*"],
       "/api/programs": ["./node_modules/pdfkit/js/standard-fonts/**/*"],
     },
   },

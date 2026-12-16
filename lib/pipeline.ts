@@ -148,6 +148,23 @@ export async function buildSession(files: SessionFile[], read: Reader, opts: Ses
     shots.push({ ...base, athlete: t.athlete, testId: t.testId, side: t.side, how: "time", reason: t.testId ? undefined : `Exercise "${t.exercise}" isn't a known test` });
   }
 
+  // Force-time points for the report graphs, from what each matched isometric screen shows (best peak per test and side).
+  const screenOf = new Map(images.map((f) => [f.pathname, f.screen]));
+  for (const a of Array.from(map.values())) {
+    for (const sh of a.screenshots) {
+      const sc = screenOf.get(sh.pathname);
+      const peak = sc?.peak_kg ?? sc?.rep_peak_kg;
+      if (!sh.testId || !sc || !peak || !sc.time_to_peak_ms || !["imtp", "soleus", "hamstring", "knee_ext", "iso_squat", "split_squat"].includes(sh.testId)) continue;
+      const pts = [{ ms: 0, kg: 0 }];
+      for (const [ms, kg] of [[100, sc.force_100_kg], [200, sc.force_200_kg], [300, sc.force_300_kg]] as const) if (kg != null && ms < sc.time_to_peak_ms) pts.push({ ms, kg });
+      pts.push({ ms: sc.time_to_peak_ms, kg: peak });
+      const curves = (a.curves ??= []);
+      const i = curves.findIndex((c) => c.testId === sh.testId && c.side === sh.side);
+      const c = { testId: sh.testId, side: sh.side, peakKg: peak, points: pts };
+      if (i < 0) curves.push(c);
+      else if (peak > curves[i].peakKg) curves[i] = c;
+    }
+  }
   if (fromScreen.size) updateAsymmetry(map);
   const unmatched = shots.filter((s) => s.how === "unmatched").length;
   log.push(`Screenshots: ${shots.length - unmatched} matched, ${unmatched} not matched`);

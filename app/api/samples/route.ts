@@ -1,19 +1,15 @@
 import { NextResponse } from "next/server";
-import { readFile } from "node:fs/promises";
-import path from "node:path";
 import { del } from "@vercel/blob";
 import { athleteFolder, buildReport } from "@/lib/pipeline";
 import { listAll, readBlob, writeBlob } from "@/lib/blob";
 import { getSport } from "@/lib/sports";
-import { SAMPLE_AGES, SAMPLE_PREFIX, isSampleAsset, sampleAthlete } from "@/lib/samples";
+import { SAMPLE_AGES, SAMPLE_PREFIX, sampleAthlete } from "@/lib/samples";
 import { writeProgram, type ProgramAthlete, type ProgramRecord, type ProgramRequest } from "@/lib/program";
 import { renderProgram } from "@/lib/programPdf";
 
 export const runtime = "nodejs";
 export const maxDuration = 300;
 
-// Example graphs ship with the site (assets/samples); everything else comes from storage.
-const read = (p: string) => (isSampleAsset(p) ? readFile(path.join(process.cwd(), p)) : readBlob(p));
 
 /**
  * Makes one sample (made-up results) for a sport, stored like a real one under reports/Sample-<Name>/:
@@ -28,7 +24,7 @@ export async function POST(req: Request) {
   const base = `reports/${athleteFolder(a.name)}/${date}_${sport.slug}`;
 
   if (part === "report") {
-    const { pdf, rows, interp } = await buildReport(a, sport, read);
+    const { pdf, rows, interp } = await buildReport(a, sport, readBlob);
     await writeBlob(`${base}.pdf`, pdf, "application/pdf");
     await writeBlob(`${base}.json`, JSON.stringify({ name: a.name, sport: sport.name, sessionId: "sample", date, massKg: a.massKg, rows, interp, metrics: a.metrics, screenshots: [] }), "application/json");
     return NextResponse.json({ ok: true, writtenBy: interp.written_by });

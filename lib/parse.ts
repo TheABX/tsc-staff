@@ -32,6 +32,9 @@ function trialTime(t: any, tzOffsetMin: number): number {
   return Date.UTC(+m[1], +m[2] - 1, +m[3], +m[4], +m[5], +(m[6] ?? 0)) + tzOffsetMin * 60_000;
 }
 
+/** Force over time for one isometric test and side, from the app's readings (kg against ms from the start). */
+export interface Curve { testId: string; side?: "L" | "R"; peakKg: number; points: { ms: number; kg: number }[] }
+
 export interface AthleteData {
   key: string;
   name: string;
@@ -41,7 +44,8 @@ export interface AthleteData {
   screenshots: Screenshot[];
   trialCount: number;
   notes: string[]; // data-quality notes found while parsing
-  growth?: { brief: string; line: string } | null; // junior growth & maturation, from the CRM (lib/growth.ts)
+  growth?: { brief: string; line: string } | null;
+  curves?: Curve[]; // isometric force-time points for the report graphs (from screenshot reads) // junior growth & maturation, from the CRM (lib/growth.ts)
 }
 
 export const keyOf = (name: string) => name.toLowerCase().replace(/[^a-z0-9]/g, "");
