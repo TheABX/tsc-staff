@@ -2,19 +2,21 @@
 
 import { useCallback, useEffect, useState } from "react";
 import type { Carousel } from "@/lib/studio";
+import CarouselReelPanel from "@/components/CarouselReelPanel";
 
 interface Props {
   scopes: { slug: string; title: string }[];
   topics: Record<string, string[]>;
+  voices: { id: string; label: string }[];
 }
 type Summary = { id: string; created: string; scope: string; topic: string; hook: { title: string } };
 type BatchItem = { scope: string; topic: string; angle: string; status: "waiting" | "writing" | "done" | "failed"; id?: string; title?: string; error?: string };
-type LibItem = { id: string; category: string; category_label: string; topic: string; title: string; saved_at: string; has_image: boolean };
+type LibItem = { id: string; carousel_id: string; reel: boolean; category: string; category_label: string; topic: string; title: string; saved_at: string; has_image: boolean };
 
 const slideUrl = (c: Carousel, n: number, dl = false) => `/api/studio/slide?id=${c.id}&n=${n}&v=${encodeURIComponent(c.updated)}${dl ? "&dl=1" : ""}`;
 
 /** Instagram stills: make a carousel from the philosophy, edit its text, swap the hook photo, download the slides. */
-export default function StillsStudio({ scopes, topics }: Props) {
+export default function StillsStudio({ scopes, topics, voices }: Props) {
   const [list, setList] = useState<Summary[]>([]);
   const [c, setC] = useState<Carousel | null>(null);
   const [draft, setDraft] = useState<Carousel | null>(null);
@@ -119,6 +121,20 @@ export default function StillsStudio({ scopes, topics }: Props) {
     } else setErr("Couldn't save.");
     setBusy("");
   }
+
+  /** Saves text edits without adding to the library (used before making a reel). */
+  async function saveText(): Promise<Carousel | null> {
+    if (!draft) return null;
+    const r = await fetch(`/api/studio/carousels/${draft.id}`, { method: "PUT", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ ...draft, reel: undefined }) });
+    if (!r.ok) return null;
+    const { db_status, reel_db_status, ...j } = await r.json();
+    setC(j); setDraft(j); loadList();
+    return j;
+  }
+  const reelChanged = useCallback((j: Carousel) => {
+    setC((old) => (old && old.id === j.id ? { ...old, reel: j.reel, updated: j.updated } : old));
+    setDraft((d) => (d && d.id === j.id ? { ...d, reel: j.reel, updated: j.updated } : d));
+  }, []);
 
   async function newImage() {
     if (!draft) return;
@@ -240,6 +256,7 @@ export default function StillsStudio({ scopes, topics }: Props) {
               ))}
             </div>
             {dirty && <p className="muted">You have unsaved changes. Save to update the slides.</p>}
+            <div id="carousel-reel"><CarouselReelPanel c={c} voices={voices} dirty={dirty} saveFirst={saveText} onChange={reelChanged} onLibrary={loadList} /></div>
 
             <div className="cols" style={{ marginTop: 12 }}>
               <div className="stack">
@@ -295,6 +312,7 @@ export default function StillsStudio({ scopes, topics }: Props) {
             <button className={libCat === "all" ? "on" : ""} onClick={() => setLibCat("all")}>All</button>
             <button className={libCat === "general" ? "on" : ""} onClick={() => setLibCat("general")}>General training</button>
             {scopes.map((s) => <button key={s.slug} className={libCat === s.slug ? "on" : ""} onClick={() => setLibCat(s.slug)}>{s.title}</button>)}
+            <button className={libCat === "carousel-reel" ? "on" : ""} onClick={() => setLibCat("carousel-reel")}>Carousel Reels</button>
           </div>
         </div>
         {!lib ? <p className="muted">Loading…</p> : !libItems.length ? <p className="muted">Nothing saved here yet. Open a post and click “Save to content library”.</p> : groups.map((g) => (
@@ -302,8 +320,13 @@ export default function StillsStudio({ scopes, topics }: Props) {
             <h3 className="lib-h">{g.label} <span className="muted">({g.items.length})</span></h3>
             <div className="lib-grid">
               {g.items.map((x) => (
-                <button key={x.id} className={`lib-card${c?.id === x.id ? " on" : ""}`} onClick={() => { open(x.id); window.scrollTo({ top: 0, behavior: "smooth" }); }}>
-                  <img src={`/api/studio/slide?id=${x.id}&n=0&v=${encodeURIComponent(x.saved_at)}`} alt="" loading="lazy" />
+                <button key={x.id} className={`lib-card${x.reel ? " creel-card" : ""}${c?.id === x.carousel_id ? " on" : ""}`} onClick={async () => {
+                  await open(x.carousel_id);
+                  if (x.reel) setTimeout(() => document.getElementById("carousel-reel")?.scrollIntoView({ behavior: "smooth" }), 300);
+                  else window.scrollTo({ top: 0, behavior: "smooth" });
+                }}>
+                  {x.reel && <span className="creel-badge">▶ Reel</span>}
+                  <img src={`/api/studio/slide?id=${x.carousel_id}&n=0&v=${encodeURIComponent(x.saved_at)}`} alt="" loading="lazy" />
                   <strong>{x.title}</strong>
                   <span className="muted">{new Date(x.saved_at).toLocaleDateString("en-AU", { day: "numeric", month: "short", year: "numeric" })}</span>
                 </button>

@@ -123,7 +123,7 @@ async function renderReel(src: string, r: Reel, onProgress: (p: number) => void)
 }
 
 /** Downloads a saved reel file in 4 MB pieces (the media route serves byte ranges). */
-async function downloadSaved(p: string, name: string) {
+export async function downloadSaved(p: string, name: string) {
   const parts: Blob[] = [];
   let from = 0;
   let total = Infinity;

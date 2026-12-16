@@ -1,14 +1,15 @@
 import { get } from "@vercel/blob";
 import { REEL_MEDIA } from "@/lib/reelStore";
+import { CAROUSEL_MEDIA } from "@/lib/carouselReel";
 
 export const runtime = "nodejs";
 
 const CHUNK = 4 * 1024 * 1024; // stay under the function response limit; video players ask for the next range
 
-// Streams a private reel video to the logged-in staff member, with byte ranges so it can be scrubbed.
+// Streams a private reel video (info reels and Carousel Reels: hook clip, voice clips, rendered reel) to the logged-in staff member, with byte ranges so it can be scrubbed.
 export async function GET(req: Request) {
   const p = new URL(req.url).searchParams.get("p") ?? "";
-  if (!REEL_MEDIA.test(p)) return new Response("Not found", { status: 404 });
+  if (!REEL_MEDIA.test(p) && !CAROUSEL_MEDIA.test(p)) return new Response("Not found", { status: 404 });
   const m = /bytes=(\d+)-(\d*)/.exec(req.headers.get("range") ?? "");
   const from = m ? Number(m[1]) : 0;
   const to = m && m[2] ? Math.min(Number(m[2]), from + CHUNK - 1) : from + CHUNK - 1;
