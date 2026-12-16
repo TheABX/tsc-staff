@@ -8,6 +8,7 @@ interface Props {
   topics: Record<string, string[]>;
 }
 type Summary = { id: string; created: string; scope: string; topic: string; hook: { title: string } };
+type LibItem = { id: string; category: string; category_label: string; topic: string; title: string; saved_at: string; has_image: boolean };
 
 const slideUrl = (c: Carousel, n: number, dl = false) => `/api/studio/slide?id=${c.id}&n=${n}&v=${encodeURIComponent(c.updated)}${dl ? "&dl=1" : ""}`;
 
@@ -25,15 +26,22 @@ export default function StillsStudio({ scopes, topics }: Props) {
   const [secs, setSecs] = useState(0);
   const [err, setErr] = useState("");
   const [copied, setCopied] = useState(false);
+  const [lib, setLib] = useState<{ items: LibItem[]; source: string } | null>(null);
+  const [libCat, setLibCat] = useState("all");
+  const [saveCat, setSaveCat] = useState("general");
+  const [note, setNote] = useState("");
   const label = (s: string) => (s === "general" ? "General training" : scopes.find((x) => x.slug === s)?.title ?? s);
 
-  const loadList = useCallback(() => fetch("/api/studio/carousels").then((r) => r.json()).then(setList).catch(() => {}), []);
+  const loadList = useCallback(() => {
+    fetch("/api/studio/carousels").then((r) => r.json()).then(setList).catch(() => {});
+    fetch("/api/studio/library").then((r) => r.json()).then(setLib).catch(() => {});
+  }, []);
   const open = useCallback(async (id: string) => {
     setErr("");
     const r = await fetch(`/api/studio/carousels/${id}`);
     if (!r.ok) return setErr("Couldn't open that post.");
     const j = await r.json();
-    setC(j); setDraft(j);
+    setC(j); setDraft(j); setNote(""); setSaveCat(j.category ?? j.scope);
     history.replaceState(null, "", `?id=${id}`);
   }, []);
 
@@ -62,11 +70,16 @@ export default function StillsStudio({ scopes, topics }: Props) {
     } catch (e: any) { setErr(e.message); } finally { setBusy(""); }
   }
 
+  /** Saves the edits and puts the post in the content library (Blob + Supabase). */
   async function save() {
     if (!draft) return;
-    setBusy("save"); setErr("");
-    const r = await fetch(`/api/studio/carousels/${draft.id}`, { method: "PUT", headers: { "Content-Type": "application/json" }, body: JSON.stringify(draft) });
-    if (r.ok) { const j = await r.json(); setC(j); setDraft(j); loadList(); } else setErr("Couldn't save.");
+    setBusy("save"); setErr(""); setNote("");
+    const r = await fetch(`/api/studio/carousels/${draft.id}`, { method: "PUT", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ ...draft, library: true, category: saveCat }) });
+    if (r.ok) {
+      const { db_status, ...j } = await r.json();
+      setC(j); setDraft(j); loadList();
+      setNote(db_status === "saved" ? "Saved to the content library." : `Saved to the content library (${db_status}).`);
+    } else setErr("Couldn't save.");
     setBusy("");
   }
 
@@ -92,6 +105,8 @@ export default function StillsStudio({ scopes, topics }: Props) {
   }
 
   const dirty = !!c && !!draft && JSON.stringify({ ...c, updated: "" }) !== JSON.stringify({ ...draft, updated: "" });
+  const libItems = (lib?.items ?? []).filter((x) => libCat === "all" || x.category === libCat);
+  const groups = Array.from(new Set(libItems.map((x) => x.category_label))).map((g) => ({ label: g, items: libItems.filter((x) => x.category_label === g) }));
   const setSlide = (i: number, k: "heading" | "body", v: string) => draft && setDraft({ ...draft, slides: draft.slides.map((s, j) => (j === i ? { ...s, [k]: v } : s)) });
   const opts = topics[scope] ?? [];
 
@@ -187,14 +202,47 @@ export default function StillsStudio({ scopes, topics }: Props) {
                     <ul>{draft.evidence.map((id) => <li key={id}><a href={`/philosophy/sources#${id}`} target="_blank">{id}</a></li>)}</ul>
                   </div>
                 )}
-                <div className="studio-save">
-                  <button className="btn" disabled={!dirty || !!busy} onClick={save}>{busy === "save" ? "Saving…" : "Save changes"}</button>
+                <div className="studio-save card">
+                  <label><span>Library category</span>
+                    <select value={saveCat} onChange={(e) => setSaveCat(e.target.value)}>
+                      <option value="general">General training</option>
+                      {scopes.map((s) => <option key={s.slug} value={s.slug}>{s.title}</option>)}
+                    </select>
+                  </label>
+                  <button className="btn" disabled={!!busy} onClick={save}>{busy === "save" ? "Saving…" : c.saved_at ? (dirty ? "Save changes" : "Saved ✓ · save again") : "Save to content library"}</button>
+                  {note && <p className="okmsg">{note}</p>}
                   {err && <p className="errmsg">{err}</p>}
                 </div>
               </div>
             </div>
           </>
         )}
+      </section>
+
+      <section className="studio-lib">
+        <div className="row" style={{ justifyContent: "space-between", alignItems: "baseline" }}>
+          <h2 style={{ margin: 0 }}>Content library</h2>
+          <div className="filters">
+            <button className={libCat === "all" ? "on" : ""} onClick={() => setLibCat("all")}>All</button>
+            <button className={libCat === "general" ? "on" : ""} onClick={() => setLibCat("general")}>General training</button>
+            {scopes.map((s) => <button key={s.slug} className={libCat === s.slug ? "on" : ""} onClick={() => setLibCat(s.slug)}>{s.title}</button>)}
+          </div>
+        </div>
+        {!lib ? <p className="muted">Loading…</p> : !libItems.length ? <p className="muted">Nothing saved here yet. Open a post and click “Save to content library”.</p> : groups.map((g) => (
+          <div key={g.label}>
+            <h3 className="lib-h">{g.label} <span className="muted">({g.items.length})</span></h3>
+            <div className="lib-grid">
+              {g.items.map((x) => (
+                <button key={x.id} className={`lib-card${c?.id === x.id ? " on" : ""}`} onClick={() => { open(x.id); window.scrollTo({ top: 0, behavior: "smooth" }); }}>
+                  <img src={`/api/studio/slide?id=${x.id}&n=0&v=${encodeURIComponent(x.saved_at)}`} alt="" loading="lazy" />
+                  <strong>{x.title}</strong>
+                  <span className="muted">{new Date(x.saved_at).toLocaleDateString("en-AU", { day: "numeric", month: "short", year: "numeric" })}</span>
+                </button>
+              ))}
+            </div>
+          </div>
+        ))}
+        {lib?.source === "blob" && (lib.items.length > 0) && <p className="muted" style={{ fontSize: 12 }}>Listed from file storage because the Supabase database key isn&apos;t set in Vercel yet; saved posts are copied to Supabase once it is (save them again).</p>}
       </section>
     </div>
   );
