@@ -10,6 +10,9 @@ import { scopeLabel, type Carousel } from "./studio";
 
 export const W = 1080;
 export const H = 1350;
+/** Reel frames are 1080×1920; Instagram's buttons cover roughly the top 220 px and bottom 400 px. */
+export const RH = 1920;
+export type ReelPart = "text" | "bg";
 
 let fonts: { name: string; data: Buffer; weight: 400 | 700 | 900; style: "normal" }[] | null = null;
 export function loadFonts() {
@@ -29,7 +32,7 @@ function loadLogo(): string | null {
   return logo;
 }
 
-const Brand = ({ right }: { right?: string }) => {
+export const Brand = ({ right }: { right?: string }) => {
   const l = loadLogo();
   return (
     <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", width: "100%" }}>
@@ -44,10 +47,11 @@ const Brand = ({ right }: { right?: string }) => {
 const headingSize = (t: string) => (t.length <= 18 ? 92 : t.length <= 34 ? 78 : t.length <= 55 ? 66 : 56);
 const bodySize = (t: string) => { const w = t.split(/\s+/).length; return w <= 22 ? 50 : w <= 32 ? 44 : w <= 42 ? 40 : 36; };
 
-/** The JSX for slide n (0 = hook). Exported for tests. */
-export function slideElement(c: Carousel, n: number, photo: string | null) {
+/** The JSX for slide n (0 = hook). Exported for tests. reel: the 1080×1920 version (hook as a text layer or photo-only background). */
+export function slideElement(c: Carousel, n: number, photo: string | null, reel?: ReelPart) {
   const total = c.slides.length;
   const tag = scopeLabel(c.scope).toUpperCase();
+  if (reel) return reelElement(c, n, photo, reel, tag, total);
   if (n === 0) {
     return (
       <div style={{ width: W, height: H, display: "flex", position: "relative", backgroundColor: "#000", fontFamily: "Inter" }}>
@@ -82,6 +86,47 @@ export function slideElement(c: Carousel, n: number, photo: string | null) {
   );
 }
 
-export function renderSlide(c: Carousel, n: number, photo: string | null): ImageResponse {
-  return new ImageResponse(slideElement(c, n, photo), { width: W, height: H, fonts: loadFonts() });
+function reelElement(c: Carousel, n: number, photo: string | null, part: ReelPart, tag: string, total: number) {
+  const pad = { paddingTop: 230, paddingBottom: 430, paddingLeft: 80, paddingRight: 80 };
+  if (n === 0 && part === "bg") {
+    return (
+      <div style={{ width: W, height: RH, display: "flex", backgroundColor: "#000" }}>
+        {photo ? <img src={photo} width={W} height={RH} style={{ width: W, height: RH, objectFit: "cover" }} /> : null}
+      </div>
+    );
+  }
+  if (n === 0) {
+    return (
+      <div style={{ width: W, height: RH, display: "flex", position: "relative", fontFamily: "Inter" }}>
+        <div style={{ position: "absolute", top: 0, left: 0, width: W, height: RH, display: "flex", backgroundImage: "linear-gradient(180deg, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.25) 45%, rgba(0,0,0,0.25) 62%, rgba(0,0,0,0.8) 100%)" }} />
+        <div style={{ position: "absolute", top: 0, left: 0, width: W, height: RH, display: "flex", flexDirection: "column", justifyContent: "space-between", ...pad }}>
+          <div style={{ display: "flex", flexDirection: "column" }}>
+            <div style={{ display: "flex", fontSize: 26, fontWeight: 700, letterSpacing: 6, color: "#ffffff", opacity: 0.85, marginBottom: 36 }}>{tag}</div>
+            <div style={{ display: "flex", fontSize: Math.round(headingSize(c.hook.title) * 1.15), fontWeight: 900, color: "#ffffff", lineHeight: 1.02, letterSpacing: -2 }}>{c.hook.title}</div>
+            {c.hook.sub ? <div style={{ display: "flex", fontSize: 40, fontWeight: 700, color: "#ffffff", opacity: 0.92, marginTop: 32, lineHeight: 1.25 }}>{c.hook.sub}</div> : null}
+          </div>
+          <Brand />
+        </div>
+      </div>
+    );
+  }
+  const s = c.slides[n - 1];
+  return (
+    <div style={{ width: W, height: RH, display: "flex", flexDirection: "column", justifyContent: "space-between", backgroundColor: "#000000", color: "#ffffff", fontFamily: "Inter", ...pad }}>
+      <div style={{ display: "flex", justifyContent: "space-between", fontSize: 26, fontWeight: 700, letterSpacing: 5, opacity: 0.6 }}>
+        <div style={{ display: "flex" }}>{tag}</div>
+        <div style={{ display: "flex" }}>{String(n).padStart(2, "0")} / {String(total).padStart(2, "0")}</div>
+      </div>
+      <div style={{ display: "flex", flexDirection: "column" }}>
+        <div style={{ display: "flex", width: 96, height: 8, backgroundColor: "#ffffff", marginBottom: 44 }} />
+        <div style={{ display: "flex", fontSize: headingSize(s.heading), fontWeight: 900, lineHeight: 1.05, letterSpacing: -1.5 }}>{s.heading}</div>
+        <div style={{ display: "flex", fontSize: bodySize(s.body), fontWeight: 400, lineHeight: 1.38, marginTop: 40, color: "#E8E8E8" }}>{s.body}</div>
+      </div>
+      <Brand right={n === total ? "SAVE THIS" : undefined} />
+    </div>
+  );
+}
+
+export function renderSlide(c: Carousel, n: number, photo: string | null, reel?: ReelPart): ImageResponse {
+  return new ImageResponse(slideElement(c, n, photo, reel), { width: W, height: reel ? RH : H, fonts: loadFonts() });
 }

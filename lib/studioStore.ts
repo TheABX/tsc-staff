@@ -25,7 +25,7 @@ export async function saveImage(id: string, png: Buffer): Promise<string> {
 }
 
 export async function listCarousels(): Promise<Carousel[]> {
-  const blobs = await listAll("studio/carousels/");
+  const blobs = (await listAll("studio/carousels/")).filter((b) => /^studio\/carousels\/[^/]+\.json$/.test(b.pathname));
   const all = await Promise.all(blobs.map(async (b) => {
     try { return JSON.parse((await readBlob(b.pathname)).toString("utf8")) as Carousel; } catch { return null; }
   }));
@@ -33,5 +33,6 @@ export async function listCarousels(): Promise<Carousel[]> {
 }
 
 export async function deleteCarousel(c: Carousel) {
-  await del([path(c.id), ...(c.image ? [c.image] : [])]);
+  const media = (await listAll(`studio/carousels/media/${c.id}-`)).map((b) => b.pathname); // reel video, voice clips, rendered reel
+  await del([path(c.id), ...(c.image ? [c.image] : []), ...media]);
 }

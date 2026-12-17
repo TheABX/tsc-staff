@@ -5,6 +5,7 @@ import Anthropic from "@anthropic-ai/sdk";
 import { getVercelOidcToken } from "@vercel/oidc";
 import { PHILOSOPHY_PAGES, SOURCES, readPhilosophyMarkdown } from "@/lib/philosophy";
 import { context } from "@/lib/program";
+import type { CarouselReel } from "@/lib/carouselReel";
 
 export interface Slide { heading: string; body: string }
 export interface Carousel {
@@ -26,6 +27,8 @@ export interface Carousel {
   /** Set when staff save it to the content library. */
   saved_at?: string;
   category?: string;
+  /** Carousel Reel made from this post (hook video, voiceover, rendered MP4). */
+  reel?: CarouselReel;
 }
 
 export const SPORT_SCOPES = PHILOSOPHY_PAGES.filter((p) => p.group === "sport").map((p) => ({ slug: p.slug, title: p.title }));
