@@ -20,16 +20,72 @@ function loadImg(src: string): Promise<HTMLImageElement> {
   return new Promise((resolve, reject) => { const i = new Image(); i.onload = () => resolve(i); i.onerror = () => reject(new Error("A slide image couldn't be loaded.")); i.src = src; });
 }
 
+/**
+ * Finds where each slide's part starts in one voice clip that reads several slides.
+ * The voice pauses between slides (a blank line in the text), so each boundary is the pause nearest to where the
+ * slide's share of the text says it should be. Returns [start, end] in seconds for each line.
+ */
+export function splitClip(buf: AudioBuffer, lines: string[]): [number, number][] {
+  const data = buf.getChannelData(0);
+  const step = Math.round(buf.sampleRate * 0.01); // 10 ms frames
+  const rms: number[] = [];
+  for (let i = 0; i + step <= data.length; i += step) {
+    let s = 0;
+    for (let j = i; j < i + step; j++) s += data[j] * data[j];
+    rms.push(Math.sqrt(s / step));
+  }
+  const sorted = [...rms].sort((a, b) => a - b);
+  const loud = sorted[Math.floor(sorted.length * 0.95)] || 1;
+  const quiet = (k: number) => rms[k] < loud * 0.06;
+  let a = 0; while (a < rms.length && quiet(a)) a++; // first and last sound
+  let z = rms.length - 1; while (z > a && quiet(z)) z--;
+  const gaps: { mid: number; len: number; from: number; to: number }[] = [];
+  for (let k = a; k <= z; k++) {
+    if (!quiet(k)) continue;
+    let e = k; while (e <= z && quiet(e)) e++;
+    if (e - k >= 15) gaps.push({ mid: (k + e) / 2, len: e - k, from: k, to: e }); // pauses of 150 ms or more
+    k = e;
+  }
+  const chars = lines.map((l) => l.length + 12); // a little extra per slide for the pause itself
+  const totalChars = chars.reduce((x, y) => x + y, 0);
+  const span = z - a;
+  const cuts: { from: number; to: number }[] = [];
+  let used = 0, after = a;
+  for (let i = 0; i < lines.length - 1; i++) {
+    used += chars[i];
+    const expect = a + (span * used) / totalChars;
+    // Longer pauses near the expected spot win; a pause can't be before the previous cut.
+    const best = gaps.filter((g) => g.from > after && Math.abs(g.mid - expect) < span * 0.2)
+      .sort((x, y) => (y.len - Math.abs(y.mid - expect) * 0.15) - (x.len - Math.abs(x.mid - expect) * 0.15))[0];
+    const cut = best ? { from: best.from, to: best.to } : { from: Math.round(expect), to: Math.round(expect) };
+    cuts.push(cut);
+    after = cut.to;
+  }
+  const out: [number, number][] = [];
+  let start = a;
+  for (let i = 0; i < lines.length; i++) {
+    const end = i < cuts.length ? cuts[i].from : z + 1;
+    out.push([start / 100, end / 100]);
+    if (i < cuts.length) start = cuts[i].to;
+  }
+  return out;
+}
+
 /** Renders the reel in the browser: hook video (or photo) with the hook text, then each slide while its voice clip plays. */
 async function renderCarouselReel(c: Carousel, useVideo: boolean, onProgress: (p: number) => void): Promise<Blob> {
   const r = c.reel!;
   const n = c.slides.length + 1;
   const ac = new AudioContext();
-  const clips = await Promise.all(r.narration.map(async (x) => {
+  // Voice: usually one clip for the whole reel, cut into one piece per slide at the pauses.
+  const pieces: { buf: AudioBuffer; from: number; dur: number }[] = new Array(n);
+  for (const x of r.narration) {
     const res = await fetch(mediaUrl(x.path));
     if (!res.ok) throw new Error("A voice clip couldn't be loaded.");
-    return ac.decodeAudioData(await res.arrayBuffer());
-  }));
+    const buf = await ac.decodeAudioData(await res.arrayBuffer());
+    const lines = Array.isArray(x.lines) ? x.lines : [""];
+    splitClip(buf, lines).forEach(([a, b], k) => { if (x.n + k < n) pieces[x.n + k] = { buf, from: a, dur: Math.max(0.1, b - a) }; });
+  }
+  if (pieces.some((p) => !p)) throw new Error("The voiceover doesn't cover every slide. Click Generate reel again to record it.");
   const hookText = await loadImg(frameUrl(c, 0, "text"));
   const slides = await Promise.all(Array.from({ length: n - 1 }, (_, i) => loadImg(frameUrl(c, i + 1, "text"))));
   let video: HTMLVideoElement | null = null;
@@ -41,7 +97,7 @@ async function renderCarouselReel(c: Carousel, useVideo: boolean, onProgress: (p
   } else photo = await loadImg(frameUrl(c, 0, "bg"));
 
   // Timeline: each part lasts as long as its voice clip plus short pauses; the hook at least the video's length.
-  const durs = clips.map((a, i) => Math.max(i === 0 ? HOOK_SECONDS : 3, LEAD + a.duration + TAIL));
+  const durs = pieces.map((p, i) => Math.max(i === 0 ? HOOK_SECONDS : 3, LEAD + p.dur + TAIL));
   const starts = durs.map((_, i) => durs.slice(0, i).reduce((s, d) => s + d, 0));
   const total = starts[n - 1] + durs[n - 1];
 
@@ -82,7 +138,7 @@ async function renderCarouselReel(c: Carousel, useVideo: boolean, onProgress: (p
   draw(0);
   rec.start(1000);
   const t0 = ac.currentTime + 0.15;
-  clips.forEach((buf, i) => { const s = ac.createBufferSource(); s.buffer = buf; s.connect(dest); s.start(t0 + starts[i] + LEAD); });
+  pieces.forEach((p, i) => { const s = ac.createBufferSource(); s.buffer = p.buf; s.connect(dest); s.start(t0 + starts[i] + LEAD, p.from, p.dur + 0.05); });
   if (video) { video.currentTime = 0; await video.play(); }
   await new Promise<void>((res) => {
     const loop = () => {

@@ -13,7 +13,8 @@ export const HOOK_SECONDS = 5;
 /** Media the browser may fetch or upload for a carousel reel (hook video, voice clips, rendered reel). */
 export const CAROUSEL_MEDIA = /^studio\/carousels\/media\/([a-z0-9-]{8,64})-[a-z0-9]+\.(mp4|webm|mp3)$/;
 
-export interface Narration { n: number; text: string; voice: string; path: string }
+/** One voice clip covering slides n..to (0 = hook). Usually the whole reel is one clip; the browser finds each slide's part from the pauses. */
+export interface Narration { n: number; to: number; lines: string[]; voice: string; path: string }
 export interface CarouselReel {
   voice: string;
   video_prompt: string;
@@ -65,13 +66,21 @@ const gw = async (spec: Record<string, string>) => ({
 
 const mediaPath = (id: string, tag: string, ext: string) => `studio/carousels/media/${id}-${Date.now().toString(36)}${tag}.${ext}`;
 
-/** One voice clip (MP3) through the gateway's speech endpoint; stored privately, cost logged. */
-async function speak(c: Carousel, n: number, text: string, v: Voice): Promise<Narration> {
-  const res = await fetch("https://ai-gateway.vercel.sh/v4/ai/speech-model", {
-    method: "POST",
-    headers: await gw({ "ai-speech-model-specification-version": "4", "ai-model-id": v.model }),
-    body: JSON.stringify({ text, voice: v.voice, outputFormat: "mp3" }),
-  });
+/** Most characters sent in one voice request (models cap a request at a few thousand). */
+const MAX_CHARS = 2500;
+
+/** One voice clip (MP3) for slides n..to through the gateway's speech endpoint; stored privately, cost logged. */
+async function speak(c: Carousel, n: number, lines: string[], v: Voice): Promise<Narration> {
+  // A blank line between slides makes the voice pause there, which is how the browser finds where each slide starts.
+  const text = lines.join("\n\n");
+  const headers = await gw({ "ai-speech-model-specification-version": "4", "ai-model-id": v.model });
+  const send = () => fetch("https://ai-gateway.vercel.sh/v4/ai/speech-model", { method: "POST", headers, body: JSON.stringify({ text, voice: v.voice, outputFormat: "mp3" }) });
+  let res = await send();
+  if (res.status === 429) { // rate limited: wait as asked (up to 60 s) and try once more
+    const wait = Math.min(60, Number(res.headers.get("retry-after")) || Number(/after (\d+)s/.exec(await res.text())?.[1]) || 30);
+    await new Promise((r) => setTimeout(r, wait * 1000));
+    res = await send();
+  }
   if (!res.ok) throw new Error(`${v.model}: ${res.status} ${gatewayMessage(await res.text())}`);
   const j = await res.json();
   const audio = String(j.audio ?? "");
@@ -80,23 +89,27 @@ async function speak(c: Carousel, n: number, text: string, v: Voice): Promise<Na
   const path = mediaPath(c.id, `v${n}`, "mp3");
   await writeBlob(path, buf, "audio/mpeg");
   await logCost("content", { usd: text.length * v.usdPerChar, model: v.model, what: "Reel voiceover", estimated: true });
-  return { n, text, voice: v.id, path };
+  return { n, to: n + lines.length - 1, lines, voice: v.id, path };
 }
 
-/** Makes the voice clips that are missing or out of date (text or voice changed); keeps the rest. */
+/** Records the voiceover in as few requests as possible (normally one for the whole reel); reuses the clip if nothing changed. */
 export async function makeNarration(c: Carousel, voiceId: string, script: string[], old: Narration[]): Promise<Narration[]> {
   const v = voiceFor(voiceId);
-  const plain = narrationLines(c);
-  const lines = plain.map((p, i) => script[i]?.trim() || p);
-  const out: Narration[] = new Array(lines.length);
-  const todo: number[] = [];
-  lines.forEach((text, n) => {
-    const prev = old.find((x) => x.n === n && x.text === text && x.voice === v.id);
-    if (prev) out[n] = prev; else todo.push(n);
+  const lines = narrationLines(c).map((p, i) => script[i]?.trim() || p);
+  // Group slides into requests under the length cap.
+  const groups: number[][] = [];
+  let cur: number[] = [], len = 0;
+  lines.forEach((l, i) => {
+    if (cur.length && len + l.length + 2 > MAX_CHARS) { groups.push(cur); cur = []; len = 0; }
+    cur.push(i); len += l.length + 2;
   });
-  let next = 0;
-  const worker = async () => { while (next < todo.length) { const n = todo[next++]; out[n] = await speak(c, n, lines[n], v); } };
-  await Promise.all([worker(), worker(), worker()]);
+  if (cur.length) groups.push(cur);
+  const out: Narration[] = [];
+  for (const g of groups) { // one after another, so a rate limit is never hit by our own parallel requests
+    const ls = g.map((i) => lines[i]);
+    const prev = old.find((x) => x.n === g[0] && x.voice === v.id && Array.isArray(x.lines) && JSON.stringify(x.lines) === JSON.stringify(ls));
+    out.push(prev ?? await speak(c, g[0], ls, v));
+  }
   return out;
 }
 
