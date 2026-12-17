@@ -80,12 +80,12 @@ export async function POST(req: Request, { params }: { params: { id: string } })
     const wantVideo = b.new_video || !(r.video && r.video.prompt === r.video_prompt) && !(r.video_job && r.video_job.prompt === r.video_prompt);
     await scoped(() => Promise.all([
       makeNarration(c, r.voice, r.script, r.narration).then((n) => { r.narration = n; delete r.narration_error; })
-        .catch((e) => { r.narration_error = String(e.message ?? e).slice(0, 500); }),
+        .catch((e) => { console.error("Reel voiceover failed:", e); r.narration_error = String(e.message ?? e).slice(0, 500); }),
       wantVideo ? startHookVideo(r.video_prompt).then(async (x) => {
         delete r.video_error;
         if ("video" in x) { r.video = await saveHookVideo(c, x.video, x.model, r.video_prompt); r.video_job = null; }
         else r.video_job = { operation: x.operation, model: x.model, prompt: r.video_prompt, started: new Date().toISOString() };
-      }).catch((e) => { r.video_error = String(e.message ?? e).slice(0, 600); r.video_job = null; }) : Promise.resolve(),
+      }).catch((e) => { console.error("Reel hook video failed:", e); r.video_error = String(e.message ?? e).slice(0, 600); r.video_job = null; }) : Promise.resolve(),
     ]));
     return done();
   }

@@ -98,11 +98,12 @@ export default function StillsStudio({ scopes, topics, voices }: Props) {
   async function create(e: React.FormEvent) {
     e.preventDefault();
     if (mode === "batch") return createBatch();
-    const t = (topic === "__custom" ? custom : topic === "__auto" ? "Choose the single most valuable, practical idea in the philosophy for this audience that most athletes get wrong." : topic).trim();
-    if (!t) return setErr("Choose a topic or type your own.");
+    const auto = topic === "__auto";
+    const t = (topic === "__custom" ? custom : auto ? "" : topic).trim();
+    if (!t && !auto) return setErr("Choose a topic or type your own.");
     setBusy("write"); setErr("");
     try {
-      const r = await fetch("/api/studio/carousels", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ scope, topic: t, angle, count }) });
+      const r = await fetch("/api/studio/carousels", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ scope, topic: t, auto, angle, count }) });
       const j = await r.json().catch(() => ({ error: `The server stopped responding (${r.status}).` }));
       if (!r.ok || j.error) throw new Error(j.error);
       await open(j.id); loadList();
@@ -222,7 +223,7 @@ export default function StillsStudio({ scopes, topics, voices }: Props) {
             {mode === "one" && <label className="full"><span>Topic, from the philosophy</span>
               <select value={topic} onChange={(e) => setTopic(e.target.value)}>
                 <option value="">Choose a topic…</option>
-                <option value="__auto">Surprise me: Claude picks a high-value topic</option>
+                <option value="__auto">Surprise me: Claude picks something not covered yet</option>
                 {opts.map((t) => <option key={t} value={t}>{t}</option>)}
                 <option value="__custom">My own topic…</option>
               </select>
