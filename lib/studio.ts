@@ -131,12 +131,36 @@ export async function gatewayToken(): Promise<string> {
   return token;
 }
 
+/** Straight to OpenAI's image API (used first when OPENAI_API_KEY is set). */
+async function openaiImage(full: string, what: string, errors: string[]): Promise<Buffer | null> {
+  const key = process.env.OPENAI_API_KEY;
+  if (!key) return null;
+  for (const name of [process.env.STUDIO_OPENAI_IMAGE_MODEL || "gpt-image-2", "gpt-image-1"]) {
+    const res = await fetch("https://api.openai.com/v1/images/generations", {
+      method: "POST",
+      headers: { Authorization: `Bearer ${key}`, "Content-Type": "application/json" },
+      body: JSON.stringify({ model: name, prompt: full, n: 1, size: "1024x1536", quality: "medium" }),
+    });
+    if (!res.ok) { errors.push(`OpenAI ${name}: ${res.status} ${(await res.text()).slice(0, 160)}`); if (res.status === 401) return null; continue; }
+    const j = await res.json();
+    const b64 = j.data?.[0]?.b64_json;
+    if (!b64) { errors.push(`OpenAI ${name}: no image returned`); continue; }
+    const c = imageCost(`openai/${name}`, j);
+    await logCost("content", { usd: c.usd, model: `openai/${name}`, what, estimated: c.estimated, usage: j.usage });
+    return Buffer.from(b64, "base64");
+  }
+  return null;
+}
+
 export async function generateImage(prompt: string, style = "Portrait 4:5 framing. Photorealistic.", what = "Hook photo"): Promise<Buffer> {
-  const token = await gatewayToken();
   const full = `${prompt}\n\n${style} Absolutely no text, letters, numbers, logos or watermarks.`;
+  const errors: string[] = [];
+  const direct = await openaiImage(full, what, errors);
+  if (direct) return direct;
+  let token: string;
+  try { token = await gatewayToken(); } catch (e: any) { throw new Error(`Image generation failed. ${[...errors, e.message].join(" | ")}`); }
   // Try the chosen model first, then fallbacks (a model can be refused, e.g. one tied to a provider key needing paid credits).
   const models = Array.from(new Set([process.env.STUDIO_IMAGE_MODEL || "openai/gpt-image-2", "bfl/flux-3.1-image", "bytedance/seedream-5.5"]));
-  const errors: string[] = [];
   for (const model of models) {
     const openai = model.startsWith("openai/");
     const res = await fetch("https://ai-gateway.vercel.sh/v1/images/generations", {
