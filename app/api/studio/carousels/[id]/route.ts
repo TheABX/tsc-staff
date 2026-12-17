@@ -3,7 +3,8 @@ import { del } from "@vercel/blob";
 import { CATEGORIES, generateImage, type Carousel } from "@/lib/studio";
 import { costScope } from "@/lib/costs";
 import { recordCarouselReelInLibrary, recordInLibrary, removeFromLibrary } from "@/lib/studioLibrary";
-import { CAROUSEL_MEDIA, DEFAULT_VOICE, VOICES, checkHookVideo, makeNarration, saveHookVideo, startHookVideo, writeReelPlan, type CarouselReel } from "@/lib/carouselReel";
+import { CAROUSEL_MEDIA, DEFAULT_VOICE, VOICES, makeNarration, saveHookVideo, startHookVideo, writeReelPlan, type CarouselReel } from "@/lib/carouselReel";
+import { STALE_MS, advanceVideo, kickReelWorker } from "@/lib/reelJob";
 import { deleteCarousel, getCarousel, saveCarousel, saveImage } from "@/lib/studioStore";
 
 export const runtime = "nodejs";
@@ -63,6 +64,16 @@ export async function POST(req: Request, { params }: { params: { id: string } })
   const b = await req.json().catch(() => ({}));
   const scoped = <T,>(fn: () => Promise<T>) => costScope({ ref: c.id, label: c.topic.slice(0, 60) }, fn);
   const done = async () => { c.updated = new Date().toISOString(); await saveCarousel(c); return NextResponse.json(c); };
+  const origin = new URL(req.url).origin;
+  const startRender = async (useVideo: boolean) => {
+    const now = new Date().toISOString();
+    c.reel!.render = { state: "waiting", use_video: useVideo, started: now, beat: now };
+    c.updated = now;
+    await saveCarousel(c);
+    try { await kickReelWorker(origin, c.id); }
+    catch (e: any) { c.reel!.render = { ...c.reel!.render!, state: "error", error: e.message }; await saveCarousel(c); }
+    return NextResponse.json(c);
+  };
 
   // Carousel Reel · Claude writes the hook video prompt and the presenter-style voiceover.
   if (b.action === "reel-plan") {
@@ -87,24 +98,28 @@ export async function POST(req: Request, { params }: { params: { id: string } })
         else r.video_job = { operation: x.operation, model: x.model, prompt: r.video_prompt, started: new Date().toISOString() };
       }).catch((e) => { console.error("Reel hook video failed:", e); r.video_error = String(e.message ?? e).slice(0, 600); r.video_job = null; }) : Promise.resolve(),
     ]));
+    // The rest (waiting for the video, rendering, saving to the library) runs on the server; the page can be closed.
+    if (!r.narration_error) return startRender(r.video || r.video_job ? true : false);
     return done();
   }
-  // Checks the hook video job; stores the clip when it's ready.
+  // Renders again from the existing voiceover and video (use_video false: the hook photo instead).
+  if (b.action === "reel-render") {
+    const r = c.reel;
+    if (!r?.narration?.length) return NextResponse.json({ error: "Record the voiceover first: click Generate reel." }, { status: 400 });
+    return startRender(b.use_video !== false && !!(r.video || r.video_job));
+  }
+  // The page asks how it's going. Restarts a background run that has gone quiet.
   if (b.action === "reel-status") {
     const r = c.reel;
-    if (!r?.video_job) return NextResponse.json(c);
-    try {
-      const video = await checkHookVideo(r.video_job);
-      if (!video) return NextResponse.json(c);
-      const job = r.video_job;
-      const old = r.video?.path;
-      r.video = await scoped(() => saveHookVideo(c, video, job.model, job.prompt));
-      r.video_job = null; delete r.video_error;
-      if (old) await del(old).catch(() => {});
-    } catch (e: any) {
-      r.video_error = String(e.message ?? e).slice(0, 600); r.video_job = null;
+    const job = r?.render;
+    if (job && (job.state === "waiting" || job.state === "rendering") && Date.now() - Date.parse(job.beat) > STALE_MS) {
+      job.beat = new Date().toISOString();
+      await saveCarousel(c);
+      await kickReelWorker(origin, c.id).catch((e) => console.error("Reel worker restart failed:", e));
+    } else if (r?.video_job && !(job && (job.state === "waiting" || job.state === "rendering"))) {
+      if (await advanceVideo(c)) return done();
     }
-    return done();
+    return NextResponse.json(c);
   }
   if (b.action !== "image") return NextResponse.json({ error: "Unknown action." }, { status: 400 });
   if (typeof b.image_prompt === "string" && b.image_prompt.trim()) c.image_prompt = t(b.image_prompt, 2000);

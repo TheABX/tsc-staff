@@ -1,6 +1,6 @@
 // Carousel Reel: turns a stills carousel into a vertical reel.
 // Slide 1 becomes a 5-second AI video (prompt written by Claude) with the hook text over it; the text slides follow,
-// each held while an AI voice reads it. Voice and video come from Vercel AI Gateway; the browser renders the MP4.
+// each held while an AI voice reads it. Voice comes from ElevenLabs/OpenAI, video from fal.ai; the server renders the MP4 (lib/reelRender.ts, lib/reelJob.ts).
 import Anthropic from "@anthropic-ai/sdk";
 import { writeBlob } from "@/lib/blob";
 import { logClaude, logCost } from "@/lib/costs";
@@ -29,6 +29,18 @@ export interface CarouselReel {
   narration_error?: string;
   export?: { path: string; type: string; made: string } | null;
   saved_at?: string;
+  /** Server-side render job (lib/reelJob.ts): waits for the hook video, renders with ffmpeg, saves to the library. */
+  render?: ReelRender | null;
+}
+export interface ReelRender {
+  state: "waiting" | "rendering" | "done" | "error";
+  stage?: string;
+  use_video: boolean;
+  used_photo?: boolean;
+  error?: string;
+  started: string;
+  /** Last sign of life from the worker; a stale one gets restarted. */
+  beat: string;
 }
 
 // ---------------------------------------------------------------- voices
