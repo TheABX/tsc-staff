@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { SPORT_SCOPES, generateImage, writeCarousel, type Carousel } from "@/lib/studio";
 import { costScope } from "@/lib/costs";
+import { planPosts } from "@/lib/studioPlan";
 import { listCarousels, newCarouselId, saveCarousel, saveImage } from "@/lib/studioStore";
 
 export const runtime = "nodejs";
@@ -15,9 +16,17 @@ export async function GET() {
 export async function POST(req: Request) {
   const b = await req.json().catch(() => ({}));
   const scope = b.scope === "general" || SPORT_SCOPES.some((s) => s.slug === b.scope) ? String(b.scope) : "general";
-  const topic = String(b.topic ?? "").trim().slice(0, 300);
-  const angle = String(b.angle ?? "").trim().slice(0, 1000);
+  let topic = String(b.topic ?? "").trim().slice(0, 300);
+  let angle = String(b.angle ?? "").trim().slice(0, 1000);
   const count = Math.min(8, Math.max(3, Math.round(Number(b.count) || 6)));
+  // "Surprise me": pick a subject that hasn't been covered yet (looks at every post already made).
+  if (b.auto) {
+    try {
+      const [p] = await planPosts({ kind: "carousel", scope, n: 1, angle });
+      if (p) { topic = p.topic; angle = [p.angle, angle].filter(Boolean).join("\n"); }
+    } catch (e) { console.error("Topic pick failed:", e); }
+    if (!topic) return NextResponse.json({ error: "Couldn't pick a topic. Choose one from the list." }, { status: 500 });
+  }
   if (!topic) return NextResponse.json({ error: "Choose or type a topic." }, { status: 400 });
 
   const id = newCarouselId();

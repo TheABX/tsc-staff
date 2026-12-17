@@ -14,7 +14,6 @@ type LibItem = { id: string; category: string; category_label: string; topic: st
 
 const imgUrl = (g: { id: string; updated: string }, dl = false) => `/api/studio/infographic?id=${g.id}&v=${encodeURIComponent(g.updated)}${dl ? "&dl=1" : ""}`;
 const LAYOUT: Record<string, string> = { hero: "One big drawing", compare: "Side by side", steps: "Step by step", stats: "Striking numbers" };
-const AUTO_TOPIC = "Choose the single most interesting idea in the philosophy for this audience that is best shown visually (a comparison, a sequence, striking numbers or how the body works).";
 
 /** Instagram infographic stills: one image that shows an idea from the philosophy with simple white line drawings on black. */
 export default function InfographicStudio({ scopes, topics, accents }: Props) {
@@ -101,10 +100,11 @@ export default function InfographicStudio({ scopes, topics, accents }: Props) {
   async function create(e: React.FormEvent) {
     e.preventDefault();
     if (mode === "batch") return createBatch();
-    const t = (topic === "__custom" ? custom : topic === "__auto" ? AUTO_TOPIC : topic).trim();
-    if (!t) return setErr("Choose a topic or type your own.");
+    const auto = topic === "__auto";
+    const t = (topic === "__custom" ? custom : auto ? "" : topic).trim();
+    if (!t && !auto) return setErr("Choose a topic or type your own.");
     setBusy("write"); setErr("");
-    try { const id = await make({ scope, topic: t, angle }); await open(id); loadList(); } catch (e: any) { setErr(e.message); } finally { setBusy(""); }
+    try { const id = await make({ scope, topic: t, auto, angle }); await open(id); loadList(); } catch (e: any) { setErr(e.message); } finally { setBusy(""); }
   }
 
   async function put(body: object) {
@@ -201,7 +201,7 @@ export default function InfographicStudio({ scopes, topics, accents }: Props) {
               ? <label><span>How many?</span><input type="number" min={2} max={10} value={howMany} onChange={(e) => setHowMany(Math.min(10, Math.max(2, Number(e.target.value) || 2)))} /></label>
               : <label><span>Topic, from the philosophy</span>
                 <select value={topic} onChange={(e) => setTopic(e.target.value)}>
-                  <option value="__auto">Surprise me: Claude picks something visual</option>
+                  <option value="__auto">Surprise me: Claude picks something not covered yet</option>
                   {(topics[scope] ?? []).map((t) => <option key={t} value={t}>{t}</option>)}
                   <option value="__custom">My own topic…</option>
                 </select>
