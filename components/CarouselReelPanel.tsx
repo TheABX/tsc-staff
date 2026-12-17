@@ -72,10 +72,28 @@ export function splitClip(buf: AudioBuffer, lines: string[]): [number, number][]
 }
 
 /** Renders the reel in the browser: hook video (or photo) with the hook text, then each slide while its voice clip plays. */
-async function renderCarouselReel(c: Carousel, useVideo: boolean, onProgress: (p: number) => void): Promise<Blob> {
+/** Browsers (Safari above all) only let a page play sound or video right after a click. Called at the very start of a
+ *  click handler, before any await, this unlocks one AudioContext and one video element that the render then reuses. */
+type Unlocked = { ac: AudioContext; video: HTMLVideoElement };
+function unlockMedia(src?: string): Unlocked {
+  const ac = new AudioContext();
+  void ac.resume().catch(() => {});
+  const video = document.createElement("video");
+  video.muted = true; video.playsInline = true; video.loop = true; video.preload = "auto";
+  video.setAttribute("muted", ""); video.setAttribute("playsinline", "");
+  video.style.cssText = "position:fixed;left:0;top:0;width:2px;height:2px;opacity:0;pointer-events:none";
+  document.body.appendChild(video);
+  if (src) { video.src = src; video.play().then(() => video.pause(), () => {}); }
+  return { ac, video };
+}
+const NEEDS_CLICK = "The hook video is ready, but this browser only plays video and sound right after a click. Click Re-render only to finish the reel.";
+
+async function renderCarouselReel(c: Carousel, useVideo: boolean, onProgress: (p: number) => void, unlocked?: Unlocked): Promise<Blob> {
   const r = c.reel!;
   const n = c.slides.length + 1;
-  const ac = new AudioContext();
+  const ac = unlocked?.ac ?? new AudioContext();
+  if (ac.state === "suspended") { try { await ac.resume(); } catch {} }
+  if (ac.state === "suspended") throw new Error(NEEDS_CLICK);
   // Voice: usually one clip for the whole reel, cut into one piece per slide at the pauses.
   const pieces: { buf: AudioBuffer; from: number; dur: number }[] = new Array(n);
   for (const x of r.narration) {
@@ -91,9 +109,11 @@ async function renderCarouselReel(c: Carousel, useVideo: boolean, onProgress: (p
   let video: HTMLVideoElement | null = null;
   let photo: HTMLImageElement | null = null;
   if (useVideo && r.video) {
-    video = document.createElement("video");
-    video.src = mediaUrl(r.video.path); video.muted = true; video.loop = true; video.playsInline = true; video.preload = "auto";
-    await new Promise<void>((res, rej) => { video!.oncanplaythrough = () => res(); video!.onerror = () => rej(new Error("The hook video couldn't be loaded.")); });
+    video = unlocked?.video ?? document.createElement("video");
+    video.muted = true; video.loop = true; video.playsInline = true; video.preload = "auto";
+    const src = mediaUrl(r.video.path);
+    if (!video.src.endsWith(src)) video.src = src;
+    if (video.readyState < 4) await new Promise<void>((res, rej) => { video!.oncanplaythrough = () => res(); video!.onerror = () => rej(new Error("The hook video couldn't be loaded.")); });
   } else photo = await loadImg(frameUrl(c, 0, "bg"));
 
   // Timeline: each part lasts as long as its voice clip plus short pauses; the hook at least the video's length.
@@ -139,7 +159,13 @@ async function renderCarouselReel(c: Carousel, useVideo: boolean, onProgress: (p
   rec.start(1000);
   const t0 = ac.currentTime + 0.15;
   pieces.forEach((p, i) => { const s = ac.createBufferSource(); s.buffer = p.buf; s.connect(dest); s.start(t0 + starts[i] + LEAD, p.from, p.dur + 0.05); });
-  if (video) { video.currentTime = 0; await video.play(); }
+  if (video) {
+    video.currentTime = 0;
+    try { await video.play(); } catch (e: any) {
+      rec.stop(); await stopped;
+      throw new Error(e?.name === "NotAllowedError" ? NEEDS_CLICK : `The hook video couldn't play: ${e?.message ?? e}`);
+    }
+  }
   await new Promise<void>((res) => {
     const loop = () => {
       const t = Math.max(0, ac.currentTime - t0);
@@ -181,6 +207,7 @@ export default function CarouselReelPanel({ c, voices, dirty, saveFirst, onChang
   const [err, setErr] = useState("");
   const [note, setNote] = useState("");
   const auto = useRef(false); // render as soon as the video is ready
+  const unlocks = useRef<Unlocked | null>(null); // playback unlocked by the last click, for the automatic render
   const cRef = useRef(c);
   cRef.current = c;
 
@@ -219,12 +246,14 @@ export default function CarouselReelPanel({ c, voices, dirty, saveFirst, onChang
   }
 
   /** Renders, uploads and saves to the library as a Carousel Reel. */
-  const render = useCallback(async (useVideo: boolean, fresh?: Carousel) => {
+  const render = useCallback(async (useVideo: boolean, fresh?: Carousel, unlocked?: Unlocked) => {
     const cur = fresh ?? cRef.current; // fresh: the carousel just returned by the server (state may not have caught up yet)
     if (!cur.reel?.narration?.length) return setErr("The voiceover isn't ready.");
     setErr(""); setNote(""); setStep("render"); setPct(0);
+    const media = unlocked ?? unlocks.current ?? undefined;
+    unlocks.current = null;
     try {
-      const blob = await renderCarouselReel(cur, useVideo, setPct);
+      const blob = await renderCarouselReel(cur, useVideo, setPct, media);
       setStep("upload");
       const ext = blob.type.includes("mp4") ? "mp4" : "webm";
       const p = `studio/carousels/media/${cur.id}-${Date.now().toString(36)}r.${ext}`;
@@ -234,8 +263,16 @@ export default function CarouselReelPanel({ c, voices, dirty, saveFirst, onChang
       const { db_status, reel_db_status, ...j } = await res.json();
       onChange(j); onLibrary();
       setNote(`Saved to the content library as a Carousel Reel${reel_db_status && reel_db_status !== "saved" ? ` (${reel_db_status})` : ""}.${ext === "webm" ? " This browser could only record WebM; Instagram wants MP4, so render in a recent Chrome or Safari." : ""}`);
-    } catch (e: any) { setErr(e.message ?? String(e)); } finally { setStep(""); }
+    } catch (e: any) { setErr(e.message ?? String(e)); } finally {
+      setStep("");
+      if (media) { media.video.remove(); void media.ac.close().catch(() => {}); }
+    }
   }, [onChange, onLibrary]);
+  /** Click handler for the render buttons: unlock playback first, synchronously. */
+  const clickRender = (useVideo: boolean) => {
+    const v = cRef.current.reel?.video;
+    render(useVideo, undefined, unlockMedia(useVideo && v ? mediaUrl(v.path) : undefined));
+  };
 
   // While the hook video is being made, check every 6 seconds; render once it's ready.
   useEffect(() => {
@@ -257,6 +294,10 @@ export default function CarouselReelPanel({ c, voices, dirty, saveFirst, onChang
   }, [c.reel?.video_job ? JSON.stringify(c.reel.video_job.operation) : ""]);
 
   async function generate(newVideo = false) {
+    // Unlock playback while this click still counts, so the automatic render after the video arrives may play it.
+    if (unlocks.current) { unlocks.current.video.remove(); void unlocks.current.ac.close().catch(() => {}); }
+    const v = cRef.current.reel?.video;
+    unlocks.current = unlockMedia(!newVideo && v ? mediaUrl(v.path) : undefined);
     setErr(""); setNote("");
     if (dirty && !(await saveFirst())) return setErr("Couldn't save your slide edits.");
     setStep("start");
@@ -327,8 +368,8 @@ export default function CarouselReelPanel({ c, voices, dirty, saveFirst, onChang
       <div className="row" style={{ alignItems: "center", flexWrap: "wrap" }}>
         <button className="btn" disabled={busy || !prompt.trim() || script.length !== c.slides.length + 1} onClick={() => generate(false)}>{r?.export ? "Generate the reel again" : "Generate reel"}</button>
         {r?.video && !busy && <button className="btn ghost" onClick={() => generate(true)}>New hook video</button>}
-        {r?.video_error && r.narration?.length > 0 && !busy && <button className="btn ghost" onClick={() => render(false)}>Render with the hook photo instead</button>}
-        {r?.narration?.length && r.video && !busy ? <button className="btn ghost" onClick={() => render(true)}>Re-render only</button> : null}
+        {r?.video_error && r.narration?.length > 0 && !busy && <button className="btn ghost" onClick={() => clickRender(false)}>Render with the hook photo instead</button>}
+        {r?.narration?.length && r.video && !busy ? <button className="btn ghost" onClick={() => clickRender(true)}>Re-render only</button> : null}
         {step && <span className="muted">{stepText[step]}</span>}
       </div>
       {step === "render" && <div className="creel-bar"><div style={{ width: `${pct * 100}%` }} /></div>}
