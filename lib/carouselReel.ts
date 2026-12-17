@@ -69,12 +69,46 @@ const mediaPath = (id: string, tag: string, ext: string) => `studio/carousels/me
 /** Most characters sent in one voice request (models cap a request at a few thousand). */
 const MAX_CHARS = 2500;
 
-/** One voice clip (MP3) for slides n..to through the gateway's speech endpoint; stored privately, cost logged. */
+const elevenKey = () => process.env.ELEVENLABS_API_KEY;
+const openaiKey = () => process.env.OPENAI_API_KEY;
+
+/** The voice request: straight to ElevenLabs or OpenAI when their key is set (no gateway rate limit), else through AI Gateway. */
+async function voiceRequest(v: Voice, text: string): Promise<{ send: () => Promise<Response>; read: (r: Response) => Promise<Buffer> }> {
+  const bytes = async (r: Response) => Buffer.from(await r.arrayBuffer());
+  if (v.model.startsWith("elevenlabs/") && elevenKey()) {
+    const model_id = v.model.replace("elevenlabs/", "").replace(/-/g, "_"); // eleven-v3 → eleven_v3
+    return {
+      send: () => fetch(`https://api.elevenlabs.io/v1/text-to-speech/${v.voice}?output_format=mp3_44100_128`, {
+        method: "POST", headers: { "xi-api-key": elevenKey()!, "Content-Type": "application/json", accept: "audio/mpeg" },
+        body: JSON.stringify({ text, model_id }),
+      }),
+      read: bytes,
+    };
+  }
+  if (v.model.startsWith("openai/") && openaiKey()) {
+    return {
+      send: () => fetch("https://api.openai.com/v1/audio/speech", {
+        method: "POST", headers: { Authorization: `Bearer ${openaiKey()}`, "Content-Type": "application/json" },
+        body: JSON.stringify({ model: v.model.replace("openai/", ""), voice: v.voice, input: text, response_format: "mp3" }),
+      }),
+      read: bytes,
+    };
+  }
+  const headers = await gw({ "ai-speech-model-specification-version": "4", "ai-model-id": v.model });
+  return {
+    send: () => fetch("https://ai-gateway.vercel.sh/v4/ai/speech-model", { method: "POST", headers, body: JSON.stringify({ text, voice: v.voice, outputFormat: "mp3" }) }),
+    read: async (r) => {
+      const audio = String((await r.json()).audio ?? "");
+      return audio.startsWith("http") ? Buffer.from(await (await fetch(audio)).arrayBuffer()) : Buffer.from(audio.replace(/^data:[^,]+,/, ""), "base64");
+    },
+  };
+}
+
+/** One voice clip (MP3) for slides n..to; stored privately, cost logged. */
 async function speak(c: Carousel, n: number, lines: string[], v: Voice): Promise<Narration> {
   // A blank line between slides makes the voice pause there, which is how the browser finds where each slide starts.
   const text = lines.join("\n\n");
-  const headers = await gw({ "ai-speech-model-specification-version": "4", "ai-model-id": v.model });
-  const send = () => fetch("https://ai-gateway.vercel.sh/v4/ai/speech-model", { method: "POST", headers, body: JSON.stringify({ text, voice: v.voice, outputFormat: "mp3" }) });
+  const { send, read } = await voiceRequest(v, text);
   let res = await send();
   if (res.status === 429) { // rate limited: wait as asked (up to 60 s) and try once more
     const wait = Math.min(60, Number(res.headers.get("retry-after")) || Number(/after (\d+)s/.exec(await res.text())?.[1]) || 30);
@@ -82,9 +116,7 @@ async function speak(c: Carousel, n: number, lines: string[], v: Voice): Promise
     res = await send();
   }
   if (!res.ok) throw new Error(`${v.model}: ${res.status} ${gatewayMessage(await res.text())}`);
-  const j = await res.json();
-  const audio = String(j.audio ?? "");
-  const buf = audio.startsWith("http") ? Buffer.from(await (await fetch(audio)).arrayBuffer()) : Buffer.from(audio.replace(/^data:[^,]+,/, ""), "base64");
+  const buf = await read(res);
   if (buf.length < 200) throw new Error(`${v.model}: no audio came back.`);
   const path = mediaPath(c.id, `v${n}`, "mp3");
   await writeBlob(path, buf, "audio/mpeg");
@@ -126,7 +158,7 @@ const videoModels = () => {
   const first = want ? VIDEO_MODELS.find((m) => m.id === want) ?? { id: want, usdPerSec: 0.1, options: {} } : null;
   return first ? [first, ...VIDEO_MODELS.filter((m) => m.id !== first.id)] : VIDEO_MODELS;
 };
-const videoModel = (id: string) => VIDEO_MODELS.find((m) => m.id === id) ?? { id, usdPerSec: 0.1, options: {} };
+const videoModel = (id: string) => VIDEO_MODELS.find((m) => m.id === id) ?? FAL_MODELS.find((m) => m.id === id) ?? { id, usdPerSec: 0.1, options: {} };
 
 const videoBody = (m: VideoModel, prompt: string) => JSON.stringify({
   prompt: `${prompt}\n\nVertical 9:16. No on-screen text, captions, letters, logos or watermarks.`,
@@ -135,11 +167,63 @@ const videoBody = (m: VideoModel, prompt: string) => JSON.stringify({
 
 /** Pulls a readable message out of a gateway error body. */
 function gatewayMessage(body: string) {
-  try { const j = JSON.parse(body); return String(j.error?.message ?? j.message ?? body).slice(0, 300); } catch { return body.slice(0, 300); }
+  try {
+    const j = JSON.parse(body);
+    const d = j.detail;
+    return String(j.error?.message ?? j.message ?? (typeof d === "string" ? d : d?.message ?? (d ? JSON.stringify(d) : body))).slice(0, 300);
+  } catch { return body.slice(0, 300); }
 }
 
-/** Starts the 5-second hook video as a gateway job; tries the next model if one is refused. */
+// fal.ai (used when FAL_API_KEY is set): cheap text-to-video through fal's queue. Price per second as listed by fal.
+interface FalModel { id: string; usdPerSec: number; body: (prompt: string) => Record<string, unknown> }
+const FAL_MODELS: FalModel[] = [
+  // MiniMax H3 Max Turbo, 768p: $0.04/s → $0.20 for 5 s.
+  { id: "minimax/h3-max-turbo/text-to-video", usdPerSec: 0.04, body: (prompt) => ({ prompt, duration: HOOK_SECONDS, resolution: "768P", aspect_ratio: "9:16", prompt_expansion_mode: "balanced" }) },
+  // PixVerse V6, 540p, no audio: $0.035/s → $0.175 for 5 s.
+  { id: "fal-ai/pixverse/v6/text-to-video", usdPerSec: 0.035, body: (prompt) => ({ prompt, duration: HOOK_SECONDS, resolution: "540p", aspect_ratio: "9:16", generate_audio_switch: false, negative_prompt: "text, letters, captions, logos, watermark, blurry, distorted body" }) },
+];
+const falKey = () => process.env.FAL_API_KEY || process.env.FAL_KEY;
+const falModels = () => {
+  const want = process.env.STUDIO_VIDEO_MODEL;
+  const first = want ? FAL_MODELS.find((m) => m.id === want) : undefined;
+  return first ? [first, ...FAL_MODELS.filter((m) => m !== first)] : FAL_MODELS;
+};
+const falHeaders = () => ({ Authorization: `Key ${falKey()}`, "Content-Type": "application/json" });
+const videoPrompt = (prompt: string) => `${prompt}\n\nVertical 9:16. No on-screen text, captions, letters, logos or watermarks.`;
+
+async function startFal(prompt: string) {
+  const errors: string[] = [];
+  for (const m of falModels()) {
+    const res = await fetch(`https://queue.fal.run/${m.id}`, { method: "POST", headers: falHeaders(), body: JSON.stringify(m.body(videoPrompt(prompt))) });
+    if (res.ok) {
+      const j = await res.json();
+      if (j.status_url && j.response_url) return { operation: { provider: "fal", status_url: j.status_url, response_url: j.response_url, request_id: j.request_id }, model: m.id };
+      errors.push(`${m.id}: no job came back`);
+      continue;
+    }
+    errors.push(`fal ${m.id}: ${res.status} ${gatewayMessage(await res.text())}`);
+  }
+  throw new Error(errors.join(" · "));
+}
+
+async function checkFal(op: { status_url: string; response_url: string }, model: string): Promise<Buffer | null> {
+  const st = await fetch(op.status_url, { headers: falHeaders() });
+  if (!st.ok) throw new Error(`fal ${model}: ${st.status} ${gatewayMessage(await st.text())}`);
+  const s = await st.json();
+  if (s.status !== "COMPLETED") return null;
+  if (s.error) throw new Error(`fal ${model}: ${String(s.error).slice(0, 300)}`);
+  const res = await fetch(op.response_url, { headers: falHeaders() });
+  if (!res.ok) throw new Error(`fal ${model}: ${res.status} ${gatewayMessage(await res.text())}`);
+  const url = (await res.json())?.video?.url;
+  if (!url) throw new Error(`fal ${model}: no video in the result`);
+  const v = await fetch(url);
+  if (!v.ok) throw new Error(`fal ${model}: video download failed (${v.status})`);
+  return Buffer.from(await v.arrayBuffer());
+}
+
+/** Starts the 5-second hook video as a job: on fal.ai when FAL_API_KEY is set, else on AI Gateway; tries the next model if one is refused. */
 export async function startHookVideo(prompt: string): Promise<{ operation: unknown; model: string } | { video: Buffer; model: string }> {
+  if (falKey()) return startFal(prompt);
   const errors: string[] = [];
   for (const m of videoModels()) {
     const headers = await gw({ "ai-video-model-specification-version": "4", "ai-model-id": m.id });
@@ -189,6 +273,8 @@ export async function saveHookVideo(c: Carousel, video: Buffer, model: string, p
 
 /** Checks the job. Returns the video once done, null while it's still being made. */
 export async function checkHookVideo(job: { operation: unknown; model: string }): Promise<Buffer | null> {
+  const op = job.operation as any;
+  if (op?.provider === "fal") return checkFal(op, job.model);
   const res = await fetch("https://ai-gateway.vercel.sh/v4/ai/video-model/status", {
     method: "POST",
     headers: await gw({ "ai-video-model-specification-version": "4", "ai-model-id": job.model }),
