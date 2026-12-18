@@ -1,6 +1,7 @@
 "use client";
 
 import { upload } from "@vercel/blob/client";
+import RecordingPanel from "@/components/RecordingPanel";
 import { useCallback, useEffect, useRef, useState } from "react";
 import type { Beat, Chart, Overlay, OverlayKind, OverlayPos, Reel } from "@/lib/reel";
 
@@ -181,6 +182,8 @@ export default function ReelStudio({ scopes, topics, lengths, sources }: Props) 
   const show = useCallback((j: Reel) => {
     setR(j); setBeats(j.beats); setCaption(j.caption); setTags(j.hashtags.map((h) => `#${h}`).join(" "));
   }, []);
+  /** The recording app's video was processed: show the reel with its new video and overlays. */
+  const onRecorded = useCallback((j: Reel) => { setLocalVideo(null); show(j); }, [show]);
   const open = useCallback(async (id: string) => {
     setErr(""); setNote(""); setRendered(null); setLocalVideo(null); setSel(null);
     const x = await fetch(`/api/studio/reels/${id}`);
@@ -438,8 +441,9 @@ export default function ReelStudio({ scopes, topics, lengths, sources }: Props) 
 
             {/* 2 · Video */}
             <div className="card form" style={{ marginTop: 12 }}>
-              <h3 style={{ margin: 0 }}>2 · Upload your video</h3>
-              <p className="muted" style={{ margin: 0 }}>Film yourself reading the transcript (portrait, 9:16). MP4 or MOV. You can ad-lib: overlays follow what you actually say.</p>
+              <h3 style={{ margin: 0 }}>2 · Record your video</h3>
+              <RecordingPanel reelId={r.id} onReady={onRecorded} />
+              <p className="muted" style={{ margin: 0 }}>Or upload a video you filmed yourself (portrait, 9:16, MP4 or MOV). You can ad-lib: overlays follow what you actually say.</p>
               <label className="reel-upload">
                 <input type="file" accept="video/mp4,video/quicktime,video/*" disabled={!!busy} onChange={(e) => { const f = e.target.files?.[0]; if (f) onVideo(f); e.target.value = ""; }} />
                 <span className="btn sm">{r.video ? "Replace video" : "Choose video"}</span>

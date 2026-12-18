@@ -232,9 +232,34 @@ export function tidy(list: Overlay[], duration: number): Overlay[] {
 const STT_USD_PER_SEC: Record<string, number> = { "openai/whisper-1": 0.0001, "openai/gpt-transcribe": 0.000075, "elevenlabs/scribe-v2": 0.000061112 };
 
 /** Transcribes the WAV pulled out of the video. Falls back to timings spread evenly over the script. */
+/** Straight to OpenAI (used first when OPENAI_API_KEY is set; the gateway's free tier refuses transcription). */
+async function openaiTranscribe(wav: Buffer, duration: number): Promise<{ text: string; segments: Segment[]; model: string } | null> {
+  const key = process.env.OPENAI_API_KEY;
+  if (!key || !wav.length) return null;
+  const form = new FormData();
+  form.append("file", new Blob([new Uint8Array(wav)], { type: "audio/wav" }), "audio.wav");
+  form.append("model", "whisper-1");
+  form.append("response_format", "verbose_json");
+  form.append("timestamp_granularities[]", "segment");
+  const res = await fetch("https://api.openai.com/v1/audio/transcriptions", { method: "POST", headers: { Authorization: `Bearer ${key}` }, body: form });
+  if (!res.ok) { console.error("OpenAI transcription failed:", res.status, (await res.text()).slice(0, 300)); return null; }
+  const j = await res.json();
+  const secs = Number(j.duration) || duration;
+  await logCost("content", { usd: secs * STT_USD_PER_SEC["openai/whisper-1"], model: "openai/whisper-1", what: "Video transcription" });
+  const segments: Segment[] = (j.segments ?? [])
+    .map((g: any) => ({ start: Number(g.start), end: Number(g.end), text: String(g.text ?? "").trim() }))
+    .filter((g: Segment) => Number.isFinite(g.start) && Number.isFinite(g.end) && g.text);
+  const text = String(j.text ?? "").trim();
+  if (segments.length) return { text, segments, model: "openai/whisper-1" };
+  if (text) return { ...evenly(text, duration), model: "openai/whisper-1, timings estimated" };
+  return null;
+}
+
 export async function transcribe(wav: Buffer, duration: number, script: string): Promise<{ text: string; segments: Segment[]; model: string; error?: string }> {
   const model = process.env.STUDIO_TRANSCRIBE_MODEL || "openai/whisper-1";
   try {
+    const direct = await openaiTranscribe(wav, duration).catch((e) => { console.error("OpenAI transcription failed:", e); return null; });
+    if (direct) return direct;
     const res = await fetch("https://ai-gateway.vercel.sh/v4/ai/transcription-model", {
       method: "POST",
       headers: {

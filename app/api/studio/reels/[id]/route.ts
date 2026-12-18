@@ -2,7 +2,8 @@ import { NextResponse } from "next/server";
 import { readBlob } from "@/lib/blob";
 import { costScope } from "@/lib/costs";
 import { cleanOverlay, placeOverlays, reviseOverlay, reviseScript, scriptText, tidy, transcribe, type Beat, type Overlay, type Reel } from "@/lib/reel";
-import { generateImage } from "@/lib/studio";
+import { illustrate } from "@/lib/reelIllustrate";
+import { approveForRecording, recordingForReel, withdrawRecording } from "@/lib/recordings";
 import { REEL_MEDIA, deleteReel, getReel, saveReel, saveReelImage } from "@/lib/reelStore";
 import { recordReelInLibrary, removeFromLibrary } from "@/lib/studioLibrary";
 
@@ -10,20 +11,6 @@ export const runtime = "nodejs";
 export const maxDuration = 300;
 
 const t = (v: unknown, max: number) => String(v ?? "").slice(0, max);
-const ILLUSTRATION = "Landscape 4:3 framing. A clean, simple, high-contrast image on a dark background that explains the idea at a glance.";
-
-/** Makes the picture for every illustration overlay that has none (or only the one given). */
-async function illustrate(r: Reel, only?: string) {
-  await Promise.all(r.overlays.filter((o) => o.kind === "illustration" && o.image_prompt && (only ? o.id === only : !o.image)).map(async (o) => {
-    try {
-      o.image = await saveReelImage(r.id, o.id, await generateImage(o.image_prompt, ILLUSTRATION, "Overlay illustration"));
-      delete o.image_error;
-    } catch (e: any) {
-      o.image_error = String(e.message ?? e).slice(0, 300);
-    }
-  }));
-}
-
 export async function GET(_req: Request, { params }: { params: { id: string } }) {
   const r = await getReel(params.id);
   return r ? NextResponse.json(r) : NextResponse.json({ error: "Not found." }, { status: 404 });
@@ -68,6 +55,20 @@ export async function POST(req: Request, { params }: { params: { id: string } })
   const r = await getReel(params.id);
   if (!r) return NextResponse.json({ error: "Not found." }, { status: 404 });
   const b = await req.json().catch(() => ({}));
+  // Recording app: approve the script for recording / withdraw it / check how the recording is going.
+  if (b.action === "recording" || b.action === "approve-recording" || b.action === "withdraw-recording") {
+    try {
+      if (b.action === "approve-recording") {
+        if (!r.beats.some((x) => x.text.trim())) return NextResponse.json({ error: "Write the transcript first." }, { status: 400 });
+        await approveForRecording(r);
+      }
+      if (b.action === "withdraw-recording") await withdrawRecording(r.id);
+      const rec = await recordingForReel(r.id);
+      return NextResponse.json({ recording: rec && rec.status !== "withdrawn" ? rec : null, script_changed: !!rec && rec.script !== scriptText(r) });
+    } catch (e: any) {
+      return NextResponse.json({ error: String(e.message ?? e).slice(0, 300) }, { status: e?.code === "not_configured" ? 503 : 500 });
+    }
+  }
   return costScope({ ref: r.id, label: r.topic.slice(0, 60) }, async () => {
     try {
       if (b.action === "revise-script") {
