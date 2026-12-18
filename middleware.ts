@@ -3,6 +3,8 @@ import { NextRequest, NextResponse } from "next/server";
 // Password-protects the whole staff site with the browser's built-in login box.
 // Change the login in Vercel: Settings → Environment Variables → STAFF_USERNAME / STAFF_PASSWORD.
 export function middleware(req: NextRequest) {
+  // The iPhone recording app uses its own API key (checked in lib/recorderAuth.ts), not the staff login.
+  if (req.nextUrl.pathname.startsWith("/api/recorder/")) return NextResponse.next();
   const user = process.env.STAFF_USERNAME;
   const pass = process.env.STAFF_PASSWORD;
   // No login configured: keep the site locked rather than fall back to a default.
