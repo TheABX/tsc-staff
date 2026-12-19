@@ -13,7 +13,8 @@ const FIELDS = ["authors", "year", "title", "journal", "type", "url", "doi", "re
 
 if (process.argv.includes("--merge")) {
   const dir = path.join(root, "research/_incoming");
-  const files = fs.existsSync(dir) ? fs.readdirSync(dir).filter((f) => f.endsWith(".json")) : [];
+  const only = process.argv.slice(process.argv.indexOf("--merge") + 1).filter((a) => !a.startsWith("--"));
+  const files = only.length ? only.map((f) => path.basename(f)) : fs.existsSync(dir) ? fs.readdirSync(dir).filter((f) => f.endsWith(".json")) : [];
   const byId = new Map(sources.map((s) => [s.id, s]));
   const doi = (d) => (d || "").toLowerCase().replace(/^https?:\/\/(dx\.)?doi\.org\//, "").trim();
   const byDoi = new Map(sources.filter((s) => s.doi).map((s) => [doi(s.doi), s]));
@@ -39,6 +40,7 @@ if (process.argv.includes("--merge")) {
     }
   }
   fs.writeFileSync(srcFile, JSON.stringify(sources, null, 1));
+  for (const f of files) fs.renameSync(path.join(dir, f), path.join(dir, f.replace(/\.json$/, ".merged")));
   console.log(`Merged ${added} new sources from ${files.length} file(s).`);
 }
 

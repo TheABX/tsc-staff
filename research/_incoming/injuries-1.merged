@@ -1,0 +1,876 @@
+[
+  {
+    "authors": "Green B, Bourne MN, van Dyk N, Pizzari T",
+    "year": 2020,
+    "title": "Recalibrating the risk of hamstring strain injury (HSI): A 2020 systematic review and meta-analysis of risk factors for index and recurrent hamstring strain injury in sport",
+    "journal": "Br J Sports Med 54(18):1081-1088",
+    "type": "meta-analysis",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32299793/",
+    "doi": "10.1136/bjsports-2019-100983",
+    "read": "abstract",
+    "studies_pooled": 78,
+    "participants_pooled": 71324,
+    "evidence": "A",
+    "key_findings": "78 studies, 8,319 hamstring strains (967 recurrences) in 71,324 athletes. Risk factors: older age (SMD 1.6), any previous hamstring strain (RR 2.7), recent hamstring strain (RR 4.8), previous ACL injury (RR 1.7), previous calf strain (RR 1.5). Match play, running and hamstring strength were the most consistent other factors (best-evidence synthesis). Recurrence risk is better judged from clinical data than MRI.",
+    "id": "green2020-hamstring-risk-factors",
+    "sports": [
+      "general",
+      "soccer",
+      "aussie-rules",
+      "sprinting"
+    ],
+    "topics": [
+      "injury",
+      "hamstring",
+      "risk factors"
+    ],
+    "label": "Green 2020"
+  },
+  {
+    "authors": "Askling CM, Tengvar M, Thorstensson A",
+    "year": 2013,
+    "title": "Acute hamstring injuries in Swedish elite football: a prospective randomised controlled clinical trial comparing two rehabilitation protocols",
+    "journal": "Br J Sports Med 47(15):953-959",
+    "type": "RCT",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23536466/",
+    "doi": "10.1136/bjsports-2013-092165",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": 75,
+    "evidence": "B",
+    "key_findings": "75 elite footballers with MRI-confirmed acute hamstring injury. Lengthening (L-) protocol: mean 28 days (SD 15) to return vs 51 days (SD 21) for conventional exercises. Stretching-type injuries took longer than sprint-type (L: 43 vs 23 days). One reinjury in 12 months (conventional group).",
+    "id": "askling2013-hamstring-lprotocol",
+    "sports": [
+      "soccer"
+    ],
+    "topics": [
+      "injury",
+      "hamstring",
+      "rehabilitation",
+      "return to play"
+    ],
+    "label": "Askling 2013"
+  },
+  {
+    "authors": "Hickey JT, Timmins RG, Maniar N, Williams MD, Opar DA",
+    "year": 2017,
+    "title": "Criteria for Progressing Rehabilitation and Determining Return-to-Play Clearance Following Hamstring Strain Injury: A Systematic Review",
+    "journal": "Sports Med 47(7):1375-1387",
+    "type": "systematic review",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28035586/",
+    "doi": "10.1007/s40279-016-0667-x",
+    "read": "abstract",
+    "studies_pooled": 9,
+    "participants_pooled": 601,
+    "evidence": "A",
+    "key_findings": "9 studies, 601 acute hamstring strains. Pain guided progression in all studies; RTP criteria were mostly clinical assessments and performance tests. Mean RTP 12-25 days where isokinetic testing was used; lowest reinjury (1.3-3.6%) where the Askling H-test was used. Calls for more objective criteria.",
+    "id": "hickey2017-hamstring-rtp-criteria",
+    "sports": [
+      "general",
+      "soccer",
+      "aussie-rules"
+    ],
+    "topics": [
+      "injury",
+      "hamstring",
+      "return to play"
+    ],
+    "label": "Hickey 2017"
+  },
+  {
+    "authors": "van der Horst N, Backx F, Goedhart EA, Huisstede BM; HIPS-Delphi Group",
+    "year": 2017,
+    "title": "Return to play after hamstring injuries in football (soccer): a worldwide Delphi procedure regarding definition, medical criteria and decision-making",
+    "journal": "Br J Sports Med 51(22):1583-1591",
+    "type": "consensus statement",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28360143/",
+    "doi": "10.1136/bjsports-2016-097206",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": 58,
+    "evidence": "A",
+    "key_findings": "58 experts from 28 FIFA Medical Centres. RTP = criteria-based medical clearance plus mental readiness for full match selection/training. Agreed criteria: medical clearance, no pain on palpation, no pain in strength and flexibility testing, no pain during/after functional testing, similar hamstring flexibility, field-test performance, psychological readiness. Shared decision with athlete, doctor, physio, fitness coach and coach.",
+    "id": "vanderhorst2017-hamstring-rtp-delphi",
+    "sports": [
+      "soccer"
+    ],
+    "topics": [
+      "injury",
+      "hamstring",
+      "return to play",
+      "consensus"
+    ],
+    "label": "van der Horst 2017"
+  },
+  {
+    "authors": "Mendiguchia J, Martinez-Ruiz E, Edouard P, Morin JB, Martinez-Martinez F, Idoate F, Mendez-Villanueva A",
+    "year": 2017,
+    "title": "A Multifactorial, Criteria-based Progressive Algorithm for Hamstring Injury Treatment",
+    "journal": "Med Sci Sports Exerc 49(7):1482-1492",
+    "type": "RCT",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28277402/",
+    "doi": "10.1249/MSS.0000000000001241",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": 48,
+    "evidence": "B",
+    "key_findings": "48 footballers after acute hamstring injury. Criteria-based multifactorial algorithm (sprint performance and risk-factor focus from early on) vs general long-length protocol: 1 vs 6 reinjuries within 6 months (RR 6, 90% CI 1-35). Return took slightly longer with the algorithm (25.5 vs 23.2 d) but players had better 10 m time and max sprint speed at return.",
+    "id": "mendiguchia2017-hamstring-algorithm",
+    "sports": [
+      "soccer"
+    ],
+    "topics": [
+      "injury",
+      "hamstring",
+      "rehabilitation",
+      "return to play",
+      "sprint"
+    ],
+    "label": "Mendiguchia 2017"
+  },
+  {
+    "authors": "Zambaldi M, Beasley I, Rushton A",
+    "year": 2017,
+    "title": "Return to play criteria after hamstring muscle injury in professional football: a Delphi consensus study",
+    "journal": "Br J Sports Med 51(16):1221-1226",
+    "type": "consensus statement",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28246078/",
+    "doi": "10.1136/bjsports-2016-097131",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": 20,
+    "evidence": "C",
+    "key_findings": "Delphi with 20 English professional clubs (21.7% response). 12 RTP criteria reached consensus across five domains: functional performance, strength, flexibility, pain and player confidence. Functional performance, especially sprint ability, was rated highest. Criteria not validated.",
+    "id": "zambaldi2017-hamstring-rtp-delphi",
+    "sports": [
+      "soccer"
+    ],
+    "topics": [
+      "injury",
+      "hamstring",
+      "return to play"
+    ],
+    "label": "Zambaldi 2017"
+  },
+  {
+    "authors": "Jeanguyot E, Salcinovic B, Johnson A, van Dyk N, Whiteley R",
+    "year": 2023,
+    "title": "Eccentric hamstring strength in young athletes is best documented when normalised to body mass: A cross-sectional study with normative data of 590 athletes from different age categories",
+    "journal": "Biol Sport 40(4):1079-1095",
+    "type": "cross-sectional",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37867754/",
+    "doi": "10.5114/biolsport.2023.125585",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": 590,
+    "evidence": "B",
+    "key_findings": "NordBord, 244 U12-U18 student-athletes (football, athletics, multi-sport) plus 346 pro footballers (Qatar). Absolute Nordic force rose from about 150 N (U12) to 330 N (U18). Relative: 3.6 N/kg (U13), then 4.5-4.7 N/kg from U14 to U18; pros 4.2 N/kg. Normalise youth values to body mass. Device is eccentric (Nordic), not isometric.",
+    "id": "jeanguyot2023-youth-nordic-norms",
+    "sports": [
+      "youth",
+      "soccer",
+      "sprinting"
+    ],
+    "topics": [
+      "testing",
+      "hamstring",
+      "norms",
+      "youth"
+    ],
+    "label": "Jeanguyot 2023"
+  },
+  {
+    "authors": "Gronwald T, Klein C, Hoenig T, Pietzonka M, Bloch H, Edouard P, Hollander K",
+    "year": 2022,
+    "title": "Hamstring injury patterns in professional male football (soccer): a systematic video analysis of 52 cases",
+    "journal": "Br J Sports Med 56(3):165-171",
+    "type": "cross-sectional",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34876406/",
+    "doi": "10.1136/bjsports-2021-104769",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": 52,
+    "evidence": "C",
+    "key_findings": "52 match hamstring injuries (German top two divisions): 48% sprint-related (linear acceleration or high-speed running), 52% stretch-related (braking, lunging, landing, kicking; knee <45 deg flexion at injury). Biceps femoris involved in 79%.",
+    "id": "gronwald2022-hamstring-mechanism",
+    "sports": [
+      "soccer"
+    ],
+    "topics": [
+      "injury",
+      "hamstring",
+      "mechanism"
+    ],
+    "label": "Gronwald 2022"
+  },
+  {
+    "authors": "Dominguez M, Rico JP, Tedesco F, Tondelli E",
+    "year": 2025,
+    "title": "Injury incidence, prevalence, and burden in an Argentinian male youth soccer academy: one-season descriptive study",
+    "journal": "Phys Sportsmed 53(2):138-146",
+    "type": "cohort",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39487716/",
+    "doi": "10.1080/00913847.2024.2425265",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": 212,
+    "evidence": "C",
+    "key_findings": "212 academy boys grouped by maturity. 5.8 injuries/1000 h (training 4.9, match 9.7); 86.6% lower limb; 49.8% muscle/tendon. Hamstring structural injury had the highest burden in circa- and post-PHV players; post-PHV players had higher incidence, severity and burden than circa-PHV.",
+    "id": "dominguez2025-youth-academy-injury",
+    "sports": [
+      "youth",
+      "soccer"
+    ],
+    "topics": [
+      "injury",
+      "hamstring",
+      "youth",
+      "maturation"
+    ],
+    "label": "Dominguez 2025"
+  },
+  {
+    "authors": "Grindem H, Snyder-Mackler L, Moksnes H, Engebretsen L, Risberg MA",
+    "year": 2016,
+    "title": "Simple decision rules can reduce reinjury risk by 84% after ACL reconstruction: the Delaware-Oslo ACL cohort study",
+    "journal": "Br J Sports Med 50(13):804-808",
+    "type": "cohort",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27162233/",
+    "doi": "10.1136/bjsports-2016-096031",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": 106,
+    "evidence": "B",
+    "key_findings": "106 pivoting-sport patients after ACLR, 2-year follow-up. Return to level I sport: 4.32x reinjury rate. Reinjury rate fell 51% for each month return was delayed up to 9 months. Failing RTS criteria (any score <90 on questionnaires, quadriceps strength and hop symmetry): 38.2% reinjured vs 5.6% passing (HR 0.16). More symmetrical quadriceps strength lowered reinjury.",
+    "id": "grindem2016-acl-decision-rules",
+    "sports": [
+      "general",
+      "soccer",
+      "basketball",
+      "netball"
+    ],
+    "topics": [
+      "injury",
+      "ACL",
+      "return to play",
+      "limb symmetry"
+    ],
+    "label": "Grindem 2016"
+  },
+  {
+    "authors": "Kyritsis P, Bahr R, Landreau P, Miladi R, Witvrouw E",
+    "year": 2016,
+    "title": "Likelihood of ACL graft rupture: not meeting six clinical discharge criteria before return to sport is associated with a four times greater risk of rupture",
+    "journal": "Br J Sports Med 50(15):946-951",
+    "type": "cohort",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27215935/",
+    "doi": "10.1136/bjsports-2015-095908",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": 158,
+    "evidence": "B",
+    "key_findings": "158 male professional athletes after ACLR. Discharge battery: isokinetic strength (60/180/300 deg/s), running T-test, single, triple and triple crossover hop. 16.5% graft rupture (mean 105 d after RTS). Not meeting all six criteria: HR 4.1. Lower hamstring:quadriceps ratio of the involved leg at 60 deg/s: HR 10.6 per 10% difference.",
+    "id": "kyritsis2016-acl-discharge-criteria",
+    "sports": [
+      "soccer",
+      "general"
+    ],
+    "topics": [
+      "injury",
+      "ACL",
+      "return to play",
+      "hop tests"
+    ],
+    "label": "Kyritsis 2016"
+  },
+  {
+    "authors": "Webster KE, Hewett TE",
+    "year": 2019,
+    "title": "What is the Evidence for and Validity of Return-to-Sport Testing after Anterior Cruciate Ligament Reconstruction Surgery? A Systematic Review and Meta-Analysis",
+    "journal": "Sports Med 49(6):917-929",
+    "type": "meta-analysis",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30905035/",
+    "doi": "10.1007/s40279-019-01093-x",
+    "read": "abstract",
+    "studies_pooled": 18,
+    "participants_pooled": null,
+    "evidence": "A",
+    "key_findings": "18 studies: only 23% of patients passed RTS test batteries. Passing reduced graft rupture risk (RR 0.40) but not all subsequent ACL injuries (RR 0.80, NS), and was linked to more contralateral ACL injuries (RR 3.35). Validity of current batteries is equivocal.",
+    "id": "webster2019-acl-rts-battery",
+    "sports": [
+      "general"
+    ],
+    "topics": [
+      "injury",
+      "ACL",
+      "return to play"
+    ],
+    "label": "Webster 2019"
+  },
+  {
+    "authors": "Wiggins AJ, Grandhi RK, Schneider DK, Stanfield D, Webster KE, Myer GD",
+    "year": 2016,
+    "title": "Risk of Secondary Injury in Younger Athletes After Anterior Cruciate Ligament Reconstruction: A Systematic Review and Meta-analysis",
+    "journal": "Am J Sports Med 44(7):1861-1876",
+    "type": "meta-analysis",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26772611/",
+    "doi": "10.1177/0363546515621554",
+    "read": "abstract",
+    "studies_pooled": 19,
+    "participants_pooled": null,
+    "evidence": "A",
+    "key_findings": "19 studies. Second ACL injury overall 15% (ipsilateral 7%, contralateral 8%). Under 25 y: 21%. Return to sport: 20%. Under 25 and returning to sport: 23% (about 1 in 4), 30-40x the risk of uninjured adolescents, mostly early after return.",
+    "id": "wiggins2016-acl-second-injury",
+    "sports": [
+      "youth",
+      "general"
+    ],
+    "topics": [
+      "injury",
+      "ACL",
+      "youth",
+      "re-injury"
+    ],
+    "label": "Wiggins 2016"
+  },
+  {
+    "authors": "Ardern CL, Ekås G, Grindem H, Moksnes H, Anderson AF, et al. (IOC Pediatric ACL Injury Consensus Group)",
+    "year": 2018,
+    "title": "2018 International Olympic Committee Consensus Statement on Prevention, Diagnosis, and Management of Pediatric Anterior Cruciate Ligament Injuries",
+    "journal": "Orthop J Sports Med 6(3):2325967118759953",
+    "type": "consensus statement",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29594177/",
+    "doi": "10.1177/2325967118759953",
+    "read": "full text",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "A",
+    "key_findings": "Prevention: strength, plyometric and agility work 2-3x/week, started early; recommends 11+ Kids. Rehab at least 9 months before full participation; advise no pivoting sport until at least 12 months after ACLR. Phase 2->3: hop and strength LSI 80% (adolescents); phase 3->4: hop >90% and strength 90%; raise the cut-off by 10% if handheld dynamometry or 1RM is used. Validity of hop/isokinetic criteria in prepubescent children unknown (larger measurement error). Children/adolescents 6-19 y: graft rupture ~13%, contralateral ACL ~14%. Growth disturbance ~2% after surgery; monitor until physeal closure.",
+    "id": "ardern2018-ioc-paediatric-acl",
+    "sports": [
+      "youth",
+      "general"
+    ],
+    "topics": [
+      "injury",
+      "ACL",
+      "youth",
+      "return to play",
+      "consensus"
+    ],
+    "label": "Ardern 2018"
+  },
+  {
+    "authors": "Bram JT, Magee LC, Mehta NN, Patel NM, Ganley TJ",
+    "year": 2021,
+    "title": "Anterior Cruciate Ligament Injury Incidence in Adolescent Athletes: A Systematic Review and Meta-analysis",
+    "journal": "Am J Sports Med 49(7):1962-1972",
+    "type": "meta-analysis",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33090889/",
+    "doi": "10.1177/0363546520959619",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "A",
+    "key_findings": "1,235 ACL injuries over 17.8 million athlete-exposures in adolescents: 0.069/1000 AE overall; girls 0.084 vs boys 0.060 (RR 1.40); largest sex gap in basketball (RR 4.14). Girls' soccer highest for girls (0.166/1000 AE). Matches 8.5x (girls) and 6.9x (boys) practice. A multisport girl has about a 10% risk over high school.",
+    "id": "bram2021-adolescent-acl-incidence",
+    "sports": [
+      "youth",
+      "soccer",
+      "basketball"
+    ],
+    "topics": [
+      "injury",
+      "ACL",
+      "youth",
+      "epidemiology"
+    ],
+    "label": "Bram 2021"
+  },
+  {
+    "authors": "Sundberg A, Högberg J, Tosarelli F, Buckthorpe M, Della Villa F, Hägglund M, Samuelsson K, Hamrin Senorski E",
+    "year": 2025,
+    "title": "Sport-Specific Injury Mechanisms and Situational Patterns of ACL Injuries: A Comprehensive Systematic Review",
+    "journal": "Sports Med 55(10):2489-2527",
+    "type": "systematic review",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40690162/",
+    "doi": "10.1007/s40279-025-02271-w",
+    "read": "abstract",
+    "studies_pooled": 62,
+    "participants_pooled": 5612,
+    "evidence": "A",
+    "key_findings": "62 articles, 20 sports, 5,612 ACL injury situations. Four categories: change of direction, landing after a jump, direct contact to the knee, gear-induced. In team sports change of direction caused 26-70% of ACL injuries; landing dominated overhead sports (57-82%).",
+    "id": "sundberg2025-acl-mechanisms",
+    "sports": [
+      "general",
+      "soccer",
+      "basketball",
+      "netball"
+    ],
+    "topics": [
+      "injury",
+      "ACL",
+      "mechanism"
+    ],
+    "label": "Sundberg 2025"
+  },
+  {
+    "authors": "Honeywill C, Salmon L, Pinczewski L, Sundaraj K, Roe J",
+    "year": 2024,
+    "title": "Comparison of Contralateral ACL Rupture Versus ACL Graft Rupture in Australian Netballers After ACL Reconstruction",
+    "journal": "Orthop J Sports Med 12(5):23259671241247488",
+    "type": "cohort",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38784789/",
+    "doi": "10.1177/23259671241247488",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": 267,
+    "evidence": "B",
+    "key_findings": "267 Australian female netballers after hamstring-graft ACLR, mean 8.4-year follow-up. At 7 years: graft rupture 4%, contralateral ACL rupture 10%. Adolescents had 4.5x hazard of graft rupture and 2.5x of contralateral rupture vs adults; return to level 1 sport HR 10.3 for contralateral rupture. 62% returned to netball.",
+    "id": "honeywill2024-netball-aclr",
+    "sports": [
+      "netball",
+      "youth"
+    ],
+    "topics": [
+      "injury",
+      "ACL",
+      "re-injury"
+    ],
+    "label": "Honeywill 2024"
+  },
+  {
+    "authors": "Hewett TE, Myer GD, Ford KR, Heidt RS Jr, Colosimo AJ, McLean SG, van den Bogert AJ, Paterno MV, Succop P",
+    "year": 2005,
+    "title": "Biomechanical measures of neuromuscular control and valgus loading of the knee predict anterior cruciate ligament injury risk in female athletes: a prospective study",
+    "journal": "Am J Sports Med 33(4):492-501",
+    "type": "cohort",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15722287/",
+    "doi": "10.1177/0363546504269591",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": 205,
+    "evidence": "B",
+    "key_findings": "205 female soccer, basketball and volleyball players; 9 ACL ruptures. Injured athletes landed with 8 deg more knee abduction, 2.5x knee abduction moment and 20% higher ground reaction force. Small number of injuries; later failed to replicate in a larger cohort (Krosshaug 2016).",
+    "id": "hewett2005-valgus-acl",
+    "sports": [
+      "soccer",
+      "basketball"
+    ],
+    "topics": [
+      "injury",
+      "ACL",
+      "risk factors",
+      "landing"
+    ],
+    "label": "Hewett 2005"
+  },
+  {
+    "authors": "Krosshaug T, Steffen K, Kristianslund E, et al.",
+    "year": 2016,
+    "title": "The vertical drop jump is a poor screening test for ACL injuries in female elite soccer and handball players: a prospective cohort study of 710 athletes",
+    "journal": "Am J Sports Med 44(4):874-883",
+    "type": "cohort",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26867936/",
+    "doi": "10.1177/0363546515625048",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": 710,
+    "evidence": "B",
+    "key_findings": "710 elite female soccer/handball players, 42 non-contact ACL injuries. Previous ACL injury RR 3.8. Medial knee displacement OR 1.40 per SD, but AUC 0.6 (poor) and no association in the 643 players without previous injury. Drop-jump landing variables cannot predict ACL injury.",
+    "id": "krosshaug2016-vdj-screening",
+    "sports": [
+      "soccer"
+    ],
+    "topics": [
+      "injury",
+      "ACL",
+      "screening",
+      "drop jump"
+    ],
+    "label": "Krosshaug 2016"
+  },
+  {
+    "authors": "Bahr R",
+    "year": 2016,
+    "title": "Why screening tests to predict injury do not work-and probably never will...: a critical review",
+    "journal": "Br J Sports Med 50(13):776-780",
+    "type": "narrative review",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27095747/",
+    "doi": "10.1136/bjsports-2016-096256",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "C",
+    "key_findings": "A screening test must (1) show a strong prospective association, (2) predict with adequate accuracy in the target population, and (3) a targeted intervention must beat giving everyone the programme. Overlap between high and low risk makes accurate prediction unlikely; no study supports step 3.",
+    "id": "bahr2016-screening",
+    "sports": [
+      "general"
+    ],
+    "topics": [
+      "injury",
+      "screening"
+    ],
+    "label": "Bahr 2016"
+  },
+  {
+    "authors": "Kotsifaki R, Korakakis V, King E, Barbosa O, Maree D, Pantouveris M, Bjerregaard A, Luomajoki J, Wilhelmsen J, Whiteley R",
+    "year": 2023,
+    "title": "Aspetar clinical practice guideline on rehabilitation after anterior cruciate ligament reconstruction",
+    "journal": "Br J Sports Med 57(9):500-514",
+    "type": "guideline",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36731908/",
+    "doi": "10.1136/bjsports-2022-106158",
+    "read": "full text",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "A",
+    "key_findings": "GRADE guideline; most recommendations rest on expert agreement (very low certainty). Return to running (expert): full extension, 95% flexion, no/trace effusion, quadriceps LSI >80%, CMJ eccentric impulse LSI >80%, pain-free pogo hops; most studies used >=12 weeks. Return to training: no pain/swelling, full ROM, stable knee, normal IKDC/ACL-RSI/TSK, isokinetic quads and hamstrings 100% symmetry for pivoting sports, CMJ and drop jump height >90% symmetry plus impulse, RSI >1.3 double-leg and >0.5 single-leg (field sports), >90% vGRF symmetry in high-speed running and COD, completion of sport-specific programme. Time necessary but not sufficient.",
+    "id": "kotsifaki2023-aspetar-aclr",
+    "sports": [
+      "general",
+      "soccer",
+      "aussie-rules",
+      "netball",
+      "basketball"
+    ],
+    "topics": [
+      "injury",
+      "ACL",
+      "return to play",
+      "force plates",
+      "guideline"
+    ],
+    "label": "Kotsifaki 2023"
+  },
+  {
+    "authors": "Doherty C, Delahunt E, Caulfield B, Hertel J, Ryan J, Bleakley C",
+    "year": 2014,
+    "title": "The incidence and prevalence of ankle sprain injury: a systematic review and meta-analysis of prospective epidemiological studies",
+    "journal": "Sports Med 44(1):123-140",
+    "type": "meta-analysis",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24105612/",
+    "doi": "10.1007/s40279-013-0102-5",
+    "read": "abstract",
+    "studies_pooled": 181,
+    "participants_pooled": null,
+    "evidence": "A",
+    "key_findings": "181 prospective studies. Ankle sprain incidence higher in females than males (13.6 vs 6.94/1000 exposures), children than adolescents (2.85 vs 1.94) and adolescents than adults (1.94 vs 0.72). Indoor/court sports highest (7/1000 exposures; 4.9/1000 h). Lateral sprain most common type.",
+    "id": "doherty2014-ankle-incidence",
+    "sports": [
+      "general",
+      "youth",
+      "netball",
+      "basketball"
+    ],
+    "topics": [
+      "injury",
+      "ankle",
+      "epidemiology"
+    ],
+    "label": "Doherty 2014"
+  },
+  {
+    "authors": "Delahunt E, Bleakley CM, Bossard DS, Caulfield BM, Docherty CL, Doherty C, et al.",
+    "year": 2018,
+    "title": "Clinical assessment of acute lateral ankle sprain injuries (ROAST): 2019 consensus statement and recommendations of the International Ankle Consortium",
+    "journal": "Br J Sports Med 52(20):1304-1310",
+    "type": "consensus statement",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29886432/",
+    "doi": "10.1136/bjsports-2017-098885",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": 14,
+    "evidence": "A",
+    "key_findings": "International Ankle Consortium modified Delphi (14 experts). Minimum diagnostic assessment (mechanism, bones and ligaments) plus the Rehabilitation-Oriented ASsessmenT (ROAST) to find mechanical and sensorimotor impairments linked to chronic ankle instability. ROAST domains (abstract plus search summary): pain, swelling, range of motion, arthrokinematics, strength, static and dynamic postural balance, gait, physical activity level and patient-reported function.",
+    "id": "delahunt2018-roast",
+    "sports": [
+      "general"
+    ],
+    "topics": [
+      "injury",
+      "ankle",
+      "return to play",
+      "consensus"
+    ],
+    "label": "Delahunt 2018"
+  },
+  {
+    "authors": "Vuurberg G, Hoorntje A, Wink LM, et al.",
+    "year": 2018,
+    "title": "Diagnosis, treatment and prevention of ankle sprains: update of an evidence-based clinical guideline",
+    "journal": "Br J Sports Med 52(15):956",
+    "type": "guideline",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29514819/",
+    "doi": "10.1136/bjsports-2017-098106",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "A",
+    "key_findings": "Ligament damage is best assessed by delayed examination (4-5 days). Tape or brace plus exercise therapy is the best treatment; supervised exercise preferred to passive modalities; surgery only after failed exercise treatment. Braces should be considered to prevent recurrent sprains. Caution with NSAIDs.",
+    "id": "vuurberg2018-ankle-guideline",
+    "sports": [
+      "general"
+    ],
+    "topics": [
+      "injury",
+      "ankle",
+      "guideline"
+    ],
+    "label": "Vuurberg 2018"
+  },
+  {
+    "authors": "Hupperets MD, Verhagen EA, van Mechelen W",
+    "year": 2009,
+    "title": "Effect of unsupervised home based proprioceptive training on recurrences of ankle sprain: randomised controlled trial",
+    "journal": "BMJ 339:b2684",
+    "type": "RCT",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19589822/",
+    "doi": "10.1136/bmj.b2684",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": 522,
+    "evidence": "B",
+    "key_findings": "522 athletes aged 12-70 within 2 months of a lateral ankle sprain. An 8-week home proprioceptive programme after usual care: recurrence 22% vs 33% in 1 year (RR 0.63; NNT 9; time-loss recurrences RR 0.53). Benefit mainly in athletes whose sprain was not medically treated.",
+    "id": "hupperets2009-ankle-recurrence",
+    "sports": [
+      "general"
+    ],
+    "topics": [
+      "injury",
+      "ankle",
+      "balance",
+      "re-injury"
+    ],
+    "label": "Hupperets 2009"
+  },
+  {
+    "authors": "Kobayashi T, Tanaka M, Shida M",
+    "year": 2016,
+    "title": "Intrinsic Risk Factors of Lateral Ankle Sprain: A Systematic Review and Meta-analysis",
+    "journal": "Sports Health 8(2):190-193",
+    "type": "meta-analysis",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26711693/",
+    "doi": "10.1177/1941738115623775",
+    "read": "abstract",
+    "studies_pooled": 8,
+    "participants_pooled": null,
+    "evidence": "B",
+    "key_findings": "8 prospective studies. Higher BMI, slow eccentric inversion strength, fast concentric plantar-flexion strength, passive inversion joint position sense and peroneus brevis reaction time were associated with lateral ankle sprain. Small evidence base.",
+    "id": "kobayashi2016-ankle-risk",
+    "sports": [
+      "general"
+    ],
+    "topics": [
+      "injury",
+      "ankle",
+      "risk factors"
+    ],
+    "label": "Kobayashi 2016"
+  },
+  {
+    "authors": "Doherty C, Bleakley C, Hertel J, Caulfield B, Ryan J, Delahunt E",
+    "year": 2016,
+    "title": "Recovery From a First-Time Lateral Ankle Sprain and the Predictors of Chronic Ankle Instability: A Prospective Cohort Analysis",
+    "journal": "Am J Sports Med 44(4):995-1003",
+    "type": "cohort",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26912285/",
+    "doi": "10.1177/0363546516628870",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": 82,
+    "evidence": "B",
+    "key_findings": "82 people after a first lateral ankle sprain. Being unable to complete a single-leg drop landing and a drop vertical jump at 2 weeks predicted chronic ankle instability at 12 months (sensitivity 83%, specificity 55%). At 6 months, poorer posterior Star Excursion reach and lower FAAM daily-living score classified 84.8% correctly.",
+    "id": "doherty2016-cai-predictors",
+    "sports": [
+      "general"
+    ],
+    "topics": [
+      "injury",
+      "ankle",
+      "landing",
+      "balance"
+    ],
+    "label": "Doherty 2016"
+  },
+  {
+    "authors": "Weir A, Brukner P, Delahunt E, Ekstrand J, Griffin D, Khan KM, et al.",
+    "year": 2015,
+    "title": "Doha agreement meeting on terminology and definitions in groin pain in athletes",
+    "journal": "Br J Sports Med 49(12):768-774",
+    "type": "consensus statement",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26031643/",
+    "doi": "10.1136/bjsports-2015-094869",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": 24,
+    "evidence": "A",
+    "key_findings": "24 experts, 14 countries. Groin pain classified into (1) defined clinical entities: adductor-related, iliopsoas-related, inguinal-related and pubic-related; (2) hip-related groin pain; (3) other causes. Based on history and examination.",
+    "id": "weir2015-doha-groin",
+    "sports": [
+      "general",
+      "soccer",
+      "aussie-rules"
+    ],
+    "topics": [
+      "injury",
+      "groin",
+      "consensus"
+    ],
+    "label": "Weir 2015"
+  },
+  {
+    "authors": "Whittaker JL, Small C, Maffey L, Emery CA",
+    "year": 2015,
+    "title": "Risk factors for groin injury in sport: an updated systematic review",
+    "journal": "Br J Sports Med 49(12):803-809",
+    "type": "systematic review",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25833903/",
+    "doi": "10.1136/bjsports-2014-094287",
+    "read": "abstract",
+    "studies_pooled": 29,
+    "participants_pooled": null,
+    "evidence": "A",
+    "key_findings": "29 studies, no meta-analysis (heterogeneity). Level 1-2 evidence that previous groin injury, higher level of play, reduced hip adductor strength (absolute and relative to abductors) and lower sport-specific training are associated with groin injury.",
+    "id": "whittaker2015-groin-risk",
+    "sports": [
+      "general",
+      "soccer",
+      "aussie-rules",
+      "hockey"
+    ],
+    "topics": [
+      "injury",
+      "groin",
+      "risk factors"
+    ],
+    "label": "Whittaker 2015"
+  },
+  {
+    "authors": "Serner A, Weir A, Tol JL, Thorborg K, Lanzinger S, Otten R, Hölmich P",
+    "year": 2020,
+    "title": "Return to Sport After Criteria-Based Rehabilitation of Acute Adductor Injuries in Male Athletes: A Prospective Cohort Study",
+    "journal": "Orthop J Sports Med 8(1):2325967119897247",
+    "type": "cohort",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32064292/",
+    "doi": "10.1177/2325967119897247",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": 81,
+    "evidence": "B",
+    "key_findings": "81 male athletes, acute adductor injury, criteria-based programme. MRI grade 0-2: median 13 days to clinically pain-free and 18 days to full team training; grade 3: 55 days pain-free, 78 days full training. 1-year reinjury 8%; reaching the 'clinically pain-free' milestone gave 5% vs 21% reinjury.",
+    "id": "serner2020-adductor-rts",
+    "sports": [
+      "soccer",
+      "general"
+    ],
+    "topics": [
+      "injury",
+      "groin",
+      "adductor",
+      "return to play"
+    ],
+    "label": "Serner 2020"
+  },
+  {
+    "authors": "Crow JF, Pearce AJ, Veale JP, VanderWesthuizen D, Coburn PT, Pizzari T",
+    "year": 2010,
+    "title": "Hip adductor muscle strength is reduced preceding and during the onset of groin pain in elite junior Australian football players",
+    "journal": "J Sci Med Sport 13(2):202-204",
+    "type": "cohort",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19546030/",
+    "doi": "10.1016/j.jsams.2009.03.007",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": 86,
+    "evidence": "B",
+    "key_findings": "86 elite under-age AFL players, weekly hand-held dynamometer adductor tests. 12 (14%) developed groin pain. Their adductor strength fell 5.8% (SD 5.2) the week before pain onset and 11.8% (SD 2.5) in the week of onset; squad average varied by at most 2.6%.",
+    "id": "crow2010-junior-afl-adductor",
+    "sports": [
+      "aussie-rules",
+      "youth"
+    ],
+    "topics": [
+      "injury",
+      "groin",
+      "adductor",
+      "monitoring",
+      "youth"
+    ],
+    "label": "Crow 2010"
+  },
+  {
+    "authors": "Esteve E, Rathleff MS, Vicens-Bordas J, Clausen MB, Hölmich P, Sala L, Thorborg K",
+    "year": 2018,
+    "title": "Preseason Adductor Squeeze Strength in 303 Spanish Male Soccer Athletes: A Cross-sectional Study",
+    "journal": "Orthop J Sports Med 6(1):2325967117747275",
+    "type": "cross-sectional",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29349093/",
+    "doi": "10.1177/2325967117747275",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": 303,
+    "evidence": "B",
+    "key_findings": "303 male soccer players (mean 23 y). Players whose past-season groin pain lasted >6 weeks started the season 11.5% (short-lever) and 15.3% (long-lever) weaker on the adductor squeeze; shorter past pain made no difference after adjustment.",
+    "id": "esteve2018-adductor-squeeze",
+    "sports": [
+      "soccer"
+    ],
+    "topics": [
+      "injury",
+      "groin",
+      "adductor",
+      "testing"
+    ],
+    "label": "Esteve 2018"
+  },
+  {
+    "authors": "Lundgårdh F, Svensson K, Alricsson M",
+    "year": 2020,
+    "title": "Epidemiology of hip and groin injuries in Swedish male first football league",
+    "journal": "Knee Surg Sports Traumatol Arthrosc 28(4):1325-1332",
+    "type": "cohort",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30895331/",
+    "doi": "10.1007/s00167-019-05470-x",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": 1687,
+    "evidence": "B",
+    "key_findings": "1,687 professional players, 5 seasons, 467 hip/groin time-loss injuries: 0.82/1000 h, burden 15.6 days/1000 h. Mostly muscle injuries; kicking and sprinting/running the main causes.",
+    "id": "lundgardh2020-hip-groin-epi",
+    "sports": [
+      "soccer"
+    ],
+    "topics": [
+      "injury",
+      "groin",
+      "epidemiology"
+    ],
+    "label": "Lundgårdh 2020"
+  },
+  {
+    "authors": "Heerey J, Agricola R, Smith A, Kemp J, Pizzari T, King M, Lawrenson P, Scholes M, Crossley K",
+    "year": 2021,
+    "title": "The Size and Prevalence of Bony Hip Morphology Do Not Differ Between Football Players With and Without Hip and/or Groin Pain: Findings From the FORCe Cohort",
+    "journal": "J Orthop Sports Phys Ther 51(3):115-125",
+    "type": "cross-sectional",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33356776/",
+    "doi": "10.2519/jospt.2021.9622",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": 239,
+    "evidence": "B",
+    "key_findings": "184 soccer and Australian football players with >6 months hip/groin pain vs 55 pain-free players. Size and prevalence of bony hip morphology did not differ; cam morphology in 63% of pain-free hips and 71% of symptomatic hips.",
+    "id": "heerey2021-hip-morphology",
+    "sports": [
+      "soccer",
+      "aussie-rules"
+    ],
+    "topics": [
+      "injury",
+      "groin",
+      "hip"
+    ],
+    "label": "Heerey 2021"
+  }
+]
