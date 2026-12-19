@@ -16270,5 +16270,1008 @@
    "reliability"
   ],
   "label": "Staton 2026"
+ },
+ {
+  "authors": "Andersson SH, Bahr R, Clarsen B, Myklebust G",
+  "year": 2017,
+  "title": "Preventing overuse shoulder injuries among throwing athletes: a cluster-randomised controlled trial in 660 elite handball players",
+  "journal": "Br J Sports Med 51(14):1073-1080",
+  "type": "RCT",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/27313171/",
+  "doi": "10.1136/bjsports-2016-096226",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 660,
+  "evidence": "A",
+  "key_findings": "45 elite Norwegian handball teams (660 players). OSTRC Shoulder Injury Prevention Programme (about 10 min, 5 exercises with levels: glenohumeral IR range, ER strength, scapular control, kinetic chain and thoracic mobility) 3x/week in the warm-up for a 7-month season. Shoulder problem prevalence 17% vs 23%: OR 0.72 (95% CI 0.52-0.98), 28% lower risk; substantial problems 5% vs 8%, OR 0.78 (0.53-1.16, not significant). Adults, elite handball.",
+  "id": "andersson2017-ostrc-shoulder-rct",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "shoulder",
+   "injury prevention",
+   "external rotation",
+   "throwing"
+  ],
+  "label": "Andersson 2017"
+ },
+ {
+  "authors": "Al Attar WSA, Faude O, Bizzini M, et al.",
+  "year": 2021,
+  "title": "The FIFA 11+ Shoulder Injury Prevention Program Was Effective in Reducing Upper Extremity Injuries Among Soccer Goalkeepers: A Randomized Controlled Trial",
+  "journal": "Am J Sports Med 49(9):2293-2300",
+  "type": "RCT",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/34138672/",
+  "doi": "10.1177/03635465211021828",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 726,
+  "evidence": "A",
+  "key_findings": "726 amateur soccer goalkeepers randomised; FIFA 11+S before every training for one 6-month season vs usual warm-up. Upper-limb injuries 0.62 vs 1.94 per 1000 h: IRR 0.32 (95% CI 0.27-0.34), 68% fewer; overuse IRR 0.40; recurrent IRR 0.20. Compliance 80% vs 73%. Adults, amateur.",
+  "id": "alattar2021-fifa11s-goalkeepers",
+  "sports": [
+   "soccer"
+  ],
+  "topics": [
+   "shoulder",
+   "injury prevention",
+   "FIFA 11+"
+  ],
+  "label": "Al Attar 2021"
+ },
+ {
+  "authors": "Asker M, Waldén M, Källberg H, Holm LW, Skillgate E",
+  "year": 2020,
+  "title": "Preseason Clinical Shoulder Test Results and Shoulder Injury Rate in Adolescent Elite Handball Players: A Prospective Study",
+  "journal": "J Orthop Sports Phys Ther 50(2):67-74",
+  "type": "cohort",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/31775554/",
+  "doi": "10.2519/jospt.2020.9044",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 344,
+  "evidence": "B",
+  "key_findings": "344 adolescent elite handball players (452 player-seasons, 50% female, about 15-19 y), 48 new shoulder injuries. Girls: isometric ER weakness HRR 2.37 (1.03-5.44), IR weakness HRR 2.44 (1.06-5.61). Boys: scapular dyskinesis HRR 3.43 (1.49-7.92); ER weakness HRR 1.02 (ns). ER/IR ratio <0.75 not significant (girls 0.85, boys 2.0). ROM and joint position sense not associated.",
+  "id": "asker2020-shoulder-tests-adolescent-handball",
+  "sports": [
+   "youth"
+  ],
+  "topics": [
+   "shoulder",
+   "external rotation",
+   "risk factors",
+   "adolescent"
+  ],
+  "label": "Asker 2020"
+ },
+ {
+  "authors": "Clarsen B, Bahr R, Andersson SH, Munk R, Myklebust G",
+  "year": 2014,
+  "title": "Reduced glenohumeral rotation, external rotation weakness and scapular dyskinesis are risk factors for shoulder injuries among elite male handball players: a prospective cohort study",
+  "journal": "Br J Sports Med 48(17):1327-1333",
+  "type": "cohort",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/24948083/",
+  "doi": "10.1136/bjsports-2014-093702",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 206,
+  "evidence": "B",
+  "key_findings": "206 elite male handball players. Season prevalence of shoulder problems 28%, substantial 12%. Risk: obvious scapular dyskinesis OR 8.41 (1.47-48.1), total rotation OR 0.77 per 5 deg, ER strength OR 0.71 per 10 Nm (0.44-0.99).",
+  "id": "clarsen2014-shoulder-risk-handball",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "shoulder",
+   "external rotation",
+   "risk factors"
+  ],
+  "label": "Clarsen 2014"
+ },
+ {
+  "authors": "Andersson SH, Bahr R, Clarsen B, Myklebust G",
+  "year": 2018,
+  "title": "Risk factors for overuse shoulder injuries in a mixed-sex cohort of 329 elite handball players: previous findings could not be confirmed",
+  "journal": "Br J Sports Med 52(18):1191-1198",
+  "type": "cohort",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/28784621/",
+  "doi": "10.1136/bjsports-2017-097648",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 329,
+  "evidence": "B",
+  "key_findings": "329 elite handball players (168 male, 161 female). ER strength (OR 1.05 per 10 N), total rotation and scapular dyskinesis were NOT associated with overuse shoulder injury; greater IR was (OR 1.16 per 5 deg). Earlier risk factors not confirmed.",
+  "id": "andersson2018-shoulder-risk-not-confirmed",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "shoulder",
+   "external rotation",
+   "risk factors"
+  ],
+  "label": "Andersson 2018"
+ },
+ {
+  "authors": "Byram IR, Bushnell BD, Dugger K, et al.",
+  "year": 2010,
+  "title": "Preseason shoulder strength measurements in professional baseball pitchers: identifying players at risk for injury",
+  "journal": "Am J Sports Med 38(7):1375-1382",
+  "type": "cohort",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/20489215/",
+  "doi": "10.1177/0363546509360404",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "B",
+  "key_findings": "Professional pitchers over 5 seasons (2001-2005). Preseason prone ER weakness and supraspinatus weakness associated with in-season throwing injury needing surgery; prone ER/IR ratio associated with shoulder injury (P = .037). Adults, handheld dynamometer.",
+  "id": "byram2010-er-strength-pitchers",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "shoulder",
+   "external rotation",
+   "risk factors",
+   "throwing"
+  ],
+  "label": "Byram 2010"
+ },
+ {
+  "authors": "Reinold MM, Wilk KE, Fleisig GS, et al.",
+  "year": 2004,
+  "title": "Electromyographic analysis of the rotator cuff and deltoid musculature during common shoulder external rotation exercises",
+  "journal": "J Orthop Sports Phys Ther 34(7):385-394",
+  "type": "cross-sectional",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/15296366/",
+  "doi": "10.2519/jospt.2004.34.7.385",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 10,
+  "evidence": "C",
+  "key_findings": "10 healthy adults, fine-wire EMG, 7 ER exercises. Side-lying ER at 0 deg gave the highest infraspinatus (62% MVIC) and teres minor (67% MVIC) activity; prone horizontal abduction at 100 deg with full ER gave the highest supraspinatus activity.",
+  "id": "reinold2004-er-exercise-emg",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "shoulder",
+   "external rotation",
+   "EMG",
+   "exercise selection"
+  ],
+  "label": "Reinold 2004"
+ },
+ {
+  "authors": "Cools AM, Dewitte V, Lanszweert F, et al.",
+  "year": 2007,
+  "title": "Rehabilitation of scapular muscle balance: which exercises to prescribe?",
+  "journal": "Am J Sports Med 35(10):1744-1751",
+  "type": "cross-sectional",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/17606671/",
+  "doi": "10.1177/0363546507303560",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 45,
+  "evidence": "C",
+  "key_findings": "45 healthy adults, surface EMG on 12 scapular exercises. Side-lying ER, side-lying forward flexion, prone horizontal abduction with ER and prone extension gave the best (lowest) upper/lower and upper/middle trapezius ratios.",
+  "id": "cools2007-scapular-exercise-emg",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "shoulder",
+   "scapula",
+   "EMG",
+   "exercise selection"
+  ],
+  "label": "Cools 2007"
+ },
+ {
+  "authors": "Maenhout A, Van Praet K, Pizzi L, Van Herzeele M, Cools A",
+  "year": 2010,
+  "title": "Electromyographic analysis of knee push up plus variations: what is the influence of the kinetic chain on scapular muscle activity?",
+  "journal": "Br J Sports Med 44(14):1010-1015",
+  "type": "cross-sectional",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/19752153/",
+  "doi": "10.1136/bjsm.2009.062810",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 32,
+  "evidence": "C",
+  "key_findings": "32 active adults. Standard knee push-up plus, with homolateral leg extension, on a wobble board with leg extension, and one-handed versions had low upper trapezius/serratus anterior ratios. Wobble board did not raise serratus activity; homolateral leg extension raised serratus, heterolateral raised lower trapezius.",
+  "id": "maenhout2010-push-up-plus-emg",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "push-up",
+   "scapula",
+   "EMG"
+  ],
+  "label": "Maenhout 2010"
+ },
+ {
+  "authors": "Sakata J, Nakamura E, Suzuki T, et al.",
+  "year": 2019,
+  "title": "Throwing Injuries in Youth Baseball Players: Can a Prevention Program Help? A Randomized Controlled Trial",
+  "journal": "Am J Sports Med 47(11):2709-2716",
+  "type": "RCT",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/31336051/",
+  "doi": "10.1177/0363546519861378",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 237,
+  "evidence": "B",
+  "key_findings": "16 teams, 237 players aged 9-11 y. Warm-up of 5 stretching, 2 dynamic mobility and 2 balance exercises for 12 months: shoulder/elbow injuries 1.7 vs 3.1 per 1000 athlete-exposures (HR 1.94, 95% CI 1.18-3.21 for control vs intervention). Ball speed tended to improve.",
+  "id": "sakata2019-youth-baseball-prevention-rct",
+  "sports": [
+   "youth"
+  ],
+  "topics": [
+   "shoulder",
+   "injury prevention",
+   "throwing",
+   "children"
+  ],
+  "label": "Sakata 2019"
+ },
+ {
+  "authors": "Hoppe MW, Brochhagen J, Tischer T, Beitzel K, Seil R, Grim C",
+  "year": 2022,
+  "title": "Risk factors and prevention strategies for shoulder injuries in overhead sports: an updated systematic review",
+  "journal": "J Exp Orthop 9:78",
+  "type": "systematic review",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9378805/",
+  "doi": "10.1186/s40634-022-00493-9",
+  "read": "full text",
+  "studies_pooled": 9,
+  "participants_pooled": null,
+  "evidence": "A",
+  "key_findings": "9 studies (7 cohorts, 2 RCTs), 6 in youth. Moderate evidence for playing position, sex, shoulder rotational strength, scapular dyskinesis and prevention programmes. ER range deficit linked to 2.2x injury and 4.0x surgery risk in pro pitchers; IR and total range deficits not linked. Andersson 2017: 17% vs 23% shoulder problems.",
+  "id": "hoppe2022-overhead-shoulder-sr",
+  "sports": [
+   "general",
+   "youth"
+  ],
+  "topics": [
+   "shoulder",
+   "risk factors",
+   "injury prevention"
+  ],
+  "label": "Hoppe 2022"
+ },
+ {
+  "authors": "Rodríguez-Perea Á, Reyes-Ferrada W, Jerez-Mayorga D, et al.",
+  "year": 2023,
+  "title": "Core training and performance: a systematic review with meta-analysis",
+  "journal": "Biol Sport 40(4):975-992",
+  "type": "meta-analysis",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/37867742/",
+  "doi": "10.5114/biolsport.2023.123319",
+  "read": "abstract",
+  "studies_pooled": 21,
+  "participants_pooled": null,
+  "evidence": "A",
+  "key_findings": "21 RCTs, healthy people >12 y, core programmes >=4 weeks. Balance ES 1.17; vertical jump ES 0.69; horizontal jump ES 0.84; throwing/hitting velocity ES 0.30 (not significant, p = 0.14); throw/hit distance ES 3.42 (p = 0.03).",
+  "id": "rodriguezperea2023-core-training-ma",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "core",
+   "trunk",
+   "performance"
+  ],
+  "label": "Rodríguez-Perea 2023"
+ },
+ {
+  "authors": "Dong K, Yu T, Chun B",
+  "year": 2023,
+  "title": "Effects of Core Training on Sport-Specific Performance of Athletes: A Meta-Analysis of Randomized Controlled Trials",
+  "journal": "Behav Sci (Basel) 13(2):148",
+  "type": "meta-analysis",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/36829378/",
+  "doi": "10.3390/bs13020148",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "A",
+  "key_findings": "RCTs in athletes: core training had almost no effect on power and speed, a medium non-significant effect on agility, and large effects on core endurance and balance. Little effect on sport-specific performance.",
+  "id": "dong2023-core-training-athletes-ma",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "core",
+   "trunk",
+   "performance"
+  ],
+  "label": "Dong 2023"
+ },
+ {
+  "authors": "Reed CA, Ford KR, Myer GD, Hewett TE",
+  "year": 2012,
+  "title": "The effects of isolated and integrated 'core stability' training on athletic performance measures: a systematic review",
+  "journal": "Sports Med 42(8):697-706",
+  "type": "systematic review",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/22784233/",
+  "doi": "10.2165/11633450-000000000-00000",
+  "read": "abstract",
+  "studies_pooled": 24,
+  "participants_pooled": null,
+  "evidence": "A",
+  "key_findings": "24 studies. Core work was usually part of a wider programme; targeted core stability training gave marginal benefits to athletic performance, with conflicting findings and no standard measures.",
+  "id": "reed2012-core-stability-sr",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "core",
+   "trunk",
+   "performance"
+  ],
+  "label": "Reed 2012"
+ },
+ {
+  "authors": "McGill SM, Childs A, Liebenson C",
+  "year": 1999,
+  "title": "Endurance times for low back stabilization exercises: clinical targets for testing and training from a normal database",
+  "journal": "Arch Phys Med Rehabil 80(8):941-944",
+  "type": "reliability study",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/10453772/",
+  "doi": "10.1016/s0003-9993(99)90087-4",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 75,
+  "evidence": "B",
+  "key_findings": "75 young healthy adults (31 men, 44 women). Side bridge held for 65% of extensor time and 99% of flexor time in men; 39% and 79% in women. Women longer extensor times. Reliability >0.97 over 5 days and 8 weeks. Proposed ratio targets.",
+  "id": "mcgill1999-torso-endurance-norms",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "core",
+   "side plank",
+   "trunk endurance",
+   "norms"
+  ],
+  "label": "McGill 1999"
+ },
+ {
+  "authors": "Evans K, Refshauge KM, Adams R",
+  "year": 2007,
+  "title": "Trunk muscle endurance tests: reliability, and gender differences in athletes",
+  "journal": "J Sci Med Sport 10(6):447-455",
+  "type": "reliability study",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/17141568/",
+  "doi": "10.1016/j.jsams.2006.09.003",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "B",
+  "key_findings": "Australian study. Side bridge and trunk flexor endurance tests had high intra- and inter-rater reliability but large SEM. Elite female athletes held the side bridge for less time than males; extensor times were equal.",
+  "id": "evans2007-trunk-endurance-athletes",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "core",
+   "side plank",
+   "trunk endurance",
+   "reliability"
+  ],
+  "label": "Evans 2007"
+ },
+ {
+  "authors": "Dejanovic A, Cambridge ED, McGill S",
+  "year": 2014,
+  "title": "Isometric torso muscle endurance profiles in adolescents aged 15-18: normative values for age and gender differences",
+  "journal": "Ann Hum Biol 41(2):153-158",
+  "type": "cross-sectional",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/24112076/",
+  "doi": "10.3109/03014460.2013.837508",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 294,
+  "evidence": "B",
+  "key_findings": "294 Serbian high-school students aged 15-18 (178 male): percentiles for Biering-Sørensen, flexor and left/right side bridge. Males had higher lateral (side bridge) endurance than females; adolescents had higher endurance than children and adults. Table values not read.",
+  "id": "dejanovic2014-torso-endurance-adolescents",
+  "sports": [
+   "youth"
+  ],
+  "topics": [
+   "core",
+   "side plank",
+   "trunk endurance",
+   "norms",
+   "adolescent"
+  ],
+  "label": "Dejanovic 2014"
+ },
+ {
+  "authors": "De Blaiser C, Roosen P, Willems T, et al.",
+  "year": 2018,
+  "title": "Is core stability a risk factor for lower extremity injuries in an athletic population? A systematic review",
+  "journal": "Phys Ther Sport 30:48-56",
+  "type": "systematic review",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/29246794/",
+  "doi": "10.1016/j.ptsp.2017.08.076",
+  "read": "abstract",
+  "studies_pooled": 9,
+  "participants_pooled": null,
+  "evidence": "A",
+  "key_findings": "9 studies. Core strength, proprioception and neuromuscular control linked to lower-limb injury (preliminary); conflicting evidence for core endurance as a risk factor.",
+  "id": "deblaiser2018-core-stability-injury-sr",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "core",
+   "injury",
+   "risk factors"
+  ],
+  "label": "De Blaiser 2018"
+ },
+ {
+  "authors": "Prieske O, Muehlbauer T, Borde R, et al.",
+  "year": 2016,
+  "title": "Neuromuscular and athletic performance following core strength training in elite youth soccer: Role of instability",
+  "journal": "Scand J Med Sci Sports 26(1):48-56",
+  "type": "RCT",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/25559249/",
+  "doi": "10.1111/sms.12403",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 39,
+  "evidence": "B",
+  "key_findings": "39 elite male youth soccer players (17 y), 9 weeks, 2-3x/week core strength training on stable vs unstable surfaces plus soccer. Both groups improved trunk extensor strength (5%), 10-20 m sprint (3%) and kicking (1%); no difference between stable and unstable. No non-core control group.",
+  "id": "prieske2016-core-instability-youth-soccer",
+  "sports": [
+   "soccer",
+   "youth"
+  ],
+  "topics": [
+   "core",
+   "youth",
+   "instability"
+  ],
+  "label": "Prieske 2016"
+ },
+ {
+  "authors": "Steffens D, Maher CG, Pereira LS, et al.",
+  "year": 2016,
+  "title": "Prevention of Low Back Pain: A Systematic Review and Meta-analysis",
+  "journal": "JAMA Intern Med 176(2):199-208",
+  "type": "meta-analysis",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/26752509/",
+  "doi": "10.1001/jamainternmed.2015.7431",
+  "read": "abstract",
+  "studies_pooled": 21,
+  "participants_pooled": 30850,
+  "evidence": "A",
+  "key_findings": "21 RCTs, 30,850 adults. Exercise plus education reduced LBP episodes RR 0.55 (0.41-0.74, moderate quality); exercise alone RR 0.65 (0.50-0.86, low to very low quality). Education alone, back belts and insoles had no effect.",
+  "id": "steffens2016-lbp-prevention-ma",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "low back pain",
+   "injury prevention",
+   "core"
+  ],
+  "label": "Steffens 2016"
+ },
+ {
+  "authors": "Huxel Bliven KC, Anderson BE",
+  "year": 2013,
+  "title": "Core stability training for injury prevention",
+  "journal": "Sports Health 5(6):514-522",
+  "type": "narrative review",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/24427426/",
+  "doi": "10.1177/1941738113481200",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "C",
+  "key_findings": "Definitive evidence linking core instability and injury is lacking; multifaceted prevention programmes that include core work appear to reduce lower-limb injury. Moderate evidence of altered core recruitment and injury risk.",
+  "id": "huxelbliven2013-core-injury-review",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "core",
+   "injury prevention"
+  ],
+  "label": "Huxel Bliven 2013"
+ },
+ {
+  "authors": "Noll M, Kjaer P, Mendonça CR, Wedderkopp N",
+  "year": 2022,
+  "title": "Motor performance and back pain in children and adolescents: A systematic review",
+  "journal": "Eur J Pain 26(1):77-102",
+  "type": "systematic review",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/34365693/",
+  "doi": "10.1002/ejp.1850",
+  "read": "abstract",
+  "studies_pooled": 25,
+  "participants_pooled": null,
+  "evidence": "A",
+  "key_findings": "25 studies, ages 6-19. Overall motor performance (flexibility, endurance, strength, aerobic, balance, speed) was not associated with back pain; only trunk extensor endurance was associated with less back pain (moderate quality). Most evidence low or very low quality.",
+  "id": "noll2022-motor-performance-back-pain-youth",
+  "sports": [
+   "youth"
+  ],
+  "topics": [
+   "low back pain",
+   "core",
+   "trunk endurance",
+   "adolescent"
+  ],
+  "label": "Noll 2022"
+ },
+ {
+  "authors": "Potthoff T, de Bruin ED, Rosser S, Humphreys BK, Wirth B",
+  "year": 2018,
+  "title": "A systematic review on quantifiable physical risk factors for non-specific adolescent low back pain",
+  "journal": "J Pediatr Rehabil Med 11(2):79-94",
+  "type": "systematic review",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/30010152/",
+  "doi": "10.3233/PRM-170526",
+  "read": "abstract",
+  "studies_pooled": 22,
+  "participants_pooled": null,
+  "evidence": "B",
+  "key_findings": "22 mostly cross-sectional studies, ages 10-18. Trunk muscle endurance seemed associated with adolescent LBP; trunk strength and spinal flexibility less clear. Needs prospective studies.",
+  "id": "potthoff2018-adolescent-lbp-risk-sr",
+  "sports": [
+   "youth"
+  ],
+  "topics": [
+   "low back pain",
+   "trunk endurance",
+   "adolescent"
+  ],
+  "label": "Potthoff 2018"
+ },
+ {
+  "authors": "Calatayud J, Borreani S, Colado JC, et al.",
+  "year": 2015,
+  "title": "Bench press and push-up at comparable levels of muscle activity results in similar strength gains",
+  "journal": "J Strength Cond Res 29(1):246-253",
+  "type": "RCT",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/24983847/",
+  "doi": "10.1519/JSC.0000000000000589",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 30,
+  "evidence": "B",
+  "key_findings": "30 trained university students. 6RM bench press vs 6RM elastic-band push-up for 5 weeks: similar EMG and similar gains in 1RM and 6RM bench press (13.7-22.2%).",
+  "id": "calatayud2015-pushup-vs-bench",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "push-up",
+   "bench press",
+   "strength"
+  ],
+  "label": "Calatayud 2015"
+ },
+ {
+  "authors": "Kotarsky CJ, Christensen BK, Miller JS, Hackney KJ",
+  "year": 2018,
+  "title": "Effect of Progressive Calisthenic Push-up Training on Muscle Strength and Thickness",
+  "journal": "J Strength Cond Res 32(3):651-659",
+  "type": "RCT",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/29466268/",
+  "doi": "10.1519/JSC.0000000000002345",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 23,
+  "evidence": "B",
+  "key_findings": "23 moderately trained men, 3x/week for 4 weeks: progressive push-up variations improved bench press 1RM like bench training; push-up progression improved more with push-up training. No change in muscle thickness or med-ball put.",
+  "id": "kotarsky2018-pushup-progression",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "push-up",
+   "progression",
+   "strength"
+  ],
+  "label": "Kotarsky 2018"
+ },
+ {
+  "authors": "Youdas JW, Amundson CL, Cicero KS, et al.",
+  "year": 2010,
+  "title": "Surface electromyographic activation patterns and elbow joint motion during a pull-up, chin-up, or perfect-pullup rotational exercise",
+  "journal": "J Strength Cond Res 24(12):3404-3414",
+  "type": "cross-sectional",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/21068680/",
+  "doi": "10.1519/JSC.0b013e3181f1598c",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 25,
+  "evidence": "C",
+  "key_findings": "25 adults. Latissimus dorsi 117-130% MVIC, biceps 78-96%, infraspinatus 71-79%, lower trapezius 45-56%. Chin-up: more pectoralis major and biceps; pull-up: more lower trapezius.",
+  "id": "youdas2010-pullup-chinup-emg",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "chin-up",
+   "pull-up",
+   "EMG"
+  ],
+  "label": "Youdas 2010"
+ },
+ {
+  "authors": "Fenwick CM, Brown SH, McGill SM",
+  "year": 2009,
+  "title": "Comparison of different rowing exercises: trunk muscle activation and lumbar spine motion, load, and stiffness",
+  "journal": "J Strength Cond Res 23(5):1408-1417",
+  "type": "cross-sectional",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/19620925/",
+  "doi": "10.1519/JSC.0b013e3181b07334",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 7,
+  "evidence": "C",
+  "key_findings": "7 healthy men. Inverted row: highest latissimus, upper-back and hip extensor activation with the lowest lumbar spine load. Standing bent-over row: largest spine load. One-arm cable row challenged trunk torsion.",
+  "id": "fenwick2009-rowing-spine-load",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "row",
+   "spine load",
+   "EMG"
+  ],
+  "label": "Fenwick 2009"
+ },
+ {
+  "authors": "Carballo-Afonso R, Blanco-Martínez N, Varela S, Diz-Gómez JC, Ayán-Pérez C",
+  "year": 2026,
+  "title": "Reliability and validity of the 90° push-up test in children and adolescents: A systematic review and meta-analysis",
+  "journal": "Int J Sports Sci Coach 21(5):3482-3496",
+  "type": "meta-analysis",
+  "url": "https://doi.org/10.1177/17479541261443480",
+  "doi": "10.1177/17479541261443480",
+  "read": "abstract",
+  "studies_pooled": 9,
+  "participants_pooled": 884,
+  "evidence": "A",
+  "key_findings": "14 studies (9 pooled, 884 youth). Test-retest ICC 0.909 (95% CI 0.842-0.948), heterogeneity I2 92%. Inter-rater and absolute reliability scarce; only one criterion study (vs bench 1RM) with a low association. Limited evidence on measurement error limits use for tracking change.",
+  "id": "carballoafonso2026-pushup-test-youth-sr",
+  "sports": [
+   "youth"
+  ],
+  "topics": [
+   "push-up",
+   "testing",
+   "reliability",
+   "youth"
+  ],
+  "label": "Carballo-Afonso 2026"
+ },
+ {
+  "authors": "Lubans DR, Morgan P, Callister R, et al.",
+  "year": 2011,
+  "title": "Test-retest reliability of a battery of field-based health-related fitness measures for adolescents",
+  "journal": "J Sports Sci 29(7):685-693",
+  "type": "reliability study",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/21391082/",
+  "doi": "10.1080/02640414.2010.551215",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 68,
+  "evidence": "B",
+  "key_findings": "68 Australian adolescents (14.8 y), 1 week apart. Muscular fitness tests had high systematic error; 90° push-up CV 21.4% in girls; boys' muscular-fitness CVs 9.0-26.5%. Needs extensive familiarisation.",
+  "id": "lubans2011-fitness-test-reliability-adolescents",
+  "sports": [
+   "youth"
+  ],
+  "topics": [
+   "push-up",
+   "testing",
+   "reliability",
+   "adolescent"
+  ],
+  "label": "Lubans 2011"
+ },
+ {
+  "authors": "O'Keeffe BT, Donnelly AE, MacDonncha C",
+  "year": 2020,
+  "title": "Test-Retest Reliability of Student-Administered Health-Related Fitness Tests in School Settings",
+  "journal": "Pediatr Exerc Sci 32(1):48-57",
+  "type": "reliability study",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/31783371/",
+  "doi": "10.1123/pes.2019-0166",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 86,
+  "evidence": "B",
+  "key_findings": "86 Irish 13-year-olds. After familiarisation ICCs >=0.80 for all tests incl. plank hold and 90° push-up; CV <10% for all tests except the 90° push-up (24.3%).",
+  "id": "okeeffe2020-school-fitness-reliability",
+  "sports": [
+   "youth"
+  ],
+  "topics": [
+   "push-up",
+   "plank",
+   "testing",
+   "reliability"
+  ],
+  "label": "O'Keeffe 2020"
+ },
+ {
+  "authors": "Gillen ZM, Miramonti AA, McKay BD, et al.",
+  "year": 2018,
+  "title": "Reliability and Sensitivity of the Power Push-up Test for Upper-Body Strength and Power in 6-15-Year-Old Male Athletes",
+  "journal": "J Strength Cond Res 32(1):83-96",
+  "type": "reliability study",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/29084096/",
+  "doi": "10.1519/JSC.0000000000002313",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 68,
+  "evidence": "B",
+  "key_findings": "68 boys 6-15 y on a force plate. Peak force reliable (ICC >=0.84) from the knees at 10-15 y and from the toes at 12-15 y; CV up to 19%. Power measures and all measures at 6-9 y not reliable (ICC <=0.74). RFD reliable at 12-15 y but CV 30-38%.",
+  "id": "gillen2018-power-pushup-youth",
+  "sports": [
+   "youth"
+  ],
+  "topics": [
+   "push-up",
+   "force plate",
+   "testing",
+   "reliability"
+  ],
+  "label": "Gillen 2018"
+ },
+ {
+  "authors": "Sánchez-Moreno M, Rodríguez-Rosell D, Pareja-Blanco F, Mora-Custodio R, González-Badillo JJ",
+  "year": 2017,
+  "title": "Movement Velocity as Indicator of Relative Intensity and Level of Effort Attained During the Set in Pull-Up Exercise",
+  "journal": "Int J Sports Physiol Perform 12(10):1378-1384",
+  "type": "reliability study",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/28338365/",
+  "doi": "10.1123/ijspp.2016-0791",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 52,
+  "evidence": "B",
+  "key_findings": "52 men (26.5 y). Mean propulsive velocity vs %1RM r = -0.96; velocity at 1RM 0.20 m/s, stable after 12 weeks of training. % velocity loss in a set predicts % reps done (R2 0.88).",
+  "id": "sanchezmoreno2017-pullup-velocity",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "pull-up",
+   "VBT",
+   "velocity"
+  ],
+  "label": "Sánchez-Moreno 2017"
+ },
+ {
+  "authors": "Hadjisavvas S, Efstathiou MA, Themistocleous IC, et al.",
+  "year": 2024,
+  "title": "Can resistance training improve throwing performance in handball players? A Systematic review and meta-analysis",
+  "journal": "BMC Sports Sci Med Rehabil 16(1):85",
+  "type": "meta-analysis",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/38627851/",
+  "doi": "10.1186/s13102-024-00872-y",
+  "read": "abstract",
+  "studies_pooled": 30,
+  "participants_pooled": 727,
+  "evidence": "A",
+  "key_findings": "30 studies, 727 handball players. Resistance training improved jump-throw (ES 1.13), running-throw (1.76) and standing-throw velocity (1.10). Barbell compound lifts gave the most robust effects; elastic bands, med balls and core training not significant or too few studies.",
+  "id": "hadjisavvas2024-rt-throwing-handball-ma",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "throwing",
+   "resistance training",
+   "upper body"
+  ],
+  "label": "Hadjisavvas 2024"
+ },
+ {
+  "authors": "Petruzela J, Papla M, Stastny P",
+  "year": 2023,
+  "title": "Conditioning Strategies for Improving Handball Throwing Velocity: A Systematic Review and Meta-Analyses",
+  "journal": "J Hum Kinet 87:189-200",
+  "type": "meta-analysis",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/37229399/",
+  "doi": "10.5114/jhk/162017",
+  "read": "abstract",
+  "studies_pooled": 13,
+  "participants_pooled": 174,
+  "evidence": "A",
+  "key_findings": "13 studies, 174 mostly elite male players. Resistance training most effective for throwing velocity (d >0.7); core training small effect (d 0.35).",
+  "id": "petruzela2023-handball-throwing-ma",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "throwing",
+   "core",
+   "resistance training"
+  ],
+  "label": "Petruzela 2023"
+ },
+ {
+  "authors": "Nealon AR, Cook JL",
+  "year": 2018,
+  "title": "Trunk Side Strain Has a High Incidence in First-Class Cricket Fast Bowlers in Australia and England",
+  "journal": "Clin J Sport Med 28(3):284-288",
+  "type": "cohort",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/28742615/",
+  "doi": "10.1097/JSM.0000000000000450",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 207,
+  "evidence": "B",
+  "key_findings": "207 first-class fast bowlers (retrospective). Over half had at least one side strain; 77% of first injuries at age 24 or under; 30% recurred, mostly within 2 years. Not associated with side bridge endurance, trunk lateral flexion range, height or bowling arm; associated with volume of first-class cricket.",
+  "id": "nealon2018-side-strain-cricket",
+  "sports": [
+   "cricket"
+  ],
+  "topics": [
+   "side strain",
+   "trunk",
+   "side plank",
+   "injury"
+  ],
+  "label": "Nealon 2018"
+ },
+ {
+  "authors": "Ekstrom RA, Donatelli RA, Carp KC",
+  "year": 2007,
+  "title": "Electromyographic analysis of core trunk, hip, and thigh muscles during 9 rehabilitation exercises",
+  "journal": "J Orthop Sports Phys Ther 37(12):754-762",
+  "type": "cross-sectional",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/18560185/",
+  "doi": "10.2519/jospt.2007.2471",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 30,
+  "evidence": "C",
+  "key_findings": "30 healthy adults. Side bridge activated gluteus medius and external oblique enough (>45% MVIC) to be a strengthening exercise; prone bridge and most others <45% MVIC (endurance/stability).",
+  "id": "ekstrom2007-core-exercise-emg",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "side plank",
+   "core",
+   "EMG"
+  ],
+  "label": "Ekstrom 2007"
+ },
+ {
+  "authors": "Saeterbakken AH, Fimland MS",
+  "year": 2013,
+  "title": "Effects of body position and loading modality on muscle activity and strength in shoulder presses",
+  "journal": "J Strength Cond Res 27(7):1824-1831",
+  "type": "cross-sectional",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/23096062/",
+  "doi": "10.1519/JSC.0b013e318276b873",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 15,
+  "evidence": "C",
+  "key_findings": "15 men. Standing dumbbell press: highest deltoid EMG but lowest 1RM (about 7% below standing barbell, 10% below seated dumbbell). Seated pressing reduced posterior deltoid activity about 25%.",
+  "id": "saeterbakken2013-shoulder-press-emg",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "overhead press",
+   "EMG",
+   "strength"
+  ],
+  "label": "Saeterbakken 2013"
+ },
+ {
+  "authors": "Juan-Recio C, Prat-Luri A, Rondón-Espinosa H, Barbado D, Vera-Garcia FJ",
+  "year": 2025,
+  "title": "Effect of Body Position and Support Surface on the Postural Control Challenge During the Pallof Press Exercise: A Smartphone Accelerometer-Based Study",
+  "journal": "Medicina (Kaunas) 61(2):312",
+  "type": "cross-sectional",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/40005429/",
+  "doi": "10.3390/medicina61020312",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 12,
+  "evidence": "C",
+  "key_findings": "12 active adults, 5 isometric Pallof variations. Pelvic acceleration (difficulty): kneeling on foam 0.17, feet together on floor 0.22, tandem on floor 0.31, feet together on hemisphere ball 0.55, tandem on ball 0.61 m/s2. No sex difference.",
+  "id": "juanrecio2025-pallof-variations",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "Pallof press",
+   "core",
+   "progression"
+  ],
+  "label": "Juan-Recio 2025"
+ },
+ {
+  "authors": "Mullane M, Turner AN, Bishop C",
+  "year": 2020,
+  "title": "The Pallof Press",
+  "journal": "Strength Cond J 43(2):121-128",
+  "type": "narrative review",
+  "url": "https://doi.org/10.1519/SSC.0000000000000596",
+  "doi": "10.1519/SSC.0000000000000596",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "C",
+  "key_findings": "Practitioner article: Pallof press as a transverse-plane (anti-rotation) core exercise; coaching points by position and a progression/regression continuum. No outcome data.",
+  "id": "mullane2020-pallof-press",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "Pallof press",
+   "core",
+   "coaching"
+  ],
+  "label": "Mullane 2020"
+ },
+ {
+  "authors": "Lenz A, Johnson L, Riederer M, Provance A",
+  "year": 2026,
+  "title": "Little league shoulder revisited: a systematic review of the last decade",
+  "journal": "Br Med Bull 160(1):ldag044",
+  "type": "systematic review",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/42969580/",
+  "doi": "10.1093/bmb/ldag044",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "B",
+  "key_findings": "Proximal humeral physeal stress injury mainly in skeletally immature male overhead athletes aged 11-15. Risk: early specialisation, multiple teams, poor rest. Throwing stopped 2-4 months then graded return gives good short-term outcomes. Prevention: pitch counts, rest, mechanics, delayed specialisation.",
+  "id": "lenz2026-little-league-shoulder-sr",
+  "sports": [
+   "youth"
+  ],
+  "topics": [
+   "shoulder",
+   "growth plate",
+   "throwing",
+   "junior"
+  ],
+  "label": "Lenz 2026"
+ },
+ {
+  "authors": "Heyworth BE, Kramer DE, Martin DJ, et al.",
+  "year": 2016,
+  "title": "Trends in the Presentation, Management, and Outcomes of Little League Shoulder",
+  "journal": "Am J Sports Med 44(6):1431-1438",
+  "type": "cohort",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/26983458/",
+  "doi": "10.1177/0363546516632744",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 95,
+  "evidence": "C",
+  "key_findings": "95 cases (mean 13.1 y, range 8-16); 97% baseball, 3% tennis. Symptoms resolved in 2.6 months on average; return to competition 4.2 months; recurrence 7%.",
+  "id": "heyworth2016-little-league-shoulder",
+  "sports": [
+   "youth",
+   "tennis"
+  ],
+  "topics": [
+   "shoulder",
+   "growth plate",
+   "junior"
+  ],
+  "label": "Heyworth 2016"
  }
 ]
