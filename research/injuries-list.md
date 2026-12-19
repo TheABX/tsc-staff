@@ -8,12 +8,12 @@ middle distance) and in juniors.
 - [x] acl-injury — 2026-12-19, 39 sources
 - [x] lateral-ankle-sprain — 2026-12-19, 27 sources
 - [x] groin-pain-adductor — 2026-12-19, 16 sources
-- [ ] calf-strain
-- [ ] patellar-tendinopathy
-- [ ] achilles-tendinopathy
-- [ ] lumbar-stress-fracture-fast-bowlers
-- [ ] bone-stress-injury-runners
-- [ ] shoulder-throwing-injuries
+- [x] calf-strain
+- [x] patellar-tendinopathy
+- [x] achilles-tendinopathy
+- [x] lumbar-stress-fracture-fast-bowlers
+- [x] bone-stress-injury-runners
+- [x] shoulder-throwing-injuries
 - [ ] concussion-return-to-sport (TSP role: graded exercise, refer)
 
 ## Juniors and growth

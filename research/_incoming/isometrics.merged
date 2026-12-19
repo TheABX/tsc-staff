@@ -1,0 +1,1074 @@
+[
+  {
+    "authors": "Till K, Morris R, Stokes K, Trewartha G, Twist C, Dobbin N, Hunwicks R, Jones B",
+    "year": 2018,
+    "title": "Validity of an Isometric Midthigh Pull Dynamometer in Male Youth Athletes",
+    "journal": "J Strength Cond Res 32(2):490-493",
+    "type": "reliability study",
+    "url": "https://eprints.leedsbeckett.ac.uk/id/eprint/4219/",
+    "doi": "10.1519/JSC.0000000000002324",
+    "read": "full text",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "B",
+    "key_findings": "22 rugby league boys (15.3 y, 77 kg). Chain-and-bar IMTP dynamometer (pull only) vs 1000 Hz force plate. Dynamometer read 32.4% below gross plate peak force and 10.0% below plate peak force minus body weight (net); typical error of estimate 8.1-8.9%; r = 0.90. Within-session CV 6.0% (dynamometer, ICC 0.91) vs 4.3% (plate, ICC 0.94). Authors: ranks athletes well but under-reads; not a valid substitute for plate peak force without correction.",
+    "id": "till2018-imtp-dynamometer-youth",
+    "sports": [
+      "youth",
+      "general"
+    ],
+    "topics": [
+      "testing",
+      "IMTP",
+      "load cell",
+      "validity",
+      "reliability"
+    ],
+    "label": "Till 2018"
+  },
+  {
+    "authors": "James LP, Roberts LA, Haff GG, Kelly VG, Beckman EM",
+    "year": 2017,
+    "title": "Validity and Reliability of a Portable Isometric Mid-Thigh Clean Pull",
+    "journal": "J Strength Cond Res 31(5):1378-1386",
+    "type": "reliability study",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28415068/",
+    "doi": "10.1519/JSC.0000000000001201",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "B",
+    "key_findings": "15 resistance-trained men. Portable IMTP with a single-axis load cell vs force plate. Load-cell peak force: between-session CV 3.1%, ICC 0.96; validity CV 9.2%, ICC 0.88, but values differed significantly from the plate (p < 0.0001). Other force-time variables (RFD etc.) were neither valid nor reliable on the load cell. Comfort 2019 summarises it as ~8% under-read.",
+    "id": "james2017-imtp-loadcell",
+    "sports": [
+      "general"
+    ],
+    "topics": [
+      "testing",
+      "IMTP",
+      "load cell",
+      "validity",
+      "reliability"
+    ],
+    "label": "James 2017"
+  },
+  {
+    "authors": "Montoro-Bombu R, Branquinho Gomes B, Santos A, Rama L",
+    "year": 2023,
+    "title": "Validity and Reliability of a Load Cell Sensor-Based Device for Assessment of the Isometric Mid-Thigh Pull Test",
+    "journal": "Sensors (Basel) 23(13):5832",
+    "type": "reliability study",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10346244/",
+    "doi": "10.3390/s23135832",
+    "read": "full text",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "B",
+    "key_findings": "42 sport-science students (28 M, 14 F, 24.7 y). Smart Traction load cell (125 Hz) vs Kistler plate at 125 Hz, same pulls. Peak force 1473 vs 1475 N, bias ~1.7 N, limits of agreement -51 to +48 N, ICC 0.96, CV 6.3%; RFD ICC 0.98, CV 8.1%. Paper does not state whether plate force was net or gross. Shows good agreement is possible with a well-aligned load cell.",
+    "id": "montorobombu2023-imtp-loadcell",
+    "sports": [
+      "general"
+    ],
+    "topics": [
+      "testing",
+      "IMTP",
+      "load cell",
+      "validity"
+    ],
+    "label": "Montoro-Bombu 2023"
+  },
+  {
+    "authors": "Comfort P, Dos'Santos T, Beckham GK, Stone MH, Guppy SN, Haff GG",
+    "year": 2019,
+    "title": "Standardization and Methodological Considerations for the Isometric Midthigh Pull",
+    "journal": "Strength Cond J 41(2):57-79",
+    "type": "narrative review",
+    "url": "https://e-space.mmu.ac.uk/626030",
+    "doi": "10.1519/SSC.0000000000000433",
+    "read": "full text",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "C",
+    "key_findings": "Protocol consensus: knee 120-135 deg and hip 140-150 deg (self-selected posture most reliable); straps; warm-up pulls at 50/75/90% effort; cue 'push the feet into the ground as fast and hard as possible'; minimal pre-tension (reject >50 N change in quiet standing); at least 2 good trials, more until peaks are within 250 N; >=1000 Hz for early force (e.g. F50/F100). Strain-gauge/load-cell systems under-read peak force by ~8-10% and do not give usable RFD. Always report net vs gross and scaling.",
+    "id": "comfort2019-imtp-standards",
+    "sports": [
+      "general"
+    ],
+    "topics": [
+      "testing",
+      "IMTP",
+      "protocol",
+      "load cell"
+    ],
+    "label": "Comfort 2019"
+  },
+  {
+    "authors": "Morris RO, Jones B, Myers T, Lake J, Emmonds S, Clarke ND, Singleton D, Ellis M, Till K",
+    "year": 2020,
+    "title": "Isometric Midthigh Pull Characteristics in Elite Youth Male Soccer Players: Comparisons by Age and Maturity Offset",
+    "journal": "J Strength Cond Res 34(10):2947-2955",
+    "type": "cross-sectional",
+    "url": "https://eprints.leedsbeckett.ac.uk/id/eprint/4932/",
+    "doi": "10.1519/JSC.0000000000002673",
+    "read": "full text",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "B",
+    "key_findings": "293 academy boys U12-U18 (4 English clubs), portable force plate 1000 Hz. Absolute peak force rose between every consecutive age group and every maturity group (pre/circa/post-PHV, d 0.56-3.8); relative peak force differed little between most age groups (small effects) and pre- vs circa-PHV. Peak force ICC 0.98, CV 4.9%; impulse 100 ms CV 8.8%. U18 peak force ~2267 N. Accepted manuscript read; tables not in it.",
+    "id": "morris2020-imtp-youth-soccer-maturity",
+    "sports": [
+      "youth",
+      "soccer"
+    ],
+    "topics": [
+      "testing",
+      "IMTP",
+      "maturation",
+      "norms"
+    ],
+    "label": "Morris 2020"
+  },
+  {
+    "authors": "Thomas C, Dos'Santos T, Comfort P, Jones PA",
+    "year": 2017,
+    "title": "Between-Session Reliability of Common Strength- and Power-Related Measures in Adolescent Athletes",
+    "journal": "Sports (Basel) 5(1):15",
+    "type": "reliability study",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5969001/",
+    "doi": "10.3390/sports5010015",
+    "read": "full text",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "B",
+    "key_findings": "17 adolescent athletes (8 cricket boys, 9 netball girls, ~17 y), force plate 600 Hz, 7 days apart. Bilateral IMTP peak force ICC 0.86, CV 6.8%; relative 32.8-33.8 N/kg (gross); RFD CV 16.7% (ICC 0.44); impulse 100-300 ms CV 8.7-9.4%. Unilateral IMTP peak force CV 3.4-4.0%. Abstract: changes >~10% in IMTP peak force likely real.",
+    "id": "thomas2017-adolescent-reliability",
+    "sports": [
+      "youth",
+      "cricket",
+      "netball"
+    ],
+    "topics": [
+      "testing",
+      "IMTP",
+      "reliability"
+    ],
+    "label": "Thomas 2017b"
+  },
+  {
+    "authors": "Moeskops S, Oliver JL, Read PJ, Cronin JB, Myer GD, Haff GG, Lloyd RS",
+    "year": 2018,
+    "title": "Within- and Between-Session Reliability of the Isometric Midthigh Pull in Young Female Athletes",
+    "journal": "J Strength Cond Res 32(7):1892-1901",
+    "type": "reliability study",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6014879/",
+    "doi": "10.1519/JSC.0000000000002566",
+    "read": "full text",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "B",
+    "key_findings": "38 female gymnasts: 19 pre-PHV (8.0 y, 26 kg) and 19 post-PHV (14.6 y, 58 kg); dual force plates, knee 140, hip 135 deg, 3 sessions. Relative peak force ~25-28 N/kg pre-PHV and ~28 N/kg post-PHV. Between-session peak force CV 9.3-10.2% pre-PHV (learning effect session 1 to 2) and 5.3-7.3% post-PHV. Force at set times CV 19-37% (pre-PHV) and 5-24% (post-PHV); RFD and time-to-peak CV >=27-38%. Extra familiarisation for young children.",
+    "id": "moeskops2018-imtp-youth-girls",
+    "sports": [
+      "youth"
+    ],
+    "topics": [
+      "testing",
+      "IMTP",
+      "reliability",
+      "maturation"
+    ],
+    "label": "Moeskops 2018"
+  },
+  {
+    "authors": "Grgic J, Scapec B, Mikulic P, Pedisic Z",
+    "year": 2022,
+    "title": "Test-retest reliability of isometric mid-thigh pull maximum strength assessment: a systematic review",
+    "journal": "Biol Sport 39(2):407-414",
+    "type": "systematic review",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8919882/",
+    "doi": "10.5114/biolsport.2022.106149",
+    "read": "abstract",
+    "studies_pooled": 16,
+    "participants_pooled": null,
+    "evidence": "A",
+    "key_findings": "16 good-to-excellent quality studies. IMTP peak force test-retest ICC 0.73-0.99 (median 0.96); CV 0.7-11.1% (median 4.9%; 58% of CVs <=5%). Good for absolute and relative, bilateral and unilateral.",
+    "id": "grgic2022-imtp-reliability-sr",
+    "sports": [
+      "general"
+    ],
+    "topics": [
+      "testing",
+      "IMTP",
+      "reliability"
+    ],
+    "label": "Grgic 2022"
+  },
+  {
+    "authors": "Kamada K, Yamashita D, Nishiumi D, Hirose N",
+    "year": 2026,
+    "title": "Reliability of Isometric Mid-Thigh Pull in Youth Male Basketball Players Across Age Categories",
+    "journal": "J Sports Sci Med 25(3):556-568",
+    "type": "reliability study",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13552880/",
+    "doi": "10.52082/jssm.2026.556",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "B",
+    "key_findings": "59 academy basketball boys (U12, U15, U18), 3 sessions. Peak force ICC 0.77-0.98, CV 3.4-8.2% within and between days in every age group; RFD 0-50 and 0-100 ms CV 10.7-34.8%, poor in short windows. Recommend peak force for youth; RFD needs more familiarisation.",
+    "id": "kamada2026-imtp-youth-basketball",
+    "sports": [
+      "youth",
+      "basketball"
+    ],
+    "topics": [
+      "testing",
+      "IMTP",
+      "reliability"
+    ],
+    "label": "Kamada 2026"
+  },
+  {
+    "authors": "Badby AJ, Comfort P, Ripley NJ, Mundy PD, Soriano MA, Robles-Palazon FJ, Fahey J, Sindall P, Bramah C, McMahon JJ",
+    "year": 2025,
+    "title": "Normative data and objective benchmarks for selected force plate tests for professional and youth soccer players in the English Football League",
+    "journal": "J Sports Sci 43(20):2306-2323",
+    "type": "cross-sectional",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40643226/",
+    "doi": "10.1080/02640414.2025.2523671",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "B",
+    "key_findings": "7 English Football League clubs: 139 professionals (24 y, 81 kg) and 137 youth (17 y, 72 kg). IMTP peak force 3031 +/- 549 N (pros) vs 2441 +/- 452 N (youth); relative 37.4 +/- 5.4 vs 34.0 +/- 4.7 N/kg (values imply gross force, i.e. ~3.8 and ~3.5 x BW). Force plates.",
+    "id": "badby2025-efl-imtp-norms",
+    "sports": [
+      "soccer",
+      "youth"
+    ],
+    "topics": [
+      "testing",
+      "IMTP",
+      "norms"
+    ],
+    "label": "Badby 2025"
+  },
+  {
+    "authors": "Norris D, Joyce D, Siegler J, Clock J, Lovell R",
+    "year": 2019,
+    "title": "Recovery of Force-Time Characteristics After Australian Rules Football Matches: Examining the Utility of the Isometric Midthigh Pull",
+    "journal": "Int J Sports Physiol Perform 14(6):765-770",
+    "type": "cohort",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30569779/",
+    "doi": "10.1123/ijspp.2018-0349",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "B",
+    "key_findings": "Elite AFL players tested 48-96 h after 3 matches. Peak force did not drop meaningfully (-2.7 to -4.0%); RFD 0-50 ms fell 17-26% and RFD 100-200 ms 12-16%. Week-to-week variation: peak force 4.4-8.4%, RFD 100-200 ms 7.2-11.5%, RFD 0-50 ms 17-27%.",
+    "id": "norris2019-imtp-afl-recovery",
+    "sports": [
+      "aussie-rules"
+    ],
+    "topics": [
+      "testing",
+      "IMTP",
+      "fatigue",
+      "monitoring"
+    ],
+    "label": "Norris 2019"
+  },
+  {
+    "authors": "Southey BM, James LP, Connick MJ, Austin DJ, Wellington BM, Green MJ, Scott TJ, Spits DR, Beckman EM",
+    "year": 2026,
+    "title": "A comparison of reactive strength in elite and sub-elite male and female Australian footballers",
+    "journal": "Sports Biomech 25(4):502-515",
+    "type": "cross-sectional",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40626453/",
+    "doi": "10.1080/14763141.2025.2524349",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "C",
+    "key_findings": "Elite AFL men (n 21), AFLW (n 19), U18 boys (n 19) and U18 girls (n 19); drop jump, 10/5 repeated jump and IMTP over 3 sessions; competition-level and sex differences in reactive strength. A search extract of the open full text (ro.ecu.edu.au) gave AFL men's IMTP net relative peak force 28.7 +/- 4.1 N/kg (net 2451 +/- 373 N) - not checked on the page itself; U18 and AFLW values not seen. 28.7 +/- 4.1 matches TSP's 24.6-32.8 N/kg band.",
+    "id": "southey2026-af-imtp-rsi",
+    "sports": [
+      "aussie-rules",
+      "youth"
+    ],
+    "topics": [
+      "testing",
+      "IMTP",
+      "norms",
+      "RSI"
+    ],
+    "label": "Southey 2026"
+  },
+  {
+    "authors": "Giuliano F, Soriano MA, Pino-Mulero V, Gonzalez-Garcia J",
+    "year": 2025,
+    "title": "Testing Consistency: Analyzing the Reliability of Two Lower Limb Isometric Force Measurements in Strength-Trained Athletes",
+    "journal": "Appl Sci 15(1):303",
+    "type": "reliability study",
+    "url": "https://www.mdpi.com/2076-3417/15/1/303",
+    "doi": "10.3390/app15010303",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "B",
+    "key_findings": "21 strength-trained adults (15 M, 6 F), dual force plates 1000 Hz, IMTP and isometric belt squat. Between sessions peak and relative peak force ICC >=0.96, CV <=5.3%; force at 50-250 ms ICC 0.70-0.90; RFD and impulse CV >10%.",
+    "id": "giuliano2025-imtp-belt-squat-reliability",
+    "sports": [
+      "general"
+    ],
+    "topics": [
+      "testing",
+      "IMTP",
+      "isometric squat",
+      "reliability"
+    ],
+    "label": "Giuliano 2025"
+  },
+  {
+    "authors": "Brady CJ, Harrison AJ, Flanagan EP, Haff GG, Comyns TM",
+    "year": 2018,
+    "title": "A Comparison of the Isometric Midthigh Pull and Isometric Squat: Intraday Reliability, Usefulness, and the Magnitude of Difference Between Tests",
+    "journal": "Int J Sports Physiol Perform 13(7):844-852",
+    "type": "reliability study",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29182457/",
+    "doi": "10.1123/ijspp.2017-0480",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "B",
+    "key_findings": "26 male and female athletes (23.6 y), same knee and hip angles for both tests. Peak force, relative and allometric peak force, RFD 0-200/0-250 ms and impulse 0-300 ms reliable in both (ICC >=0.86, CV <=9.4%). Peak force and impulse higher in the isometric squat than IMTP; significant in women (p = 0.042), not men. Isometric squat may better show true maximal leg strength, especially in women.",
+    "id": "brady2018-imtp-vs-isq",
+    "sports": [
+      "general"
+    ],
+    "topics": [
+      "testing",
+      "IMTP",
+      "isometric squat",
+      "reliability"
+    ],
+    "label": "Brady 2018"
+  },
+  {
+    "authors": "Brady CJ, Harrison AJ, Comyns TM",
+    "year": 2020,
+    "title": "A review of the reliability of biomechanical variables produced during the isometric mid-thigh pull and isometric squat and the reporting of normative data",
+    "journal": "Sports Biomech 19(1):1-25",
+    "type": "narrative review",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29781788/",
+    "doi": "10.1080/14763141.2018.1452968",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "C",
+    "key_findings": "Peak force is the most reliable IMTP and isometric squat variable; time-dependent variables are inconsistent; most studies report ICC only and calculate variables differently, so normative values are hard to compare across studies.",
+    "id": "brady2020-imtp-isq-review",
+    "sports": [
+      "general"
+    ],
+    "topics": [
+      "testing",
+      "IMTP",
+      "isometric squat",
+      "reliability",
+      "norms"
+    ],
+    "label": "Brady 2020b"
+  },
+  {
+    "authors": "Kadlec D, Jordan MJ, Snyder L, Alderson J, Nimphius S",
+    "year": 2021,
+    "title": "Test Re-test Reliability of Single and Multijoint Strength Properties in Female Australian Footballers",
+    "journal": "Sports Med Open 7(1):5",
+    "type": "reliability study",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7797013/",
+    "doi": "10.1186/s40798-020-00292-5",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "B",
+    "key_findings": "24 sub-elite female Australian footballers (22.6 y, 66.6 kg), two days. Isometric squat at 140 deg knee, vertical trunk: peak force ICC 0.95, CV 4.1%. Hip adduction/abduction CV 5.0-6.9%.",
+    "id": "kadlec2021-af-women-isq",
+    "sports": [
+      "aussie-rules"
+    ],
+    "topics": [
+      "testing",
+      "isometric squat",
+      "reliability"
+    ],
+    "label": "Kadlec 2021"
+  },
+  {
+    "authors": "Lynch AE, Davies RW, Jakeman PM, Locke T, Allardyce JM, Carson BP",
+    "year": 2021,
+    "title": "The Influence of Maximal Strength and Knee Angle on the Reliability of Peak Force in the Isometric Squat",
+    "journal": "Sports (Basel) 9(10):140",
+    "type": "reliability study",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8539608/",
+    "doi": "10.3390/sports9100140",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "B",
+    "key_findings": "59 healthy men, two days. Isometric squat peak force CV 7.5% (ICC 0.96) at 120 deg knee, 9.2% (0.92) at 90 deg, 9.6% (0.92) at 65 deg; reliability did not depend on strength level.",
+    "id": "lynch2021-isq-reliability",
+    "sports": [
+      "general"
+    ],
+    "topics": [
+      "testing",
+      "isometric squat",
+      "reliability"
+    ],
+    "label": "Lynch 2021"
+  },
+  {
+    "authors": "Drake D, Kennedy R, Wallace E",
+    "year": 2018,
+    "title": "Familiarization, validity and smallest detectable difference of the isometric squat test in evaluating maximal strength",
+    "journal": "J Sports Sci 36(18):2087-2095",
+    "type": "reliability study",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29405842/",
+    "doi": "10.1080/02640414.2018.1436857",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "B",
+    "key_findings": "36 strength-trained adults. Three familiarisation sessions were needed; smallest detectable difference 11% for peak and relative isometric squat force; 90 deg knee isometric squat strongly related to 1RM squat.",
+    "id": "drake2018-isq-sdd",
+    "sports": [
+      "general"
+    ],
+    "topics": [
+      "testing",
+      "isometric squat",
+      "reliability"
+    ],
+    "label": "Drake 2018"
+  },
+  {
+    "authors": "McGoldrick CD, Iacono AD, Morgan OJ, Nayler J, Buchanan J, McCart C, Unnithan VB",
+    "year": 2023,
+    "title": "Reliability, Familiarization Effect, and Comparisons Between a Predetermined and a Self-Determined Isometric-Squat Testing Protocol",
+    "journal": "Int J Sports Physiol Perform 18(7):718-725",
+    "type": "reliability study",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37207996/",
+    "doi": "10.1123/ijspp.2022-0480",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "B",
+    "key_findings": "31 academy soccer boys (13.2 y, 92.6% of adult height). Isometric squat peak force, relative peak force and impulse 0-200 ms acceptable between days (ICC >=0.75, CV <=10%); RFD not reliable at any window. Two familiarisation sessions sufficient; set (predetermined) and self-selected positions gave comparable output.",
+    "id": "mcgoldrick2023-isq-youth-soccer",
+    "sports": [
+      "youth",
+      "soccer"
+    ],
+    "topics": [
+      "testing",
+      "isometric squat",
+      "reliability"
+    ],
+    "label": "McGoldrick 2023"
+  },
+  {
+    "authors": "Bazyler CD, Beckham GK, Sato K",
+    "year": 2015,
+    "title": "The use of the isometric squat as a measure of strength and explosiveness",
+    "journal": "J Strength Cond Res 29(5):1386-1392",
+    "type": "cohort",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25426517/",
+    "doi": "10.1519/JSC.0000000000000751",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "B",
+    "key_findings": "17 trained men, 12 weeks of squatting. Isometric squat ICC >0.90 at 90 and 120 deg knee; peak force at 90 deg vs 1RM squat r = 0.86, at 120 deg vs 1RM partial squat r = 0.79; RFD correlations weak to moderate - joint-angle specific.",
+    "id": "bazyler2015-isq-angles",
+    "sports": [
+      "general"
+    ],
+    "topics": [
+      "testing",
+      "isometric squat",
+      "validity"
+    ],
+    "label": "Bazyler 2015"
+  },
+  {
+    "authors": "James LP, Davids CJ, Rodriguez-Anderson T, Suppiah HT, Mentiplay BF",
+    "year": 2025,
+    "title": "A Comparison of Force-Time and Muscle Activation Characteristics Between the Isometric Squat and Isometric Mid-Thigh Pull",
+    "journal": "J Strength Cond Res 39(11):e1265-e1271",
+    "type": "cross-sectional",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40644676/",
+    "doi": "10.1519/JSC.0000000000005198",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "C",
+    "key_findings": "15 adults. Net peak force shared 74% of variance between isometric squat and IMTP; early force (to 200 ms) only 27-48%. Biceps femoris activity higher in the IMTP. Do not treat one test's early force as the other's.",
+    "id": "james2025-isq-vs-imtp",
+    "sports": [
+      "general"
+    ],
+    "topics": [
+      "testing",
+      "IMTP",
+      "isometric squat"
+    ],
+    "label": "James 2025"
+  },
+  {
+    "authors": "Kite RJ, Callaway A",
+    "year": 2026,
+    "title": "How Many Familiarization Sessions Does the Isometric Squat Test Require for Stable Results",
+    "journal": "J Strength Cond Res 40(1):e104-e107",
+    "type": "reliability study",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41369547/",
+    "doi": "10.1519/JSC.0000000000005284",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "C",
+    "key_findings": "15 men, 4 days x 3 trials, force plate and isometric rig. Variability fell across sessions (ICC 0.905 sessions 1-4; 0.949 sessions 3-4). Recommend at least 3 familiarisation sessions of 3 trials.",
+    "id": "kite2026-isq-familiarisation",
+    "sports": [
+      "general"
+    ],
+    "topics": [
+      "testing",
+      "isometric squat",
+      "familiarisation"
+    ],
+    "label": "Kite 2026"
+  },
+  {
+    "authors": "Bishop C, Read P, Lake J, Loturco I, Dawes J, Madruga M, Romero-Rodrigues D, Chavda S, Turner A",
+    "year": 2021,
+    "title": "Unilateral Isometric Squat: Test Reliability, Interlimb Asymmetries, and Relationships With Limb Dominance",
+    "journal": "J Strength Cond Res 35(Suppl 1):S144-S151",
+    "type": "reliability study",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30741869/",
+    "doi": "10.1519/JSC.0000000000003079",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "B",
+    "key_findings": "28 recreational athletes, single-leg isometric squat at 140 deg hip and knee on a force plate. Only peak force reliable (CV 5.4-5.7%, ICC 0.93-0.94); RFD and impulse not. Asymmetry 8.4-25.5% depending on metric (smaller for peak force, larger for early RFD/impulse).",
+    "id": "bishop2021-unilateral-isq",
+    "sports": [
+      "general"
+    ],
+    "topics": [
+      "testing",
+      "isometric squat",
+      "asymmetry",
+      "reliability"
+    ],
+    "label": "Bishop 2021"
+  },
+  {
+    "authors": "Sundh AE, Ripley NJ, Lamb AJ, Comfort P",
+    "year": 2026,
+    "title": "Hamstring strength assessment methods in sport: A systematic review and meta-analysis of post-activity strength decrements, asymmetry benchmarks, and measurement reliability",
+    "journal": "PLoS One 21(7):e0352509",
+    "type": "meta-analysis",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13387572/",
+    "doi": "10.1371/journal.pone.0352509",
+    "read": "full text",
+    "studies_pooled": 106,
+    "participants_pooled": null,
+    "evidence": "A",
+    "key_findings": "161 studies (106 meta-analysed). Isometric 90:90 within-session ICC 0.90-0.91, CV 1.9-5.1%; between-session ICC 0.75-0.95, CV 2.8-8.9%. Isometric strength fell after match play: g -0.70 (0 h), -0.98 (24 h), -0.50 (48 h), -0.47 (72 h). Normal between-limb difference ~4.9% for isometric tests (3.5% concentric, 6.0% eccentric); ~3-4% asymmetry is normal and not meaningful alone.",
+    "id": "sundh2026-hamstring-assessment-ma",
+    "sports": [
+      "general",
+      "soccer"
+    ],
+    "topics": [
+      "testing",
+      "hamstring",
+      "reliability",
+      "asymmetry",
+      "fatigue"
+    ],
+    "label": "Sundh 2026b"
+  },
+  {
+    "authors": "Fahey JT, Bramah C, Barber R, Williams J, McMahon JJ, Comfort P, Ripley NJ",
+    "year": 2026,
+    "title": "Single joint posterior chain isometric testing using force plates: A systematic review of the methodologies and reliability of testing methods",
+    "journal": "J Sports Sci 44(6):797-819",
+    "type": "systematic review",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41441561/",
+    "doi": "10.1080/02640414.2025.2606621",
+    "read": "abstract",
+    "studies_pooled": 20,
+    "participants_pooled": null,
+    "evidence": "A",
+    "key_findings": "20 studies, 5 test variants (90-90 most common, also 30-30, 90-20, hip extension); peak force most reported; 13 reported reliability. Relative peak force (90-90): 3.3-4.7 N/kg in male and 2.9-3.4 N/kg in female soccer players; 30-30: 3.0-3.1 (male) and 2.5 N/kg (female). Mostly footballers; protocols not standardised. Heel on a force plate.",
+    "id": "fahey2026-posterior-chain-review",
+    "sports": [
+      "soccer",
+      "general"
+    ],
+    "topics": [
+      "testing",
+      "hamstring",
+      "norms",
+      "reliability"
+    ],
+    "label": "Fahey 2026b"
+  },
+  {
+    "authors": "McCall A, Nedelec M, Carling C, Le Gall F, Berthoin S, Dupont G",
+    "year": 2015,
+    "title": "Reliability and sensitivity of a simple isometric posterior lower limb muscle test in professional football players",
+    "journal": "J Sports Sci 33(12):1298-1304",
+    "type": "reliability study",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25845799/",
+    "doi": "10.1080/02640414.2015.1022579",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "B",
+    "key_findings": "29 professional footballers, supine, heel on a force plate, 3-s max, one week apart. Knee 90 deg: CV 4.3-5.4%, ICC 0.95; knee 30 deg: CV 4.8-6.3%, ICC 0.86-0.93. Detected post-match force drops (ES >=1).",
+    "id": "mccall2015-isometric-posterior-chain",
+    "sports": [
+      "soccer"
+    ],
+    "topics": [
+      "testing",
+      "hamstring",
+      "reliability",
+      "fatigue"
+    ],
+    "label": "McCall 2015"
+  },
+  {
+    "authors": "Wollin M, Purdam C, Drew MK",
+    "year": 2016,
+    "title": "Reliability of externally fixed dynamometry hamstring strength testing in elite youth football players",
+    "journal": "J Sci Med Sport 19(1):93-96",
+    "type": "reliability study",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25683733/",
+    "doi": "10.1016/j.jsams.2015.01.012",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "B",
+    "key_findings": "16 elite male youth footballers (16.8 y). Unilateral isometric hamstring force with an externally fixed dynamometer (position matched to terminal swing). Inter-tester ICC 0.87, SEM 4.7%, MDC 12.9%; intra-tester between weeks ICC 0.86, SEM 5.0%, MDC 14.0%.",
+    "id": "wollin2016-hamstring-dynamometry-youth",
+    "sports": [
+      "youth",
+      "soccer"
+    ],
+    "topics": [
+      "testing",
+      "hamstring",
+      "reliability"
+    ],
+    "label": "Wollin 2016"
+  },
+  {
+    "authors": "Wollin M, Thorborg K, Pizzari T",
+    "year": 2017,
+    "title": "The acute effect of match play on hamstring strength and lower limb flexibility in elite youth football players",
+    "journal": "Scand J Med Sci Sports 27(3):282-288",
+    "type": "cohort",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26926311/",
+    "doi": "10.1111/sms.12655",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "B",
+    "key_findings": "15 international youth footballers. Isometric hamstring strength fell straight after a match and at 24 h, with more pain on testing, and was back by 48-72 h; range of motion did not change. Supports isometric strength (not flexibility) for post-match monitoring.",
+    "id": "wollin2017-match-hamstring-youth",
+    "sports": [
+      "youth",
+      "soccer"
+    ],
+    "topics": [
+      "testing",
+      "hamstring",
+      "fatigue",
+      "monitoring"
+    ],
+    "label": "Wollin 2017"
+  },
+  {
+    "authors": "Wollin M, Thorborg K, Pizzari T",
+    "year": 2018,
+    "title": "Monitoring the effect of football match congestion on hamstring strength and lower limb flexibility: Potential for secondary injury prevention?",
+    "journal": "Phys Ther Sport 29:14-18",
+    "type": "cohort",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29156302/",
+    "doi": "10.1016/j.ptsp.2017.09.001",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "B",
+    "key_findings": "15 elite youth footballers (15.8 y, 66 kg) over congested fixtures. Isometric hamstring strength fell 0.19 Nm/kg at 24 h and 0.16 Nm/kg at 48 h after match 1, recovered by match 2, then fell again (0.17 Nm/kg) 24 h after match 2; pain rose post-match.",
+    "id": "wollin2018-congestion-hamstring",
+    "sports": [
+      "youth",
+      "soccer"
+    ],
+    "topics": [
+      "testing",
+      "hamstring",
+      "fatigue",
+      "monitoring"
+    ],
+    "label": "Wollin 2018"
+  },
+  {
+    "authors": "Charlton PC, Raysmith B, Wollin M, Rice S, Purdam C, Clark RA, Drew MK",
+    "year": 2018,
+    "title": "Knee flexion not hip extension strength is persistently reduced following hamstring strain injury in Australian Football athletes: Implications for Periodic Health Examinations",
+    "journal": "J Sci Med Sport 21(10):999-1003",
+    "type": "cross-sectional",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29650337/",
+    "doi": "10.1016/j.jsams.2018.03.014",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "C",
+    "key_findings": "37 semi-professional AF men; 10 with a hamstring strain in the previous 3 seasons. Isometric knee-flexion peak force 44.8 N lower (95% CI 3.3-86.3) and torque 0.2 Nm/kg lower in previously injured players; hip extension strength and range of motion did not differ.",
+    "id": "charlton2018-af-knee-flexion-hsi",
+    "sports": [
+      "aussie-rules"
+    ],
+    "topics": [
+      "testing",
+      "hamstring",
+      "injury"
+    ],
+    "label": "Charlton 2018"
+  },
+  {
+    "authors": "Hajek M, Williams MD, Bourne MN, Roberts LA, Morris NR, Shield AJ, Headrick J, Duhig SJ",
+    "year": 2024,
+    "title": "Hamstring and knee injuries are associated with isometric hip and trunk muscle strength in elite Australian Rules and Rugby League players",
+    "journal": "J Sci Med Sport 27(3):172-178",
+    "type": "cohort",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38218663/",
+    "doi": "10.1016/j.jsams.2023.10.019",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "B",
+    "key_findings": "Prospective, AFL and NRL players, 2020 pre-season. Greater isometric trunk/hip-extensor strength endurance (OR 0.42) and maximum strength (OR 0.55) were linked to fewer hamstring injuries.",
+    "id": "hajek2024-afl-nrl-hip-trunk-strength",
+    "sports": [
+      "aussie-rules"
+    ],
+    "topics": [
+      "hamstring",
+      "injury",
+      "isometric"
+    ],
+    "label": "Hajek 2024"
+  },
+  {
+    "authors": "Adams SR, Wollin M, Drew MK, Toohey LA, Smith C, Borges N, Livingston GC, Schultz A",
+    "year": 2024,
+    "title": "Secondary injury prevention reduces hamstring strain and time-loss groin injury burdens in male professional football",
+    "journal": "Phys Ther Sport 70:15-21",
+    "type": "cohort",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39182345/",
+    "doi": "10.1016/j.ptsp.2024.08.003",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "B",
+    "key_findings": "73 players, one Australian professional club. Isometric knee-flexion and hip-adduction tests >=40 h post-match; a drop bigger than the test's MDC% triggered intervention. Over 3 seasons hamstring injury burden fell 19.8% and time-loss groin burden 49.1% vs the 2 previous seasons (before-after, not randomised).",
+    "id": "adams2024-secondary-prevention-aleague",
+    "sports": [
+      "soccer"
+    ],
+    "topics": [
+      "hamstring",
+      "monitoring",
+      "injury prevention"
+    ],
+    "label": "Adams 2024"
+  },
+  {
+    "authors": "van Dyk N, Bahr R, Whiteley R, Tol JL, Kumar BD, Hamilton B, Farooq A, Witvrouw E",
+    "year": 2016,
+    "title": "Hamstring and Quadriceps Isokinetic Strength Deficits Are Weak Risk Factors for Hamstring Strain Injuries: A 4-Year Cohort Study",
+    "journal": "Am J Sports Med 44(7):1789-1795",
+    "type": "cohort",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27002102/",
+    "doi": "10.1177/0363546516632526",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "B",
+    "key_findings": "614 professional footballers, 190 hamstring strains over 4 seasons. Lower eccentric hamstring (OR 1.37) and concentric quadriceps strength (OR 1.41) were weak risk factors; injured vs uninjured differed by only 6.9-9.1 Nm with wide overlap - strength testing cannot pick the individual at risk.",
+    "id": "vandyk2016-isokinetic-weak-risk",
+    "sports": [
+      "soccer"
+    ],
+    "topics": [
+      "hamstring",
+      "injury",
+      "screening"
+    ],
+    "label": "van Dyk 2016"
+  },
+  {
+    "authors": "Timmins RG, Filopoulos D, Giannakis J, Nguyen V, Ruddy JD, Hickey JT, Maniar N, Pollard CW, Morgan N, Weakley J, Opar DA",
+    "year": 2024,
+    "title": "The Effect of Eccentric or Isometric Training on Strength, Architecture, and Sprinting across an Australian Football Season",
+    "journal": "Med Sci Sports Exerc 56(3):564-574",
+    "type": "RCT",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38051129/",
+    "doi": "10.1249/MSS.0000000000003326",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "B",
+    "key_findings": "25 semi-professional AF men, 38 weeks, Nordic (n 13) or isometric (n 12) hamstring training plus sprinting. Both lengthened biceps femoris fascicles (NHE +1.16 cm) and raised eccentric strength; only NHE improved 5-m time and max velocity; both groups' isometric strength fell over the season.",
+    "id": "timmins2024-af-iso-vs-nhe",
+    "sports": [
+      "aussie-rules"
+    ],
+    "topics": [
+      "hamstring",
+      "training",
+      "Nordic",
+      "isometric"
+    ],
+    "label": "Timmins 2024"
+  },
+  {
+    "authors": "Hogberg J, Wernbom M, Sundberg A, Hermansson E, Larsson T, Adell F, Samuelsson K, Hamrin Senorski E",
+    "year": 2026,
+    "title": "Significant variability in limb symmetry across four different knee flexion strength tests after anterior cruciate ligament reconstruction",
+    "journal": "J Exp Orthop 13(4):e70932",
+    "type": "cross-sectional",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13633671/",
+    "doi": "10.1002/jeo2.70932",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "B",
+    "key_findings": "101 ACL-reconstructed patients. Knee-flexion limb symmetry differed by test: Biodex 98.4%, prone isometric 90 deg with plantarflexion ~44 points lower; 80% passed LSI >=90% on Biodex but 3% on the prone isometric test. NordBord and isometric tests disagreed with isokinetic - hip, knee and ankle position matter.",
+    "id": "hogberg2026-knee-flexion-lsi-tests",
+    "sports": [
+      "general"
+    ],
+    "topics": [
+      "testing",
+      "hamstring",
+      "asymmetry"
+    ],
+    "label": "Hogberg 2026"
+  },
+  {
+    "authors": "Green B, Pizzari T, Schache AG, Rio EK, Jacques A, Evans SCS, Almusallam MA, Cooper S, Murphy MC",
+    "year": 2026,
+    "title": "Normative soleus strength in sports: A cross-sectional study of seated ankle plantar flexion maximum voluntary contraction in 700 athletes",
+    "journal": "Phys Ther Sport 83:102007",
+    "type": "cross-sectional",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43008361/",
+    "doi": "10.1016/j.ptsp.2026.102007",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "B",
+    "key_findings": "700 athletes (Australian football, soccer, ballet, basketball, baseball; 310 F, 390 M; 411 elite). Seated flexed-knee plantarflexion MVC in max dorsiflexion: 123.9 +/- 28.9 kg, 1.63 +/- 0.33 x BW. Higher relative strength with elite level, male sex and calf-focused strength training; lower with older age.",
+    "id": "green2026-soleus-norms",
+    "sports": [
+      "aussie-rules",
+      "soccer",
+      "basketball",
+      "general"
+    ],
+    "topics": [
+      "testing",
+      "soleus",
+      "norms"
+    ],
+    "label": "Green 2026"
+  },
+  {
+    "authors": "Lee M, Lancaster M, Tulloch L, O'Leary B, Power E, Howes D, Sourbuts B, Berry A, Maher F, O'Neill S",
+    "year": 2023,
+    "title": "Normative isometric plantarflexion strength values for professional level, male rugby union athletes",
+    "journal": "Phys Ther Sport 61:114-121",
+    "type": "cross-sectional",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37003219/",
+    "doi": "10.1016/j.ptsp.2023.03.007",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "B",
+    "key_findings": "355 English Premiership players; seated, knee flexed, max dorsiflexion (Fysiometer C-Station). Combined-limb mean 1.86 +/- 0.31 x BW; forwards 1.75, backs 2.00 x BW.",
+    "id": "lee2023-rugby-plantarflexion-norms",
+    "sports": [
+      "general"
+    ],
+    "topics": [
+      "testing",
+      "soleus",
+      "norms"
+    ],
+    "label": "Lee 2023"
+  },
+  {
+    "authors": "Rhodes D, Jeffery J, Brook-Sutton D, Alexander J",
+    "year": 2022,
+    "title": "Test-Retest Reliability of the Isometric Soleus Strength Test in Elite Male Academy Footballers",
+    "journal": "Int J Sports Phys Ther 17(2):286-292",
+    "type": "reliability study",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8805105/",
+    "doi": "10.26603/001c.31047",
+    "read": "full text",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "C",
+    "key_findings": "30 academy footballers (22.8 y, 70.6 kg); seated, hip and knee 90 deg, bar on the knee, ForceDecks plates; 3 x 3-s efforts. Peak force ~1734-1846 N (about 2.5 x BW by our calculation); test-retest r 0.79-0.89, SEM 9.1% (right) and 12.5% (left); wide limits of agreement (about +/-350-590 N). Reported MDC values look inconsistent with the SEM.",
+    "id": "rhodes2022-soleus-reliability",
+    "sports": [
+      "soccer"
+    ],
+    "topics": [
+      "testing",
+      "soleus",
+      "reliability"
+    ],
+    "label": "Rhodes 2022"
+  },
+  {
+    "authors": "Glaied M, Whiteley R",
+    "year": 2025,
+    "title": "Excellent Reliability for an Instrumented Test of Ankle Plantarflexion Force",
+    "journal": "Int J Sports Phys Ther 20(2):253-264",
+    "type": "reliability study",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11788096/",
+    "doi": "10.26603/001c.128591",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "B",
+    "key_findings": "61 adults (39.6 y, 81 kg, mixed activity). Seated isometric plantarflexion on a force plate with custom rig, best of 4 trials, 1-6 days apart: ICC 0.976; MDC 118 N = 14.8% of body weight.",
+    "id": "glaied2025-plantarflexion-reliability",
+    "sports": [
+      "general"
+    ],
+    "topics": [
+      "testing",
+      "soleus",
+      "reliability"
+    ],
+    "label": "Glaied 2025"
+  },
+  {
+    "authors": "McMahon JJ, Ripley NJ, Comfort P, Robles-Palazon FJ, Fahey JT, Badby AJ, Bramah C",
+    "year": 2023,
+    "title": "The Kneeling Isometric Plantar Flexor Test: Preliminary Reliability and Feasibility in Professional Youth Football",
+    "journal": "J Funct Morphol Kinesiol 8(4):164",
+    "type": "reliability study",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10744255/",
+    "doi": "10.3390/jfmk8040164",
+    "read": "full text",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "C",
+    "key_findings": "21 League One youth footballers (17.8 y). Kneeling, ~20 deg dorsiflexion, single force plate. Peak force 1.93-1.94 x BW at end of season and 2.03-2.05 x BW at start of pre-season; within-session ICC 0.95-0.98, CV 3.0-4.2%. No between-limb difference. Whether the reading includes body weight is not stated.",
+    "id": "mcmahon2023-kipft-youth",
+    "sports": [
+      "youth",
+      "soccer"
+    ],
+    "topics": [
+      "testing",
+      "soleus",
+      "reliability",
+      "norms"
+    ],
+    "label": "McMahon 2023"
+  },
+  {
+    "authors": "Williams J, Comfort P, Ripley NJ, Fahey JT, Barber R, Bramah C",
+    "year": 2026,
+    "title": "Single joint assessment of isometric plantarflexor force characteristics using portable force plates: A systematic review of methods and reliability",
+    "journal": "J Sports Sci 44(16):2102-2121",
+    "type": "systematic review",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42565279/",
+    "doi": "10.1080/02640414.2026.2711158",
+    "read": "abstract",
+    "studies_pooled": 20,
+    "participants_pooled": null,
+    "evidence": "A",
+    "key_findings": "20 studies. Protocols vary (familiarisation, cues, joint angles, compliance). Within-session peak force ICC >=0.91; between-session reliability shown in only 3 studies (2 doubtful quality); no study of force-time (early force) reliability.",
+    "id": "williams2026-plantarflexor-forceplate-review",
+    "sports": [
+      "general"
+    ],
+    "topics": [
+      "testing",
+      "soleus",
+      "reliability"
+    ],
+    "label": "Williams 2026"
+  },
+  {
+    "authors": "Norris R, Price A, Hadwin M, Byrne J, Shah A, Rupra A, Maddox TW, O'Neill S, Oldershaw RA",
+    "year": 2026,
+    "title": "An overlooked deficit? Soleus-biased plantar flexor weakness and test reliability following anterior cruciate ligament rupture",
+    "journal": "Phys Ther Sport 83:102025",
+    "type": "cross-sectional",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43142970/",
+    "doi": "10.1016/j.ptsp.2026.102025",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "C",
+    "key_findings": "55 adults with ACL rupture and 55 controls. Seated isometric plantarflexor test (force at distal femur, knee >90 deg; ForceFrame). Injured-limb deficits ~13-14% (men) and 22-25% (women); mean difference 222 N; MDC95 226-231 N; reliable within session and between raters.",
+    "id": "norris2026-acl-soleus",
+    "sports": [
+      "general"
+    ],
+    "topics": [
+      "testing",
+      "soleus",
+      "injury"
+    ],
+    "label": "Norris 2026"
+  },
+  {
+    "authors": "O'Neill S, Barry S, Watson P",
+    "year": 2019,
+    "title": "Plantarflexor strength and endurance deficits associated with mid-portion Achilles tendinopathy: The role of soleus",
+    "journal": "Phys Ther Sport 37:69-76",
+    "type": "cross-sectional",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30884279/",
+    "doi": "10.1016/j.ptsp.2019.03.002",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "C",
+    "key_findings": "39 runners with mid-portion Achilles tendinopathy vs 38 healthy runners, isokinetic, knee straight and bent. Tendinopathy group weaker at every speed and mode (e.g. eccentric 90 deg/s -52 to -56 Nm) and had less endurance; deficits were bilateral and mostly explained by soleus.",
+    "id": "oneill2019-achilles-soleus",
+    "sports": [
+      "middle-distance"
+    ],
+    "topics": [
+      "soleus",
+      "Achilles",
+      "injury"
+    ],
+    "label": "O'Neill 2019"
+  }
+]
