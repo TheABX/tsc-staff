@@ -15310,5 +15310,965 @@
    "upper body"
   ],
   "label": "Park 2026"
+ },
+ {
+  "authors": "Claudino JG, Cronin J, Mezencio B, et al.",
+  "year": 2017,
+  "title": "The countermovement jump to monitor neuromuscular status: A meta-analysis",
+  "journal": "J Sci Med Sport 20(4):397-402",
+  "type": "meta-analysis",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/27663764/",
+  "doi": "10.1016/j.jsams.2016.08.011",
+  "read": "abstract",
+  "studies_pooled": 151,
+  "participants_pooled": null,
+  "evidence": "A",
+  "key_findings": "151 studies, 531 effect sizes. 85% of studies used the highest CMJ height, 13% the average. Average CMJ height was more sensitive than highest CMJ height for detecting both fatigue and supercompensation; peak/mean power, peak velocity, peak force and impulse tracked training effects.",
+  "id": "claudino2017-cmj-monitoring",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "testing",
+   "CMJ",
+   "fatigue",
+   "monitoring"
+  ],
+  "label": "Claudino 2017"
+ },
+ {
+  "authors": "Cormack SJ, Newton RU, McGuigan MR, Doyle TL",
+  "year": 2008,
+  "title": "Reliability of measures obtained during single and repeated countermovement jumps",
+  "journal": "Int J Sports Physiol Perform 3(2):131-144",
+  "type": "reliability study",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/19208922/",
+  "doi": "10.1123/ijspp.3.2.131",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "B",
+  "key_findings": "2 x 15 elite Australian Rules players, portable force plate, AM/PM on 2 days a week apart. Single CMJ mean force was the most reliable variable (CV 1.08%) and the only one with typical error below the smallest worthwhile change; in 5 repeated CMJs flight time (CV 1.88%) and relative mean force (CV 1.57%) were most repeatable.",
+  "id": "cormack2008-cmj-reliability-afl",
+  "sports": [
+   "aussie-rules"
+  ],
+  "topics": [
+   "testing",
+   "CMJ",
+   "reliability"
+  ],
+  "label": "Cormack 2008"
+ },
+ {
+  "authors": "Markovic G, Dizdar D, Jukic I, Cardinale M",
+  "year": 2004,
+  "title": "Reliability and factorial validity of squat and countermovement jump tests",
+  "journal": "J Strength Cond Res 18(3):551-555",
+  "type": "reliability study",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/15320660/",
+  "doi": "10.1519/1533-4287(2004)18<551:RAFVOS>2.0.CO;2",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "B",
+  "key_findings": "93 physically active male students, contact mat. CMJ and SJ were the most reliable jumps (Cronbach alpha 0.98/0.97); within-subject CV 2.4-4.6% across jump tests, lowest for CMJ and horizontal jumps. CMJ had the highest loading on the explosive-power factor (r = 0.87).",
+  "id": "markovic2004-sj-cmj-reliability",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "testing",
+   "CMJ",
+   "reliability"
+  ],
+  "label": "Markovic 2004"
+ },
+ {
+  "authors": "Heishman AD, Daub BD, Miller RM, et al.",
+  "year": 2020,
+  "title": "Countermovement jump reliability performed with and without an arm swing in NCAA Division 1 intercollegiate basketball players",
+  "journal": "J Strength Cond Res 34(2):546-558",
+  "type": "reliability study",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/30138237/",
+  "doi": "10.1519/JSC.0000000000002812",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "B",
+  "key_findings": "22 D1 basketball players (14 men, 8 women), force plate, 3 jumps each way, 1 week apart. Most standard CMJ variables met ICC > 0.70 and CV < 10% both with and without arm swing. Authors suggest hands-on-hips CMJ for acute fatigue/readiness and arm-swing CMJ for long-term sport-specific change.",
+  "id": "heishman2020-cmj-armswing-reliability",
+  "sports": [
+   "basketball"
+  ],
+  "topics": [
+   "testing",
+   "CMJ",
+   "reliability",
+   "fatigue"
+  ],
+  "label": "Heishman 2020"
+ },
+ {
+  "authors": "Heishman A, Daub B, Miller R, et al.",
+  "year": 2019,
+  "title": "Countermovement jump inter-limb asymmetries in collegiate basketball players",
+  "journal": "Sports (Basel) 7(5):103",
+  "type": "reliability study",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/31052258/",
+  "doi": "10.3390/sports7050103",
+  "read": "full text",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "B",
+  "key_findings": "22 collegiate basketball players, dual force plates, asymmetry as absolute |R-L| difference. Most asymmetry variables had ICC > 0.70 but fewer than half had CV < 10%. Hands-on-hips CMJ: concentric impulse difference CV 6.1%, concentric mean force 5.3%, peak force 5.4%, but peak landing force difference CV 21.5% and eccentric RFD differences 26.7-28.3%. Arm swing changed some asymmetries.",
+  "id": "heishman2019-cmj-asymmetry-reliability",
+  "sports": [
+   "basketball"
+  ],
+  "topics": [
+   "testing",
+   "CMJ",
+   "asymmetry",
+   "reliability"
+  ],
+  "label": "Heishman 2019"
+ },
+ {
+  "authors": "Anicic Z, Janicijevic D, Knezevic OM, et al.",
+  "year": 2023,
+  "title": "Assessment of countermovement jump: what should we report?",
+  "journal": "Life (Basel) 13(1):190",
+  "type": "reliability study",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/36676138/",
+  "doi": "10.3390/life13010190",
+  "read": "full text",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "B",
+  "key_findings": "79 active adults (37 women), two summed force plates at 1000 Hz, hands on hips, 3 jumps, 24-48 h apart. 24 of 45 variables met ICC >= 0.70 and CV <= 10%. Jump height CV < 5% (flight-time and impulse methods), RSImod CV 8.6%, propulsive peak power CV <= 4.35%; braking-phase power and all RFD variables were not reliable.",
+  "id": "anicic2023-cmj-what-to-report",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "testing",
+   "CMJ",
+   "reliability"
+  ],
+  "label": "Anicic 2023"
+ },
+ {
+  "authors": "Blanchard S, Holden S, Dadd L, et al.",
+  "year": 2026,
+  "title": "Monitoring jump strategy and performance in youth academy footballers: signal-to-noise ratio analysis across maturation and growth-related injuries",
+  "journal": "Eur J Sport Sci 26(12):e70289",
+  "type": "reliability study",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43081801/",
+  "doi": "10.1002/ejsc.70289",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "B",
+  "key_findings": "42 academy boys U13-U18, dual force plates. CMJ jump height most repeatable (ICC 0.92, typical error 3.8-4.0%); countermovement depth noisier (TE 8.4-8.9%). Signal-to-noise > 1 for all metrics. Post-PHV players jumped higher with shallower depth; players with past growth-related pain used deeper countermovements and faster eccentric velocity.",
+  "id": "blanchard2026-youth-cmj-snr",
+  "sports": [
+   "soccer",
+   "youth"
+  ],
+  "topics": [
+   "testing",
+   "CMJ",
+   "reliability",
+   "maturation"
+  ],
+  "label": "Blanchard 2026"
+ },
+ {
+  "authors": "Franklin E, Stebbings GK, Morse CI, et al.",
+  "year": 2024,
+  "title": "Between-session reliability of athletic performance and injury mitigation measures in female adolescent athletes in the United States",
+  "journal": "Life (Basel) 14(7):892",
+  "type": "reliability study",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/39063645/",
+  "doi": "10.3390/life14070892",
+  "read": "full text",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "B",
+  "key_findings": "31 post-PHV female athletes aged ~16, Hawkin Dynamics plates, 48 h-1 wk apart. CMJ height 0.24 m: ICC 0.959, CV 4.76%, smallest detectable difference 13.4%. RSImod 0.34: ICC 0.897, CV 7.84%, smallest detectable difference 23.9%.",
+  "id": "franklin2024-female-adolescent-reliability",
+  "sports": [
+   "youth",
+   "general"
+  ],
+  "topics": [
+   "testing",
+   "CMJ",
+   "reliability",
+   "female"
+  ],
+  "label": "Franklin 2024"
+ },
+ {
+  "authors": "Duenas-Dorado LA, Gaona-Carranza IJ, Rios-Gallardo PT, et al.",
+  "year": 2026,
+  "title": "Normative physical performance values and sex-based developmental trajectories in Mexican school sport programs: a longitudinal study using VALD technology",
+  "journal": "Front Sports Act Living 8:1825451",
+  "type": "cohort",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13272294/",
+  "doi": "10.3389/fspor.2026.1825451",
+  "read": "full text",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "B",
+  "key_findings": "2,473 school students aged 5-16, ForceDecks dual plates, no arm swing, best of 3. CMJ height (mean, cm) girls/boys: age 9 15.5/16.8; 10 16.7/18.3; 11 18.3/18.3; 12 18.7/19.6; 13 20.2/21.9; 14 20.3/25.8; 15 19.6/27.5; 16 19.8/27.0 (P5-P95 roughly +/-6-10 cm). Sexes diverge from about age 12. General school population, not athletes.",
+  "id": "duenasdorado2026-school-cmj-norms",
+  "sports": [
+   "youth"
+  ],
+  "topics": [
+   "testing",
+   "CMJ",
+   "norms"
+  ],
+  "label": "Duenas-Dorado 2026"
+ },
+ {
+  "authors": "Edwards PK, Blackah N, Ebert JR, Chapman D",
+  "year": 2025,
+  "title": "Sex- and position-specific countermovement jump outcome and phase characteristics in Australian rules football players",
+  "journal": "J Strength Cond Res 39(6):e774-e780",
+  "type": "cross-sectional",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/40267461/",
+  "doi": "10.1519/JSC.0000000000005081",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "B",
+  "key_findings": "111 male and 71 female sub-elite Australian football players, dual force plates, 3 CMJs. Jump height men 36.0 +/- 5.2 cm vs women 25.9 +/- 4.2 cm; RSImod 0.52 +/- 0.11 vs 0.39 +/- 0.09. Midfielders had shorter time to take-off than backs; no positional differences in jump height or peak power.",
+  "id": "edwards2025-afl-cmj-sex-position",
+  "sports": [
+   "aussie-rules"
+  ],
+  "topics": [
+   "testing",
+   "CMJ",
+   "norms"
+  ],
+  "label": "Edwards 2025"
+ },
+ {
+  "authors": "Edwards T, Weakley J, Woods CT, et al.",
+  "year": 2023,
+  "title": "Comparison of countermovement jump and squat jump performance between 627 state and non-state representative junior Australian football players",
+  "journal": "J Strength Cond Res 37(3):641-645",
+  "type": "cross-sectional",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/35916875/",
+  "doi": "10.1519/JSC.0000000000004299",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "B",
+  "key_findings": "627 junior Australian football players (U16, U18) at end of pre-season. State representative players jumped higher (CMJ and SJ) and had higher peak power than non-state peers (small-moderate effects); non-state U18 > U16. CMJ-SJ difference did not differ by level or age. Group values not in abstract.",
+  "id": "edwards2023-junior-afl-cmj",
+  "sports": [
+   "aussie-rules",
+   "youth"
+  ],
+  "topics": [
+   "testing",
+   "CMJ",
+   "talent"
+  ],
+  "label": "Edwards 2023"
+ },
+ {
+  "authors": "Larkin P, Wijekulasuriya G, Greer S",
+  "year": 2025,
+  "title": "Talent identification of 12-year old male Australian rules footballers: physical advantages and prognosis for junior and senior national-level selection",
+  "journal": "PLoS One 20(2):e0317336",
+  "type": "cohort",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11809899/",
+  "doi": "10.1371/journal.pone.0317336",
+  "read": "full text",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "B",
+  "key_findings": "168 boys aged 11.7 y (2013-2019). Vertec standing CMJ (reach method) selected 40.1 +/- 5.9 cm vs non-selected 34.9 +/- 4.8 cm (ES 0.97). Height, aerobic fitness and lower-body power best separated groups; academy selection raised later state/national selection odds. Vertec values are not comparable with force-plate jump height.",
+  "id": "larkin2025-afl-u12-talent",
+  "sports": [
+   "aussie-rules",
+   "youth"
+  ],
+  "topics": [
+   "testing",
+   "CMJ",
+   "talent"
+  ],
+  "label": "Larkin 2025"
+ },
+ {
+  "authors": "Wilkinson E, Scott T, Green M, et al.",
+  "year": 2025,
+  "title": "The effect of match-play on acute post-match neuromuscular fatigue following Australian Football League Women's (AFLW) competition",
+  "journal": "Biol Sport 42(2):257-264",
+  "type": "cohort",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11963120/",
+  "doi": "10.5114/biolsport.2025.144412",
+  "read": "full text",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "B",
+  "key_findings": "22 AFLW players, ForceDecks, best of 3 hands-on-hips CMJs pre and immediately post each match. Pre to post: jump height 33.2 to 31.8 cm (about -4%), RSImod 0.475 to 0.441 (about -7%), FT:CT about -5%, eccentric peak force and force at zero velocity about -8%. Eccentric variables showed the largest effects; external load explained little of the change.",
+  "id": "wilkinson2025-aflw-postmatch-cmj",
+  "sports": [
+   "aussie-rules"
+  ],
+  "topics": [
+   "testing",
+   "CMJ",
+   "fatigue",
+   "female"
+  ],
+  "label": "Wilkinson 2025"
+ },
+ {
+  "authors": "Fahey JT, Comfort P, Ripley NJ",
+  "year": 2026,
+  "title": "Force plate derived descriptive data for the countermovement jump, single leg countermovement, and countermovement rebound in elite female youth soccer players",
+  "journal": "J Strength Cond Res 40(5):610-621",
+  "type": "cross-sectional",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/42017979/",
+  "doi": "10.1519/JSC.0000000000005375",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "B",
+  "key_findings": "94 elite female youth soccer players in three phases (U11-12, U13-15, U16-21), force plates, CMJ, single-leg CMJ and CMJ rebound. Jump height rose with age in all jumps (g 0.14-1.34); older players used deeper countermovements and longer time to take-off. Numeric norms not in abstract.",
+  "id": "fahey2026-female-youth-soccer-jumps",
+  "sports": [
+   "soccer",
+   "youth"
+  ],
+  "topics": [
+   "testing",
+   "CMJ",
+   "SLCMJ",
+   "norms",
+   "female"
+  ],
+  "label": "Fahey 2026"
+ },
+ {
+  "authors": "Maszczyk A, Gepfert M, Pietraszewski P, et al.",
+  "year": 2026,
+  "title": "Inter-limb muscle asymmetries in youth athletes: a comprehensive systematic review and meta-analysis of single-leg jump and change of direction speed outcomes",
+  "journal": "Sports (Basel) 14(7):283",
+  "type": "meta-analysis",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/42506826/",
+  "doi": "10.3390/sports14070283",
+  "read": "abstract",
+  "studies_pooled": 25,
+  "participants_pooled": 4125,
+  "evidence": "A",
+  "key_findings": "25 studies, 4,125 athletes aged 6-18. Mean single-leg CMJ asymmetry 10.8% (95% CI 6.7-14.9; I2 78%); COD 7.4%. Asymmetry vs sprint r = -0.27 (not significant). Asymmetry peaked around PHV (d 0.35). About 10% asymmetry is common and should not be read as a universal threshold; no prospective injury data.",
+  "id": "maszczyk2026-youth-asymmetry-meta",
+  "sports": [
+   "youth"
+  ],
+  "topics": [
+   "testing",
+   "SLCMJ",
+   "asymmetry",
+   "maturation"
+  ],
+  "label": "Maszczyk 2026"
+ },
+ {
+  "authors": "Bishop C, Read P, Chavda S, Jarvis P, Turner A",
+  "year": 2019,
+  "title": "Using unilateral strength, power and reactive strength tests to detect the magnitude and direction of asymmetry: a test-retest design",
+  "journal": "Sports (Basel) 7(3):58",
+  "type": "reliability study",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6473782/",
+  "doi": "10.3390/sports7030058",
+  "read": "full text",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "B",
+  "key_findings": "28 recreational athletes, force plate 1000 Hz. Single-leg CMJ height between sessions ICC 0.78-0.82, CV 3.7-4.2%; single-leg drop jump (18 cm) CV 10.1-11.2%. SLCMJ height asymmetry 7.2% and 7.1% in the two sessions (single-leg DJ about 10-11%). Direction of asymmetry agreed only moderately (Kappa SLCMJ 0.64, SL-DJ 0.36): the \"weaker\" side often swaps.",
+  "id": "bishop2019-unilateral-asymmetry-reliability",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "testing",
+   "SLCMJ",
+   "asymmetry",
+   "reliability"
+  ],
+  "label": "Bishop 2019"
+ },
+ {
+  "authors": "Read PJ, Oliver JL, Myer GD, De Ste Croix MBA, Lloyd RS",
+  "year": 2018,
+  "title": "The effects of maturation on measures of asymmetry during neuromuscular control tests in elite male youth soccer players",
+  "journal": "Pediatr Exerc Sci 30(1):168-175",
+  "type": "cross-sectional",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6538932/",
+  "doi": "10.1123/pes.2017-0081",
+  "read": "full text",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "B",
+  "key_findings": "347 elite boys pre/circa/post-PHV. Single-leg CMJ landing-force asymmetry was higher circa- and post-PHV than pre-PHV (d 0.41-0.43); other asymmetries changed little. Authors conclude maturation did not have a profound effect and that asymmetries seem set early in childhood.",
+  "id": "read2018-asymmetry-maturation-soccer",
+  "sports": [
+   "soccer",
+   "youth"
+  ],
+  "topics": [
+   "SLCMJ",
+   "asymmetry",
+   "maturation"
+  ],
+  "label": "Read 2018a"
+ },
+ {
+  "authors": "Read PJ, Oliver JL, De Ste Croix MBA, Myer GD, Lloyd RS",
+  "year": 2018,
+  "title": "A prospective investigation to evaluate risk factors for lower extremity injury risk in male youth soccer players",
+  "journal": "Scand J Med Sci Sports 28(3):1244-1251",
+  "type": "cohort",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/29130575/",
+  "doi": "10.1111/sms.13013",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "B",
+  "key_findings": "357 elite boys aged 10-18 followed for a season. Single-leg CMJ peak landing force asymmetry was the most prominent risk factor for non-contact lower-limb injury (U11-12 OR 0.90; U15-16 OR 0.91), but relationships were low to moderate and varied by age group.",
+  "id": "read2018-youth-soccer-injury-risk",
+  "sports": [
+   "soccer",
+   "youth"
+  ],
+  "topics": [
+   "SLCMJ",
+   "asymmetry",
+   "injury"
+  ],
+  "label": "Read 2018b"
+ },
+ {
+  "authors": "Fort-Vanmeerhaeghe A, Bishop C, Busca B, et al.",
+  "year": 2020,
+  "title": "Inter-limb asymmetries are associated with decrements in physical performance in youth elite team sports athletes",
+  "journal": "PLoS One 15(3):e0229440",
+  "type": "cross-sectional",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/32126107/",
+  "doi": "10.1371/journal.pone.0229440",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "C",
+  "key_findings": "81 elite youth team-sport athletes (U14-U18). SLCMJ asymmetry correlated weakly with slower 30 m sprint (r = 0.26) and with lower jump height on the weaker leg (r = -0.26 to -0.48). No sex difference in vertical jump asymmetry.",
+  "id": "fortvanmeerhaeghe2020-youth-asymmetry-performance",
+  "sports": [
+   "youth",
+   "basketball",
+   "soccer"
+  ],
+  "topics": [
+   "SLCMJ",
+   "asymmetry"
+  ],
+  "label": "Fort-Vanmeerhaeghe 2020"
+ },
+ {
+  "authors": "Kotsifaki A, Van Rossom S, Whiteley R, et al.",
+  "year": 2022,
+  "title": "Single leg vertical jump performance identifies knee function deficits at return to sport after ACL reconstruction in male athletes",
+  "journal": "Br J Sports Med 56(9):490-498",
+  "type": "cross-sectional",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/35135826/",
+  "doi": "10.1136/bjsports-2021-104692",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "B",
+  "key_findings": "26 men cleared to return to sport after ACLR vs 22 controls. Single-leg vertical jump height limb symmetry was 83% and single-leg drop jump 77%, despite symmetrical hop distance and strength; knee work was lower on the involved side. Vertical jump height and RSI expose deficits that hop distance hides.",
+  "id": "kotsifaki2022-sl-jump-aclr",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "SLCMJ",
+   "asymmetry",
+   "ACL",
+   "return to play"
+  ],
+  "label": "Kotsifaki 2022"
+ },
+ {
+  "authors": "Lloyd RS, Oliver JL, Hughes MG, Williams CA",
+  "year": 2009,
+  "title": "Reliability and validity of field-based measures of leg stiffness and reactive strength index in youths",
+  "journal": "J Sports Sci 27(14):1565-1573",
+  "type": "reliability study",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/19967591/",
+  "doi": "10.1080/02640410903311572",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "B",
+  "key_findings": "18 youths (reliability) on a contact mat after habituation, 3 sessions. Squat jump height CV 8.6%; maximal-hopping RSI CV 14.0%; sub-maximal hopping stiffness CV 10.2-13.9%. Reliability in young adolescents was moderate.",
+  "id": "lloyd2009-youth-rsi-reliability",
+  "sports": [
+   "youth"
+  ],
+  "topics": [
+   "testing",
+   "RSI",
+   "hops",
+   "reliability"
+  ],
+  "label": "Lloyd 2009"
+ },
+ {
+  "authors": "Flanagan EP, Ebben WP, Jensen RL",
+  "year": 2008,
+  "title": "Reliability of the reactive strength index and time to stabilization during depth jumps",
+  "journal": "J Strength Cond Res 22(5):1677-1682",
+  "type": "reliability study",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/18714215/",
+  "doi": "10.1519/JSC.0b013e318182034b",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "B",
+  "key_findings": "22 subjects, 30 cm depth jumps. Jump height, contact time and RSI highly reliable trial to trial (Cronbach alpha > 0.95, ICC > 0.9); time to stabilisation was not. Within-session only.",
+  "id": "flanagan2008-rsi-reliability",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "testing",
+   "drop jump",
+   "RSI",
+   "reliability"
+  ],
+  "label": "Flanagan 2008"
+ },
+ {
+  "authors": "Markwick WJ, Bird SP, Tufano JJ, Seitz LB, Haff GG",
+  "year": 2015,
+  "title": "The intraday reliability of the Reactive Strength Index calculated from a drop jump in professional men's basketball",
+  "journal": "Int J Sports Physiol Perform 10(4):482-488",
+  "type": "reliability study",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/25394213/",
+  "doi": "10.1123/ijspp.2014-0265",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "B",
+  "key_findings": "13 professional basketballers, jump mat. Drop-jump RSI CV 3.1% (20 cm, ICC 0.96), 3.0% (40 cm), 2.1% (50 cm, ICC 0.99) within a session. One trial may be enough for large groups. Within-day only.",
+  "id": "markwick2015-rsi-reliability-basketball",
+  "sports": [
+   "basketball"
+  ],
+  "topics": [
+   "testing",
+   "drop jump",
+   "RSI",
+   "reliability"
+  ],
+  "label": "Markwick 2015"
+ },
+ {
+  "authors": "Healy R, Kenny IC, Harrison AJ",
+  "year": 2016,
+  "title": "Assessing reactive strength measures in jumping and hopping using the Optojump system",
+  "journal": "J Hum Kinet 54:23-32",
+  "type": "reliability study",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5187958/",
+  "doi": "10.1515/hukin-2016-0032",
+  "read": "full text",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "B",
+  "key_findings": "20 active male team-sport/track athletes (~23 y), 0.3 m drop jumps on a force platform: double-leg DJ RSI 1.33 +/- 0.31 m/s, contact time 0.214 s; single-leg DJ RSI 0.50, contact 0.285 s. Optojump agreed closely with the force platform (ICC 0.98-0.99). No test-retest data.",
+  "id": "healy2016-optojump-rsi",
+  "sports": [
+   "general",
+   "sprinting"
+  ],
+  "topics": [
+   "drop jump",
+   "RSI",
+   "norms"
+  ],
+  "label": "Healy 2016"
+ },
+ {
+  "authors": "Healy R, Kenny IC, Harrison AJ",
+  "year": 2018,
+  "title": "Reactive strength index: a poor indicator of reactive strength?",
+  "journal": "Int J Sports Physiol Perform 13(6):802-809",
+  "type": "cross-sectional",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/29182434/",
+  "doi": "10.1123/ijspp.2017-0511",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "C",
+  "key_findings": "28 national/international sprinters (14 men, 14 women), 0.3 m drop jumps on a force plate. RSI correlated with contact time and jump height differently by sex; athletes reach the same RSI with different strategies, so coaches should set contact-time limits when comparing RSI.",
+  "id": "healy2018-rsi-sprinters",
+  "sports": [
+   "sprinting"
+  ],
+  "topics": [
+   "drop jump",
+   "RSI"
+  ],
+  "label": "Healy 2018"
+ },
+ {
+  "authors": "Pedley JS, Lloyd RS, Read PJ, et al.",
+  "year": 2022,
+  "title": "A novel method to categorize stretch-shortening cycle performance across maturity in youth soccer players",
+  "journal": "J Strength Cond Res 36(9):2573-2580",
+  "type": "cross-sectional",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8172663/",
+  "doi": "10.1519/JSC.0000000000003900",
+  "read": "full text",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "B",
+  "key_findings": "266 academy boys (~14 y), 30 cm drop jumps on force plates, mean of 3. By force-trace shape: \"good\" spring-like jumpers RSI 1.09 +/- 0.30, contact 271 ms; \"moderate\" 0.86, 346 ms; \"poor\" 0.70, 391 ms. Most youth drop-jump contacts are well above 250 ms.",
+  "id": "pedley2022-ssc-maturity-soccer",
+  "sports": [
+   "soccer",
+   "youth"
+  ],
+  "topics": [
+   "drop jump",
+   "RSI",
+   "maturation"
+  ],
+  "label": "Pedley 2022"
+ },
+ {
+  "authors": "Baker J, Shillabeer B, Brandner C, et al.",
+  "year": 2022,
+  "title": "Reliability, validity, and performance characteristics of elite adolescent athletes at different stages of maturity in the 10 to 5 repeated jump test",
+  "journal": "Pediatr Exerc Sci 34(1):20-27",
+  "type": "reliability study",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/34517340/",
+  "doi": "10.1123/pes.2020-0270",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "B",
+  "key_findings": "Elite boys aged 11-17. 10/5 test RSI interday ICC 0.91; contact time, flight time and jump height ICC 0.81-0.85; all CV <= 10%. Contact mat agreed with force plate. RSI rose with maturity (pre vs post-PHV d = 1.00), driven by higher jumps with similar contact time.",
+  "id": "baker2022-10-5-rjt-youth",
+  "sports": [
+   "youth"
+  ],
+  "topics": [
+   "testing",
+   "hops",
+   "RSI",
+   "reliability",
+   "maturation"
+  ],
+  "label": "Baker 2022"
+ },
+ {
+  "authors": "Comyns TM, Flanagan EP, Fleming S, Fitzgerald E, Harper DJ",
+  "year": 2019,
+  "title": "Interday reliability and usefulness of a reactive strength index derived from 2 maximal rebound jump tests",
+  "journal": "Int J Sports Physiol Perform 14(9):1200-1204",
+  "type": "reliability study",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/30840515/",
+  "doi": "10.1123/ijspp.2018-0829",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "B",
+  "key_findings": "20 male field-sport athletes and 15 women, 1 week apart after familiarisation. 10/5 RSI reliable (ICC >= 0.80, CV <= 10%) but only able to detect a moderate change, not the smallest worthwhile change, in men or women.",
+  "id": "comyns2019-rebound-jump-reliability",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "testing",
+   "hops",
+   "RSI",
+   "reliability"
+  ],
+  "label": "Comyns 2019"
+ },
+ {
+  "authors": "Stratford C, Dos'Santos T, McMahon JJ",
+  "year": 2021,
+  "title": "The 10/5 repeated jumps test: are 10 repetitions and three trials necessary?",
+  "journal": "Biomechanics 1(1):1-14",
+  "type": "reliability study",
+  "url": "https://www.mdpi.com/2673-7078/1/1/1",
+  "doi": "10.3390/biomechanics1010001",
+  "read": "full text",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "B",
+  "key_findings": "25 trained men. Peak-five RSI 1.29-1.32, mean contact ~0.20 s. Between-trial ICC 0.97, CV 5.7-6.3% for peak-five RSI. One trial is enough for peak RSI, but 7 reps were needed for stability and ~60% of peak RSIs came in reps 7-10, so keep all 10.",
+  "id": "stratford2021-10-5-rjt-trials",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "testing",
+   "hops",
+   "RSI",
+   "reliability"
+  ],
+  "label": "Stratford 2021"
+ },
+ {
+  "authors": "Sanchez-Medina L, Gonzalez-Badillo JJ",
+  "year": 2011,
+  "title": "Velocity loss as an indicator of neuromuscular fatigue during resistance training",
+  "journal": "Med Sci Sports Exerc 43(9):1725-1734",
+  "type": "other",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/21311352/",
+  "doi": "10.1249/MSS.0b013e318213f880",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "B",
+  "key_findings": "18 strength-trained men, 15 squat/bench protocols. CMJ height loss after squat sets was highly correlated with velocity loss (r 0.91-0.97), and velocity loss with lactate (r 0.93-0.97): CMJ drop tracks the metabolic and mechanical fatigue of a session.",
+  "id": "sanchezmedina2011-velocity-loss-fatigue",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "CMJ",
+   "fatigue"
+  ],
+  "label": "Sanchez-Medina 2011"
+ },
+ {
+  "authors": "Gathercole R, Sporer B, Stellingwerff T, Sleivert G",
+  "year": 2015,
+  "title": "Alternative countermovement-jump analysis to quantify acute neuromuscular fatigue",
+  "journal": "Int J Sports Physiol Perform 10(1):84-92",
+  "type": "reliability study",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/24912201/",
+  "doi": "10.1123/ijspp.2013-0413",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "B",
+  "key_findings": "11 college team-sport men, 6 CMJs on 6 occasions. Most CMJ variables had intra- and interday CV < 10%. After a high-intensity intermittent running protocol, mean power, peak velocity, flight time, force at zero velocity and force-velocity area changed more than the CV in most individuals; time-based \"strategy\" variables were still altered at 72 h.",
+  "id": "gathercole2015-cmj-alt-fatigue",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "CMJ",
+   "fatigue",
+   "reliability"
+  ],
+  "label": "Gathercole 2015"
+ },
+ {
+  "authors": "Mate-Munoz JL, Lougedo JH, Barba M, et al.",
+  "year": 2017,
+  "title": "Muscular fatigue in response to different modalities of CrossFit sessions",
+  "journal": "PLoS One 12(7):e0181855",
+  "type": "other",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5533437/",
+  "doi": "10.1371/journal.pone.0181855",
+  "read": "full text",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "B",
+  "key_findings": "34 resistance-trained young men, Kistler force plate, CMJ 3 min after each workout. Jump height fell 6.5% after a gymnastics WOD (pull-ups, push-ups, air squats, 20 min), 7.4% after a power-clean WOD, and 3.6% (not significant pre-post) after an interval rope-jump WOD; post-workout lactate 10-12 mmol/L.",
+  "id": "matemunoz2017-crossfit-cmj-fatigue",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "CMJ",
+   "fatigue",
+   "functional fitness"
+  ],
+  "label": "Mate-Munoz 2017"
+ },
+ {
+  "authors": "Brownstein CG, Dent JP, Parker P, et al.",
+  "year": 2017,
+  "title": "Etiology and recovery of neuromuscular fatigue following competitive soccer match-play",
+  "journal": "Front Physiol 8:831",
+  "type": "cohort",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/29118716/",
+  "doi": "10.3389/fphys.2017.00831",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "B",
+  "key_findings": "16 semi-professional men. After a 90-min match, knee-extensor MVC fell 14% and stayed down 48 h; CMJ height and RSI took 48 h to recover; perceived fatigue persisted to 72 h.",
+  "id": "brownstein2017-soccer-nm-fatigue",
+  "sports": [
+   "soccer"
+  ],
+  "topics": [
+   "CMJ",
+   "fatigue",
+   "recovery"
+  ],
+  "label": "Brownstein 2017"
+ },
+ {
+  "authors": "Wiewelhove T, Raeder C, Meyer T, et al.",
+  "year": 2015,
+  "title": "Markers for routine assessment of fatigue and recovery in male and female team sport athletes during high-intensity interval training",
+  "journal": "PLoS One 10(10):e0139801",
+  "type": "cohort",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/26444557/",
+  "doi": "10.1371/journal.pone.0139801",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "B",
+  "key_findings": "22 trained team-sport athletes, 6-day HIIT block (11 sessions). CMJ height fell 8.4% and rebound-jump efficiency 17.4%, returning to baseline after 72 h; but no marker (CMJ, CK, soreness) predicted individual repeated-sprint fatigue accurately.",
+  "id": "wiewelhove2015-hiit-fatigue-markers",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "CMJ",
+   "fatigue",
+   "recovery"
+  ],
+  "label": "Wiewelhove 2015"
+ },
+ {
+  "authors": "Badby AJ, Ripley NJ, McMahon JJ, Mundy PD, Comfort P",
+  "year": 2025,
+  "title": "Scoping review of methods of monitoring acute changes in lower body neuromuscular function via force plates",
+  "journal": "PLoS One 20(5):e0322820",
+  "type": "systematic review",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/40344048/",
+  "doi": "10.1371/journal.pone.0322820",
+  "read": "abstract",
+  "studies_pooled": 30,
+  "participants_pooled": null,
+  "evidence": "B",
+  "key_findings": "30 repeated-measures studies. Wide differences in hardware, cues, familiarisation, warm-up, zeroing, metric definitions (e.g. two definitions of \"peak force\") and design; results cannot yet be pooled into general rules for which metric to use for acute fatigue.",
+  "id": "badby2025-force-plate-monitoring-scoping",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "CMJ",
+   "fatigue",
+   "monitoring"
+  ],
+  "label": "Badby 2025"
+ },
+ {
+  "authors": "Heil J, Loffing F, Busch D",
+  "year": 2020,
+  "title": "The influence of exercise-induced fatigue on inter-limb asymmetries: a systematic review",
+  "journal": "Sports Med Open 6(1):39",
+  "type": "systematic review",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/32844254/",
+  "doi": "10.1186/s40798-020-00270-x",
+  "read": "abstract",
+  "studies_pooled": 13,
+  "participants_pooled": null,
+  "evidence": "A",
+  "key_findings": "13 studies (running, jumping, squatting, soccer, rowing and mixed protocols). Whether fatigue increases inter-limb asymmetry depends on the protocol, task and variable; no consistent effect.",
+  "id": "heil2020-fatigue-asymmetry-review",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "asymmetry",
+   "fatigue"
+  ],
+  "label": "Heil 2020"
+ },
+ {
+  "authors": "Ratel S, Duche P, Williams CA",
+  "year": 2006,
+  "title": "Muscle fatigue during high-intensity exercise in children",
+  "journal": "Sports Med 36(12):1031-1065",
+  "type": "narrative review",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/17123327/",
+  "doi": "10.2165/00007256-200636120-00004",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "C",
+  "key_findings": "Children resist fatigue better than adults during single or repeated high-intensity bouts and recover faster (less muscle mass, more oxidative, less by-product build-up, faster PCr resynthesis), and they report lower effort for the same work.",
+  "id": "ratel2006-child-fatigue-review",
+  "sports": [
+   "youth"
+  ],
+  "topics": [
+   "fatigue",
+   "maturation"
+  ],
+  "label": "Ratel 2006"
+ },
+ {
+  "authors": "Rios M, Pyne DB",
+  "year": 2025,
+  "title": "Integrative physiological strategies for monitoring demands in functional fitness",
+  "journal": "Sports (Basel) 13(11):381",
+  "type": "narrative review",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41295764/",
+  "doi": "10.3390/sports13110381",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "C",
+  "key_findings": "Narrative model for monitoring CrossFit/Hyrox-type training: VO2 kinetics, lactate, heart rate/HRV, and CMJ for neuromuscular fatigue; recommends low-cost options (HR, sRPE, jump apps) day to day. No Hyrox CMJ data.",
+  "id": "rios2025-functional-fitness-monitoring",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "CMJ",
+   "fatigue",
+   "functional fitness"
+  ],
+  "label": "Rios 2025"
+ },
+ {
+  "authors": "Staton AE, Fahey J, Jones PA",
+  "year": 2026,
+  "title": "A comparison of single leg countermovement jump techniques on jump performance: considerations for test standardization",
+  "journal": "J Strength Cond Res 40(6):650-662",
+  "type": "reliability study",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41961006/",
+  "doi": "10.1519/JSC.0000000000005385",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "B",
+  "key_findings": "24 sports science students, dual force plates, 4 SLCMJ techniques. Free leg held with a 90 degree knee bend (technique B) was the most reliable (ICC >= 0.80, CV <= 13% across most metrics). A free swinging leg gave higher jumps but via a different strategy (angular momentum from the free limb), so the authors recommend the 90 degree knee-bend technique for performance and rehab testing.",
+  "id": "staton2026-slcmj-technique",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "testing",
+   "SLCMJ",
+   "reliability"
+  ],
+  "label": "Staton 2026"
  }
 ]
