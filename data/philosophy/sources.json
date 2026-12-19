@@ -11871,5 +11871,830 @@
    "single-leg"
   ],
   "label": "Zhang 2026"
+ },
+ {
+  "authors": "Presland JD, Timmins RG, Bourne MN, Williams MD, Opar DA",
+  "year": 2018,
+  "title": "The effect of Nordic hamstring exercise training volume on biceps femoris long head architectural adaptation",
+  "journal": "Scand J Med Sci Sports 28(7):1775-1783",
+  "type": "RCT",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/29572976/",
+  "doi": "10.1111/sms.13085",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 20,
+  "evidence": "B",
+  "key_findings": "20 recreationally active men: 2 weeks standard NHE then 4 weeks high or low volume. BFlh fascicles +23% (high) and +24% (low); eccentric strength +28% and +34%. Fascicle gains reversed within 2 weeks of stopping (-15 to -17%) but strength held for at least 4 weeks.",
+  "id": "presland2018-nhe-volume",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "Nordic hamstring",
+   "dose",
+   "fascicle length",
+   "detraining"
+  ],
+  "label": "Presland 2018"
+ },
+ {
+  "authors": "Behan FP, Vermeulen R, Whiteley R, Timmins RG, Ruddy JD, Opar DA",
+  "year": 2022,
+  "title": "The Dose-Response of the Nordic Hamstring Exercise on Biceps Femoris Architecture and Eccentric Knee Flexor Strength: A Randomized Interventional Trial",
+  "journal": "Int J Sports Physiol Perform 17(4):646-654",
+  "type": "RCT",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/35176727/",
+  "doi": "10.1123/ijspp.2021-0276",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 40,
+  "evidence": "B",
+  "key_findings": "40 recreationally active men, 6 weeks, 4 volume patterns. Fascicle length rose only with initial-high-then-low (+7%) or progressively increasing volume (+14%); low volume (as few as 48 reps in 6 weeks) raised eccentric strength (+14%) but not fascicle length. Fascicles returned to baseline after detraining; strength kept only in the progressive group.",
+  "id": "behan2022-nhe-dose",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "Nordic hamstring",
+   "dose",
+   "fascicle length"
+  ],
+  "label": "Behan 2022"
+ },
+ {
+  "authors": "Franke RA, Rodrigues R, Lopez P, Nakamura FY, Baroni BM",
+  "year": 2025,
+  "title": "Dose-Response Relationship for Strength Gains From Nordic Hamstring Exercise: A Systematic Review, Meta-Analysis, and Meta-Regression",
+  "journal": "J Strength Cond Res 39(10):1088-1104",
+  "type": "meta-analysis",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/40991853/",
+  "doi": "10.1519/jsc.0000000000005184",
+  "read": "abstract",
+  "studies_pooled": 42,
+  "participants_pooled": null,
+  "evidence": "A",
+  "key_findings": "42 studies; programmes used 3-103 reps/week (median 50), 1-3 sessions/week (median 2), 3-39 weeks (median 6). Eccentric NHE strength ES 0.98, eccentric isokinetic ES 0.52, isometric strength not improved (ES 0.12). No dose-response with volume, frequency, sets or reps. Suggests about 29-64 reps/week after a progressive start; high volumes unnecessary in the first 6-8 weeks. Low to very low certainty.",
+  "id": "franke2025-nhe-dose-meta",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "Nordic hamstring",
+   "dose",
+   "meta-analysis"
+  ],
+  "label": "Franke 2025"
+ },
+ {
+  "authors": "Cholp J, Zemková E",
+  "year": 2025,
+  "title": "Effect of high vs. low volume of the nordic hamstring curl on hamstring muscle architecture and eccentric strength in soccer players: a systematic review and meta-analysis",
+  "journal": "Front Physiol 16:1631205",
+  "type": "meta-analysis",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41178985/",
+  "doi": "10.3389/fphys.2025.1631205",
+  "read": "abstract",
+  "studies_pooled": 11,
+  "participants_pooled": null,
+  "evidence": "A",
+  "key_findings": "11 soccer studies. High volume (~2-3 x 8-12, 2-3x/week) raised eccentric strength (g 0.77), BFlh fascicle length (g 0.43) and muscle thickness (g 0.48). Low volume (~1-2 x 3-5, 1-2x/week) raised eccentric strength (g 0.46) but not architecture.",
+  "id": "cholp2025-nhe-volume-ma",
+  "sports": [
+   "soccer"
+  ],
+  "topics": [
+   "Nordic hamstring",
+   "dose",
+   "fascicle length"
+  ],
+  "label": "Cholp 2025"
+ },
+ {
+  "authors": "Impellizzeri FM, McCall A, van Smeden M",
+  "year": 2021,
+  "title": "Why methods matter in a meta-analysis: a reappraisal showed inconclusive injury preventive effect of Nordic hamstring exercise",
+  "journal": "J Clin Epidemiol 140:111-124",
+  "type": "meta-analysis",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/34520846/",
+  "doi": "10.1016/j.jclinepi.2021.09.007",
+  "read": "abstract",
+  "studies_pooled": 6,
+  "participants_pooled": null,
+  "evidence": "A",
+  "key_findings": "Re-analysis of van Dyk 2019 using only RCTs that randomised to NHE (5 of 15 studies, plus 1 new): RR 0.59 (95% CI 0.27-1.29; prediction interval 0.10-3.29). Evidence inconclusive and mostly high risk of bias; at best a conditional recommendation for soccer.",
+  "id": "impellizzeri2021-nhe-reappraisal",
+  "sports": [
+   "soccer",
+   "general"
+  ],
+  "topics": [
+   "Nordic hamstring",
+   "hamstring injury",
+   "prevention",
+   "contested"
+  ],
+  "label": "Impellizzeri 2021"
+ },
+ {
+  "authors": "Drury B, Green T, Ramirez-Campillo R, Moran J",
+  "year": 2020,
+  "title": "Influence of Maturation Status on Eccentric Hamstring Strength Improvements in Youth Male Soccer Players After the Nordic Hamstring Exercise",
+  "journal": "Int J Sports Physiol Perform 15(7):990-996",
+  "type": "RCT",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/32188789/",
+  "doi": "10.1123/ijspp.2019-0184",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 48,
+  "evidence": "B",
+  "key_findings": "48 boys, pre-PHV (11.0 y) and mid/post-PHV (13.9 y). 6-week periodised NHE programme 1-2x/week raised relative eccentric strength (NordBord, N/kg): within-group d 0.83 pre-PHV and 0.53 mid/post-PHV; between-group d 1.03 and 0.87. Less mature boys responded at least as well.",
+  "id": "drury2020-nhe-maturation",
+  "sports": [
+   "youth",
+   "soccer"
+  ],
+  "topics": [
+   "Nordic hamstring",
+   "maturation",
+   "PHV",
+   "youth"
+  ],
+  "label": "Drury 2020"
+ },
+ {
+  "authors": "Hammami R, Gene-Morales J, Jiménez-Martínez P, et al.",
+  "year": 2026,
+  "title": "Low-volume Nordic hamstring training improves change-of-direction performance more than higher volumes in youth soccer players",
+  "journal": "Front Sports Act Living 8:1818507",
+  "type": "RCT",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/42491631/",
+  "doi": "10.3389/fspor.2026.1818507",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 60,
+  "evidence": "B",
+  "key_findings": "60 pubertal boys (13.7 y), 8 weeks in season: 4x3 vs 4x6 vs 4x9 Nordic reps. All improved sprint and COD; low volume gave better 10 m sprint (vs high) and COD (vs moderate and high). Strength and injury not measured.",
+  "id": "hammami2026-nhe-volume-youth",
+  "sports": [
+   "youth",
+   "soccer"
+  ],
+  "topics": [
+   "Nordic hamstring",
+   "dose",
+   "youth",
+   "sprint"
+  ],
+  "label": "Hammami 2026"
+ },
+ {
+  "authors": "Bourne MN, Duhig SJ, Timmins RG, Williams MD, Opar DA, Al Najjar A, Kerr GK, Shield AJ",
+  "year": 2017,
+  "title": "Impact of the Nordic hamstring and hip extension exercises on hamstring architecture and morphology: implications for injury prevention",
+  "journal": "Br J Sports Med 51(5):469-477",
+  "type": "RCT",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/27660368/",
+  "doi": "10.1136/bjsports-2016-096130",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 30,
+  "evidence": "B",
+  "key_findings": "30 recreationally active men, 10 weeks NHE vs 45-degree hip extension vs control. Both exercises lengthened BFlh fascicles (no difference between them); hip extension grew BFlh volume more; both grew semitendinosus volume.",
+  "id": "bourne2017-nhe-hipext-architecture",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "Nordic hamstring",
+   "hip extension",
+   "fascicle length",
+   "hypertrophy"
+  ],
+  "label": "Bourne 2017"
+ },
+ {
+  "authors": "Ishøi L, Sørensen CN, Kaae NM, Jørgensen LB, Hölmich P, Serner A",
+  "year": 2016,
+  "title": "Large eccentric strength increase using the Copenhagen Adduction exercise in football: A randomized controlled trial",
+  "journal": "Scand J Med Sci Sports 26(11):1334-1342",
+  "type": "RCT",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/26589483/",
+  "doi": "10.1111/sms.12585",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 24,
+  "evidence": "B",
+  "key_findings": "24 sub-elite U19 footballers, 8-week supervised progressive Copenhagen programme in season: eccentric hip adduction strength +35.7%, abduction +20.3%, adduction:abduction ratio +12.3%; compliance 91%; median soreness 0-2/10.",
+  "id": "ishoi2016-copenhagen-rct",
+  "sports": [
+   "soccer",
+   "youth"
+  ],
+  "topics": [
+   "Copenhagen adduction",
+   "groin",
+   "strength"
+  ],
+  "label": "Ishøi 2016"
+ },
+ {
+  "authors": "Harøy J, Thorborg K, Serner A, Bjørkheim A, Rolstad LE, Hölmich P, Bahr R, Andersen TE",
+  "year": 2017,
+  "title": "Including the Copenhagen Adduction Exercise in the FIFA 11+ Provides Missing Eccentric Hip Adduction Strength Effect in Male Soccer Players: A Randomized Controlled Trial",
+  "journal": "Am J Sports Med 45(13):3052-3059",
+  "type": "RCT",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/28806100/",
+  "doi": "10.1177/0363546517720194",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 45,
+  "evidence": "B",
+  "key_findings": "45 elite U19 male players, 3x/week for 8 weeks. Swapping the Nordic in FIFA 11+ for the Copenhagen raised eccentric hip adduction strength by 0.29 Nm/kg (8.9%) more than standard FIFA 11+, which gave no change (-0.7%). 12 players excluded for <67% compliance.",
+  "id": "haroy2017-copenhagen-fifa11",
+  "sports": [
+   "soccer",
+   "youth"
+  ],
+  "topics": [
+   "Copenhagen adduction",
+   "FIFA 11+",
+   "groin"
+  ],
+  "label": "Harøy 2017"
+ },
+ {
+  "authors": "Quintana-Cepedal M, de la Calle O, Diez-Solorzano P, Sanchez-Martinez B, Crespo I, Olmedillas H",
+  "year": 2025,
+  "title": "The Copenhagen Adduction Exercise Effect on Sport Performance and Injury Prevention: A Systematic Review With Meta-Analysis",
+  "journal": "Scand J Med Sci Sports 35(8):e70119",
+  "type": "meta-analysis",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/40827942/",
+  "doi": "10.1111/sms.70119",
+  "read": "abstract",
+  "studies_pooled": 15,
+  "participants_pooled": null,
+  "evidence": "A",
+  "key_findings": "15 studies (10 RCT/cluster RCT). Copenhagen raised adduction strength (between-group SMD 0.95) and abduction strength (0.94); strength gain depended on adherence-adjusted reps. Pooled groin-injury prevalence RR 0.83 (95% CI 0.41-1.68), not significant. No effect on jump or sprint. Very low certainty.",
+  "id": "quintanacepedal2025-copenhagen-ma",
+  "sports": [
+   "soccer",
+   "general"
+  ],
+  "topics": [
+   "Copenhagen adduction",
+   "groin",
+   "prevention",
+   "contested"
+  ],
+  "label": "Quintana-Cepedal 2025"
+ },
+ {
+  "authors": "Polglass G, Burrows A, Willett M",
+  "year": 2019,
+  "title": "Impact of a modified progressive Copenhagen adduction exercise programme on hip adduction strength and postexercise muscle soreness in professional footballers",
+  "journal": "BMJ Open Sport Exerc Med 5(1):e000570",
+  "type": "cohort",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6797385/",
+  "doi": "10.1136/bmjsem-2019-000570",
+  "read": "full text",
+  "studies_pooled": null,
+  "participants_pooled": 25,
+  "evidence": "C",
+  "key_findings": "25 senior professional footballers, uncontrolled. 8 weeks, 2 sessions/week, 2x6 to 3x10 per side; levels 1-5 isometric (short-lever box hold, then long-lever holds), level 6 full eccentric Copenhagen from week 6. Eccentric adduction +24-25%, abduction +10-13%, low soreness.",
+  "id": "polglass2019-copenhagen-modified",
+  "sports": [
+   "soccer"
+  ],
+  "topics": [
+   "Copenhagen adduction",
+   "progression",
+   "soreness"
+  ],
+  "label": "Polglass 2019"
+ },
+ {
+  "authors": "O'Connor C, Duffy D, Thornton L, Lawley O, Mc Intyre M, Thorborg K",
+  "year": 2026,
+  "title": "Impact of Lever Length and Added External Weight on Hip Adduction Torque During Isometric Copenhagen Adduction Exercise Variations",
+  "journal": "J Sport Rehabil (online ahead of print)",
+  "type": "cross-sectional",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/42933384/",
+  "doi": "10.1123/jsr.2026-0177",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 48,
+  "evidence": "C",
+  "key_findings": "48 male and female field-sport athletes. Isometric Copenhagen torque rose with lever length (long vs short +0.52 Nm/kg; mid vs short +0.30) and with added weight (+10% body mass +0.25 Nm/kg; +20% +0.53 Nm/kg).",
+  "id": "oconnor2026-copenhagen-lever",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "Copenhagen adduction",
+   "progression",
+   "isometric"
+  ],
+  "label": "O'Connor 2026"
+ },
+ {
+  "authors": "Bohm S, Mersmann F, Arampatzis A",
+  "year": 2015,
+  "title": "Human tendon adaptation in response to mechanical loading: a systematic review and meta-analysis of exercise intervention studies on healthy adults",
+  "journal": "Sports Med Open 1(1):7",
+  "type": "meta-analysis",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4532714/",
+  "doi": "10.1186/s40798-015-0009-9",
+  "read": "full text",
+  "studies_pooled": 27,
+  "participants_pooled": 264,
+  "evidence": "A",
+  "key_findings": "27 studies (37 interventions, Achilles or patellar tendon, adults 18-50). Tendon stiffness SMD 0.70 overall; loads >70% MVC/1RM gave SMD 0.90 vs 0.04 for lower loads; contraction type did not matter. >=12 weeks SMD 0.91 vs 8-12 weeks 0.81 (NS). Example protocol: 90% MVC, 3 s contractions, 5x4, 4x/week, 14 weeks.",
+  "id": "bohm2015-tendon-loading-ma",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "tendon",
+   "isometric",
+   "dose",
+   "Achilles",
+   "patellar tendon"
+  ],
+  "label": "Bohm 2015"
+ },
+ {
+  "authors": "Mersmann F, Bohm S, Arampatzis A",
+  "year": 2017,
+  "title": "Imbalances in the Development of Muscle and Tendon as Risk Factor for Tendinopathies in Youth Athletes: A Review of Current Evidence and Concepts of Prevention",
+  "journal": "Front Physiol 8:987",
+  "type": "narrative review",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/29249987/",
+  "doi": "10.3389/fphys.2017.00987",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "C",
+  "key_findings": "Muscle strength can outpace tendon stiffness in adolescents (plyometrics a stronger stimulus for muscle than tendon; sex hormones may add to the mismatch), raising tendon strain and tendinopathy risk. Proposed prevention: 5 sets of 4 contractions at 85-90% of isometric maximum with about 3 s of high tendon strain per rep.",
+  "id": "mersmann2017-youth-muscle-tendon",
+  "sports": [
+   "youth"
+  ],
+  "topics": [
+   "tendon",
+   "adolescent",
+   "tendinopathy",
+   "isometric"
+  ],
+  "label": "Mersmann 2017"
+ },
+ {
+  "authors": "Mersmann F, Laube G, Marzilger R, Bohm S, Schroll A, Arampatzis A",
+  "year": 2021,
+  "title": "A Functional High-Load Exercise Intervention for the Patellar Tendon Reduces Tendon Pain Prevalence During a Competitive Season in Adolescent Handball Players",
+  "journal": "Front Physiol 12:626225",
+  "type": "cohort",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/33776790/",
+  "doi": "10.3389/fphys.2021.626225",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 34,
+  "evidence": "B",
+  "key_findings": "34 boys aged 12-14 (controlled, not randomised). Two sessions/week of functional high-load patellar-tendon exercises (>=3 s loading per rep) over a season: all intervention players stayed or became pain-free, vs 30% of controls with clinically relevant worsening (VISA-P). No change in tendon stiffness.",
+  "id": "mersmann2021-handball-patellar",
+  "sports": [
+   "youth"
+  ],
+  "topics": [
+   "patellar tendon",
+   "tendinopathy",
+   "adolescent",
+   "prevention"
+  ],
+  "label": "Mersmann 2021"
+ },
+ {
+  "authors": "Green B, Pizzari T",
+  "year": 2017,
+  "title": "Calf muscle strain injuries in sport: a systematic review of risk factors for injury",
+  "journal": "Br J Sports Med 51(16):1189-1194",
+  "type": "systematic review",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/28259848/",
+  "doi": "10.1136/bjsports-2016-097177",
+  "read": "abstract",
+  "studies_pooled": 10,
+  "participants_pooled": 5397,
+  "evidence": "A",
+  "key_findings": "10 studies, 5,397 athletes (football, Australian football, rugby union, basketball, triathlon), 518 calf/lower-leg muscle injuries. Strongest risk factors: older age and previous calf strain; limited evidence for other previous lower-limb injuries. No strength-based risk factor established.",
+  "id": "green2017-calf-strain-risk",
+  "sports": [
+   "aussie-rules",
+   "soccer",
+   "general"
+  ],
+  "topics": [
+   "calf strain",
+   "risk factors"
+  ],
+  "label": "Green 2017"
+ },
+ {
+  "authors": "Green B, Schache AG, Pizzari T",
+  "year": 2025,
+  "title": "What is a recurrence? The onset, frequency and time loss impact of recurrent calf muscle strain injuries in elite male Australian football players over a decade",
+  "journal": "BMJ Open Sport Exerc Med 11(3):e002865",
+  "type": "cohort",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/40919406/",
+  "doi": "10.1136/bmjsem-2025-002865",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 359,
+  "evidence": "B",
+  "key_findings": "AFL Soft Tissue Injury Registry 2014-2023: 563 calf strains in 359 players. Recurrence within 2 years 13-21%; recurrences cost >=35.6 days on average; 20% of subsequent injuries happened before full recovery and took about 47 days to return.",
+  "id": "green2025-calf-recurrence-afl",
+  "sports": [
+   "aussie-rules"
+  ],
+  "topics": [
+   "calf strain",
+   "recurrence",
+   "return to play"
+  ],
+  "label": "Green 2025"
+ },
+ {
+  "authors": "Kovács B, Csala D, Yang S, Tihanyi J, Gu Y, Hortobágyi T",
+  "year": 2024,
+  "title": "Knee position affects medial gastrocnemius and soleus activation during dynamic plantarflexion: no evidence for an inter-muscle compensation in healthy young adults",
+  "journal": "Biol Open 13(12):bio061810",
+  "type": "cross-sectional",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/39786921/",
+  "doi": "10.1242/bio.061810",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 30,
+  "evidence": "C",
+  "key_findings": "30 young men. Knee flexed 90 deg vs straight: plantarflexion torque 31% lower, medial gastrocnemius EMG 35% lower, soleus EMG 15-28% higher early in slower contractions; soleus did not fully compensate for the gastrocnemius.",
+  "id": "kovacs2024-knee-position-soleus",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "soleus",
+   "calf raise",
+   "EMG",
+   "knee angle"
+  ],
+  "label": "Kovács 2024"
+ },
+ {
+  "authors": "Oranchuk DJ, Storey AG, Nelson AR, Cronin JB",
+  "year": 2019,
+  "title": "Isometric training and long-term adaptations: Effects of muscle length, intensity, and intent: A systematic review",
+  "journal": "Scand J Med Sci Sports 29(4):484-503",
+  "type": "systematic review",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/30580468/",
+  "doi": "10.1111/sms.13375",
+  "read": "abstract",
+  "studies_pooled": 26,
+  "participants_pooled": null,
+  "evidence": "A",
+  "key_findings": "26 studies. Isometrics at long muscle length gave more hypertrophy (0.86-1.69%/week) than short length (0.08-0.83%/week) and better transfer to dynamic performance; ballistic intent improved rapid force; >=70% intensity needed for tendon adaptation.",
+  "id": "oranchuk2019-isometric-review",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "isometric",
+   "muscle length",
+   "tendon",
+   "dose"
+  ],
+  "label": "Oranchuk 2019"
+ },
+ {
+  "authors": "Carmichael DS, Hickey JT, Tofari PJ, Bourne MN, Ward MR, Timmins RG",
+  "year": 2022,
+  "title": "Effect of an Isometric or Eccentric Hip Extension Exercise Intervention on Hamstring Strength, Architecture, and Morphology",
+  "journal": "Med Sci Sports Exerc 54(12):2196-2207",
+  "type": "RCT",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/35941515/",
+  "doi": "10.1249/mss.0000000000003012",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 24,
+  "evidence": "B",
+  "key_findings": "24 recreationally active men, 2x/week for 6 weeks. Eccentric hip extension lengthened BFlh fascicles +19.7% and raised eccentric torque; isometric hip extension raised isometric knee-flexion torque +10.4%, hip-extension force +12.4% and semitendinosus volume but NOT fascicle length. Isometric gains were kept after 4 weeks' detraining.",
+  "id": "carmichael2022-iso-vs-ecc-hipext",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "isometric",
+   "hamstring",
+   "fascicle length",
+   "hip extension"
+  ],
+  "label": "Carmichael 2022"
+ },
+ {
+  "authors": "Van Hooren B, Bosch F",
+  "year": 2017,
+  "title": "Is there really an eccentric action of the hamstrings during the swing phase of high-speed running? Part II: Implications for exercise",
+  "journal": "J Sports Sci 35(23):2322-2333",
+  "type": "narrative review",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/27935419/",
+  "doi": "10.1080/02640414.2016.1266019",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "C",
+  "key_findings": "Argues the hamstring fibres work mostly isometrically in late swing (tendon stretches and recoils), so high-intensity isometric exercises may condition the hamstrings for sprinting as well as or better than eccentric work, with fewer side effects. Theory, not trial evidence.",
+  "id": "vanhooren2017-hamstring-isometric",
+  "sports": [
+   "sprinting",
+   "general"
+  ],
+  "topics": [
+   "hamstring",
+   "isometric",
+   "sprinting",
+   "theory"
+  ],
+  "label": "Van Hooren 2017"
+ },
+ {
+  "authors": "Hickey JT, Timmins RG, Maniar N, Rio E, Hickey PF, Pitcher CA, Williams MD, Opar DA",
+  "year": 2020,
+  "title": "Pain-Free Versus Pain-Threshold Rehabilitation Following Acute Hamstring Strain Injury: A Randomized Controlled Trial",
+  "journal": "J Orthop Sports Phys Ther 50(2):91-103",
+  "type": "RCT",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/32005093/",
+  "doi": "10.2519/jospt.2020.8895",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 43,
+  "evidence": "B",
+  "key_findings": "43 men with acute hamstring strain. Return-to-play time similar (median 15 vs 17 days), but pain-threshold rehab gave 15% better recovery of 90:90 isometric knee-flexor strength at RTP and 2 months, and better BFlh fascicle length (+0.91 cm). 2 reinjuries per group in 6 months.",
+  "id": "hickey2020-pain-threshold-hamstring",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "hamstring strain",
+   "rehabilitation",
+   "90:90",
+   "isometric"
+  ],
+  "label": "Hickey 2020"
+ },
+ {
+  "authors": "Sundh AE, VerVoort DS, Ripley NJ, Lamb AJ, Comfort P",
+  "year": 2026,
+  "title": "Examining the Impact of Supramaximal Eccentric and Long-Lever Isometric Training Protocols on Isometric Hamstring Strength, Nordic Hamstring Performance, and Sprint Speed",
+  "journal": "Eur J Sport Sci 26(10):e70257",
+  "type": "cohort",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/42808562/",
+  "doi": "10.1002/ejsc.70257",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 33,
+  "evidence": "C",
+  "key_findings": "33 NCAA Division II soccer players (17 men, 16 women), 6 weeks: higher-volume eccentric vs lower-volume eccentric plus long-lever isometric. Sprint improved similarly in both; no between-group differences in Nordic break-point angle or rapid isometric strength; equivalence for strength not shown.",
+  "id": "sundh2026-long-lever-isometric",
+  "sports": [
+   "soccer"
+  ],
+  "topics": [
+   "isometric",
+   "hamstring",
+   "long lever",
+   "sprint"
+  ],
+  "label": "Sundh 2026"
+ },
+ {
+  "authors": "Rio E, Kidgell D, Purdam C, Gaida J, Moseley GL, Pearce AJ, Cook J",
+  "year": 2015,
+  "title": "Isometric exercise induces analgesia and reduces inhibition in patellar tendinopathy",
+  "journal": "Br J Sports Med 49(19):1277-1283",
+  "type": "RCT",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/25979840/",
+  "doi": "10.1136/bjsports-2014-094386",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 6,
+  "evidence": "C",
+  "key_findings": "Crossover in 6 volleyball players with patellar tendinopathy. One bout of isometric knee extension cut single-leg decline squat pain from 7.0 to 0.17/10 (isotonic 6.3 to 3.8), sustained at 45 min, and raised MVIC 18.7%. Protocol (per author summaries, not read in the paper): 5 x 45 s at about 70% MVC, 2 min rest.",
+  "id": "rio2015-isometric-analgesia",
+  "sports": [
+   "basketball",
+   "general"
+  ],
+  "topics": [
+   "patellar tendinopathy",
+   "isometric",
+   "pain"
+  ],
+  "label": "Rio 2015"
+ },
+ {
+  "authors": "van Ark M, Cook JL, Docking SI, Zwerver J, Gaida JE, van den Akker-Scheek I, Rio E",
+  "year": 2016,
+  "title": "Do isometric and isotonic exercise programs reduce pain in athletes with patellar tendinopathy in-season? A randomised clinical trial",
+  "journal": "J Sci Med Sport 19(9):702-706",
+  "type": "RCT",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/26707957/",
+  "doi": "10.1016/j.jsams.2015.11.006",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 29,
+  "evidence": "B",
+  "key_findings": "29 jumping athletes in season, 4 sessions/week for 4 weeks. Both isometric and isotonic programmes reduced decline-squat pain (median change 2.5 vs 3.0/10) with no difference between them.",
+  "id": "vanark2016-iso-isotonic-inseason",
+  "sports": [
+   "basketball",
+   "netball",
+   "general"
+  ],
+  "topics": [
+   "patellar tendinopathy",
+   "isometric",
+   "in-season"
+  ],
+  "label": "van Ark 2016"
+ },
+ {
+  "authors": "Holden S, Lyng K, Graven-Nielsen T, Riel H, Olesen JL, Larsen LH, Rathleff MS",
+  "year": 2020,
+  "title": "Isometric exercise and pain in patellar tendinopathy: A randomized crossover trial",
+  "journal": "J Sci Med Sport 23(3):208-214",
+  "type": "RCT",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/31735531/",
+  "doi": "10.1016/j.jsams.2019.09.015",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 21,
+  "evidence": "B",
+  "key_findings": "21 people with patellar tendinopathy, pre-registered crossover. Heavy isometric and dynamic exercise both gave only small immediate pain relief (mean 0.9/10), not sustained at 45 min; no difference between contraction types.",
+  "id": "holden2020-isometric-pt-crossover",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "patellar tendinopathy",
+   "isometric",
+   "pain",
+   "contested"
+  ],
+  "label": "Holden 2020"
+ },
+ {
+  "authors": "Rio E, Purdam C, Girdwood M, Cook J",
+  "year": 2019,
+  "title": "Isometric Exercise to Reduce Pain in Patellar Tendinopathy In-Season: Is It Effective \"on the Road\"?",
+  "journal": "Clin J Sport Med 29(3):188-192",
+  "type": "cohort",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/31033611/",
+  "doi": "10.1097/jsm.0000000000000549",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 25,
+  "evidence": "C",
+  "key_findings": "Case series, 25 elite/sub-elite athletes from 5 sports in season. 5 x 30 s isometric squat against a rigid belt, about 5 times a week for 4 weeks: decline-squat pain median change 3.5/10, VISA-P +12.2 points (18.8%). No control group.",
+  "id": "rio2019-isometric-inseason",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "patellar tendinopathy",
+   "isometric",
+   "Spanish squat",
+   "in-season"
+  ],
+  "label": "Rio 2019"
+ },
+ {
+  "authors": "Basas C, Ito N, Grävare Silbernagel K, Reyes-Gil F, Basas Á",
+  "year": 2023,
+  "title": "The Basas Spanish Squat: Superimposition of Electrical Stimulation to Optimize Patellar Tendon Strain: A Case Series",
+  "journal": "Int J Sports Phys Ther 18(6):1299-1307",
+  "type": "other",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/38050553/",
+  "doi": "10.26603/001c.89267",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 4,
+  "evidence": "C",
+  "key_findings": "4 healthy adults, ultrasound patellar-tendon strain. Spanish squat without E-stim gave the LOWEST strain of the three tasks, below open-chain knee extension at 60% MVIC; adding E-stim roughly doubled strain. Case series only.",
+  "id": "basas2023-spanish-squat-strain",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "Spanish squat",
+   "patellar tendon",
+   "strain"
+  ],
+  "label": "Basas 2023"
+ },
+ {
+  "authors": "Willems TM, Witvrouw E, Delbaere K, Mahieu N, De Bourdeaudhuij I, De Clercq D",
+  "year": 2005,
+  "title": "Intrinsic risk factors for inversion ankle sprains in male subjects: a prospective study",
+  "journal": "Am J Sports Med 33(3):415-423",
+  "type": "cohort",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/15716258/",
+  "doi": "10.1177/0363546504268137",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 241,
+  "evidence": "B",
+  "key_findings": "241 male PE students followed 1-3 years, 44 (18%) sprained. Lower dorsiflexion muscle strength (isokinetic), lower dorsiflexion range, poorer balance, slower running and lower fitness predicted inversion sprains. Adults, not athletes in a single sport.",
+  "id": "willems2005-ankle-sprain-male",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "ankle sprain",
+   "dorsiflexor strength",
+   "tibialis anterior",
+   "risk factors"
+  ],
+  "label": "Willems 2005"
+ },
+ {
+  "authors": "Hamstra-Wright KL, Bliven KC, Bay C",
+  "year": 2015,
+  "title": "Risk factors for medial tibial stress syndrome in physically active individuals such as runners and military personnel: a systematic review and meta-analysis",
+  "journal": "Br J Sports Med 49(6):362-369",
+  "type": "meta-analysis",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/25185588/",
+  "doi": "10.1136/bjsports-2014-093462",
+  "read": "abstract",
+  "studies_pooled": 21,
+  "participants_pooled": null,
+  "evidence": "A",
+  "key_findings": "21 studies, 9 risk factors meta-analysed. MTSS linked to higher BMI, greater navicular drop (+1.19 mm), more ankle plantarflexion range (+5.9 deg) and more hip external rotation range; dorsiflexion range and Q-angle were not risk factors. Muscle strength not among pooled factors.",
+  "id": "hamstrawright2015-mtss-risk",
+  "sports": [
+   "middle-distance",
+   "general"
+  ],
+  "topics": [
+   "MTSS",
+   "shin pain",
+   "risk factors"
+  ],
+  "label": "Hamstra-Wright 2015"
+ },
+ {
+  "authors": "Marques TBT, Rangel RPS, Martins LV, Vidal APC",
+  "year": 2025,
+  "title": "Preventive interventions for medial tibial stress syndrome: Systematic review and meta-analysis",
+  "journal": "Gait Posture 122:92-98",
+  "type": "meta-analysis",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/40633262/",
+  "doi": "10.1016/j.gaitpost.2025.07.312",
+  "read": "abstract",
+  "studies_pooled": 12,
+  "participants_pooled": 8197,
+  "evidence": "A",
+  "key_findings": "12 RCTs, 8,197 participants. Neuromuscular training (4 studies, 3,887 people; OR 95% CI 0.13-0.64) and over-pronation insoles prevented MTSS; shock-absorbing insoles, stretching and special socks did not. No isolated tibialis anterior strengthening trial.",
+  "id": "marques2025-mtss-prevention-ma",
+  "sports": [
+   "middle-distance",
+   "general"
+  ],
+  "topics": [
+   "MTSS",
+   "shin pain",
+   "prevention"
+  ],
+  "label": "Marques 2025"
+ },
+ {
+  "authors": "Reinking MF, Austin TM, Richter RR, Krieger MM",
+  "year": 2017,
+  "title": "Medial Tibial Stress Syndrome in Active Individuals: A Systematic Review and Meta-analysis of Risk Factors",
+  "journal": "Sports Health 9(3):252-261",
+  "type": "meta-analysis",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/27729482/",
+  "doi": "10.1177/1941738116673299",
+  "read": "abstract",
+  "studies_pooled": 22,
+  "participants_pooled": null,
+  "evidence": "A",
+  "key_findings": "22 studies with risk-factor data. Significant pooled MTSS risk factors: female sex (OR 2.35), higher weight (SMD 0.24), greater navicular drop (SMD 0.44), previous running injury (OR 2.18) and more hip external rotation in flexion (SMD 0.44). Muscle strength not among them.",
+  "id": "reinking2017-mtss-risk",
+  "sports": [
+   "middle-distance",
+   "general"
+  ],
+  "topics": [
+   "MTSS",
+   "shin pain",
+   "risk factors"
+  ],
+  "label": "Reinking 2017"
  }
 ]
