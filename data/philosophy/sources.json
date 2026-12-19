@@ -13522,5 +13522,430 @@
    "youth"
   ],
   "label": "Kishi 2026"
+ },
+ {
+  "authors": "Gullett JC, Tillman MD, Gutierrez GM, Chow JW",
+  "year": 2009,
+  "title": "A biomechanical comparison of back and front squats in healthy trained individuals",
+  "journal": "Journal of Strength and Conditioning Research 23(1):284-292",
+  "type": "cross-sectional",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/19002072/",
+  "doi": "10.1519/JSC.0b013e31818546bb",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 15,
+  "evidence": "C",
+  "key_findings": "15 healthy trained adults, crossover. Back squat gave significantly higher knee compressive forces and knee extensor moments than front squat; knee shear small, posterior and no different; overall muscle activation similar. Authors suggest front squat may suit people with knee problems (e.g. meniscus). Loads were lifter-chosen relative loads (front squat lighter in absolute terms).",
+  "id": "gullett2009-front-vs-back-squat",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "front squat",
+   "back squat",
+   "biomechanics",
+   "knee loading"
+  ],
+  "label": "Gullett 2009"
+ },
+ {
+  "authors": "Yavuz HU, Erdag D, Amca AM, Aritan S",
+  "year": 2015,
+  "title": "Kinematic and EMG activities during front and back squat variations in maximum loads",
+  "journal": "Journal of Sports Sciences 33(10):1058-1066",
+  "type": "cross-sectional",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/25630691/",
+  "doi": "10.1080/02640414.2014.984240",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 12,
+  "evidence": "C",
+  "key_findings": "12 men (21.2 y) at maximal loads: vastus medialis EMG greater in front squat during ascent (d 0.62) and whole lift (d 0.41); semitendinosus greater in back squat during ascent (d -0.79). Back squat had significantly more trunk lean; knee kinematics did not differ. Authors suggest front squat for knee-extensor emphasis and to limit lumbar load at maximal loads.",
+  "id": "yavuz2015-front-back-squat-emg",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "front squat",
+   "back squat",
+   "EMG",
+   "trunk lean"
+  ],
+  "label": "Yavuz 2015"
+ },
+ {
+  "authors": "Collins KS, Klawitter LA, Waldera RW, Mahoney SJ, Christensen BK",
+  "year": 2021,
+  "title": "Differences in Muscle Activity and Kinetics Between the Goblet Squat and Landmine Squat in Men and Women",
+  "journal": "Journal of Strength and Conditioning Research 35(10):2661-2668",
+  "type": "cross-sectional",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/34341315/",
+  "doi": "10.1519/JSC.0000000000004094",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 32,
+  "evidence": "C",
+  "key_findings": "16 men and 16 women, 5 reps loaded at 30% body mass, force plate + EMG. Goblet squat gave more quadriceps (VM, VL) activity and vertical force than the landmine squat; landmine squat shifted to more posterior horizontal force. Women showed greater quadriceps activity in both. Adults; one of very few goblet-squat studies.",
+  "id": "collins2021-goblet-landmine-squat",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "goblet squat",
+   "EMG",
+   "force plate"
+  ],
+  "label": "Collins 2021"
+ },
+ {
+  "authors": "McAllister MJ, Hammond KG, Schilling BK, Ferreria LC, Reed JP, Weiss LW",
+  "year": 2014,
+  "title": "Muscle activation during various hamstring exercises",
+  "journal": "Journal of Strength and Conditioning Research 28(6):1573-1580",
+  "type": "cross-sectional",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/24149748/",
+  "doi": "10.1519/JSC.0000000000000302",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 12,
+  "evidence": "C",
+  "key_findings": "12 weight-trained men, single reps at 85% 1RM of leg curl, good morning, glute-ham raise and Romanian deadlift (RDL), surface EMG. Semitendinosus more active than biceps femoris in all exercises; hamstring activity was highest in the RDL and glute-ham raise (large or greater effect sizes).",
+  "id": "mcallister2014-hamstring-exercise-emg",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "Romanian deadlift",
+   "hamstring",
+   "EMG"
+  ],
+  "label": "McAllister 2014"
+ },
+ {
+  "authors": "Bourne MN, Timmins RG, Opar DA, Pizzari T, Ruddy JD, Sims C, Williams MD, Shield AJ",
+  "year": 2018,
+  "title": "An Evidence-Based Framework for Strengthening Exercises to Prevent Hamstring Injury",
+  "journal": "Sports Medicine 48(2):251-267",
+  "type": "narrative review",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/29116573/",
+  "doi": "10.1007/s40279-017-0796-x",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "C",
+  "key_findings": "Eccentric knee-flexor training reduces hamstring strain risk when compliance is adequate, probably partly via longer biceps femoris long head fascicles and more eccentric knee-flexor strength. Hip-extension-oriented exercises (e.g. stiff-leg deadlift) show relatively more biceps femoris long head and semimembranosus activity; knee-flexion exercises (Nordic, leg curl) favour semitendinosus and biceps femoris short head. Programs should combine both and be chosen by their effect on known risk factors.",
+  "id": "bourne2018-hamstring-exercise-framework",
+  "sports": [
+   "general",
+   "soccer",
+   "aussie-rules"
+  ],
+  "topics": [
+   "hamstring",
+   "injury prevention",
+   "exercise selection",
+   "Romanian deadlift"
+  ],
+  "label": "Bourne 2018"
+ },
+ {
+  "authors": "Morin T, Doguet V, Nordez A, Caillet A, Lacourpaille L",
+  "year": 2025,
+  "title": "Minimal Role of Hamstring Hypertrophy in Strength Transfer Between Nordic Hamstring and Stiff-Leg Deadlift: A Blinded Randomized Controlled Trial",
+  "journal": "Journal of Strength and Conditioning Research 39(9):924-932",
+  "type": "RCT",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/40644669/",
+  "doi": "10.1519/JSC.0000000000005159",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 36,
+  "evidence": "B",
+  "key_findings": "36 untrained adults, 9 weeks, 3x/wk: Nordic vs stiff-leg deadlift vs control. Whole-hamstring hypertrophy similar (NHE 11.4%, SDL 7.0%); NHE grew semitendinosus most (24.3%), SDL grew semimembranosus (11.2%). Strength transfer to the untrained lift 10.7% (NHE) vs 20.7% (SDL), not significant. Authors recommend including both exercises.",
+  "id": "morin2025-nordic-vs-sldl-rct",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "Romanian deadlift",
+   "stiff-leg deadlift",
+   "Nordic",
+   "hamstring",
+   "hypertrophy"
+  ],
+  "label": "Morin 2025"
+ },
+ {
+  "authors": "Collings TJ, Bourne MN, Barrett RS, Meinders E, Goncalves BAM, Shield AJ, Diamond LE",
+  "year": 2023,
+  "title": "Gluteal Muscle Forces during Hip-Focused Injury Prevention and Rehabilitation Exercises",
+  "journal": "Medicine and Science in Sports and Exercise 55(4):650-660",
+  "type": "cross-sectional",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/36918403/",
+  "doi": "10.1249/MSS.0000000000003091",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 14,
+  "evidence": "C",
+  "key_findings": "14 female footballers (18-32 y), EMG-informed musculoskeletal model, 8 exercises with and without 12RM load. Tier 1 for gluteus maximus force: loaded split squat (95% CI 495-688 N), loaded single-leg RDL (500-655 N), loaded single-leg hip thrust (505-640 N). Tier 1 gluteus medius: side plank, loaded single-leg squat, loaded single-leg RDL (283-405 N). Tier 1 gluteus minimus: loaded single-leg RDL, side plank. Adding 12RM load raised peak gluteal forces by 28-150 N.",
+  "id": "collings2023-gluteal-forces-exercises",
+  "sports": [
+   "soccer",
+   "general"
+  ],
+  "topics": [
+   "split squat",
+   "single-leg RDL",
+   "gluteal",
+   "muscle force"
+  ],
+  "label": "Collings 2023"
+ },
+ {
+  "authors": "Mackey ER, Riemann BL",
+  "year": 2021,
+  "title": "Biomechanical Differences Between the Bulgarian Split-Squat and Back Squat",
+  "journal": "International Journal of Exercise Science 14(1):533-543",
+  "type": "cross-sectional",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/34055144/",
+  "doi": "10.70252/CIYT8956",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 20,
+  "evidence": "C",
+  "key_findings": "20 resistance-trained men: back squat at 70% 1RM vs Bulgarian split squat at 35% back-squat 1RM. Both hip dominant (hip moment impulse, work and peak moment far above knee and ankle). Knee peak displacement smaller in the split squat (d 0.82) and knee moment impulse lower than the ankle; authors suggest the split squat for hip-extension focus with lower knee demand.",
+  "id": "mackey2021-bulgarian-vs-back-squat",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "split squat",
+   "back squat",
+   "joint moments"
+  ],
+  "label": "Mackey 2021"
+ },
+ {
+  "authors": "Stastny P, Lehnert M, Zaatar AM, Svoboda Z, Xaverova Z",
+  "year": 2015,
+  "title": "Does the Dumbbell-Carrying Position Change the Muscle Activity in Split Squats and Walking Lunges?",
+  "journal": "Journal of Strength and Conditioning Research 29(11):3177-3187",
+  "type": "cross-sectional",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/25968228/",
+  "doi": "10.1519/JSC.0000000000000976",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 28,
+  "evidence": "C",
+  "key_findings": "14 resistance-trained and 14 untrained adults, 5RM split squats and walking lunges with dumbbell on the same side (ipsilateral) or opposite side (contralateral) to the front leg. Untrained lifters used less knee flexion range in walking lunges; trained lifters had higher eccentric gluteus medius activity. Contralateral walking lunges gave higher eccentric gluteus medius activity (about 90% MVIC); same-side loading did not raise gluteus medius or vastus medialis activity.",
+  "id": "stastny2015-split-squat-lunge-dumbbell",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "split squat",
+   "lunge",
+   "EMG"
+  ],
+  "label": "Stastny 2015"
+ },
+ {
+  "authors": "McCurdy KW, Langford GA, Doscher MW, Wiley LP, Mallard KG",
+  "year": 2005,
+  "title": "The effects of short-term unilateral and bilateral lower-body resistance training on measures of strength and power",
+  "journal": "Journal of Strength and Conditioning Research 19(1):9-15",
+  "type": "RCT",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/15705051/",
+  "doi": "10.1519/14173.1",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 38,
+  "evidence": "B",
+  "key_findings": "38 untrained adults (20.7 y), 8 weeks 2x/wk free weights (progressing from 3 x 15 at 50% to 6 x 5 at 87% 1RM) plus plyometrics: unilateral and bilateral training equally effective for unilateral and bilateral strength and power; unilateral group improved unilateral vertical jump height and relative power more.",
+  "id": "mccurdy2005-unilateral-bilateral-rt",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "unilateral",
+   "split squat",
+   "strength",
+   "power"
+  ],
+  "label": "McCurdy 2005"
+ },
+ {
+  "authors": "Escamilla RF, Macleod TD, Wilk KE, Paulos L, Andrews JR",
+  "year": 2012,
+  "title": "Anterior cruciate ligament strain and tensile forces for weight-bearing and non-weight-bearing exercises: a guide to exercise selection",
+  "journal": "Journal of Orthopaedic and Sports Physical Therapy 42(3):208-220",
+  "type": "narrative review",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/22387600/",
+  "doi": "10.2519/jospt.2012.3768",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "C",
+  "key_findings": "ACL loading generally greater in non-weight-bearing than weight-bearing exercise, and greater at 10-50 deg knee flexion (peak 10-30 deg) than 50-100 deg. Squatting with knees far past the toes and heels off the ground tends to increase ACL loading; squatting and lunging with a forward trunk tilt tends to decrease it (more hamstring activity).",
+  "id": "escamilla2012-acl-load-exercises",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "ACL",
+   "squat",
+   "lunge",
+   "exercise selection"
+  ],
+  "label": "Escamilla 2012"
+ },
+ {
+  "authors": "Simenz CJ, Garceau LR, Lutsch BN, Suchomel TJ, Ebben WP",
+  "year": 2012,
+  "title": "Electromyographical analysis of lower extremity muscle activation during variations of the loaded step-up exercise",
+  "journal": "Journal of Strength and Conditioning Research 26(12):3398-3405",
+  "type": "cross-sectional",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/22237139/",
+  "doi": "10.1519/JSC.0b013e3182472fad",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 15,
+  "evidence": "C",
+  "key_findings": "15 resistance-trained women, 6RM loads on a 45.72 cm box: forward step-up gave the greatest gluteus maximus, biceps femoris and semitendinosus activation (concentric and eccentric) and greatest eccentric gluteus medius; crossover step-up gave the greatest concentric gluteus medius. Also tested diagonal and lateral step-ups.",
+  "id": "simenz2012-step-up-emg",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "step-up",
+   "EMG"
+  ],
+  "label": "Simenz 2012"
+ },
+ {
+  "authors": "Appleby BB, Cormack SJ, Newton RU",
+  "year": 2020,
+  "title": "Unilateral and Bilateral Lower-Body Resistance Training Does not Transfer Equally to Sprint and Change of Direction Performance",
+  "journal": "Journal of Strength and Conditioning Research 34(1):54-64",
+  "type": "RCT",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/30844983/",
+  "doi": "10.1519/JSC.0000000000003035",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 33,
+  "evidence": "B",
+  "key_findings": "33 trained rugby players (training age 5.4 y, 90-deg squat 1RM 177.6 kg), 18-week RCT: 2 volume-load-matched sessions/wk (6-8 sets x 4-8 reps at 45-88% 1RM) with squat (n 13) or step-up (n 10) vs comparison. Both improved trained and untrained lift; squat-strength difference unclear (ES -0.34). Both improved 20 m sprint (squat ES -0.38, step-up ES -0.31; difference unclear). Squat group improved a 50-deg COD test more (between-group ES 0.59).",
+  "id": "appleby2020-squat-vs-stepup-rct",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "step-up",
+   "squat",
+   "unilateral",
+   "sprint",
+   "COD"
+  ],
+  "label": "Appleby 2020"
+ },
+ {
+  "authors": "Otani R, Nishikawa H, Matsunaga S, Hiroshige Y, Nakamura M",
+  "year": 2025,
+  "title": "The Effect of Single Leg Romanian Deadlift on the Risk of Hamstring Strain Injuries in Track and Field Athletes: A Cohort Study",
+  "journal": "International Journal of Sports Physical Therapy 20(5):657-665",
+  "type": "cohort",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/40322523/",
+  "doi": "10.26603/001c.136803",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 77,
+  "evidence": "B",
+  "key_findings": "77 high-school track and field athletes (one team), control season vs intervention season adding single-leg RDL 3 x 3 to the warm-up. Mild-to-moderate hamstring strain risk fell (RR 0.34, 95% CI 0.12-0.94); no effect on severe strains (RR 2.84, 0.30-27.28). Compliance 98.67%. Authors: use as an introductory measure, not a replacement for the Nordic. Level 3 evidence, before-after design.",
+  "id": "otani2025-slrdl-hamstring-youth-track",
+  "sports": [
+   "sprinting",
+   "youth"
+  ],
+  "topics": [
+   "single-leg RDL",
+   "hamstring",
+   "injury prevention",
+   "youth"
+  ],
+  "label": "Otani 2025"
+ },
+ {
+  "authors": "Morencos E, Gonzalez-Frutos P, Rivera C, Veiga S",
+  "year": 2022,
+  "title": "Effects of Six Weeks of Flywheel Single-Leg Romanian Deadlift Training on Speed, Jumping and Change of Direction Performance",
+  "journal": "International Journal of Environmental Research and Public Health 19(3):1200",
+  "type": "cohort",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/35162219/",
+  "doi": "10.3390/ijerph19031200",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 17,
+  "evidence": "C",
+  "key_findings": "17 young healthy males, 2 x 3-week blocks, 2 sessions/wk of flywheel single-leg RDL (3 x 7 then 4 x 7 each leg). After 3 weeks, CMJ, 10 m and 30 m sprint and COD-90 showed likely beneficial effects; after the second block some COD conditions got likely worse. No control group.",
+  "id": "morencos2022-flywheel-slrdl",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "single-leg RDL",
+   "flywheel",
+   "sprint",
+   "COD"
+  ],
+  "label": "Morencos 2022"
+ },
+ {
+  "authors": "Mo RCY, Ngai DCW, Ng CCM, Sin KHS, Luk JTC, Ho IMK",
+  "year": 2023,
+  "title": "Effects of loading positions on the activation of trunk and hip muscles during flywheel and dumbbell single-leg Romanian deadlift exercises",
+  "journal": "Frontiers in Physiology 14:1264604",
+  "type": "cross-sectional",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/38093908/",
+  "doi": "10.3389/fphys.2023.1264604",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 12,
+  "evidence": "C",
+  "key_findings": "12 trained men (26.7 y): single-leg RDL gave very high superior gluteus maximus (105-169% MVIC) and biceps femoris (70-122% MVIC) activity. Holding the load in the opposite hand to the stance leg raised gluteus medius, inferior gluteus maximus and erector spinae activity (moderate) and superior gluteus maximus (large) vs same-side hand (flywheel). Dumbbell and flywheel did not differ.",
+  "id": "mo2023-slrdl-loading-position",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "single-leg RDL",
+   "EMG",
+   "loading position"
+  ],
+  "label": "Mo 2023"
+ },
+ {
+  "authors": "Myer GD, Quatman CE, Khoury J, Wall EJ, Hewett TE",
+  "year": 2009,
+  "title": "Youth versus adult \"weightlifting\" injuries presenting to United States emergency rooms: accidental versus nonaccidental injury mechanisms",
+  "journal": "Journal of Strength and Conditioning Research 23(7):2054-2060",
+  "type": "cross-sectional",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/19855330/",
+  "doi": "10.1519/JSC.0b013e3181b86712",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 4111,
+  "evidence": "B",
+  "key_findings": "US emergency data 2002-2005, 4,111 patients aged 8-30. Accidental injuries (dropped weights, equipment misuse) decreased with age and were highest at 8-13 y; sprains/strains rose with each older age group. Two thirds of 8-13 y injuries were to the hand and foot (dropping, pinching), with more fractures. Children had lower risk of RT-related sprains/strains than adults; most youth injuries were accidents preventable by supervision and safety rules.",
+  "id": "myer2009-youth-weightlifting-injuries",
+  "sports": [
+   "youth",
+   "general"
+  ],
+  "topics": [
+   "youth",
+   "resistance training",
+   "injury",
+   "safety"
+  ],
+  "label": "Myer 2009"
  }
 ]
