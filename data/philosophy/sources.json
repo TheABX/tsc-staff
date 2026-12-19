@@ -14546,5 +14546,769 @@
    "return to sport"
   ],
   "label": "Silbernagel 2015"
+ },
+ {
+  "authors": "Soriano MA, Jiménez-Reyes P, Rhea MR, Marín PJ",
+  "year": 2015,
+  "title": "The Optimal Load for Maximal Power Production During Lower-Body Resistance Exercises: A Meta-Analysis",
+  "journal": "Sports Med 45(8):1191-1205",
+  "type": "meta-analysis",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/26063470/",
+  "doi": "10.1007/s40279-015-0341-8",
+  "read": "abstract",
+  "studies_pooled": 27,
+  "participants_pooled": 468,
+  "evidence": "A",
+  "key_findings": "27 studies, 468 subjects (mostly trained adults). Peak power was highest at <=30% 1RM in the jump squat, >30 to <70% 1RM in the squat, and >=70% 1RM in the power clean and hang power clean. Optimal loads are exercise-specific.",
+  "id": "soriano2015-optimal-power-load-meta",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "power",
+   "jump squat",
+   "weightlifting",
+   "load"
+  ],
+  "label": "Soriano 2015"
+ },
+ {
+  "authors": "Moran J, Ramirez-Campillo R, Liew B, Chaabene H, et al.",
+  "year": 2021,
+  "title": "Effects of Vertically and Horizontally Orientated Plyometric Training on Physical Performance: A Meta-analytical Comparison",
+  "journal": "Sports Med 51(1):65-79",
+  "type": "meta-analysis",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/32897526/",
+  "doi": "10.1007/s40279-020-01340-6",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "A",
+  "key_findings": "Horizontal plyometrics beat vertical for horizontal outcomes (between-group ES 0.65, 95% CI 0.12-1.18) and matched vertical plyometrics for vertical outcomes (ES -0.04, trivial). Longer programmes (>7 weeks), >12 sessions and mixed bilateral + unilateral work were most effective for horizontal outcomes.",
+  "id": "moran2021-horizontal-vertical-plyo-meta",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "plyometrics",
+   "horizontal",
+   "sprint",
+   "jump"
+  ],
+  "label": "Moran 2021"
+ },
+ {
+  "authors": "Hackett D, Davies T, Soomro N, Halaki M",
+  "year": 2016,
+  "title": "Olympic weightlifting training improves vertical jump height in sportspeople: a systematic review with meta-analysis",
+  "journal": "Br J Sports Med 50(14):865-872",
+  "type": "meta-analysis",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/26626268/",
+  "doi": "10.1136/bjsports-2015-094951",
+  "read": "abstract",
+  "studies_pooled": 6,
+  "participants_pooled": 232,
+  "evidence": "A",
+  "key_findings": "6 studies, 232 resistance-trained participants (mean 19.5 y). Olympic weightlifting raised vertical jump 7.7% vs control (ES 0.62) and 5.1% vs traditional resistance training (ES 0.64); no difference vs plyometric training.",
+  "id": "hackett2016-weightlifting-vj-meta",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "weightlifting",
+   "jump",
+   "power"
+  ],
+  "label": "Hackett 2016"
+ },
+ {
+  "authors": "Berton R, Lixandrão ME, Pinto e Silva CM, Tricoli V",
+  "year": 2018,
+  "title": "Effects of weightlifting exercise, traditional resistance and plyometric training on countermovement jump performance: a meta-analysis",
+  "journal": "J Sports Sci 36(18):2038-2044",
+  "type": "meta-analysis",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/29385904/",
+  "doi": "10.1080/02640414.2018.1434746",
+  "read": "abstract",
+  "studies_pooled": 7,
+  "participants_pooled": 154,
+  "evidence": "A",
+  "key_findings": "7 studies. Weightlifting beat traditional RT for CMJ (ES diff 0.72; +7.5% vs +2.1%, n=78); weightlifting vs plyometrics no difference (ES diff 0.15; +8.8% vs +8.1%, n=76).",
+  "id": "berton2018-weightlifting-cmj-meta",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "weightlifting",
+   "plyometrics",
+   "CMJ"
+  ],
+  "label": "Berton 2018"
+ },
+ {
+  "authors": "Asadi A, Arazi H, Young WB, Sáez de Villarreal E",
+  "year": 2016,
+  "title": "The Effects of Plyometric Training on Change-of-Direction Ability: A Meta-Analysis",
+  "journal": "Int J Sports Physiol Perform 11(5):563-573",
+  "type": "meta-analysis",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/27139591/",
+  "doi": "10.1123/ijspp.2015-0694",
+  "read": "abstract",
+  "studies_pooled": 24,
+  "participants_pooled": null,
+  "evidence": "A",
+  "key_findings": "24 studies. Plyometrics improved COD; fitter athletes and basketball players gained more; men and women similar. About 7 weeks, 2 sessions/wk, moderate intensity, ~100 jumps/session, 72 h apart; mixing drop + vertical + standing long jumps beat a single jump type.",
+  "id": "asadi2016-plyo-cod-meta",
+  "sports": [
+   "general",
+   "basketball"
+  ],
+  "topics": [
+   "plyometrics",
+   "change of direction"
+  ],
+  "label": "Asadi 2016"
+ },
+ {
+  "authors": "Asadi A, Arazi H, Ramirez-Campillo R, Moran J, Izquierdo M",
+  "year": 2017,
+  "title": "Influence of Maturation Stage on Agility Performance Gains After Plyometric Training: A Systematic Review and Meta-analysis",
+  "journal": "J Strength Cond Res 31(9):2609-2617",
+  "type": "meta-analysis",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/28557853/",
+  "doi": "10.1519/JSC.0000000000001994",
+  "read": "abstract",
+  "studies_pooled": 16,
+  "participants_pooled": null,
+  "evidence": "A",
+  "key_findings": "16 studies, boys 10-18 y. Plyometrics improved COD (ES 0.86); larger in 13-15.9 y (ES 0.95) and 16-18 y (0.99) than 10-12.9 y (0.68). Two sessions/wk; ~1,400 moderate-intensity jumps over 7 weeks looked adequate.",
+  "id": "asadi2017-plyo-cod-maturation-meta",
+  "sports": [
+   "youth",
+   "general"
+  ],
+  "topics": [
+   "plyometrics",
+   "change of direction",
+   "maturation"
+  ],
+  "label": "Asadi 2017"
+ },
+ {
+  "authors": "Moran JJ, Sandercock GR, Ramírez-Campillo R, Meylan CM, et al.",
+  "year": 2017,
+  "title": "Age-Related Variation in Male Youth Athletes' Countermovement Jump After Plyometric Training: A Meta-Analysis of Controlled Trials",
+  "journal": "J Strength Cond Res 31(2):552-565",
+  "type": "meta-analysis",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/28129282/",
+  "doi": "10.1519/JSC.0000000000001444",
+  "read": "abstract",
+  "studies_pooled": 21,
+  "participants_pooled": null,
+  "evidence": "A",
+  "key_findings": "21 sources, 30 ES, male youth athletes 10-18 y, 4-16 week programmes. Plyometrics raised CMJ ES 0.73 overall; 10-12.9 y ES 0.91, 13-15.9 y ES 0.47 (lower despite more training), 16-18 y ES 1.02.",
+  "id": "moran2017-plyo-cmj-maturity-meta",
+  "sports": [
+   "youth",
+   "general"
+  ],
+  "topics": [
+   "plyometrics",
+   "CMJ",
+   "maturation"
+  ],
+  "label": "Moran 2017c"
+ },
+ {
+  "authors": "Chen L, Yan R, Xie L, Zhang Z, et al.",
+  "year": 2024,
+  "title": "Maturation-specific enhancements in lower extremity explosive strength following plyometric training in adolescent soccer players: A systematic review and meta-analysis",
+  "journal": "Heliyon 10(12):e33063",
+  "type": "meta-analysis",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/38994103/",
+  "doi": "10.1016/j.heliyon.2024.e33063",
+  "read": "abstract",
+  "studies_pooled": 17,
+  "participants_pooled": 681,
+  "evidence": "A",
+  "key_findings": "17 studies, 681 adolescent soccer players 10-19 y. Plyometrics raised CMJ at every stage: post-PHV +4.35 cm, pre-PHV +3.00 cm, mid-PHV +2.79 cm. 20 m sprint improved only pre-PHV (-0.06 s) and mid-PHV (-0.18 s).",
+  "id": "chen2024-plyo-maturation-soccer-meta",
+  "sports": [
+   "youth",
+   "soccer"
+  ],
+  "topics": [
+   "plyometrics",
+   "CMJ",
+   "sprint",
+   "maturation"
+  ],
+  "label": "Chen 2024"
+ },
+ {
+  "authors": "Cormie P, McCaulley GO, Triplett NT, McBride JM",
+  "year": 2007,
+  "title": "Optimal loading for maximal power output during lower-body resistance exercises",
+  "journal": "Med Sci Sports Exerc 39(2):340-349",
+  "type": "cross-sectional",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/17277599/",
+  "doi": "10.1249/01.mss.0000246993.71599.bf",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 12,
+  "evidence": "C",
+  "key_findings": "12 Division I male athletes. Peak power was highest at 0% 1RM (body mass only) in the jump squat, 56% 1RM in the squat (flat across loads) and 80% 1RM in the power clean.",
+  "id": "cormie2007-optimal-load-power",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "power",
+   "jump squat",
+   "weightlifting",
+   "load"
+  ],
+  "label": "Cormie 2007"
+ },
+ {
+  "authors": "McBride JM, Triplett-McBride T, Davie A, Newton RU",
+  "year": 2002,
+  "title": "The effect of heavy- vs. light-load jump squats on the development of strength, power, and speed",
+  "journal": "J Strength Cond Res 16(1):75-82",
+  "type": "RCT",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/11834109/",
+  "doi": null,
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 26,
+  "evidence": "B",
+  "key_findings": "26 athletic men, 8 weeks. Jump squats at 30% 1RM raised peak power and velocity across loads and 1RM with a trend to faster 20 m sprint; jump squats at 80% 1RM raised force and 1RM but 20 m sprint got slower.",
+  "id": "mcbride2002-jump-squat-load",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "jump squat",
+   "power",
+   "sprint",
+   "load"
+  ],
+  "label": "McBride 2002"
+ },
+ {
+  "authors": "Loturco I, Pereira LA, Reis VP, Bishop C, et al.",
+  "year": 2020,
+  "title": "Power training in elite young soccer players: Effects of using loads above or below the optimum power zone",
+  "journal": "J Sports Sci 38(11-12):1416-1422",
+  "type": "RCT",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/31389308/",
+  "doi": "10.1080/02640414.2019.1651614",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 23,
+  "evidence": "B",
+  "key_findings": "23 elite under-20 soccer players, 4-week preseason jump-squat training 20% below or 20% above each player's optimum power load. Both raised jump-squat peak power; below-OPL improved 5 and 10 m sprint; above-OPL improved CMJ, 5/10 m sprint and COD.",
+  "id": "loturco2020-opl-jump-squat-youth-soccer",
+  "sports": [
+   "soccer",
+   "youth"
+  ],
+  "topics": [
+   "jump squat",
+   "power",
+   "sprint",
+   "velocity"
+  ],
+  "label": "Loturco 2020"
+ },
+ {
+  "authors": "Chaouachi A, Hammami R, Kaabi S, Chamari K, et al.",
+  "year": 2014,
+  "title": "Olympic weightlifting and plyometric training with children provides similar or greater performance improvements than traditional resistance training",
+  "journal": "J Strength Cond Res 28(6):1483-1496",
+  "type": "RCT",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/24172724/",
+  "doi": "10.1519/JSC.0000000000000305",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 63,
+  "evidence": "B",
+  "key_findings": "63 children 10-12 y, 12 weeks. All programmes beat control. Weightlifting was likely better than plyometrics for CMJ, horizontal jump, 5 and 20 m sprint; plyometrics likely better than traditional RT for balance, 5 and 20 m sprint. Recommends any of the three under professional supervision with progressions.",
+  "id": "chaouachi2014-weightlifting-plyo-children",
+  "sports": [
+   "youth"
+  ],
+  "topics": [
+   "weightlifting",
+   "plyometrics",
+   "children"
+  ],
+  "label": "Chaouachi 2014"
+ },
+ {
+  "authors": "Channell BT, Barfield JP",
+  "year": 2008,
+  "title": "Effect of Olympic and traditional resistance training on vertical jump improvement in high school boys",
+  "journal": "J Strength Cond Res 22(5):1522-1527",
+  "type": "RCT",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/18714236/",
+  "doi": "10.1519/JSC.0b013e318181a3d0",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 27,
+  "evidence": "C",
+  "key_findings": "27 high-school football players, 8 weeks. No significant group difference; large effects vs control for Olympic lifts (d 1.06) and power lifts (d 0.94). Power clean relative to body weight correlated r 0.75 with vertical jump.",
+  "id": "channell2008-olympic-lifts-highschool",
+  "sports": [
+   "youth"
+  ],
+  "topics": [
+   "weightlifting",
+   "jump"
+  ],
+  "label": "Channell 2008"
+ },
+ {
+  "authors": "Comfort P, McMahon JJ, Fletcher C",
+  "year": 2013,
+  "title": "No kinetic differences during variations of the power clean in inexperienced female collegiate athletes",
+  "journal": "J Strength Cond Res 27(2):363-368",
+  "type": "cross-sectional",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/22465991/",
+  "doi": "10.1519/JSC.0b013e31825489c6",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 16,
+  "evidence": "C",
+  "key_findings": "16 inexperienced female athletes (19 y). Power clean, hang power clean and mid-thigh power clean at 60, 70 and 80% 1RM did not differ in peak power, force or RFD.",
+  "id": "comfort2013-clean-variations-female",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "weightlifting",
+   "hang clean",
+   "load"
+  ],
+  "label": "Comfort 2013"
+ },
+ {
+  "authors": "Suchomel TJ, McKeever SM, Nolen JD, Comfort P",
+  "year": 2022,
+  "title": "Muscle Architectural and Force-Velocity Curve Adaptations following 10 Weeks of Training with Weightlifting Catching and Pulling Derivatives",
+  "journal": "J Sports Sci Med 21(4):504-516",
+  "type": "RCT",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/36523888/",
+  "doi": "10.52082/jssm.2022.504",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 27,
+  "evidence": "B",
+  "key_findings": "27 resistance-trained men, 10 weeks. Pulling derivatives (no catch) gave small-moderate CMJ gains (g 0.25-0.81) and IMTP gains (g 0.47-0.73 with phase-specific loading); catching derivatives gave trivial CMJ changes and trivial-small IMTP decreases.",
+  "id": "suchomel2022-catch-vs-pull",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "weightlifting",
+   "pulling derivatives",
+   "IMTP",
+   "CMJ"
+  ],
+  "label": "Suchomel 2022"
+ },
+ {
+  "authors": "Keogh JW, Winwood PW",
+  "year": 2017,
+  "title": "The Epidemiology of Injuries Across the Weight-Training Sports",
+  "journal": "Sports Med 47(3):479-501",
+  "type": "systematic review",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/27328853/",
+  "doi": "10.1007/s40279-016-0575-0",
+  "read": "abstract",
+  "studies_pooled": 20,
+  "participants_pooled": null,
+  "evidence": "A",
+  "key_findings": "20 studies, mostly retrospective. Weight-training sports have relatively low injury rates vs common team sports (e.g. bodybuilding 0.24-1/1000 h; strongman 4.5-6.1/1000 h). Shoulder, lower back, knee, elbow, wrist most injured; strains, tendinitis, sprains most common.",
+  "id": "keogh2017-weight-sports-injury-sr",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "injury",
+   "weightlifting",
+   "safety"
+  ],
+  "label": "Keogh 2017"
+ },
+ {
+  "authors": "Pierce KC, Hornsby WG, Stone MH",
+  "year": 2022,
+  "title": "Weightlifting for Children and Adolescents: A Narrative Review",
+  "journal": "Sports Health 14(1):45-56",
+  "type": "narrative review",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/34781771/",
+  "doi": "10.1177/19417381211056094",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "C",
+  "key_findings": "Injury incidence and rate in youth weightlifting appear relatively low and severe injury uncommon; strength, power and body composition improve. Safe and effective if age-appropriate and properly supervised.",
+  "id": "pierce2022-youth-weightlifting-review",
+  "sports": [
+   "youth"
+  ],
+  "topics": [
+   "weightlifting",
+   "safety",
+   "children"
+  ],
+  "label": "Pierce 2022"
+ },
+ {
+  "authors": "Shimozaki K, Nakase J, Yoshioka K, Takata Y, et al.",
+  "year": 2018,
+  "title": "Incidence rates and characteristics of abnormal lumbar findings and low back pain in child and adolescent weightlifter: A prospective three-year cohort study",
+  "journal": "PLoS One 13(10):e0206125",
+  "type": "cohort",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/30372456/",
+  "doi": "10.1371/journal.pone.0206125",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 12,
+  "evidence": "C",
+  "key_findings": "12 competitive child/adolescent weightlifters (11.4 y at start), 3 years of MRI: abnormal lumbar findings rose from 2 to 11 of 12 (spondylolysis 4, disc degeneration 9) while only 3 had low back pain. Competition-level loading; tiny sample.",
+  "id": "shimozaki2018-youth-weightlifter-lumbar",
+  "sports": [
+   "youth"
+  ],
+  "topics": [
+   "weightlifting",
+   "spondylolysis",
+   "low back"
+  ],
+  "label": "Shimozaki 2018"
+ },
+ {
+  "authors": "Janikov MT, Padecky J, Tufano JJ",
+  "year": 2024,
+  "title": "The impact of landing forces on repeated jumping performance",
+  "journal": "J Sports Med Phys Fitness 64(8):766-774",
+  "type": "cross-sectional",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/38842369/",
+  "doi": "10.23736/S0022-4707.24.15734-9",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 20,
+  "evidence": "C",
+  "key_findings": "20 men, 30 maximal jumps onto a 50 cm box vs over a 50 cm hurdle. Box jumps had lower landing force and higher concentric velocity and jump height; no fatigue-related drop over 30 jumps in either.",
+  "id": "janikov2024-box-jump-landing",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "box jump",
+   "landing",
+   "plyometrics"
+  ],
+  "label": "Janikov 2024"
+ },
+ {
+  "authors": "Kossow AJ, DeChiara TG, Neahous SM, Ebben WP",
+  "year": 2018,
+  "title": "Kinetic Analysis of Horizontal Plyometric Exercise Intensity",
+  "journal": "J Strength Cond Res 32(5):1222-1229",
+  "type": "cross-sectional",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/29533358/",
+  "doi": "10.1519/JSC.0000000000002096",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 20,
+  "evidence": "C",
+  "key_findings": "10 men, 10 women on a force plate: double-leg hop, standing long jump, single-leg long jump, bounding, skipping, power skipping, cone hops, 46 cm hurdle hops vs CMJ. Landing RFD and GRF differed by exercise in all three planes; no exercise x sex interaction. Abstract does not give the ranking.",
+  "id": "kossow2018-horizontal-plyo-intensity",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "plyometrics",
+   "intensity",
+   "bounding"
+  ],
+  "label": "Kossow 2018"
+ },
+ {
+  "authors": "Johansen B, van den Tillaar R",
+  "year": 2026,
+  "title": "Relationship and Training Effects of Horizontal Multi-Step Jumps on Sprint Performance: A Systematic Review",
+  "journal": "J Funct Morphol Kinesiol 11(1):95",
+  "type": "systematic review",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41900503/",
+  "doi": "10.3390/jfmk11010095",
+  "read": "abstract",
+  "studies_pooled": 19,
+  "participants_pooled": null,
+  "evidence": "A",
+  "key_findings": "19 studies (10 interventions), athletes >=14-15 y. Multi-step horizontal jumps (bounds, triple jumps) related most to acceleration (<=20-30 m); r -0.65 to -0.88 in trained sprinters, moderate in team sports, weak in younger athletes. Training improved short sprints (up to ~7-12% in some studies); max-speed effects small or inconsistent. Mixed study quality.",
+  "id": "johansen2026-multistep-jumps-sprint-sr",
+  "sports": [
+   "sprinting",
+   "general"
+  ],
+  "topics": [
+   "bounding",
+   "horizontal",
+   "sprint"
+  ],
+  "label": "Johansen 2026"
+ },
+ {
+  "authors": "McCormick BT, Hannon JC, Newton M, Shultz B, et al.",
+  "year": 2016,
+  "title": "The Effects of Frontal- and Sagittal-Plane Plyometrics on Change-of-Direction Speed and Power in Adolescent Female Basketball Players",
+  "journal": "Int J Sports Physiol Perform 11(1):102-107",
+  "type": "RCT",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/26023808/",
+  "doi": "10.1123/ijspp.2015-0058",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 14,
+  "evidence": "C",
+  "key_findings": "14 high-school female basketball players, 6 weeks. Sagittal plyometrics improved CMJ more; frontal-plane plyometrics improved the left lateral hop and left lateral-shuffle test more. Authors advise plyometrics in all planes.",
+  "id": "mccormick2016-frontal-plane-plyo",
+  "sports": [
+   "basketball",
+   "youth"
+  ],
+  "topics": [
+   "lateral",
+   "plyometrics",
+   "change of direction"
+  ],
+  "label": "McCormick 2016"
+ },
+ {
+  "authors": "Wang K, He J, Zhu A, Bi X",
+  "year": 2026,
+  "title": "Effects of different training modalities on lower-limb explosive power, acceleration, 20-m sprint performance, and change-of-direction ability in youth soccer players: a systematic review and network meta-analysis",
+  "journal": "BMC Sports Sci Med Rehabil 18",
+  "type": "meta-analysis",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/42723104/",
+  "doi": "10.1186/s13102-026-02041-9",
+  "read": "abstract",
+  "studies_pooled": 89,
+  "participants_pooled": null,
+  "evidence": "A",
+  "key_findings": "89 RCTs in youth soccer. Vs usual soccer training, plyometrics combined with sprint and/or COD training: explosive power SMD 0.79, acceleration 1.19, 20 m sprint 0.80, planned COD 1.46. Inconsistency in sprint and COD networks.",
+  "id": "wang2026-youth-soccer-training-nma",
+  "sports": [
+   "soccer",
+   "youth"
+  ],
+  "topics": [
+   "plyometrics",
+   "sprint",
+   "change of direction"
+  ],
+  "label": "Wang 2026"
+ },
+ {
+  "authors": "Zeng Z, Zhang P, Zhou C, Wang Z, et al.",
+  "year": 2026,
+  "title": "Effects of plyometric training on strength, explosive performance, and agility in female team-sport athletes: a systematic review and three-level meta-analysis",
+  "journal": "Front Physiol 17:1837615",
+  "type": "meta-analysis",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/42164067/",
+  "doi": "10.3389/fphys.2026.1837615",
+  "read": "abstract",
+  "studies_pooled": 36,
+  "participants_pooled": 921,
+  "evidence": "A",
+  "key_findings": "36 studies, 921 female team-sport athletes. Plyometrics improved vertical jump (SMD 0.67), horizontal jump (0.70), sprint (-0.85), throwing (0.91), agility (-1.09). No clear link with frequency, duration or contacts per session; age not a consistent moderator. Very low to moderate certainty.",
+  "id": "zeng2026-female-plyo-meta",
+  "sports": [
+   "general",
+   "netball",
+   "basketball"
+  ],
+  "topics": [
+   "plyometrics",
+   "female",
+   "sprint",
+   "throwing"
+  ],
+  "label": "Zeng 2026"
+ },
+ {
+  "authors": "Faigenbaum AD, McFarland JE, Keiper FB, Tevlin W, et al.",
+  "year": 2007,
+  "title": "Effects of a short-term plyometric and resistance training program on fitness performance in boys age 12 to 15 years",
+  "journal": "J Sports Sci Med 6(4):519-525",
+  "type": "RCT",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/24149486/",
+  "doi": null,
+  "read": "full text",
+  "studies_pooled": null,
+  "participants_pooled": 27,
+  "evidence": "B",
+  "key_findings": "Boys 12-15 y, 6 weeks. Plyometrics + RT beat RT + static stretching for long jump (+10.8 vs +2.2 cm), medicine-ball toss (+39.1 vs +17.7 cm) and pro-agility (-0.23 vs -0.02 s).",
+  "id": "faigenbaum2007-plyo-rt-boys",
+  "sports": [
+   "youth"
+  ],
+  "topics": [
+   "plyometrics",
+   "medicine ball",
+   "broad jump"
+  ],
+  "label": "Faigenbaum 2007"
+ },
+ {
+  "authors": "Szymanski DJ, McIntyre JS, Szymanski JM, Bradford TJ, et al.",
+  "year": 2007,
+  "title": "Effect of torso rotational strength on angular hip, angular shoulder, and linear bat velocities of high school baseball players",
+  "journal": "J Strength Cond Res 21(4):1117-1125",
+  "type": "RCT",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/18076221/",
+  "doi": "10.1519/R-18255.1",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 49,
+  "evidence": "B",
+  "key_findings": "49 high-school baseball players (15.4 y), 12 weeks. Adding rotational and full-body medicine-ball work to RT raised bat-end velocity 6.4% vs 3.6%, med-ball hitter's throw 10.6% vs 3.0%, and torso rotational strength more than RT alone.",
+  "id": "szymanski2007-rotational-medball",
+  "sports": [
+   "youth",
+   "cricket"
+  ],
+  "topics": [
+   "medicine ball",
+   "rotation",
+   "bat speed"
+  ],
+  "label": "Szymanski 2007"
+ },
+ {
+  "authors": "Wang J, Xu Q",
+  "year": 2025,
+  "title": "Single-session upper limb plyometric training is as effective as two sessions for improving muscle strength, power, and serve velocity in male youth tennis players: a randomized parallel controlled study",
+  "journal": "Front Psychol 16:1539739",
+  "type": "RCT",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/39931292/",
+  "doi": "10.3389/fpsyg.2025.1539739",
+  "read": "full text",
+  "studies_pooled": null,
+  "participants_pooled": 47,
+  "evidence": "B",
+  "key_findings": "47 male youth tennis players (15.6 y), 8 weeks. Medicine-ball throws (2 kg wk 1-6, 4 kg wk 7-8; chest, overhead and a rotating tennis-specific throw; 2x10 -> 3x10 -> 3x8; 60-90 throws/session; 2-3 min rest). Serve +4.6 km/h (1x/wk) and +5.2 km/h (2x/wk) vs -0.8 control; once a week as good as twice. No intervention injuries.",
+  "id": "wang2025-medball-youth-tennis",
+  "sports": [
+   "tennis",
+   "youth"
+  ],
+  "topics": [
+   "medicine ball",
+   "upper body",
+   "serve"
+  ],
+  "label": "Wang 2025"
+ },
+ {
+  "authors": "Hu S, Wang F, Liu J, Zhi Y, et al.",
+  "year": 2026,
+  "title": "Comparative effects of exercise training on serve performance and upper-body power in tennis players: a systematic review and network meta-analysis",
+  "journal": "Front Physiol 17:1920673",
+  "type": "meta-analysis",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/42730140/",
+  "doi": "10.3389/fphys.2026.1920673",
+  "read": "abstract",
+  "studies_pooled": 20,
+  "participants_pooled": 606,
+  "evidence": "A",
+  "key_findings": "20 studies, 606 tennis players. Vs regular training, serve velocity rose with plyometrics (SMD 0.91, ranked first), resistance training (0.85), core stability (0.82) and multi-modal training (0.77). No significant effect on serve accuracy or upper-body power; evidence low for those.",
+  "id": "hu2026-tennis-serve-nma",
+  "sports": [
+   "tennis"
+  ],
+  "topics": [
+   "plyometrics",
+   "serve",
+   "upper body"
+  ],
+  "label": "Hu 2026"
+ },
+ {
+  "authors": "Thapa RK, Uysal HŞ, Clemente FM, Afonso J, et al.",
+  "year": 2024,
+  "title": "Effects of complex training compared to resistance training alone on physical fitness of healthy individuals: A systematic review with meta-analysis",
+  "journal": "J Sports Sci 42(14):1367-1389",
+  "type": "meta-analysis",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/39163393/",
+  "doi": "10.1080/02640414.2024.2391657",
+  "read": "abstract",
+  "studies_pooled": 32,
+  "participants_pooled": 726,
+  "evidence": "A",
+  "key_findings": "32 studies, 726 participants. Complex training (heavy lift paired with a ballistic/plyometric exercise) vs RT alone: better 5 m sprint (ES 0.96), 20 m sprint (0.52), COD (0.39), CMJ (0.36); similar 1RM, SJ, RSI and standing long jump. Best with >=7 weeks, ~3 sessions/wk. Low to very low certainty.",
+  "id": "thapa2024-complex-vs-rt-meta",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "complex training",
+   "plyometrics",
+   "sprint"
+  ],
+  "label": "Thapa 2024"
+ },
+ {
+  "authors": "Thapa RK, Bagchi A, Uysal HŞ, Talukdar K, et al.",
+  "year": 2026,
+  "title": "Effects of Complex Training Versus Ballistic Training on Physical Fitness Abilities of Athletes and Healthy Individuals: A Systematic Review with Meta-analysis",
+  "journal": "Sports Med 56(5):1213-1234",
+  "type": "meta-analysis",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41731268/",
+  "doi": "10.1007/s40279-026-02395-7",
+  "read": "abstract",
+  "studies_pooled": 19,
+  "participants_pooled": 537,
+  "evidence": "A",
+  "key_findings": "19 studies, 537 participants (sedentary to highly trained). Complex training (heavy lift + ballistic) beat ballistic training alone for squat 1RM (ES 1.12), squat jump (0.37), 10 m (0.67) and 40 m (0.72) sprint; longer programmes (>7.5 weeks) favoured. Certainty low (squat jump) to very low (others).",
+  "id": "thapa2026-complex-vs-ballistic-meta",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "complex training",
+   "ballistic",
+   "jump squat",
+   "sprint"
+  ],
+  "label": "Thapa 2026"
+ },
+ {
+  "authors": "Park HS, Yoon JH, Kim JY",
+  "year": 2026,
+  "title": "Lower extremity plyometric training reduces elbow varus torque and increases ball velocity in adolescent baseball pitchers",
+  "journal": "J Sci Med Sport (in press)",
+  "type": "RCT",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/42907284/",
+  "doi": "10.1016/j.jsams.2026.10.007",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 60,
+  "evidence": "B",
+  "key_findings": "Cluster RCT, 60 adolescent baseball pitchers, 6 weeks. Lower-body plyometrics raised ball velocity +4.2 km/h (balance training +2.6 km/h) and cut elbow varus torque about 23% (-12.8 N·m); CMJ propulsive force and height improved only with plyometrics.",
+  "id": "park2026-lower-plyo-pitchers",
+  "sports": [
+   "youth",
+   "cricket"
+  ],
+  "topics": [
+   "plyometrics",
+   "throwing",
+   "upper body"
+  ],
+  "label": "Park 2026"
  }
 ]
