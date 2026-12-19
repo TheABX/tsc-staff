@@ -10430,5 +10430,1446 @@
    "MAS"
   ],
   "label": "Gutierrez-Hellin 2027"
+ },
+ {
+  "authors": "Haugen T, Buchheit M",
+  "year": 2016,
+  "title": "Sprint Running Performance Monitoring: Methodological and Practical Considerations",
+  "journal": "Sports Medicine 46(5):641-656",
+  "type": "narrative review",
+  "url": "https://link.springer.com/doi/10.1007/s40279-015-0446-0",
+  "doi": "10.1007/s40279-015-0446-0",
+  "read": "full text",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "A",
+  "key_findings": "Single-beam photocells: ~0.03 s SEM and ~2% CV for short sprints; dual-beam: ~0.02 s SEM and ~1% CV for 10-20 m; single vs dual beam differ by -0.05 to 0.06 s over 0-20 m. Chest-height single beams are broken twice in 60% of runs vs 4% at hip height; mount gates at least above hip height. Start distance matters: 10 m is 0.13-0.15 s faster from 1.5 m than 0.5 m behind the gate, 0.18-0.20 s from 2 m; 20 m 0.19-0.22 s faster from 2 m. Wind +-2 m/s, altitude, temperature: <=0.02 s over 20 m (trivial); track vs grass 40 yd 0.12-0.15 s; spikes vs shoes 20 m 0.03-0.05 s. Pooled TE (CV): 5 m 5.1%, 10 m 1.6%, 20 m 1.9%, 40 m 0.7%, max sprint speed 2.9%. Team-sport SWC from 0.2 x SD ~1.5% (5 m) and ~1.0% (10-40 m, MSS); 'win-a-ball' SWC ~2% at 10 m, ~1% at 20 m. TE falls by sqrt(n trials); 15 x 20 m with 60 s rest caused no fatigue in juniors, but 40 m sprints showed fatigue after 3-4 reps even with 6 min rest.",
+  "id": "haugen2016-sprint-monitoring",
+  "sports": [
+   "general",
+   "sprinting",
+   "soccer"
+  ],
+  "topics": [
+   "testing",
+   "sprint",
+   "timing gates",
+   "reliability"
+  ],
+  "label": "Haugen 2016"
+ },
+ {
+  "authors": "Darrall-Jones JD, Jones B, Roe G, Till K",
+  "year": 2016,
+  "title": "Reliability and Usefulness of Linear Sprint Testing in Adolescent Rugby Union and League Players",
+  "journal": "Journal of Strength and Conditioning Research 30(5):1359-1364",
+  "type": "reliability study",
+  "url": "https://eprints.leedsbeckett.ac.uk/id/eprint/2503/",
+  "doi": "10.1519/JSC.0000000000001233",
+  "read": "full text",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "B",
+  "key_findings": "28 academy rugby players (17.7 y), single-beam Brower gates, two-point start 50 cm behind first gate, best of 3 with 3 min rest, 3 days apart. Means: 10 m 1.80, 20 m 3.11, 30 m 4.34, 40 m 5.57 s. Between-day TE: 10 m 0.05 s (3.05%), 20 m 0.06 s (1.82%), 30 m 0.08 s (1.95%), 40 m 0.07 s (1.33%). SWC (0.2 x SD) 0.01-0.04 s (0.59-0.67%); TE > SWC at every split, so usefulness 'marginal'.",
+  "id": "darralljones2016-sprint-reliability-youth",
+  "sports": [
+   "youth",
+   "general"
+  ],
+  "topics": [
+   "testing",
+   "sprint",
+   "timing gates",
+   "reliability"
+  ],
+  "label": "Darrall-Jones 2016"
+ },
+ {
+  "authors": "Mendez-Villanueva A, Buchheit M, Kuitunen S, Douglas A, Peltola E, Bourdon P",
+  "year": 2011,
+  "title": "Age-related differences in acceleration, maximum running speed, and repeated-sprint performance in young soccer players",
+  "journal": "Journal of Sports Sciences 29(5):477-484",
+  "type": "cross-sectional",
+  "url": "https://doi.org/10.1080/02640414.2010.536248",
+  "doi": "10.1080/02640414.2010.536248",
+  "read": "full text",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "B",
+  "key_findings": "61 highly trained academy boys (Qatar), dual-beam gates, crouched standing start 0.5 m behind first gate; flying 20 m = 20-40 m of a 40 m sprint; repeated sprints 10 x 30 m with 30 s active recovery. U14 (12.7 y, -1.7 y from PHV): 10 m 1.93 +- 0.11 s, flying 20 m 2.85 +- 0.23 s, RSA mean 5.04 +- 0.28 s. U16 (14.9 y): 1.80 +- 0.06, 2.53 +- 0.11, 4.62 +- 0.17. U18 (17.0 y): 1.73 +- 0.06, 2.34 +- 0.08, 4.39 +- 0.12. Age differences largely disappeared after adjusting for age at PHV; 10 m, flying 20 m and RSA were inter-correlated r = 0.55-0.96.",
+  "id": "mendezvillanueva2011-youth-soccer-speed",
+  "sports": [
+   "youth",
+   "soccer"
+  ],
+  "topics": [
+   "sprint",
+   "maximal velocity",
+   "repeated sprint",
+   "maturation",
+   "norms"
+  ],
+  "label": "Mendez-Villanueva 2011"
+ },
+ {
+  "authors": "Gaudion SL, Doma K, Sinclair W, Banyard HB, Woods CT",
+  "year": 2017,
+  "title": "Identifying the physical fitness, anthropometric and athletic movement qualities discriminant of developmental level in elite junior Australian football: implications for the development of talent",
+  "journal": "Journal of Strength and Conditioning Research 31(7):1830-1839",
+  "type": "cross-sectional",
+  "url": "https://researchonline.jcu.edu.au/46204/",
+  "doi": "10.1519/JSC.0000000000001682",
+  "read": "full text",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "B",
+  "key_findings": "77 state-academy junior Australian footballers. 20 m sprint (Swift gates at start line and 20 m, stationary upright start with lead foot on the line): U16 (15.6-15.9 y) 3.11 +- 0.12 s, U18 (17.1-17.9 y) 3.06 +- 0.09 s. Repeated sprints 6 x 30 m on a 20 s cycle (total time): U16 27.64 +- 0.81 s, U18 26.89 +- 0.98 s. Body mass, non-dominant-leg running jump, repeat-sprint time and 20 m shuttle score best discriminated U16 from U18.",
+  "id": "gaudion2017-junior-afl-fitness",
+  "sports": [
+   "aussie-rules",
+   "youth"
+  ],
+  "topics": [
+   "sprint",
+   "repeated sprint",
+   "norms",
+   "talent identification"
+  ],
+  "label": "Gaudion 2017"
+ },
+ {
+  "authors": "Emmonds S, Till K, Redgrave J, Murray E, Turner L, Robinson C, Jones B",
+  "year": 2018,
+  "title": "Influence of age on the anthropometric and performance characteristics of high-level youth female soccer players",
+  "journal": "International Journal of Sports Science and Coaching 13(5):779-786",
+  "type": "cross-sectional",
+  "url": "https://eprints.leedsbeckett.ac.uk/id/eprint/4656/",
+  "doi": "10.1177/1747954118757437",
+  "read": "full text",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "B",
+  "key_findings": "157 English regional-academy girls U10-U16. Sprint: single-beam Brower gates, start 0.5 m behind first gate, best of 3: reliability 10 m ICC 0.76, CV 4.8%; 30 m ICC 0.78, CV 3.9%. 505 (gates 10 m from start, turn at 15 m): ICC 0.99, CV 2.2%. U16 10 m 1.96 +- 0.14 s and 505 2.53 +- 0.09 s. 10 m and 30 m times fell most between U10-U12 and U14-U16; 505 improved most between U12-U14. (Per-age tables were not in the accepted manuscript read.)",
+  "id": "emmonds2018-youth-female-soccer",
+  "sports": [
+   "soccer",
+   "youth"
+  ],
+  "topics": [
+   "sprint",
+   "change of direction",
+   "reliability",
+   "norms",
+   "female"
+  ],
+  "label": "Emmonds 2018"
+ },
+ {
+  "authors": "Nimphius S, Callaghan SJ, Spiteri T, Lockie RG",
+  "year": 2016,
+  "title": "Change of Direction Deficit: A More Isolated Measure of Change of Direction Performance Than Total 505 Time",
+  "journal": "Journal of Strength and Conditioning Research 30(11):3024-3032",
+  "type": "cross-sectional",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/26982972/",
+  "doi": "10.1519/JSC.0000000000001421",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "C",
+  "key_findings": "17 cricketers. COD deficit = mean 505 time minus 10 m sprint time. COD deficit correlated with 505 time (r = 0.74-0.81) but not with sprint time (r = -0.11 to 0.10); 505 time correlated with sprint time (r = 0.52-0.70). 5 of 17 athletes were ranked differently for COD ability by 505 time vs COD deficit.",
+  "id": "nimphius2016-cod-deficit",
+  "sports": [
+   "general",
+   "cricket"
+  ],
+  "topics": [
+   "change of direction",
+   "505",
+   "testing"
+  ],
+  "label": "Nimphius 2016"
+ },
+ {
+  "authors": "Dos'Santos T, Thomas C, Jones PA, Comfort P",
+  "year": 2019,
+  "title": "Assessing Asymmetries in Change of Direction Speed Performance: Application of Change of Direction Deficit",
+  "journal": "Journal of Strength and Conditioning Research 33(11):2953-2961",
+  "type": "cross-sectional",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/29373434/",
+  "doi": "10.1519/JSC.0000000000002438",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "C",
+  "key_findings": "43 youth netballers (15.4 y). Asymmetry was much larger for COD deficit than for 505 time (g = 1.03): only 2 athletes had >=10% asymmetry on 505 time but 21 did on COD deficit. Faster 10 m sprinters had longer COD deficits (r = -0.54 to -0.63). 9 athletes were ranked differently by 505 time vs COD deficit.",
+  "id": "dossantos2019-cod-asymmetry",
+  "sports": [
+   "netball",
+   "youth"
+  ],
+  "topics": [
+   "change of direction",
+   "505",
+   "asymmetry"
+  ],
+  "label": "Dos'Santos 2019"
+ },
+ {
+  "authors": "Stewart PF, Turner AN, Miller SC",
+  "year": 2014,
+  "title": "Reliability, factorial validity, and interrelationships of five commonly used change of direction speed tests",
+  "journal": "Scandinavian Journal of Medicine and Science in Sports 24(3):500-506",
+  "type": "reliability study",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/23176602/",
+  "doi": "10.1111/sms.12019",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "B",
+  "key_findings": "44 team-sport students (16.7 y, 24 male, 20 female). Illinois, L-run, pro-agility, T-test and 505 all had ICC 0.88-0.95 and typical percentage error 1.95-2.40%; all tests loaded on one factor (89.5% of variance).",
+  "id": "stewart2014-cod-reliability",
+  "sports": [
+   "youth",
+   "general"
+  ],
+  "topics": [
+   "change of direction",
+   "505",
+   "reliability"
+  ],
+  "label": "Stewart 2014"
+ },
+ {
+  "authors": "Dugdale JH, Sanders D, Hunter AM",
+  "year": 2020,
+  "title": "Reliability of Change of Direction and Agility Assessments in Youth Soccer Players",
+  "journal": "Sports 8(4):51",
+  "type": "reliability study",
+  "url": "https://doi.org/10.3390/sports8040051",
+  "doi": "10.3390/sports8040051",
+  "read": "full text",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "B",
+  "key_findings": "86 Scottish academy boys (13.6 +- 2.0 y), 7 days apart, dual-beam Witty gates at hip height, 0.7 m staggered crouch start. Modified 505 (10 m run-in, timed last 5 m + turn + 5 m): U11/U12 2.61 s, ICC 0.88, CV 1.8%, SEM 0.05 s; U13/U14 2.43 s, ICC 0.84, CV 1.6%, SEM 0.04 s; U15-U17 2.33 s, ICC 0.89, CV 1.6%, SEM 0.03 s. Younger, less mature players had larger between-session differences on the agility tests.",
+  "id": "dugdale2020-cod-reliability-youth",
+  "sports": [
+   "soccer",
+   "youth"
+  ],
+  "topics": [
+   "change of direction",
+   "505",
+   "reliability",
+   "maturation"
+  ],
+  "label": "Dugdale 2020"
+ },
+ {
+  "authors": "Sammoud S, Bouguezzi R, Negra Y, Chaabene H",
+  "year": 2021,
+  "title": "The Reliability and Sensitivity of Change of Direction Deficit and Its Association with Linear Sprint Speed in Prepubertal Male Soccer Players",
+  "journal": "Journal of Functional Morphology and Kinesiology 6(2):41",
+  "type": "reliability study",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/34066724/",
+  "doi": "10.3390/jfmk6020041",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "B",
+  "key_findings": "89 prepubertal boys, one week apart. 505: ICC 0.75, TEM < 5% (0.07 s) vs SWC 0.04 s (marginal). COD deficit (505 minus 10-20 m interval): ICC 0.47, TEM 10.55% (0.12 s) vs SWC 0.04 s; authors advise not using COD deficit in prepubertal players.",
+  "id": "sammoud2021-codd-reliability-prepubertal",
+  "sports": [
+   "soccer",
+   "youth"
+  ],
+  "topics": [
+   "change of direction",
+   "505",
+   "reliability"
+  ],
+  "label": "Sammoud 2021"
+ },
+ {
+  "authors": "Glaister M, Howatson G, Pattison JR, McInnes G",
+  "year": 2008,
+  "title": "The reliability and validity of fatigue measures during multiple-sprint work: an issue revisited",
+  "journal": "Journal of Strength and Conditioning Research 22(5):1597-1601",
+  "type": "reliability study",
+  "url": "https://research.stmarys.ac.uk/id/eprint/107/",
+  "doi": "10.1519/JSC.0b013e318181ab80",
+  "read": "full text",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "B",
+  "key_findings": "10 active men, 12 x 30 m every 35 s or 65 s, twin-beam photocells. Eight fatigue formulas: CV 0.8-145.7%, ICC 0.09-0.75. Percentage decrement = 100 x (total sprint time / (number of sprints x fastest sprint)) - 100 judged most valid and reliable, but its CV was still 31.7% (35 s) and 37.4% (65 s), ICC 0.51 and 0.44; mean decrement 4.4% and 2.0%.",
+  "id": "glaister2008-rsa-fatigue-reliability",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "repeated sprint",
+   "reliability",
+   "testing"
+  ],
+  "label": "Glaister 2008"
+ },
+ {
+  "authors": "Pyne DB, Saunders PU, Montgomery PG, Hewitt AJ, Sheehan K",
+  "year": 2008,
+  "title": "Relationships between repeated sprint testing, speed, and endurance",
+  "journal": "Journal of Strength and Conditioning Research 22(5):1633-1637",
+  "type": "cross-sectional",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/18714221/",
+  "doi": "10.1519/JSC.0b013e318181fe7a",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "B",
+  "key_findings": "60 well-trained junior Australian footballers (18.1 y), 6 x 30 m on a 20 s cycle. First to last sprint 4.16 +- 0.10 to 4.42 +- 0.11 s (decrement 6.3%). Total time correlated with fastest 20 m sprint (r = 0.66) but not 20 m shuttle run (r = -0.20). Percent decrement from predicted correlated with total time (r = 0.91); first-to-last change did not agree with either. Methods of analysis are not interchangeable.",
+  "id": "pyne2008-rsa-junior-afl",
+  "sports": [
+   "aussie-rules",
+   "youth"
+  ],
+  "topics": [
+   "repeated sprint",
+   "norms",
+   "testing"
+  ],
+  "label": "Pyne 2008"
+ },
+ {
+  "authors": "Girard O, Mendez-Villanueva A, Bishop D",
+  "year": 2011,
+  "title": "Repeated-sprint ability - part I: factors contributing to fatigue",
+  "journal": "Sports Medicine 41(8):673-694",
+  "type": "narrative review",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/21780851/",
+  "doi": "10.2165/11590550-000000000-00000",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "C",
+  "key_findings": "Fatigue in repeated sprints shows as a fall in sprint speed; decrements are inversely related to initial sprint performance (faster athletes fatigue more). Limits: phosphocreatine, anaerobic glycolysis, oxidative metabolism, H+ accumulation and neural factors; task details change the fatigue pattern.",
+  "id": "girard2011-rsa-part1",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "repeated sprint",
+   "physiology"
+  ],
+  "label": "Girard 2011"
+ },
+ {
+  "authors": "Bishop D, Girard O, Mendez-Villanueva A",
+  "year": 2011,
+  "title": "Repeated-sprint ability - part II: recommendations for training",
+  "journal": "Sports Medicine 41(9):741-756",
+  "type": "narrative review",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/21846163/",
+  "doi": "10.2165/11590560-000000000-00000",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "C",
+  "key_findings": "No single training type best improves RSA. Include (i) training for single-sprint performance (sprint, strength/power) and (ii) high-intensity intervals at 80-90% VO2max to improve recovery between sprints.",
+  "id": "bishop2011-rsa-training",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "repeated sprint",
+   "training"
+  ],
+  "label": "Bishop 2011"
+ },
+ {
+  "authors": "Impellizzeri FM, Rampinini E, Castagna C, Bishop D, Ferrari Bravo D, Tibaudi A, Wisloff U",
+  "year": 2008,
+  "title": "Validity of a repeated-sprint test for football",
+  "journal": "International Journal of Sports Medicine 29(11):899-905",
+  "type": "reliability study",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/18415931/",
+  "doi": "10.1055/s-2008-1038491",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "B",
+  "key_findings": "108 football players. 6 x 40 m shuttle sprints, 20 s recovery: CV for mean time 0.8% (short term) and 0.9% (over a season), best time 1.3% and 1.2%; SWC 0.5% for both. Professionals beat amateurs. Mean time detects large, not small, changes.",
+  "id": "impellizzeri2008-rsa-football",
+  "sports": [
+   "soccer"
+  ],
+  "topics": [
+   "repeated sprint",
+   "reliability"
+  ],
+  "label": "Impellizzeri 2008"
+ },
+ {
+  "authors": "Sandford GN, Allen SV, Kilding AE, Ross A, Laursen PB",
+  "year": 2019,
+  "title": "Anaerobic Speed Reserve: A Key Component of Elite Male 800-m Running",
+  "journal": "International Journal of Sports Physiology and Performance 14(4):501-508",
+  "type": "cross-sectional",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/30300023/",
+  "doi": "10.1123/ijspp.2018-0163",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "C",
+  "key_findings": "19 elite male 800/1500 m runners; MSS from a 50 m sprint, MAS predicted from 1500 m race. For the same MAS, MSS and ASR related very strongly to 800 m time (r = -0.74). Speed reserve ratio (MSS/MAS) groups: 400-800 m type >= 1.58, 800 m type 1.48-1.57, 800-1500 m type 1.36-1.47.",
+  "id": "sandford2019-asr-800m",
+  "sports": [
+   "middle-distance"
+  ],
+  "topics": [
+   "speed reserve",
+   "maximal velocity",
+   "testing"
+  ],
+  "label": "Sandford 2019a"
+ },
+ {
+  "authors": "Sandford GN, Rogers SA, Sharma AP, Kilding AE, Ross A, Laursen PB",
+  "year": 2019,
+  "title": "Implementing Anaerobic Speed Reserve Testing in the Field: Validation of vVO2max Prediction From 1500-m Race Performance in Elite Middle-Distance Runners",
+  "journal": "International Journal of Sports Physiology and Performance 14(8):1147-1150",
+  "type": "validity study",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/30702359/",
+  "doi": "10.1123/ijspp.2018-0553",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "C",
+  "key_findings": "12 national/international middle-distance runners: 1500 m race speed was 2.06 +- 1.03 km/h faster than lab vVO2max; vVO2max (km/h) = (1500 m speed - 14.921) / 0.4266 (r = 0.90). MSS measured by radar.",
+  "id": "sandford2019-asr-field-1500",
+  "sports": [
+   "middle-distance"
+  ],
+  "topics": [
+   "speed reserve",
+   "maximal aerobic speed",
+   "testing"
+  ],
+  "label": "Sandford 2019b"
+ },
+ {
+  "authors": "Sandford GN, Laursen PB, Buchheit M",
+  "year": 2021,
+  "title": "Anaerobic Speed/Power Reserve and Sport Performance: Scientific Basis, Current Applications and Future Directions",
+  "journal": "Sports Medicine 51(10):2017-2028",
+  "type": "narrative review",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/34398445/",
+  "doi": "10.1007/s40279-021-01523-9",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "C",
+  "key_findings": "ASR = MSS - MAS. Above MAS, the proportion of the ASR used matters more than %MAS. Recommends up-front locomotor profiling (speed, endurance or hybrid types) to set interval formats and recovery.",
+  "id": "sandford2021-asr-review",
+  "sports": [
+   "middle-distance",
+   "general"
+  ],
+  "topics": [
+   "speed reserve",
+   "training"
+  ],
+  "label": "Sandford 2021"
+ },
+ {
+  "authors": "Bellenger CR, Fuller JT, Nelson MJ, Hartland M, Buckley JD, Debenedictis TA",
+  "year": 2015,
+  "title": "Predicting maximal aerobic speed through set distance time-trials",
+  "journal": "European Journal of Applied Physiology 115(12):2593-2598",
+  "type": "validity study",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/26242778/",
+  "doi": "10.1007/s00421-015-3233-6",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "B",
+  "key_findings": "28 Australian footballers. Average speed in 1200 m and 1400 m time trials was higher than MAS; 1600-2200 m did not differ; 2000 m agreed best (r = 0.69-0.84 across distances).",
+  "id": "bellenger2015-mas-time-trial",
+  "sports": [
+   "aussie-rules",
+   "middle-distance"
+  ],
+  "topics": [
+   "maximal aerobic speed",
+   "testing"
+  ],
+  "label": "Bellenger 2015"
+ },
+ {
+  "authors": "Blondel N, Berthoin S, Billat V, Lensel G",
+  "year": 2001,
+  "title": "Relationship between run times to exhaustion at 90, 100, 120, and 140% of vVO2max and velocity expressed relatively to critical velocity and maximal velocity",
+  "journal": "International Journal of Sports Medicine 22(1):27-33",
+  "type": "cross-sectional",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/11258638/",
+  "doi": "10.1055/s-2001-11357",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "C",
+  "key_findings": "10 subjects: time to exhaustion at 120% and 140% vVO2max correlated with speed expressed as % of the anaerobic speed reserve (r = -0.83 and -0.94) better than as % vVO2max.",
+  "id": "blondel2001-asr-tlim",
+  "sports": [
+   "middle-distance",
+   "general"
+  ],
+  "topics": [
+   "speed reserve",
+   "physiology"
+  ],
+  "label": "Blondel 2001"
+ },
+ {
+  "authors": "Selmi MA, Al-Haddabi B, Yahmed MH, Sassi RH",
+  "year": 2020,
+  "title": "Does Maturity Status Affect the Relationship Between Anaerobic Speed Reserve and Multiple Sprint Sets Performance in Young Soccer Players?",
+  "journal": "Journal of Strength and Conditioning Research 34(12):3600-3606",
+  "type": "cross-sectional",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/29194185/",
+  "doi": "10.1519/JSC.0000000000002266",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "C",
+  "key_findings": "179 boys 11.1-17.8 y (pre-, circa-, post-PHV). MAS from shuttle test, max speed from 30 m sprint, ASR = difference. ASR differed by maturity group; ASR related to repeated-sprint sum time r = -0.76 to -0.86 pre/circa-PHV but only r = -0.45 post-PHV.",
+  "id": "selmi2020-asr-maturity",
+  "sports": [
+   "soccer",
+   "youth"
+  ],
+  "topics": [
+   "speed reserve",
+   "repeated sprint",
+   "maturation"
+  ],
+  "label": "Selmi 2020"
+ },
+ {
+  "authors": "Altmann S, Spielmann M, Engel FA, Neumann R, Ringhof S, Oriwol D, Haertel S",
+  "year": 2017,
+  "title": "Validity of Single-Beam Timing Lights at Different Heights",
+  "journal": "Journal of Strength and Conditioning Research 31(7):1994-1999",
+  "type": "validity study",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/28277431/",
+  "doi": "10.1519/JSC.0000000000001889",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "B",
+  "key_findings": "15 active men, 30 m (5 and 10 m splits), high-speed video reference. Single-beam gates at 0.64 m vs 0.25 m start / 1.00 m after gave different times at every split; validity questionable at 5 and 10 m, acceptable at 30 m. Results from different gate heights are not comparable.",
+  "id": "altmann2017-gate-height",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "timing gates",
+   "sprint",
+   "validity"
+  ],
+  "label": "Altmann 2017"
+ },
+ {
+  "authors": "Altmann S, Hoffmann M, Kurz G, Neumann R, Woll A, Haertel S",
+  "year": 2015,
+  "title": "Different Starting Distances Affect 5-m Sprint Times",
+  "journal": "Journal of Strength and Conditioning Research 29(8):2361-2366",
+  "type": "validity study",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/25647648/",
+  "doi": "10.1519/JSC.0000000000000865",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "B",
+  "key_findings": "13 sports students, single-beam gates 1 m high. 5 m time: 1.09 s from 0.3 m, 1.05 s from 0.5 m, 0.98 s from 1.0 m behind the first gate; gate error did not differ. Recommend a fixed start distance (0.3 m).",
+  "id": "altmann2015-start-distance",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "timing gates",
+   "sprint",
+   "testing"
+  ],
+  "label": "Altmann 2015"
+ },
+ {
+  "authors": "Altmann S, Ringhof S, Becker B, Woll A, Neumann R",
+  "year": 2018,
+  "title": "Error-Correction Processing in Timing Lights for Measuring Sprint Performance: Does It Work?",
+  "journal": "International Journal of Sports Physiology and Performance 13(10):1400-1402",
+  "type": "validity study",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/29809060/",
+  "doi": "10.1123/ijspp.2017-0596",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "C",
+  "key_findings": "15 male students, 5 and 10 m, video reference. Error-correction gates removed all false signals at 5 and 10 m; 4 of 120 start-gate false triggers remained (errors up to 0.263 s), linked to forward lean at the start.",
+  "id": "altmann2018-error-correction",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "timing gates",
+   "sprint",
+   "validity"
+  ],
+  "label": "Altmann 2018"
+ },
+ {
+  "authors": "Haugen T, Tonnessen E, Seiler S",
+  "year": 2015,
+  "title": "Correction Factors for Photocell Sprint Timing With Flying Start",
+  "journal": "International Journal of Sports Physiology and Performance 10(8):1055-1057",
+  "type": "validity study",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/25803102/",
+  "doi": "10.1123/ijspp.2014-0415",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "B",
+  "key_findings": "44 junior soccer players (18.2 y). Start distances 0.5-15 m behind the first gate changed 10 m and 20 m times at every step; small changes in start distance cause differences larger than typical training gains. Correction equations provided.",
+  "id": "haugen2015-flying-start-correction",
+  "sports": [
+   "soccer",
+   "youth"
+  ],
+  "topics": [
+   "timing gates",
+   "sprint",
+   "testing"
+  ],
+  "label": "Haugen 2015"
+ },
+ {
+  "authors": "Papaiakovou G, Giannakos A, Michailidis C, Patikas D, Bassa E, Kalopisis V, Anthrakidis N, Kotzamanidis C",
+  "year": 2009,
+  "title": "The effect of chronological age and gender on the development of sprint performance during childhood and puberty",
+  "journal": "Journal of Strength and Conditioning Research 23(9):2568-2573",
+  "type": "cross-sectional",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/19910817/",
+  "doi": "10.1519/JSC.0b013e3181c0d8ec",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "C",
+  "key_findings": "360 untrained Greek pupils 7-18 y (15 per age and sex), 30 m with photocells every 10 m. Speed rose with age in all phases; 18-y boys faster than boys <=15 y, 18-y girls faster than girls <=12-13 y; boys faster than girls in every phase and the gap widens after 15 y.",
+  "id": "papaiakovou2009-sprint-age-sex",
+  "sports": [
+   "youth",
+   "general"
+  ],
+  "topics": [
+   "sprint",
+   "norms",
+   "sex differences"
+  ],
+  "label": "Papaiakovou 2009"
+ },
+ {
+  "authors": "Meyers RW, Oliver JL, Hughes MG, Cronin JB, Lloyd RS",
+  "year": 2015,
+  "title": "Maximal sprint speed in boys of increasing maturity",
+  "journal": "Pediatric Exercise Science 27(1):85-94",
+  "type": "cross-sectional",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/25054903/",
+  "doi": "10.1123/pes.2013-0096",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "B",
+  "key_findings": "336 boys 11-15 y in five maturity bands. Max speed did not differ from >2.5 y to 0.5 y before PHV; boys within 0.5 y of PHV and 0.5-1.5 y after were faster, driven by stride length as stride frequency and contact time stabilise.",
+  "id": "meyers2015-mss-maturity",
+  "sports": [
+   "youth"
+  ],
+  "topics": [
+   "maximal velocity",
+   "maturation"
+  ],
+  "label": "Meyers 2015"
+ },
+ {
+  "authors": "Meyers RW, Oliver JL, Hughes MG, Lloyd RS, Cronin JB",
+  "year": 2016,
+  "title": "The Influence of Maturation on Sprint Performance in Boys over a 21-Month Period",
+  "journal": "Medicine and Science in Sports and Exercise 48(12):2555-2562",
+  "type": "cohort",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/27434083/",
+  "doi": "10.1249/MSS.0000000000001049",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "B",
+  "key_findings": "189 boys tested 21 months apart. Boys who passed through PHV gained 10.4% max speed vs 5.6% in boys who stayed pre-PHV. Changes in relative stiffness and maximal force explained 79-83% of speed change.",
+  "id": "meyers2016-sprint-phv-longitudinal",
+  "sports": [
+   "youth"
+  ],
+  "topics": [
+   "maximal velocity",
+   "maturation"
+  ],
+  "label": "Meyers 2016"
+ },
+ {
+  "authors": "Vescovi JD, Rupf R, Brown TD, Marques MC",
+  "year": 2011,
+  "title": "Physical performance characteristics of high-level female soccer players 12-21 years of age",
+  "journal": "Scandinavian Journal of Medicine and Science in Sports 21(5):670-678",
+  "type": "cross-sectional",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/21917018/",
+  "doi": "10.1111/j.1600-0838.2009.01081.x",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "B",
+  "key_findings": "414 high-level female soccer players 12-21 y, 36.6 m sprint with 9.1 m splits. Early (0-9.1 m) speed was similar across ages; late-split speed, CMJ and agility improved until about 15-16 y, with smaller gains after 16.",
+  "id": "vescovi2011-female-soccer-12-21",
+  "sports": [
+   "soccer",
+   "youth"
+  ],
+  "topics": [
+   "sprint",
+   "norms",
+   "female",
+   "agility"
+  ],
+  "label": "Vescovi 2011"
+ },
+ {
+  "authors": "Contreras B, Vigotsky AD, Schoenfeld BJ, Beardsley C, McMaster DT, Reyneke JHT, Cronin JB",
+  "year": 2017,
+  "title": "Effects of a Six-Week Hip Thrust vs. Front Squat Resistance Training Program on Performance in Adolescent Males: A Randomized Controlled Trial",
+  "journal": "J Strength Cond Res 31(4):999-1008",
+  "type": "RCT",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/27253835/",
+  "doi": "10.1519/JSC.0000000000001510",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "B",
+  "key_findings": "Adolescent male athletes, 6 weeks, twice weekly (4 x 12 tapering to 4-6 reps per Lin 2026 table). Front squat 'potentially' better for front squat 3RM and vertical jump; hip thrust 'potentially' better for 10 m and 20 m sprint, likely better for normalised IMTP and very likely for hip thrust 3RM and absolute IMTP. No clear difference for horizontal jump. Magnitude-based inference, small sample.",
+  "id": "contreras2017-hipthrust-vs-frontsquat",
+  "sports": [
+   "youth",
+   "general"
+  ],
+  "topics": [
+   "hip thrust",
+   "squat",
+   "sprint",
+   "IMTP",
+   "youth"
+  ],
+  "label": "Contreras 2017"
+ },
+ {
+  "authors": "Lin S, Cheng M, Yi X, Li Y, Liu R",
+  "year": 2026,
+  "title": "Acute and long-term effects of hip thrust training on athletic performance: a systematic review and meta-analysis",
+  "journal": "PeerJ 14:e20785",
+  "type": "meta-analysis",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41777686/",
+  "doi": "10.7717/peerj.20785",
+  "read": "full text",
+  "studies_pooled": 20,
+  "participants_pooled": 482,
+  "evidence": "A",
+  "key_findings": "22 studies (154 acute, 328 long-term participants), 20 pooled. Acute hip thrust PAPE on sprint ES 0.55 (multiple sets, >=4 min rest). Long-term: hip thrust strength ES 0.53; no transfer to squat strength or jumping; COD ES 0.25; linear sprint ES 0.31 overall, larger in <18 y (ES 0.50, few studies), isolated hip thrust only ES 0.22 (p=0.05). Programs 4-20 weeks, 1-4 sessions/wk. Certainty low to very low.",
+  "id": "lin2026-hipthrust-meta",
+  "sports": [
+   "general",
+   "youth"
+  ],
+  "topics": [
+   "hip thrust",
+   "sprint",
+   "jump",
+   "COD"
+  ],
+  "label": "Lin 2026"
+ },
+ {
+  "authors": "Asghari SH, Wong A, Comfort P, Mirghani SJ, Sharifian S, Ghaderi M",
+  "year": 2025,
+  "title": "Comparing the impact of hip thrust versus squat training on lower limb performance in sub-elite athletes: a systematic review and meta-analysis",
+  "journal": "Sports Biomech 24(12):3473-3492",
+  "type": "meta-analysis",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/40988435/",
+  "doi": "10.1080/14763141.2025.2553700",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "A",
+  "key_findings": "Squat training improved vertical jump height more than hip thrust. Neither squat nor hip thrust had a significant effect on horizontal jump, short sprint or COD in sub-elite athletes; no conclusive preference for sprint. Low-quality trials.",
+  "id": "asghari2025-hipthrust-vs-squat-meta",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "hip thrust",
+   "squat",
+   "sprint",
+   "jump"
+  ],
+  "label": "Asghari 2025"
+ },
+ {
+  "authors": "Neto WK, Vieira TL, Gama EF",
+  "year": 2019,
+  "title": "Barbell Hip Thrust, Muscular Activation and Performance: A Systematic Review",
+  "journal": "J Sports Sci Med 18(2):198-206",
+  "type": "systematic review",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/31191088/",
+  "doi": null,
+  "read": "abstract",
+  "studies_pooled": 12,
+  "participants_pooled": null,
+  "evidence": "C",
+  "key_findings": "12 studies in trained people: gluteus maximus and biceps femoris activation higher in hip thrust than squat; straight-bar deadlift gives more biceps femoris activation than hip thrust. Acute sprint improvement after hip thrust in 4 studies; chronic sprint transfer in 2 of 4 studies. EMG-based, mixed quality.",
+  "id": "neto2019-hipthrust-sr",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "hip thrust",
+   "EMG",
+   "sprint"
+  ],
+  "label": "Neto 2019"
+ },
+ {
+  "authors": "Speirs DE, Bennett MA, Finn CV, Turner AP",
+  "year": 2016,
+  "title": "Unilateral vs. Bilateral Squat Training for Strength, Sprints, and Agility in Academy Rugby Players",
+  "journal": "J Strength Cond Res 30(2):386-392",
+  "type": "RCT",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/26200193/",
+  "doi": "10.1519/JSC.0000000000001096",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 18,
+  "evidence": "B",
+  "key_findings": "18 academy rugby players (18.1 y), 5 weeks, 2x/wk at %1RM: rear-foot-elevated split squat only vs back squat only. Both improved back squat 1RM (d 0.84-0.92), RFESS 1RM (d 0.89-0.94), 40 m sprint (d 0.47-0.67) and pro-agility (d 0.77-0.89); 10 m sprint not significant. No group differences.",
+  "id": "speirs2016-uni-vs-bilateral-squat",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "split squat",
+   "squat",
+   "unilateral",
+   "sprint",
+   "COD"
+  ],
+  "label": "Speirs 2016"
+ },
+ {
+  "authors": "Xin X, Liu Q, Guo Y, Wang P, Li X, Hu Z, Wu B, et al.",
+  "year": 2026,
+  "title": "Comparative effects of unilateral versus bilateral training on performance adaptations: a systematic review and multilevel meta-analysis",
+  "journal": "BMC Sports Sci Med Rehabil 18(1):475",
+  "type": "meta-analysis",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/42458613/",
+  "doi": "10.1186/s13102-026-01834-2",
+  "read": "abstract",
+  "studies_pooled": 24,
+  "participants_pooled": null,
+  "evidence": "A",
+  "key_findings": "24 RCTs. Unilateral training better for unilateral strength (g 0.42) and unilateral jump (g 0.35); bilateral better for bilateral strength (g -0.28). No difference for hypertrophy, bilateral jump, sprint or COD. No moderators found.",
+  "id": "xin2026-unilateral-bilateral-meta",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "unilateral",
+   "split squat",
+   "strength",
+   "sprint"
+  ],
+  "label": "Xin 2026"
+ },
+ {
+  "authors": "Wu B, Yin M, Song Z, Tao M, Xu K, Nassis GP, Bishop C, Girard O",
+  "year": 2026,
+  "title": "Effects of unilateral and bilateral training on performance in team sports athletes: a systematic review and meta-analysis",
+  "journal": "Biol Sport 43:1019-1039",
+  "type": "meta-analysis",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/42422381/",
+  "doi": "10.5114/biolsport.2026.159564",
+  "read": "abstract",
+  "studies_pooled": 15,
+  "participants_pooled": 355,
+  "evidence": "A",
+  "key_findings": "15 studies, 355 team-sport athletes (basketball, soccer, rugby, ice hockey). No overall UT vs BT difference in strength, jumping, sprint or agility. UT better for unilateral strength (g 0.68), single-leg CMJ (g 0.37) and single-leg horizontal jump (g 0.45). No difference in RSI. In basketball, UT favoured for sprint (g -0.37) and agility (g -0.77).",
+  "id": "wu2026-unilateral-bilateral-teamsport-meta",
+  "sports": [
+   "general",
+   "basketball",
+   "soccer"
+  ],
+  "topics": [
+   "unilateral",
+   "split squat",
+   "single-leg",
+   "COD"
+  ],
+  "label": "Wu 2026"
+ },
+ {
+  "authors": "Swinton PA, Stewart A, Agouris I, Keogh JW, Lloyd R",
+  "year": 2011,
+  "title": "A biomechanical analysis of straight and hexagonal barbell deadlifts using submaximal loads",
+  "journal": "J Strength Cond Res 25(7):2000-2009",
+  "type": "cross-sectional",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/21659894/",
+  "doi": "10.1519/JSC.0b013e3181e73f87",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 19,
+  "evidence": "B",
+  "key_findings": "19 male powerlifters: 1RM higher with hexagonal (trap) bar 265 vs 245 kg. Trap bar gave lower peak moments at lumbar spine, hip and ankle and higher at the knee; higher peak force, velocity and power across 10-80% 1RM (max peak power 4,872 vs 4,388 W).",
+  "id": "swinton2011-hexbar-vs-straight",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "trap bar deadlift",
+   "biomechanics",
+   "power"
+  ],
+  "label": "Swinton 2011"
+ },
+ {
+  "authors": "Stahl CA, Regni G, Tanguay J, McElfresh M, Trihy E, Diggin D, King DL",
+  "year": 2024,
+  "title": "A Biomechanical Comparison of the Back Squat and Hexagonal Barbell Deadlift",
+  "journal": "J Strength Cond Res 38(5):815-824",
+  "type": "cross-sectional",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/38662880/",
+  "doi": "10.1519/JSC.0000000000004729",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 16,
+  "evidence": "B",
+  "key_findings": "16 resistance-trained adults (6 men, 10 women): greater 1RM in trap-bar deadlift than back squat (d -1.75); trap bar had more trunk lean, less knee flexion; back squat had higher peak hip extension moment; knee extension moments similar. Trap bar balances hip and knee moment arms.",
+  "id": "stahl2024-hexbar-vs-backsquat",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "trap bar deadlift",
+   "back squat",
+   "biomechanics"
+  ],
+  "label": "Stahl 2024"
+ },
+ {
+  "authors": "De Witt JK, English KL, Crowell JB, Kalogera KL, Guilliams ME, Nieschwitz BE, Hanson AM, Ploutz-Snyder LL",
+  "year": 2018,
+  "title": "Isometric Midthigh Pull Reliability and Relationship to Deadlift One Repetition Maximum",
+  "journal": "J Strength Cond Res 32(2):528-533",
+  "type": "reliability study",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/27548797/",
+  "doi": "10.1519/JSC.0000000000001605",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 9,
+  "evidence": "C",
+  "key_findings": "9 adults (40.6 y): IMTP peak force ICC 0.98/0.97 within and 0.89 between sessions; IMTP peak force correlated with deadlift 1RM r = 0.88; RFD measures did not. Small adult sample.",
+  "id": "dewitt2018-imtp-deadlift",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "IMTP",
+   "deadlift",
+   "reliability"
+  ],
+  "label": "De Witt 2018"
+ },
+ {
+  "authors": "Turner TS, Tobin DP, Delahunt E",
+  "year": 2015,
+  "title": "Optimal loading range for the development of peak power output in the hexagonal barbell jump squat",
+  "journal": "J Strength Cond Res 29(6):1627-1632",
+  "type": "cross-sectional",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/25486301/",
+  "doi": "10.1519/JSC.0000000000000802",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 17,
+  "evidence": "C",
+  "key_findings": "17 professional rugby union players: peak power in the trap-bar jump squat was highest at 10-20% of box-squat 1RM (tested 10-40%).",
+  "id": "turner2015-hexbar-jumpsquat-load",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "trap bar",
+   "jump squat",
+   "power"
+  ],
+  "label": "Turner 2015"
+ },
+ {
+  "authors": "Lopes Dos Santos M, Mann JB, Berton R, Alvar BA, Lockie RG, Dawes JJ",
+  "year": 2023,
+  "title": "Using the Load-Velocity Profile for Predicting the 1RM of the Hexagonal Barbell Deadlift Exercise",
+  "journal": "J Strength Cond Res 37(1):220-223",
+  "type": "reliability study",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/36515609/",
+  "doi": "10.1519/JSC.0000000000004216",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 22,
+  "evidence": "C",
+  "key_findings": "22 collegiate male ice hockey players: mean concentric velocity vs %1RM R2 = 0.85 in trap-bar deadlift; predicted vs actual 1RM r = 0.93, typical error 5.11 kg, CV 2.53% (linear position transducer).",
+  "id": "lopesdossantos2023-hexbar-lv",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "trap bar deadlift",
+   "VBT",
+   "1RM"
+  ],
+  "label": "Lopes dos Santos 2023"
+ },
+ {
+  "authors": "Keiner M, Sander A, Wirth K, Caruso O, Immesberger P, Zawieja M",
+  "year": 2013,
+  "title": "Strength performance in youth: trainability of adolescents and children in the back and front squats",
+  "journal": "J Strength Cond Res 27(2):357-362",
+  "type": "cohort",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/22505128/",
+  "doi": "10.1519/JSC.0b013e3182576fbf",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 246,
+  "evidence": "B",
+  "key_findings": "141 elite youth soccer players (11-19 y), ~2 years of added strength training vs soccer only, plus 105 young weightlifters. Strength group parallel front squat relative 1RM: U19 1.7, U17 1.6, U15 1.4, U13 0.9 x BW; trained group significantly stronger than controls. Authors propose minimum parallel squat relative 1RM of 2.0 (16-19 y), 1.5 (13-15 y), 0.7 (11-12 y) for long-term-trained young athletes (expert targets, German academy).",
+  "id": "keiner2013-youth-squat-strength",
+  "sports": [
+   "youth",
+   "soccer"
+  ],
+  "topics": [
+   "back squat",
+   "front squat",
+   "norms",
+   "youth"
+  ],
+  "label": "Keiner 2013"
+ },
+ {
+  "authors": "Hartmann H, Wirth K, Klusemann M, Dalic J, Matuschek C, Schmidtbleicher D",
+  "year": 2012,
+  "title": "Influence of squatting depth on jumping performance",
+  "journal": "J Strength Cond Res 26(12):3243-3261",
+  "type": "RCT",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/22344055/",
+  "doi": "10.1519/JSC.0b013e31824ede62",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 75,
+  "evidence": "B",
+  "key_findings": "59 trained adults (24 y) + 16 controls, 10 weeks 2x/wk: deep front and deep back squats improved squat jump and CMJ; quarter back squat did not, despite larger quarter-squat 1RM gains. Deep squat groups had higher CMJ than quarter squat and control.",
+  "id": "hartmann2012-squat-depth-jump",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "back squat",
+   "depth",
+   "CMJ"
+  ],
+  "label": "Hartmann 2012"
+ },
+ {
+  "authors": "Myer GD, Kushner AM, Brent JL, Schoenfeld BJ, Hugentobler J, Lloyd RS, Vermeil A, Chu DA, Harbin J, McGill SM",
+  "year": 2014,
+  "title": "The back squat: A proposed assessment of functional deficits and technical factors that limit performance",
+  "journal": "Strength Cond J 36(6):4-27",
+  "type": "narrative review",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4262933/",
+  "doi": "10.1519/SSC.0000000000000103",
+  "read": "full text",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "C",
+  "key_findings": "10-item back squat assessment (dowel, 10 reps): head neutral, chest up, trunk parallel to tibia, hips level, knees not caving (outer knee not inside medial malleolus), shins not excessively past toes, whole foot down, hip-hinge descent, thighs at least parallel, shoulders and hips rise together. Stance about shoulder width, toes out <=10 deg. No evidence of a harmful knee-past-toe point; below-parallel squatting not shown to raise knee ligament or meniscus injury risk. Refer if pain.",
+  "id": "myer2014-back-squat-assessment",
+  "sports": [
+   "general",
+   "youth"
+  ],
+  "topics": [
+   "back squat",
+   "technique",
+   "screening"
+  ],
+  "label": "Myer 2014"
+ },
+ {
+  "authors": "Quatman CE, Myer GD, Khoury J, Wall EJ, Hewett TE",
+  "year": 2009,
+  "title": "Sex differences in 'weightlifting' injuries presenting to United States emergency rooms",
+  "journal": "J Strength Cond Res 23(7):2061-2067",
+  "type": "cross-sectional",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/19855331/",
+  "doi": "10.1519/JSC.0b013e3181b86cb9",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 3713,
+  "evidence": "B",
+  "key_findings": "US emergency data 2002-2005, 14-30 y, 3,713 patients: trunk was the most injured region (men 36.9%, women 27.4%); men had more sprains/strains, women more accidental (dropped weight, foot/leg) injuries. Setting mostly unsupervised.",
+  "id": "quatman2009-weightlifting-injuries",
+  "sports": [
+   "general",
+   "youth"
+  ],
+  "topics": [
+   "injury",
+   "resistance training",
+   "safety"
+  ],
+  "label": "Quatman 2009"
+ },
+ {
+  "authors": "Lloyd RS, Oliver JL, Hughes MG, Williams CA",
+  "year": 2012,
+  "title": "Age-related differences in the neural regulation of stretch-shortening cycle activities in male youths during maximal and sub-maximal hopping",
+  "journal": "J Electromyogr Kinesiol 22(1):37-43",
+  "type": "cross-sectional",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/22000942/",
+  "doi": "10.1016/j.jelekin.2011.09.008",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 32,
+  "evidence": "C",
+  "key_findings": "32 boys aged 9, 12 and 15: 12- and 15-year-olds had higher maximal-hopping RSI than 9-year-olds; 15-year-olds had higher sub-maximal leg stiffness than 12 and 9 y and more soleus pre-activation. Older boys rely more on feed-forward and short-latency reflexes.",
+  "id": "lloyd2012-youth-hopping-neural",
+  "sports": [
+   "youth"
+  ],
+  "topics": [
+   "hopping",
+   "RSI",
+   "stiffness",
+   "youth"
+  ],
+  "label": "Lloyd 2012c"
+ },
+ {
+  "authors": "Lloyd RS, Oliver JL, Hughes MG, Williams CA",
+  "year": 2011,
+  "title": "The influence of chronological age on periods of accelerated adaptation of stretch-shortening cycle performance in pre and postpubescent boys",
+  "journal": "J Strength Cond Res 25(7):1889-1897",
+  "type": "cross-sectional",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/21499135/",
+  "doi": "10.1519/JSC.0b013e3181e7faa8",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 250,
+  "evidence": "B",
+  "key_findings": "250 boys aged 7-17: largest between-age jumps 10->11 y for SJ (~22%), CMJ (~21%) and RSI (~27%), and 12->13 y for SJ/CMJ (~15-16%); dips 11->12 y in CMJ (-7.7%) and RSI (-11.5%); leg stiffness followed a different pattern (dip 10->11 y). Cross-sectional, boys only.",
+  "id": "lloyd2011-ssc-age-adaptation",
+  "sports": [
+   "youth"
+  ],
+  "topics": [
+   "RSI",
+   "stiffness",
+   "youth",
+   "maturation"
+  ],
+  "label": "Lloyd 2011"
+ },
+ {
+  "authors": "Lloyd RS, Radnor JM, De Ste Croix MB, Cronin JB, Oliver JL",
+  "year": 2016,
+  "title": "Changes in Sprint and Jump Performances After Traditional, Plyometric, and Combined Resistance Training in Male Youth Pre- and Post-Peak Height Velocity",
+  "journal": "J Strength Cond Res 30(5):1239-1247",
+  "type": "RCT",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/26422612/",
+  "doi": "10.1519/JSC.0000000000001216",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 80,
+  "evidence": "B",
+  "key_findings": "80 school boys pre- or post-PHV, 6 weeks 2x/wk plyometric, traditional strength, combined or control. All modes improved sprint and jump. Plyometrics gave the largest gains pre-PHV; combined training the largest post-PHV. Plyometrics improved SJ and acceleration more pre- than post-PHV.",
+  "id": "lloyd2016-trad-plyo-combined-phv",
+  "sports": [
+   "youth"
+  ],
+  "topics": [
+   "plyometrics",
+   "strength",
+   "maturation",
+   "RSI",
+   "sprint"
+  ],
+  "label": "Lloyd 2016b"
+ },
+ {
+  "authors": "Ebben WP, Simenz C, Jensen RL",
+  "year": 2008,
+  "title": "Evaluation of plyometric intensity using electromyography",
+  "journal": "J Strength Cond Res 22(3):861-868",
+  "type": "cross-sectional",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/18438229/",
+  "doi": "10.1519/JSC.0b013e31816a834b",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 23,
+  "evidence": "C",
+  "key_findings": "23 athletes did ankle hops, cone hops, tuck/pike/box jumps, loaded squat jumps and 30/61 cm depth jumps. Muscle activation differed between drills, but depth jumps sometimes recruited less than drills thought to be low intensity; EMG ranking does not match traditional intensity ladders.",
+  "id": "ebben2008-plyo-emg",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "plyometrics",
+   "intensity",
+   "EMG"
+  ],
+  "label": "Ebben 2008"
+ },
+ {
+  "authors": "Jensen RL, Ebben WP",
+  "year": 2007,
+  "title": "Quantifying plyometric intensity via rate of force development, knee joint, and ground reaction forces",
+  "journal": "J Strength Cond Res 21(3):763-767",
+  "type": "cross-sectional",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/17685678/",
+  "doi": "10.1519/R-18735.1",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 6,
+  "evidence": "C",
+  "key_findings": "6 NCAA athletes: depth jumps (46, 61 cm), tuck, pike, single-leg, CMJ, squat jumps. Eccentric RFD and knee joint reaction forces differed between drills, but peak ground reaction force (absolute and per BW) did not. Very small sample.",
+  "id": "jensen2007-plyo-intensity",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "plyometrics",
+   "intensity",
+   "drop jump",
+   "knee load"
+  ],
+  "label": "Jensen 2007"
+ },
+ {
+  "authors": "Ramirez-delaCruz M, Bravo-Sanchez A, Esteban-Garcia P, Jimenez F, Abian-Vicen J",
+  "year": 2022,
+  "title": "Effects of Plyometric Training on Lower Body Muscle Architecture, Tendon Structure, Stiffness and Physical Performance: A Systematic Review and Meta-analysis",
+  "journal": "Sports Med Open 8(1):40",
+  "type": "meta-analysis",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/35312884/",
+  "doi": "10.1186/s40798-022-00431-0",
+  "read": "abstract",
+  "studies_pooled": 32,
+  "participants_pooled": null,
+  "evidence": "A",
+  "key_findings": "32 studies, healthy adults, >=8 sessions: plyometric training increased tendon stiffness (SMD 0.55), muscle thickness (0.59), fascicle length (0.51), jumping (0.61) and strength (0.57).",
+  "id": "ramirezdelacruz2022-plyo-tendon-meta",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "plyometrics",
+   "tendon",
+   "stiffness"
+  ],
+  "label": "Ramirez-delaCruz 2022"
+ },
+ {
+  "authors": "Johnson BA, Salzberg CL, Stevenson DA",
+  "year": 2011,
+  "title": "A systematic review: plyometric training programs for young children",
+  "journal": "J Strength Cond Res 25(9):2623-2633",
+  "type": "systematic review",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/21849911/",
+  "doi": "10.1519/JSC.0b013e318204caa0",
+  "read": "abstract",
+  "studies_pooled": 7,
+  "participants_pooled": null,
+  "evidence": "A",
+  "key_findings": "7 low-quality studies, prepubertal children 5-14 y: plyometrics had large effects on running and jumping. Largest changes with 2x/wk for 8-10 weeks starting at 50-60 jumps per session and increasing weekly; safe with consent and built-in safety rules. Low-intensity longer programs as an alternative.",
+  "id": "johnson2011-plyo-children-sr",
+  "sports": [
+   "youth"
+  ],
+  "topics": [
+   "plyometrics",
+   "children",
+   "dose",
+   "safety"
+  ],
+  "label": "Johnson 2011"
+ },
+ {
+  "authors": "Kadlubowski B, Keiner M, Wirth K, Csapo R",
+  "year": 2024,
+  "title": "Association between Sprint and Jump Performance and Maximum Strength in Standing Calf Raise or Squat in Elite Youth Soccer Players",
+  "journal": "Sports (Basel) 12(4):87",
+  "type": "cross-sectional",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/38668555/",
+  "doi": "10.3390/sports12040087",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 45,
+  "evidence": "C",
+  "key_findings": "45 elite youth soccer players (16.6 y): back squat 1RM correlated with 5-30 m sprint times (r -0.60 to -0.61); calf raise 1RM correlated with drop jump from 45 and 60 cm (r 0.36-0.46) but not sprint.",
+  "id": "kadlubowski2024-calf-squat-youth-soccer",
+  "sports": [
+   "youth",
+   "soccer"
+  ],
+  "topics": [
+   "back squat",
+   "calf",
+   "drop jump",
+   "sprint"
+  ],
+  "label": "Kadlubowski 2024"
+ },
+ {
+  "authors": "Marshall BM, Moran KA",
+  "year": 2013,
+  "title": "Which drop jump technique is most effective at enhancing countermovement jump ability, 'countermovement' drop jump or 'bounce' drop jump?",
+  "journal": "J Sports Sci 31(12):1368-1374",
+  "type": "RCT",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/23631690/",
+  "doi": "10.1080/02640414.2013.789921",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 103,
+  "evidence": "B",
+  "key_findings": "103 participants, 8 weeks: countermovement-style drop jump training raised CMJ height 2.9 cm (6%), significant vs control; bounce drop jump training did not significantly change CMJ height.",
+  "id": "marshall2013-dj-technique",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "drop jump",
+   "technique",
+   "CMJ"
+  ],
+  "label": "Marshall 2013"
+ },
+ {
+  "authors": "Ramirez-Campillo R, Alvarez C, Garcia-Pinillos F, Sanchez-Sanchez J, Yanci J, Castillo D, Loturco I, Chaabene H, Moran J, Izquierdo M",
+  "year": 2018,
+  "title": "Optimal Reactive Strength Index: Is It an Accurate Variable to Optimize Plyometric Training Effects on Measures of Physical Fitness in Young Soccer Players?",
+  "journal": "J Strength Cond Res 32(4):885-893",
+  "type": "RCT",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/29389692/",
+  "doi": "10.1519/JSC.0000000000002467",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 73,
+  "evidence": "B",
+  "key_findings": "Youth soccer players (~13-14 y), 7 weeks drop-jump training: individual optimal box height (10-40 cm, best RSI) vs fixed 30 cm vs control. Optimal group gained more: CMJ +16.7% vs +7.4%, DJ +36.1% vs +19.2%, 5RM squat +18.1% vs +10.5%, and 20 m sprint -3.7% (fixed group no sprint change).",
+  "id": "ramirezcampillo2018-optimal-rsi-height",
+  "sports": [
+   "youth",
+   "soccer"
+  ],
+  "topics": [
+   "drop jump",
+   "RSI",
+   "drop height",
+   "youth"
+  ],
+  "label": "Ramirez-Campillo 2018"
+ },
+ {
+  "authors": "Garganis LW, Davids CJ, Talpey SW, Huynh M, James LP",
+  "year": 2026,
+  "title": "Resistance Training and Drop Jump Derived Reactive Strength Index: A Systematic Review and Meta-Analysis of Training Modality Effects",
+  "journal": "Sports (Basel) 14(11):524",
+  "type": "meta-analysis",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43083392/",
+  "doi": "10.3390/sports14110524",
+  "read": "abstract",
+  "studies_pooled": 30,
+  "participants_pooled": null,
+  "evidence": "A",
+  "key_findings": "30 studies (48 arms), healthy adults, >=4 weeks: DJ RSI improved g 0.42 overall (0.27 after trim-and-fill). Plyometric 0.59, combined 0.52, ballistic 0.41, strength 0.31; no significant difference between modalities.",
+  "id": "garganis2026-rsi-training-meta",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "drop jump",
+   "RSI",
+   "plyometrics",
+   "strength"
+  ],
+  "label": "Garganis 2026"
+ },
+ {
+  "authors": "Turner TS, Tobin DP, Delahunt E",
+  "year": 2015,
+  "title": "Peak power in the hexagonal barbell jump squat and its relationship to jump performance and acceleration in elite rugby union players",
+  "journal": "J Strength Cond Res 29(5):1234-1239",
+  "type": "cross-sectional",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/25436621/",
+  "doi": "10.1519/JSC.0000000000000770",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 17,
+  "evidence": "C",
+  "key_findings": "17 professional rugby union players: relative peak power in the trap-bar jump squat correlated with 10 m (r -0.70) and 20 m (r -0.75) sprint time and with CMJ height (r 0.80). With CMJ height it explained 46% (10 m) and 59% (20 m) of sprint variance.",
+  "id": "turner2015b-hexbar-power-sprint",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "trap bar",
+   "jump squat",
+   "sprint",
+   "power"
+  ],
+  "label": "Turner 2015b"
+ },
+ {
+  "authors": "Zhang F, Liu Y, Shi S, Wang H, Liu J, Yeremenko O",
+  "year": 2026,
+  "title": "Comparative effects of unilateral and bilateral plyometric training on physical fitness in adolescent team-sport athletes: a systematic review and meta-analysis",
+  "journal": "Front Physiol 17:1820331",
+  "type": "meta-analysis",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/42125197/",
+  "doi": "10.3389/fphys.2026.1820331",
+  "read": "abstract",
+  "studies_pooled": 11,
+  "participants_pooled": 388,
+  "evidence": "A",
+  "key_findings": "11 studies, 388 adolescent team-sport athletes: no difference between unilateral and bilateral plyometric training for CMJ, standing long jump, <=10 m or >=20 m sprint or COD. Unilateral plyometrics gave bigger gains in single-leg CMJ (SMD 0.34) and single-leg COD (SMD -0.61).",
+  "id": "zhang2026-unilateral-plyo-adolescent-meta",
+  "sports": [
+   "youth"
+  ],
+  "topics": [
+   "unilateral",
+   "plyometrics",
+   "youth",
+   "single-leg"
+  ],
+  "label": "Zhang 2026"
  }
 ]
