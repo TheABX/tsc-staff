@@ -11,10 +11,10 @@ middle distance) and in juniors.
 - [x] calf-strain
 - [x] patellar-tendinopathy
 - [x] achilles-tendinopathy
-- [x] lumbar-stress-fracture-fast-bowlers
-- [x] bone-stress-injury-runners
-- [x] shoulder-throwing-injuries
-- [ ] concussion-return-to-sport (TSP role: graded exercise, refer)
+- [x] lumbar-stress-fracture-fast-bowlers — 2026-12-19, 17 sources
+- [x] bone-stress-injury-runners — 2026-12-19, 15 sources
+- [x] shoulder-throwing-injuries — 2026-12-19, 18 sources
+- [x] concussion-return-to-sport (TSP role: graded exercise, refer) — 2026-12-19, 12 sources
 
 ## Juniors and growth
 - [x] osgood-schlatter — 2026-12-19, 13 sources
@@ -22,3 +22,11 @@ middle distance) and in juniors.
 - [x] sinding-larsen-johansson — 2026-12-19, 10 sources
 - [x] spondylolysis-junior — 2026-12-19, 15 sources
 - [x] growth-related-injury-risk (PHV, load in a spurt) — 2026-12-19, 20 sources
+
+## Next round
+- [ ] hip-flexor-quad-strain (kicking)
+- [ ] medial-tibial-stress-syndrome
+- [ ] patellofemoral-pain
+- [ ] low-back-pain-adolescent-athletes (non-specific)
+- [ ] wrist-and-elbow-overuse (tennis, cricket)
+- [ ] reds-low-energy-availability

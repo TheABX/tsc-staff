@@ -24,7 +24,8 @@ export default function LibraryIndex() {
           );
         })}
       </div>
-      <p style={{ marginTop: 24 }}><Link href="/philosophy/library/method">How the cards are researched ›</Link></p>
+      <p style={{ marginTop: 24 }}><Link href="/philosophy/library/findings"><strong>What the research says TSP should change ›</strong></Link></p>
+      <p><Link href="/philosophy/library/method">How the cards are researched ›</Link></p>
     </>
   );
 }

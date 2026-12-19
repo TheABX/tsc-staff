@@ -127,3 +127,8 @@ tests alongside the treating clinician, not a replacement for one.
 5. Run `npm run research:check` (checks every cited id exists and every card has all sections).
 6. Commit on a `claude/…` branch and push. **Staff approve each batch before it goes to `main`.**
    Nothing in these cards changes reports or programs until it is merged and wired in.
+
+## Second pass (after every checklist item has a card)
+Besides the "Next round" items, each run may take 2–3 existing cards and:
+re-open sources read only as abstracts where the card's numbers depend on them, resolve anything flagged "confirm"
+or "check", and update FINDINGS.md. Note the second pass in the card's header line (`second pass <date>`).

@@ -20,3 +20,8 @@ Exercises TSP programs use most (from the philosophy pages and `lib/program.ts`)
 ## Trunk, upper body, landing
 - [x] landing-and-deceleration-drills · [x] push-up · [x] chin-up-and-row · [x] overhead-press · [x] pallof-press
 - [x] side-plank · [x] shoulder-external-rotation (throwing / bowling)
+
+## Next round
+- [ ] jump-shrug-and-pulls · [ ] trap-bar-jump · [ ] isometric-mid-thigh-pull-training · [ ] flywheel-training
+- [ ] sprint-acceleration-training · [ ] max-velocity-training · [ ] change-of-direction-drills · [ ] repeated-sprint-training
+- [ ] tempo-and-aerobic-intervals · [ ] hip-flexor-strength · [ ] adductor-side-lying-and-squeeze · [ ] trunk-extensor-endurance

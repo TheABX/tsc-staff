@@ -19099,5 +19099,753 @@
    "injury"
   ],
   "label": "O'Neill 2019"
+ },
+ {
+  "authors": "Patricios JS, Schneider KJ, Dvorak J, et al.",
+  "year": 2023,
+  "title": "Consensus statement on concussion in sport: the 6th International Conference on Concussion in Sport-Amsterdam, October 2022",
+  "journal": "Br J Sports Med 57(11):695-711",
+  "type": "consensus statement",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/37316210/",
+  "doi": "10.1136/bjsports-2023-106898",
+  "read": "full text",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "A",
+  "key_findings": "Return-to-sport (RTS) strategy, each step typically at least 24 h: 1 symptom-limited activity (can start within 24 h); 2A light aerobic up to ~55% maxHR then 2B moderate up to ~70% maxHR, light resistance training allowed; 3 individual sport-specific exercise away from the team, no head-impact risk; 4 non-contact training drills at high intensity; 5 full contact practice; 6 return to sport. Steps 4-6 only after resolution of all symptoms, cognitive and clinical findings, including with and after exertion; medical clearance before any activity with risk of contact, collision or fall; written HCP determination before unrestricted RTS. Mild and brief exacerbation = no more than 2 points on a 0-10 scale for under 1 h; more than that in Steps 1-3: stop and retry next day; symptoms in Steps 4-6: back to Step 3. Minimum about 1 week to complete; unrestricted RTS typically within 1 month in children, adolescents and adults (pooled mean 19.8 days, 95% CI 18.8-20.7, 57 studies). 93% return to learn fully by 10 days. Subsymptom-threshold aerobic exercise from 2-10 days reduces persisting symptoms (>1 month). Persisting symptoms = >4 weeks. Prevention: no body checking in youth ice hockey -58% concussions; mouthguards -28% in ice hockey; NMT warm-up at least 3x/week lower concussion in rugby (not assessed in other sports).",
+  "id": "patricios2023-amsterdam-concussion-consensus",
+  "sports": [
+   "general",
+   "youth",
+   "aussie-rules",
+   "soccer",
+   "hockey",
+   "netball",
+   "basketball"
+  ],
+  "topics": [
+   "concussion",
+   "return to sport",
+   "injury"
+  ],
+  "label": "Patricios 2023"
+ },
+ {
+  "authors": "Davis GA, Schneider KJ, Anderson V, et al.",
+  "year": 2024,
+  "title": "Pediatric Sport-Related Concussion: Recommendations From the Amsterdam Consensus Statement 2023",
+  "journal": "Pediatrics 153(1):e2023063489",
+  "type": "consensus statement",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/38044802/",
+  "doi": "10.1542/peds.2023-063489",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "A",
+  "key_findings": "Children (5-12) and adolescents (13-18): early return to light physical activity and reduced screen time, rather than strict rest, aids recovery. Cervicovestibular rehabilitation recommended for adolescents with dizziness, neck pain and/or headache >10 days; active rehabilitation and collaborative care for persisting symptoms >30 days. SCAT best within 72 h; Child SCOAT6 (8-12) and SCOAT6 (13+) for subacute assessment. Prevention: mouthguards, no body checking in ice hockey, NMT in adolescent rugby.",
+  "id": "davis2024-paediatric-concussion-amsterdam",
+  "sports": [
+   "youth",
+   "general"
+  ],
+  "topics": [
+   "concussion",
+   "youth",
+   "return to sport"
+  ],
+  "label": "Davis 2024"
+ },
+ {
+  "authors": "Australian Institute of Sport, Australasian College of Sport and Exercise Physicians, Sports Medicine Australia, Australian Physiotherapy Association",
+  "year": 2024,
+  "title": "Australian Concussion Guidelines for Youth and Community Sport",
+  "journal": "Australian Institute of Sport, February 2024",
+  "type": "guideline",
+  "url": "https://www.ausport.gov.au/concussion",
+  "doi": null,
+  "read": "full text",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "A",
+  "key_findings": "For under-19s and community sport: recognise and remove, no return that day; red flags (neck pain, deteriorating consciousness, increasing confusion, severe or increasing headache, repeated vomiting, seizure, double vision, weakness or tingling in limbs, loss of consciousness, skull deformity) = emergency department. 24-48 h relative rest then light exercise; HCP review recommended day 3-4; graded steps with no contact: moderate walk/bike, sport skills with head movement, resistance training if tolerated, cardio up to 80% HRmax, sport drills up to 90% HRmax and up to 90% of full training. At least 14 days symptom-free (at rest) - counted from the first symptom-free day - then HCP review and clearance before contact training; competitive contact not before day 21 (injury = day 0). Must do some full contact training before competition. Return to learn/work completed before full contact. Mild = no more than 2 points on 10-point scale, brief = under 1 h. Multiple concussions (2 in 3 months or 3 in 12 months): start point 28 days symptom-free before contact training and at least 6 weeks to competitive contact; more than 2 in 12 months consider missing a season. Under-19s should not use the earlier clearance allowed in advanced-care settings.",
+  "id": "ais2024-concussion-youth-community",
+  "sports": [
+   "general",
+   "youth",
+   "aussie-rules",
+   "soccer",
+   "hockey",
+   "netball",
+   "basketball"
+  ],
+  "topics": [
+   "concussion",
+   "return to sport",
+   "guideline"
+  ],
+  "label": "AIS 2024"
+ },
+ {
+  "authors": "Australian Institute of Sport",
+  "year": 2024,
+  "title": "Concussion and brain health: athletes (summary of the AIS Concussion and Brain Health Position Statement 2024)",
+  "journal": "Australian Institute of Sport website",
+  "type": "guideline",
+  "url": "https://www.ausport.gov.au/concussion/athlete",
+  "doi": null,
+  "read": "full text",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "A",
+  "key_findings": "Adult (over 19) high-performance athletes with daily access to health care professionals: at least 10 days symptom-free before returning to contact activities. Youth (under 19) and community: at least 14 days symptom-free (at rest) before contact training and at least 21 days before competitive contact.",
+  "id": "ais-concussion-athlete-page",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "concussion",
+   "return to sport",
+   "guideline"
+  ],
+  "label": "AIS concussion page"
+ },
+ {
+  "authors": "Leddy JJ, Haider MN, Ellis MJ, et al.",
+  "year": 2019,
+  "title": "Early Subthreshold Aerobic Exercise for Sport-Related Concussion: A Randomized Clinical Trial",
+  "journal": "JAMA Pediatr 173(4):319-325",
+  "type": "RCT",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/30715132/",
+  "doi": "10.1001/jamapediatrics.2018.4397",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 103,
+  "evidence": "B",
+  "key_findings": "103 adolescents aged 13-18 seen within 10 days of concussion (mean ~4.9 days). After a treadmill test, ~20 min/day of individualised subsymptom-threshold aerobic exercise vs placebo-like stretching: recovery median 13 (IQR 10-18.5) vs 17 (13-23) days; delayed recovery (>=30 days) 4% vs 14% (P = .08, not significant).",
+  "id": "leddy2019-aerobic-exercise-concussion-rct",
+  "sports": [
+   "youth",
+   "general"
+  ],
+  "topics": [
+   "concussion",
+   "aerobic exercise",
+   "return to sport"
+  ],
+  "label": "Leddy 2019"
+ },
+ {
+  "authors": "McPherson AL, Nagai T, Webster KE, Hewett TE.",
+  "year": 2019,
+  "title": "Musculoskeletal Injury Risk After Sport-Related Concussion: A Systematic Review and Meta-analysis",
+  "journal": "Am J Sports Med 47(7):1754-1762",
+  "type": "meta-analysis",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/30074832/",
+  "doi": "10.1177/0363546518785901",
+  "read": "abstract",
+  "studies_pooled": 8,
+  "participants_pooled": null,
+  "evidence": "A",
+  "key_findings": "8 studies: athletes with a concussion had about twice the odds of a later musculoskeletal injury (OR 2.11, 95% CI 1.46-3.06) and a higher injury incidence after return to sport (IRR 1.67, 1.42-1.96) than non-concussed athletes; applied to both sexes. Authors recommend assessing neuromuscular risk factors before return.",
+  "id": "mcpherson2019-msk-injury-after-concussion",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "concussion",
+   "injury risk",
+   "return to sport"
+  ],
+  "label": "McPherson 2019"
+ },
+ {
+  "authors": "Bennett H, Chalmers S, Fuller J.",
+  "year": 2023,
+  "title": "The impact of concussion on subsequent injury risk in elite junior Australian football athletes",
+  "journal": "J Sci Med Sport 26(4-5):247-252",
+  "type": "cohort",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/37061396/",
+  "doi": "10.1016/j.jsams.2023.03.013",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 1455,
+  "evidence": "B",
+  "key_findings": "1455 elite adolescent male Australian footballers over 7 seasons: subsequent injury risk after a concussion was similar to that after an upper-limb (HR 1.0) or lower-limb (HR 1.1) index injury; subsequent injuries were less often contact-based after concussion. Concussion cost a mean 2.4 missed matches.",
+  "id": "bennett2023-concussion-subsequent-injury-junior-afl",
+  "sports": [
+   "aussie-rules",
+   "youth"
+  ],
+  "topics": [
+   "concussion",
+   "injury risk"
+  ],
+  "label": "Bennett 2023"
+ },
+ {
+  "authors": "Makovec Knight J, Mitra B, McIntosh A, et al.",
+  "year": 2022,
+  "title": "The association of padded headgear with concussion and injury risk in junior Australian football: A prospective cohort study",
+  "journal": "J Sci Med Sport 25(4):312-320",
+  "type": "cohort",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/34949511/",
+  "doi": "10.1016/j.jsams.2021.11.043",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 400,
+  "evidence": "B",
+  "key_findings": "400 junior Australian football players (42.5% female), 258 matches: suspected concussion 3.17 per 1000 player-hours; no male-female difference (RR 1.11); padded headgear not associated with fewer suspected concussions (RR 1.09, 0.41-2.97).",
+  "id": "makovecknight2022-headgear-junior-afl",
+  "sports": [
+   "aussie-rules",
+   "youth"
+  ],
+  "topics": [
+   "concussion",
+   "incidence",
+   "headgear"
+  ],
+  "label": "Makovec Knight 2022"
+ },
+ {
+  "authors": "Gracias LJ, Patterson BE, Mosler AB, et al.",
+  "year": 2025,
+  "title": "Industry-supported healthcare programme for concussion management in junior community Australian football",
+  "journal": "BMJ Open Sport Exerc Med 11(4):e002686",
+  "type": "cohort",
+  "url": "https://europepmc.org/article/PMC/PMC12557732",
+  "doi": "10.1136/bmjsem-2025-002686",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 58,
+  "evidence": "C",
+  "key_findings": "Melbourne junior league (U8-U18), 2023: 49 players with diagnosed concussion managed by a sport and exercise medicine registrar to AFL guidelines; median (range) return to school 1 (0-10) days, unrestricted training 16 (2-53) days, play 21 (7-63) days; 89.8% adhered to all advice. Only 37.7% of eligible players took up free care.",
+  "id": "gracias2025-junior-afl-concussion-care",
+  "sports": [
+   "aussie-rules",
+   "youth"
+  ],
+  "topics": [
+   "concussion",
+   "return to sport"
+  ],
+  "label": "Gracias 2025"
+ },
+ {
+  "authors": "Matias-Soto J, Infante-Cano M, Garcia-Munoz C, et al.",
+  "year": 2024,
+  "title": "Concussion Incidence by Type of Sport: Differences by Sex, Age Groups, Type of Session, and Level of Play. An Overview of Systematic Reviews With Meta-analysis",
+  "journal": "J Orthop Sports Phys Ther 54(11):702-710",
+  "type": "systematic review",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/39479865/",
+  "doi": "10.2519/jospt.2024.12677",
+  "read": "abstract",
+  "studies_pooled": 10,
+  "participants_pooled": null,
+  "evidence": "A",
+  "key_findings": "Overview of 10 meta-analyses: highest concussion incidence in rugby, snowboarding, ice hockey and American football; higher in females than males in basketball, soccer and baseball-softball; higher in games than practice in football codes, ice hockey and soccer. No age subgroup analyses; reviews methodologically weak.",
+  "id": "matiassoto2024-concussion-incidence-overview",
+  "sports": [
+   "general",
+   "soccer",
+   "basketball"
+  ],
+  "topics": [
+   "concussion",
+   "incidence"
+  ],
+  "label": "Matias-Soto 2024"
+ },
+ {
+  "authors": "Schneider KJ, Critchley ML, Anderson V, et al.",
+  "year": 2023,
+  "title": "Targeted interventions and their effect on recovery in children, adolescents and adults who have sustained a sport-related concussion: a systematic review",
+  "journal": "Br J Sports Med 57(12):771-779",
+  "type": "systematic review",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/37316188/",
+  "doi": "10.1136/bjsports-2022-106685",
+  "read": "abstract",
+  "studies_pooled": 13,
+  "participants_pooled": null,
+  "evidence": "A",
+  "key_findings": "13 studies (10 RCTs). For adolescents and adults with dizziness, neck pain and/or headache >10 days, individualised cervicovestibular rehabilitation may shorten time to return to sport vs rest then gradual exertion (HR 3.91, 1.34-11.34). No meta-analysis possible.",
+  "id": "schneider2023-concussion-interventions-sr",
+  "sports": [
+   "general",
+   "youth"
+  ],
+  "topics": [
+   "concussion",
+   "rehabilitation"
+  ],
+  "label": "Schneider 2023"
+ },
+ {
+  "authors": "Orchard JW, Saw R, Kountouris A, Redrup D, Farhart P, Sims K.",
+  "year": 2023,
+  "title": "Management of lumbar bone stress injury in cricket fast bowlers and other athletes",
+  "journal": "S Afr J Sports Med 35(1):v35i1a15172",
+  "type": "narrative review",
+  "url": "https://europepmc.org/article/PMC/PMC10798616",
+  "doi": "10.17159/2078-516x/2023/v35i1a15172",
+  "read": "full text",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "C",
+  "key_findings": "Cricket Australia medical staff approach: MRI with STIR (oedema) plus VIBE bone sequence (98% sensitive, 92% specific vs CT); bone stress without fracture is a precursor and should not be loaded through. Pace bowlers usually not returned to bowling until MRI shows complete bony healing; early unilateral fractures generally take 4-6 months (3-6 months) to heal vs the 6-10 weeks of symptom-guided rest, often a full season off bowling; recurrent fractures common the next year and slower to heal; peak bone density in males reached ~23-25 years. Structural management for high-demand bowlers; functional management may suit lower-demand athletes or established bilateral defects.",
+  "id": "orchard2023-lbsi-management-bowlers",
+  "sports": [
+   "cricket"
+  ],
+  "topics": [
+   "lumbar stress fracture",
+   "bone stress injury",
+   "return to play",
+   "MRI"
+  ],
+  "label": "Orchard 2023"
+ },
+ {
+  "authors": "Daniels AP, Weeks BK, Beck BR.",
+  "year": 2026,
+  "title": "Incidence, prevalence and risk factors for symptomatic lumbar bone stress injury in female and male youth cricket bowlers",
+  "journal": "J Sci Med Sport 29(13):1443-1454",
+  "type": "cohort",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/42448493/",
+  "doi": "10.1016/j.jsams.2026.06.017",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 98,
+  "evidence": "B",
+  "key_findings": "98 Australian youth bowlers aged 10-20 (75 male, 23 female; mean ~14): 12.2% had a previous lumbar BSI; seasonal prevalence 16.3% (1.1 per 10,000 deliveries), lifetime 28.6%; 3.8 per 10,000 deliveries in those with a previous LBSI. Injured fast bowlers were more biologically mature (clustered around PHV); after adjustment only previous LBSI remained a risk factor. ACWR spikes occurred within 6 weeks before diagnosis.",
+  "id": "daniels2026-lbsi-youth-bowlers",
+  "sports": [
+   "cricket",
+   "youth"
+  ],
+  "topics": [
+   "lumbar stress fracture",
+   "bone stress injury",
+   "workload",
+   "maturation"
+  ],
+  "label": "Daniels 2026"
+ },
+ {
+  "authors": "Schouten R, Shackel D, Cadogan A, Inglis G.",
+  "year": 2026,
+  "title": "Surgical treatment of recurrent lumbar bone stress fractures in adult professional cricketers",
+  "journal": "J Spine Surg 12(10):156",
+  "type": "cohort",
+  "url": "https://europepmc.org/article/PMC/PMC13739635",
+  "doi": "10.21037/jss-2026-0152",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 22,
+  "evidence": "C",
+  "key_findings": "Recurrence after non-surgical treatment occurs in up to 50% of male professional cricketers. 22 professionals with recurrent LBSI repaired surgically: all returned at a median 8 months (IQR 6-8.6); union 82%; post-surgical recurrence 16%; 80% no back pain bowling at mean 6.5-year follow-up.",
+  "id": "schouten2026-lbsi-surgery-cricketers",
+  "sports": [
+   "cricket"
+  ],
+  "topics": [
+   "lumbar stress fracture",
+   "surgery",
+   "return to play"
+  ],
+  "label": "Schouten 2026"
+ },
+ {
+  "authors": "Singh S, Baker J, Egginton S.",
+  "year": 2025,
+  "title": "Risk Factors and Successful Interventions for Cricket-Related Low Back Pain: An Updated Systematic Review",
+  "journal": "Cureus 17(3):e79869",
+  "type": "systematic review",
+  "url": "https://europepmc.org/article/PMC/PMC11955932",
+  "doi": "10.7759/cureus.79869",
+  "read": "abstract",
+  "studies_pooled": 17,
+  "participants_pooled": null,
+  "evidence": "B",
+  "key_findings": "16 risk-factor studies (15 rated high quality) and 1 low-quality RCT. Meta-analysis linked low back pain in cricketers with higher workload, lower bone mineral density and poor lumbo-pelvic control (more trunk side flexion in the bowling action); strong evidence that MRI bone marrow oedema is associated with pain and precedes stress fracture. Published in Cureus; treat pooled estimates cautiously.",
+  "id": "singh2025-cricket-lbp-sr",
+  "sports": [
+   "cricket"
+  ],
+  "topics": [
+   "low back pain",
+   "lumbar stress fracture",
+   "risk factors"
+  ],
+  "label": "Singh 2025"
+ },
+ {
+  "authors": "Hoenig T, Eissele J, Strahl A, et al.",
+  "year": 2023,
+  "title": "Return to sport following low-risk and high-risk bone stress injuries: a systematic review and meta-analysis",
+  "journal": "Br J Sports Med 57(7):427-432",
+  "type": "meta-analysis",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/36720584/",
+  "doi": "10.1136/bjsports-2022-106328",
+  "read": "abstract",
+  "studies_pooled": 76,
+  "participants_pooled": null,
+  "evidence": "A",
+  "key_findings": "76 studies, 2974 BSIs: pooled time to return to sport longest for tarsal navicular (127 days, 95% CI 102-151) and femoral neck (107 days, 79-135), shortest for posteromedial tibial shaft (44 days, 27-61) and fibula (56 days). Over 90% returned. Complications highest for femoral neck, navicular, anterior tibial shaft and fifth metatarsal; lowest for fibula, pubic bone and posteromedial tibia.",
+  "id": "hoenig2023-bsi-rts-by-site-meta",
+  "sports": [
+   "middle-distance",
+   "sprinting",
+   "general"
+  ],
+  "topics": [
+   "bone stress injury",
+   "return to sport"
+  ],
+  "label": "Hoenig 2023"
+ },
+ {
+  "authors": "Nattiv A, Kennedy G, Barrack MT, et al.",
+  "year": 2013,
+  "title": "Correlation of MRI grading of bone stress injuries with clinical risk factors and return to play: a 5-year prospective study in collegiate track and field athletes",
+  "journal": "Am J Sports Med 41(8):1930-1941",
+  "type": "cohort",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/23825184/",
+  "doi": "10.1177/0363546513490645",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 211,
+  "evidence": "B",
+  "key_findings": "211 collegiate track and cross-country athletes, 61 BSIs in 34 athletes over 5 years: higher MRI grade and lower total-body BMD independently predicted longer return; trabecular sites (femoral neck, pubic bone, sacrum) took longer; oligo/amenorrhoeic women had higher-grade injuries.",
+  "id": "nattiv2013-bsi-mri-grade-rtp",
+  "sports": [
+   "middle-distance",
+   "sprinting"
+  ],
+  "topics": [
+   "bone stress injury",
+   "MRI",
+   "return to sport",
+   "bone density"
+  ],
+  "label": "Nattiv 2013"
+ },
+ {
+  "authors": "Warden SJ, Davis IS, Fredericson M.",
+  "year": 2014,
+  "title": "Management and prevention of bone stress injuries in long-distance runners",
+  "journal": "J Orthop Sports Phys Ther 44(10):749-765",
+  "type": "narrative review",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/25103133/",
+  "doi": "10.2519/jospt.2014.5334",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "C",
+  "key_findings": "BSI is a continuum from stress reaction to stress fracture to complete fracture. Most heal with modified loading and progressive return to running, but recurrence is high, so causes must be addressed: training design, lowering impact (run 'softer', higher step rate), and strengthening local muscle (calf for tibial BSI, foot intrinsics for metatarsal BSI).",
+  "id": "warden2014-bsi-runners-management",
+  "sports": [
+   "middle-distance"
+  ],
+  "topics": [
+   "bone stress injury",
+   "return to running",
+   "prevention"
+  ],
+  "label": "Warden 2014"
+ },
+ {
+  "authors": "Tenforde AS, Sayres LC, McCurdy ML, Sainani KL, Fredericson M.",
+  "year": 2013,
+  "title": "Identifying sex-specific risk factors for stress fractures in adolescent runners",
+  "journal": "Med Sci Sports Exerc 45(10):1843-1851",
+  "type": "cohort",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/23584402/",
+  "doi": "10.1249/mss.0b013e3182963d75",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 748,
+  "evidence": "B",
+  "key_findings": "748 US high-school runners followed ~2.3 seasons: prospective stress fracture in 5.4% of girls (tibia most common) and 4.0% of boys (metatarsal most common). Prior fracture was the strongest predictor in both sexes; in girls also low BMI, late menarche and prior gymnastics/dance; basketball participation appeared protective in boys.",
+  "id": "tenforde2013-stress-fracture-adolescent-runners",
+  "sports": [
+   "middle-distance",
+   "youth"
+  ],
+  "topics": [
+   "bone stress injury",
+   "youth",
+   "risk factors"
+  ],
+  "label": "Tenforde 2013"
+ },
+ {
+  "authors": "Barrack MT, Gibbs JC, De Souza MJ, et al.",
+  "year": 2014,
+  "title": "Higher incidence of bone stress injuries with increasing female athlete triad-related risk factors: a prospective multisite study of exercising girls and women",
+  "journal": "Am J Sports Med 42(4):949-958",
+  "type": "cohort",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/24567250/",
+  "doi": "10.1177/0363546513520295",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 259,
+  "evidence": "B",
+  "key_findings": "259 female adolescents and young adults (mean 18.1 y): 10.8% had a BSI. Risk rose from about 15-20% with a single significant Triad-related risk factor to 30-50% with combined factors (e.g. >=12 h/week exercise, low BMD Z-score, low BMI, late menarche, amenorrhoea).",
+  "id": "barrack2014-triad-risk-bsi",
+  "sports": [
+   "middle-distance",
+   "youth"
+  ],
+  "topics": [
+   "bone stress injury",
+   "Female Athlete Triad",
+   "REDs"
+  ],
+  "label": "Barrack 2014"
+ },
+ {
+  "authors": "Tenforde AS, Carlson JL, Chang A, et al.",
+  "year": 2017,
+  "title": "Association of the Female Athlete Triad Risk Assessment Stratification to the Development of Bone Stress Injuries in Collegiate Athletes",
+  "journal": "Am J Sports Med 45(2):302-310",
+  "type": "cohort",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/28038316/",
+  "doi": "10.1177/0363546516676262",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 239,
+  "evidence": "B",
+  "key_findings": "239 female collegiate athletes classified by the Triad Cumulative Risk Assessment: moderate risk RR 2.6 (1.3-5.5) and high risk RR 3.8 (1.8-8.0) for later BSI vs low risk; cross-country runners had 64% of BSIs; menstrual dysfunction and prior stress fracture were independent predictors.",
+  "id": "tenforde2017-triad-risk-bsi",
+  "sports": [
+   "middle-distance"
+  ],
+  "topics": [
+   "bone stress injury",
+   "Female Athlete Triad",
+   "screening"
+  ],
+  "label": "Tenforde 2017"
+ },
+ {
+  "authors": "Kraus E, Tenforde AS, Nattiv A, et al.",
+  "year": 2019,
+  "title": "Bone stress injuries in male distance runners: higher modified Female Athlete Triad Cumulative Risk Assessment scores predict increased rates of injury",
+  "journal": "Br J Sports Med 53(4):237-242",
+  "type": "cohort",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/30580252/",
+  "doi": "10.1136/bjsports-2018-099861",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 156,
+  "evidence": "B",
+  "key_findings": "156 male collegiate distance runners: 27% had 61 BSIs over ~1.9 years. Each 1-point rise in the modified cumulative risk score raised prospective BSI risk 37% (27% longitudinally); each 1-point rise in prior-BSI score raised it 57%.",
+  "id": "kraus2019-male-runners-bsi-risk",
+  "sports": [
+   "middle-distance"
+  ],
+  "topics": [
+   "bone stress injury",
+   "REDs",
+   "male athletes",
+   "screening"
+  ],
+  "label": "Kraus 2019"
+ },
+ {
+  "authors": "George ERM, Sheerin KR, Reid D.",
+  "year": 2024,
+  "title": "Criteria and Guidelines for Returning to Running Following a Tibial Bone Stress Injury: A Scoping Review",
+  "journal": "Sports Med 54(9):2247-2265",
+  "type": "systematic review",
+  "url": "https://europepmc.org/article/PMC/PMC11393297",
+  "doi": "10.1007/s40279-024-02051-y",
+  "read": "full text",
+  "studies_pooled": 50,
+  "participants_pooled": null,
+  "evidence": "C",
+  "key_findings": "Scoping review of 50 sources (39 reviews/commentaries; level IV evidence). Five things before running: no bony tenderness, pain-free walking (recommendations from 30 min to 45 min or 1-1.5 miles), radiological healing for high-risk sites (not needed for posteromedial tibia), strength/functional/loading tests (single-leg hop used in 8% of sources), contributing factors addressed. Start with walk-run intervals, often on alternate days for 2-4 weeks (42% of sources stating frequency), progress distance before speed, no pain during or after; the 10% rule is not generalisable.",
+  "id": "george2024-return-to-run-tibial-bsi",
+  "sports": [
+   "middle-distance"
+  ],
+  "topics": [
+   "bone stress injury",
+   "return to running"
+  ],
+  "label": "George 2024"
+ },
+ {
+  "authors": "Beck B, Drysdale L.",
+  "year": 2021,
+  "title": "Risk Factors, Diagnosis and Management of Bone Stress Injuries in Adolescent Athletes: A Narrative Review",
+  "journal": "Sports (Basel) 9(4):52",
+  "type": "narrative review",
+  "url": "https://europepmc.org/article/PMC/PMC8073721",
+  "doi": "10.3390/sports9040052",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "C",
+  "key_findings": "BSI incidence in adolescent athlete populations 3.9-19%, recurrence up to 21%. Running and jumping sports carry the most risk; rapid growth, heavy competition periods, low energy availability and hormonal disruption add to it.",
+  "id": "beck2021-adolescent-bsi-review",
+  "sports": [
+   "youth",
+   "middle-distance"
+  ],
+  "topics": [
+   "bone stress injury",
+   "youth"
+  ],
+  "label": "Beck 2021"
+ },
+ {
+  "authors": "Asker M, Brooke HL, Walden M, et al.",
+  "year": 2018,
+  "title": "Risk factors for, and prevention of, shoulder injuries in overhead sports: a systematic review with best-evidence synthesis",
+  "journal": "Br J Sports Med 52(20):1312-1319",
+  "type": "systematic review",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/29581141/",
+  "doi": "10.1136/bjsports-2017-098254",
+  "read": "abstract",
+  "studies_pooled": 17,
+  "participants_pooled": null,
+  "evidence": "A",
+  "key_findings": "17 quality studies (mostly baseball, lacrosse, volleyball): evidence for all risk factors (participation level, sex, biomechanics, external workload) limited or conflicting; limited evidence for prevention programmes.",
+  "id": "asker2018-shoulder-overhead-risk-sr",
+  "sports": [
+   "general",
+   "tennis",
+   "cricket"
+  ],
+  "topics": [
+   "shoulder",
+   "overhead sports",
+   "risk factors"
+  ],
+  "label": "Asker 2018"
+ },
+ {
+  "authors": "Asker M, Hagglund M, Walden M, Kallberg H, Skillgate E.",
+  "year": 2022,
+  "title": "The Effect of Shoulder and Knee Exercise Programmes on the Risk of Shoulder and Knee Injuries in Adolescent Elite Handball Players: A Three-Armed Cluster Randomised Controlled Trial",
+  "journal": "Sports Med Open 8(1):91",
+  "type": "RCT",
+  "url": "https://europepmc.org/article/PMC/PMC9283550",
+  "doi": "10.1186/s40798-022-00478-z",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 627,
+  "evidence": "A",
+  "key_findings": "18 Swedish handball schools, players aged 15-19: Shoulder Control programme 3x/week for a year cut shoulder injury rate 56% (HRR 0.44, 0.29-0.68); absolute risk reduction 11%, number needed to treat 9. Knee Control cut knee injuries 31%.",
+  "id": "asker2022-shoulder-control-adolescent-rct",
+  "sports": [
+   "youth",
+   "general"
+  ],
+  "topics": [
+   "shoulder",
+   "prevention",
+   "youth"
+  ],
+  "label": "Asker 2022"
+ },
+ {
+  "authors": "Achenbach L, Huppertz G, Zeman F, et al.",
+  "year": 2022,
+  "title": "Multicomponent stretching and rubber band strengthening exercises do not reduce overuse shoulder injuries: a cluster randomised controlled trial with 579 handball athletes",
+  "journal": "BMJ Open Sport Exerc Med 8(1):e001270",
+  "type": "RCT",
+  "url": "https://europepmc.org/article/PMC/PMC8919472",
+  "doi": "10.1136/bmjsem-2021-001270",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 579,
+  "evidence": "A",
+  "key_findings": "61 U19 and senior handball teams, 579 players: a stretching and rubber-band programme did not reduce overuse shoulder injury prevalence (38.4% vs 35.9%); compliance made no difference; questionnaire response 61%.",
+  "id": "achenbach2022-handball-shoulder-null-rct",
+  "sports": [
+   "general",
+   "youth"
+  ],
+  "topics": [
+   "shoulder",
+   "prevention"
+  ],
+  "label": "Achenbach 2022"
+ },
+ {
+  "authors": "Moller M, Nielsen RO, Attermann J, et al.",
+  "year": 2017,
+  "title": "Handball load and shoulder injury rate: a 31-week cohort study of 679 elite youth handball players",
+  "journal": "Br J Sports Med 51(4):231-237",
+  "type": "cohort",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/28104592/",
+  "doi": "10.1136/bjsports-2016-096927",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 679,
+  "evidence": "B",
+  "key_findings": "679 players aged 14-18, 31 weeks: a >60% rise in weekly handball hours vs the previous 4-week average raised shoulder injury rate (HR 1.91, 1.00-3.70). A 20-60% rise was risky in players with reduced isometric ER strength (HR 4.0) or scapular dyskinesis (HR 4.8); reduced ER strength with a >60% rise HR 4.2.",
+  "id": "moller2017-handball-load-shoulder",
+  "sports": [
+   "youth",
+   "general"
+  ],
+  "topics": [
+   "shoulder",
+   "workload",
+   "external rotation strength"
+  ],
+  "label": "Moller 2017"
+ },
+ {
+  "authors": "Pritchard G, Deshmukh P, Saw AE, Beerworth K, Sims K.",
+  "year": 2026,
+  "title": "Shoulder injuries in elite female cricket players: Insights from eight seasons",
+  "journal": "Shoulder Elbow 18(3):497-505",
+  "type": "cohort",
+  "url": "https://europepmc.org/article/PMC/PMC12098314",
+  "doi": "10.1177/17585732251344257",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "B",
+  "key_findings": "Elite Australian female cricketers 2015-2023: 409 medical-attention shoulder injuries, 12.9 per 100 players per season; gradual-onset injuries mostly in pace bowlers (51%), sudden-onset mostly while fielding (69%, diving and throwing); 4 in 5 non-time-loss; full match return 1-8.5 months, longer for recurrent injuries.",
+  "id": "pritchard2026-shoulder-elite-female-cricket",
+  "sports": [
+   "cricket"
+  ],
+  "topics": [
+   "shoulder",
+   "incidence",
+   "women"
+  ],
+  "label": "Pritchard 2026"
+ },
+ {
+  "authors": "Pontillo M, Bellm E, Barber P, Gauthier M, Unverzagt C, Davies G.",
+  "year": 2026,
+  "title": "Upper Extremity Return to Sport Functional Testing: A Systematic Review",
+  "journal": "Sports Med Open 12(1):13",
+  "type": "systematic review",
+  "url": "https://europepmc.org/article/PMC/PMC12926263",
+  "doi": "10.1186/s40798-026-00984-4",
+  "read": "abstract",
+  "studies_pooled": 60,
+  "participants_pooled": null,
+  "evidence": "A",
+  "key_findings": "60 studies on upper-limb return-to-sport tests: the single-arm seated shot put (most ICC > 0.90) and the Closed Kinetic Chain Upper Extremity Stability Test (ICC 0.73-0.98, including people with shoulder pain) were consistently reliable and valid; Upper Quarter Y-Balance also common. No agreed pass marks.",
+  "id": "pontillo2026-ue-rts-tests-sr",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "shoulder",
+   "return to sport",
+   "testing"
+  ],
+  "label": "Pontillo 2026"
  }
 ]
