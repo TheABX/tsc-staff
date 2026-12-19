@@ -13947,5 +13947,604 @@
    "safety"
   ],
   "label": "Myer 2009"
+ },
+ {
+  "authors": "Green B, Lin M, McClelland JA, et al.",
+  "year": 2020,
+  "title": "Return to Play and Recurrence After Calf Muscle Strain Injuries in Elite Australian Football Players",
+  "journal": "Am J Sports Med 48(13):3306-3315",
+  "type": "cohort",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/33030961/",
+  "doi": "10.1177/0363546520959327",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "B",
+  "key_findings": "AFL Soft Tissue Injury Registry, 149 calf strains. Severe aponeurotic disruption: RTP 31.3 +/- 12.6 vs 19.4 +/- 10.8 days without. Running-related mechanism = longer RTP (AHR 0.59). Early recurrence (<=2 months) linked to older age (AHR 1.3/yr) and previous ankle injury (AHR 3.9). Recurrence within 2 seasons: older age (AHR 1.1) and previous calf strain (AHR 6.7). MRI findings did not predict recurrence.",
+  "id": "green2020-calf-rtp-afl",
+  "sports": [
+   "aussie-rules"
+  ],
+  "topics": [
+   "injury",
+   "calf strain",
+   "return to play",
+   "recurrence"
+  ],
+  "label": "Green 2020a"
+ },
+ {
+  "authors": "Green B, Lin M, Schache AG, et al.",
+  "year": 2020,
+  "title": "Calf muscle strain injuries in elite Australian Football players: A descriptive epidemiological evaluation",
+  "journal": "Scand J Med Sci Sports 30(1):174-184",
+  "type": "cohort",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/31494970/",
+  "doi": "10.1111/sms.13552",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "B",
+  "key_findings": "16 AFL clubs 2014-2017, 184 calf strains (149 index, 35 re-injuries). Soleus 84.6% of injuries. RTP soleus 25.4 +/- 16.2 days vs gastrocnemius 19.1 +/- 14.1 days. Running-related injuries took ~12 days longer. Re-injuries in older players, took longer to reach >90% max speed, full training and RTP; 91.4% of re-injuries were soleus.",
+  "id": "green2020-calf-epidemiology-afl",
+  "sports": [
+   "aussie-rules"
+  ],
+  "topics": [
+   "injury",
+   "calf strain",
+   "soleus",
+   "epidemiology"
+  ],
+  "label": "Green 2020b"
+ },
+ {
+  "authors": "Green B, McClelland JA, Semciw AI, et al.",
+  "year": 2022,
+  "title": "The Assessment, Management and Prevention of Calf Muscle Strain Injuries: A Qualitative Study of the Practices and Perspectives of 20 Expert Sports Clinicians",
+  "journal": "Sports Med Open 8(1):10",
+  "type": "other",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8761182/",
+  "doi": "10.1186/s40798-021-00364-0",
+  "read": "full text",
+  "studies_pooled": null,
+  "participants_pooled": 20,
+  "evidence": "C",
+  "key_findings": "Interviews with 20 expert clinicians (9 countries). Benchmarks named: single-leg calf raise >=30 reps at 30 beats/min with <=10% asymmetry; loaded calf raise >=1.0 x BW knee straight and >=1.5 x BW knee bent (Smith/seated machine), <=10% asymmetry; hop asymmetry <=10%; 20 single-leg hops before running. Loading from ~day 2-3; early running alternate days, ~4-5 m/s (~60% pace) e.g. 8 x 80 m, avoid slow 'plodding'. RTP checklist: 0/10 pain, no palpation tenderness, calf raise >=30 and <=10% asymmetry, dorsiflexion and power <=10% asymmetry, >=1 full training. Screening not expected to predict injury; back-to-back running days a flag; extra load protection ~1 month after RTP. Expert opinion only.",
+  "id": "green2022-calf-expert-practice",
+  "sports": [
+   "aussie-rules",
+   "soccer",
+   "general"
+  ],
+  "topics": [
+   "injury",
+   "calf strain",
+   "return to play",
+   "rehabilitation"
+  ],
+  "label": "Green 2022"
+ },
+ {
+  "authors": "Soler A, Agullo F, Hernandez-Davo J, et al.",
+  "year": 2025,
+  "title": "Influence of the External Workload on Calf Muscle Strain Injuries in Professional Football Players: A Pilot Study",
+  "journal": "Sports Health 17(1):175-182",
+  "type": "cohort",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11569535/",
+  "doi": "10.1177/19417381241247754",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 41,
+  "evidence": "C",
+  "key_findings": "41 pro soccer players, 2 seasons, 16 calf strains in 10 players (24.3%): 3.1 per 1000 match-h, 0.5 per 1000 training-h. Injured players older and heavier. The week before injury had higher total distance, accelerations and decelerations than the player's 6-week mean. Single team, pilot.",
+  "id": "soler2025-calf-workload-soccer",
+  "sports": [
+   "soccer"
+  ],
+  "topics": [
+   "injury",
+   "calf strain",
+   "load"
+  ],
+  "label": "Soler 2025"
+ },
+ {
+  "authors": "Schwach M, Gaulin B, Vermorel PH, et al.",
+  "year": 2026,
+  "title": "Tennis leg: Diagnosis and management - A state-of-the-art review",
+  "journal": "Foot (Edinb) 68:102267",
+  "type": "narrative review",
+  "url": "https://doi.org/10.1016/j.foot.2026.102267",
+  "doi": "10.1016/j.foot.2026.102267",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "C",
+  "key_findings": "Tennis leg = injury at the medial gastrocnemius-soleus junction from sudden overstretch or repetitive microtrauma. Diagnosis clinical, ultrasound/MRI for severity. Mostly conservative; recovery generally 6-12 weeks; return guided by function, not symptoms alone.",
+  "id": "schwach2026-tennis-leg",
+  "sports": [
+   "tennis"
+  ],
+  "topics": [
+   "injury",
+   "calf strain",
+   "tennis leg"
+  ],
+  "label": "Schwach 2026"
+ },
+ {
+  "authors": "Breda SJ, Oei EHG, Zwerver J, et al.",
+  "year": 2021,
+  "title": "Effectiveness of progressive tendon-loading exercise therapy in patients with patellar tendinopathy: a randomised clinical trial",
+  "journal": "Br J Sports Med 55(9):501-509",
+  "type": "RCT",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8070614/",
+  "doi": "10.1136/bjsports-2020-103403",
+  "read": "full text",
+  "studies_pooled": null,
+  "participants_pooled": 76,
+  "evidence": "B",
+  "key_findings": "76 athletes (mean 24 y), mostly chronic PT. Progressive tendon-loading (PTLE) vs eccentric decline squat (EET): VISA-P +28 vs +18 at 24 weeks (difference 9, 95% CI 1-16). Return to sport 43% vs 27% (NS). PTLE: stage 1 isometric single-leg leg press/extension 5 x 45 s at 70% MVC, 60 deg knee flexion, daily; stage 2 isotonic 4 x 15 -> 4 x 6 heavier; stage 3 energy storage (jump squats, box jumps, cutting) 3 x 10 bilateral -> 6 x 10 single-leg; stage 4 sport-specific. Progress when single-leg squat pain <=3/10 and >=1 week in stage; sport kept within 3/10 pain; maintenance stages 1-2 twice weekly.",
+  "id": "breda2021-ptle-patellar",
+  "sports": [
+   "basketball",
+   "general"
+  ],
+  "topics": [
+   "injury",
+   "patellar tendinopathy",
+   "rehabilitation",
+   "isometric",
+   "heavy slow resistance"
+  ],
+  "label": "Breda 2021"
+ },
+ {
+  "authors": "Kongsgaard M, Kovanen V, Aagaard P, et al.",
+  "year": 2009,
+  "title": "Corticosteroid injections, eccentric decline squat training and heavy slow resistance training in patellar tendinopathy",
+  "journal": "Scand J Med Sci Sports 19(6):790-802",
+  "type": "RCT",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/19793213/",
+  "doi": "10.1111/j.1600-0838.2009.00949.x",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 39,
+  "evidence": "B",
+  "key_findings": "39 men with patellar tendinopathy, 12 weeks: corticosteroid, eccentric decline squat or heavy slow resistance (HSR). All improved at 12 weeks; ECC and HSR kept gains at 6 months, corticosteroid deteriorated. HSR had the highest satisfaction and reduced tendon swelling (-12%) and vascularisation (-45%).",
+  "id": "kongsgaard2009-hsr-patellar",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "injury",
+   "patellar tendinopathy",
+   "heavy slow resistance"
+  ],
+  "label": "Kongsgaard 2009"
+ },
+ {
+  "authors": "Visnes H, Hoksrud A, Cook J, Bahr R.",
+  "year": 2005,
+  "title": "No effect of eccentric training on jumper's knee in volleyball players during the competitive season: a randomized clinical trial",
+  "journal": "Clin J Sport Med 15(4):227-234",
+  "type": "RCT",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/16003036/",
+  "doi": "10.1097/01.jsm.0000168073.82121.20",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 29,
+  "evidence": "B",
+  "key_findings": "29 elite volleyball players with jumper's knee, in season. Decline-board (25 deg) eccentric squats 3 x 15 twice daily for 12 weeks while continuing to play: no change in VISA-P vs controls (71 -> 70 vs 76 -> 75), nor at 6 or 30 weeks.",
+  "id": "visnes2005-eccentric-inseason",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "injury",
+   "patellar tendinopathy",
+   "eccentric",
+   "in-season"
+  ],
+  "label": "Visnes 2005"
+ },
+ {
+  "authors": "Sprague AL, Smith AH, Knox P, et al.",
+  "year": 2018,
+  "title": "Modifiable risk factors for patellar tendinopathy in athletes: a systematic review and meta-analysis",
+  "journal": "Br J Sports Med 52(24):1575-1585",
+  "type": "meta-analysis",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6269217/",
+  "doi": "10.1136/bjsports-2017-099000",
+  "read": "abstract",
+  "studies_pooled": 31,
+  "participants_pooled": null,
+  "evidence": "A",
+  "key_findings": "31 studies (6 prospective). No strong evidence for any modifiable risk factor. Limited/conflicting: lower ankle dorsiflexion, lower hamstring/quadriceps flexibility, more jump training, more volleyball sets, higher CMJ height. Meta-analysis associated factors: greater activity volume (d 0.22), higher body weight (d 0.36), greater CMJ height (d 0.31).",
+  "id": "sprague2018-pt-risk-factors",
+  "sports": [
+   "basketball",
+   "general"
+  ],
+  "topics": [
+   "injury",
+   "patellar tendinopathy",
+   "risk factors"
+  ],
+  "label": "Sprague 2018"
+ },
+ {
+  "authors": "Obst SJ, Peterson B, Heales LJ.",
+  "year": 2024,
+  "title": "Maximal Lower Limb Strength in Patellar Tendinopathy: A Systematic Review With Meta-Analysis",
+  "journal": "J Athl Train 59(2):159-172",
+  "type": "meta-analysis",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10895401/",
+  "doi": "10.4085/1062-6050-0662.22",
+  "read": "abstract",
+  "studies_pooled": 23,
+  "participants_pooled": null,
+  "evidence": "A",
+  "key_findings": "23 case-control studies. People with patellar tendinopathy were weaker than asymptomatic controls: isometric knee-extension MVC Hedges g 0.54 (0.27-0.80), concentric knee extension 0.78, concentric knee flexion 0.41. No difference in eccentric knee-extension strength (2 studies). Cross-sectional: cannot tell cause from effect.",
+  "id": "obst2024-pt-strength-ma",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "injury",
+   "patellar tendinopathy",
+   "knee extension",
+   "strength"
+  ],
+  "label": "Obst 2024"
+ },
+ {
+  "authors": "Malliaras P, Cook J, Purdam C, Rio E.",
+  "year": 2015,
+  "title": "Patellar Tendinopathy: Clinical Diagnosis, Load Management, and Advice for Challenging Case Presentations",
+  "journal": "J Orthop Sports Phys Ther 45(11):887-898",
+  "type": "narrative review",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/26390269/",
+  "doi": "10.2519/jospt.2015.5987",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "C",
+  "key_findings": "Hallmarks: pain localised to the inferior pole of the patella and load-related pain that rises with knee-extensor demand, especially energy-storage actions (jumping). Diagnosis is clinical; tendon pathology on imaging also occurs without pain. Management = progressive load tolerance of tendon, muscle and kinetic chain; rehab can be slow; pitfalls are unrealistic time frames and reliance on passive treatment.",
+  "id": "malliaras2015-pt-load-management",
+  "sports": [
+   "general",
+   "basketball"
+  ],
+  "topics": [
+   "injury",
+   "patellar tendinopathy",
+   "rehabilitation"
+  ],
+  "label": "Malliaras 2015"
+ },
+ {
+  "authors": "Owoeye OBA, Palacios-Derflingher L, Pasanen K, et al.",
+  "year": 2021,
+  "title": "The Burden and Risk Factors of Patellar and Achilles Tendinopathy in Youth Basketball: A Cohort Study",
+  "journal": "Int J Environ Res Public Health 18(18):9480",
+  "type": "cohort",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8470990/",
+  "doi": "10.3390/ijerph18189480",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 515,
+  "evidence": "B",
+  "key_findings": "515 youth basketballers aged 11-18, one season. Patellar tendinopathy season prevalence 19.0% (boys 23.2%, girls 12.5%); Achilles tendinopathy 4.3%. Symptoms present for most of the season (median 83% of weeks PT, 75% AT). Median onset week 8 (boys) / 6 (girls). Risk: male OR 2.23; previous anterior knee pain OR 8.5.",
+  "id": "owoeye2021-youth-bball-tendinopathy",
+  "sports": [
+   "basketball",
+   "youth"
+  ],
+  "topics": [
+   "injury",
+   "patellar tendinopathy",
+   "Achilles tendinopathy",
+   "youth"
+  ],
+  "label": "Owoeye 2021"
+ },
+ {
+  "authors": "Silbernagel KG, Thomee R, Eriksson BI, Karlsson J.",
+  "year": 2007,
+  "title": "Continued sports activity, using a pain-monitoring model, during rehabilitation in patients with Achilles tendinopathy: a randomized controlled study",
+  "journal": "Am J Sports Med 35(6):897-906",
+  "type": "RCT",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/17307888/",
+  "doi": "10.1177/0363546506298279",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 38,
+  "evidence": "B",
+  "key_findings": "38 patients with Achilles tendinopathy, identical progressive calf-loading program. Continuing running and jumping guided by a pain-monitoring model (n=19) vs 6 weeks' active rest (n=19): no difference in improvement. VISA-A-S 57 -> 85 vs 57 -> 91 at 12 months. No negative effects of continued pain-monitored loading.",
+  "id": "silbernagel2007-pain-monitoring",
+  "sports": [
+   "general",
+   "middle-distance"
+  ],
+  "topics": [
+   "injury",
+   "Achilles tendinopathy",
+   "pain monitoring",
+   "rehabilitation"
+  ],
+  "label": "Silbernagel 2007"
+ },
+ {
+  "authors": "Alfredson H, Pietila T, Jonsson P, Lorentzon R.",
+  "year": 1998,
+  "title": "Heavy-load eccentric calf muscle training for the treatment of chronic Achilles tendinosis",
+  "journal": "Am J Sports Med 26(3):360-366",
+  "type": "cohort",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/9617396/",
+  "doi": "10.1177/03635465980260030301",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 15,
+  "evidence": "C",
+  "key_findings": "15 recreational athletes (mean 44 y) with chronic Achilles tendinosis; 12 weeks of heavy-load eccentric calf training. All 15 back to pre-injury running; pain fell; injured-side calf strength recovered to match the other side. A conventionally treated comparison group all ended in surgery. Not randomised.",
+  "id": "alfredson1998-eccentric-achilles",
+  "sports": [
+   "general",
+   "middle-distance"
+  ],
+  "topics": [
+   "injury",
+   "Achilles tendinopathy",
+   "eccentric"
+  ],
+  "label": "Alfredson 1998"
+ },
+ {
+  "authors": "Beyer R, Kongsgaard M, Hougs Kjaer B, et al.",
+  "year": 2015,
+  "title": "Heavy Slow Resistance Versus Eccentric Training as Treatment for Achilles Tendinopathy: A Randomized Controlled Trial",
+  "journal": "Am J Sports Med 43(7):1704-1711",
+  "type": "RCT",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/26018970/",
+  "doi": "10.1177/0363546515584760",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 58,
+  "evidence": "B",
+  "key_findings": "58 patients with chronic midportion Achilles tendinopathy, 12 weeks eccentric (ECC) vs heavy slow resistance (HSR). Both improved VISA-A and pain equally, maintained at 52 weeks, with less tendon thickness and neovascularisation. Session compliance 92% HSR vs 78% ECC; satisfaction 100% vs 80% at 12 weeks (p=0.052).",
+  "id": "beyer2015-hsr-achilles",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "injury",
+   "Achilles tendinopathy",
+   "heavy slow resistance",
+   "eccentric"
+  ],
+  "label": "Beyer 2015"
+ },
+ {
+  "authors": "Silbernagel KG, Hanlon S, Sprague A.",
+  "year": 2020,
+  "title": "Current Clinical Concepts: Conservative Management of Achilles Tendinopathy",
+  "journal": "J Athl Train 55(5):438-447",
+  "type": "narrative review",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7249277/",
+  "doi": "10.4085/1062-6050-356-19",
+  "read": "full text",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "C",
+  "key_findings": "Elite track and field: 43% current/previous AT, middle distance 83%. 60-80% describe a sudden rise in training. Reinjury 27-44%; recovery can take a year or more. Pain rules (Table 3): light activity pain 1-2/10, medium 2-3 during / 3-4 after with 2 days recovery, high 4-5 during / 5-6 after with 3 days recovery; avoid worsening over time; heavy loading needs 36-72 h. Phased heel-raise program (3 x 10-15 -> 3 x 15 weighted, quick-rebound heel raises 3 x 20, plyometrics bilateral -> unilateral; maintenance 2-3x/wk). Tests: heel-rise endurance at 30/min to fatigue (LSI = injured/uninjured x 100), pain >2/10 during 20 single-leg hops predicts trouble running; walking pain 1-2/10 before running. VISA-A MCID ~10 points. Reduced plantar-flexor strength a modifiable risk factor.",
+  "id": "silbernagel2020-achilles-concepts",
+  "sports": [
+   "general",
+   "middle-distance",
+   "basketball"
+  ],
+  "topics": [
+   "injury",
+   "Achilles tendinopathy",
+   "rehabilitation",
+   "return to sport",
+   "pain monitoring"
+  ],
+  "label": "Silbernagel 2020"
+ },
+ {
+  "authors": "Kujala UM, Sarna S, Kaprio J.",
+  "year": 2005,
+  "title": "Cumulative incidence of achilles tendon rupture and tendinopathy in male former elite athletes",
+  "journal": "Clin J Sport Med 15(3):133-135",
+  "type": "cohort",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/15867554/",
+  "doi": "10.1097/01.jsm.0000165347.55638.23",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 1201,
+  "evidence": "B",
+  "key_findings": "785 Finnish male former elite athletes vs 416 controls. Achilles tendinopathy before age 45: middle- and long-distance runners adjusted OR 31.2 vs controls. Achilles rupture high in sprinters (OR 14.9).",
+  "id": "kujala2005-achilles-former-athletes",
+  "sports": [
+   "middle-distance",
+   "sprinting"
+  ],
+  "topics": [
+   "injury",
+   "Achilles tendinopathy",
+   "epidemiology"
+  ],
+  "label": "Kujala 2005"
+ },
+ {
+  "authors": "Lagas IF, Fokkema T, Verhaar JAN, et al.",
+  "year": 2020,
+  "title": "Incidence of Achilles tendinopathy and associated risk factors in recreational runners: A large prospective cohort study",
+  "journal": "J Sci Med Sport 23(5):448-452",
+  "type": "cohort",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/31892510/",
+  "doi": "10.1016/j.jsams.2019.12.013",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 1929,
+  "evidence": "B",
+  "key_findings": "1929 Dutch recreational runners (adults, 5-42 km events): 5.2% developed Achilles tendinopathy (marathon 7.4%). Strongest risk factor AT in the previous 12 months (OR 6.3); training schedule OR 1.8, compression socks OR 1.7. No demographic or training-volume factor associated.",
+  "id": "lagas2020-achilles-runners",
+  "sports": [
+   "middle-distance"
+  ],
+  "topics": [
+   "injury",
+   "Achilles tendinopathy",
+   "risk factors"
+  ],
+  "label": "Lagas 2020a"
+ },
+ {
+  "authors": "Lagas IF, Fokkema T, Bierma-Zeinstra SMA, et al.",
+  "year": 2020,
+  "title": "How many runners with new-onset Achilles tendinopathy develop persisting symptoms? A large prospective cohort study",
+  "journal": "Scand J Med Sci Sports 30(10):1939-1948",
+  "type": "cohort",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7540273/",
+  "doi": "10.1111/sms.13760",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 62,
+  "evidence": "B",
+  "key_findings": "Of 62 recreational runners with new-onset AT followed for a year, 32% still had symptoms. Higher weekly running distance before onset slightly lowered the odds of persisting symptoms (OR 0.9).",
+  "id": "lagas2020-achilles-persisting",
+  "sports": [
+   "middle-distance"
+  ],
+  "topics": [
+   "injury",
+   "Achilles tendinopathy",
+   "prognosis"
+  ],
+  "label": "Lagas 2020b"
+ },
+ {
+  "authors": "van der Vlist AC, Breda SJ, Oei EHG, et al.",
+  "year": 2019,
+  "title": "Clinical risk factors for Achilles tendinopathy: a systematic review",
+  "journal": "Br J Sports Med 53(21):1352-1361",
+  "type": "systematic review",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6837257/",
+  "doi": "10.1136/bjsports-2018-099991",
+  "read": "abstract",
+  "studies_pooled": 10,
+  "participants_pooled": null,
+  "evidence": "A",
+  "key_findings": "10 cohort studies, all high risk of bias. Limited evidence for: prior lower-limb tendinopathy or fracture, quinolone (ofloxacin) antibiotics, moderate alcohol use, training in cold weather, lower isokinetic plantar-flexor strength, altered gait. 26 factors not associated, incl. overweight, foot posture and activity level.",
+  "id": "vandervlist2019-achilles-risk",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "injury",
+   "Achilles tendinopathy",
+   "risk factors"
+  ],
+  "label": "van der Vlist 2019"
+ },
+ {
+  "authors": "van der Vlist AC, Winters M, Weir A, et al.",
+  "year": 2021,
+  "title": "Which treatment is most effective for patients with Achilles tendinopathy? A living systematic review with network meta-analysis of 29 randomised controlled trials",
+  "journal": "Br J Sports Med 55(5):249-256",
+  "type": "meta-analysis",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7907558/",
+  "doi": "10.1136/bjsports-2019-101872",
+  "read": "abstract",
+  "studies_pooled": 29,
+  "participants_pooled": null,
+  "evidence": "A",
+  "key_findings": "29 RCTs, 42 treatments, none at low risk of bias. Any active treatment beat wait-and-see at 3 months (very low-low certainty). No clinically relevant difference between active treatments at 3 or 12 months. Exercise therapy is cheap, low harm: start with a calf-muscle exercise program.",
+  "id": "vandervlist2021-achilles-nma",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "injury",
+   "Achilles tendinopathy",
+   "treatment"
+  ],
+  "label": "van der Vlist 2021"
+ },
+ {
+  "authors": "Murphy M, Travers M, Gibson W, et al.",
+  "year": 2018,
+  "title": "Rate of Improvement of Pain and Function in Mid-Portion Achilles Tendinopathy with Loading Protocols: A Systematic Review and Longitudinal Meta-Analysis",
+  "journal": "Sports Med 48(8):1875-1891",
+  "type": "meta-analysis",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/29766442/",
+  "doi": "10.1007/s40279-018-0932-2",
+  "read": "abstract",
+  "studies_pooled": 24,
+  "participants_pooled": null,
+  "evidence": "A",
+  "key_findings": "31 cohorts (24 studies) on loading protocols for midportion AT. VISA-A improved from 2 weeks and appeared to peak around 12 weeks, mean change 21.1 (SD 6.6) points.",
+  "id": "murphy2018-achilles-loading-rate",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "injury",
+   "Achilles tendinopathy",
+   "rehabilitation"
+  ],
+  "label": "Murphy 2018"
+ },
+ {
+  "authors": "van der Vlist AC, van Veldhoven PLJ, van Oosterom RF, et al.",
+  "year": 2020,
+  "title": "Isometric exercises do not provide immediate pain relief in Achilles tendinopathy: A quasi-randomized clinical trial",
+  "journal": "Scand J Med Sci Sports 30(9):1712-1721",
+  "type": "RCT",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7496962/",
+  "doi": "10.1111/sms.13728",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 91,
+  "evidence": "B",
+  "key_findings": "91 patients with chronic midportion AT, quasi-randomised to isometric calf (tiptoe), isometric (dorsiflexed), isotonic or rest. No immediate change in pain on a 10 single-leg hop test in any arm and no between-group differences. All protocols well tolerated.",
+  "id": "vandervlist2020-isometric-achilles",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "injury",
+   "Achilles tendinopathy",
+   "isometric"
+  ],
+  "label": "van der Vlist 2020"
+ },
+ {
+  "authors": "Silbernagel KG, Crossley KM.",
+  "year": 2015,
+  "title": "A Proposed Return-to-Sport Program for Patients With Midportion Achilles Tendinopathy: Rationale and Implementation",
+  "journal": "J Orthop Sports Phys Ther 45(11):876-886",
+  "type": "narrative review",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/26390272/",
+  "doi": "10.2519/jospt.2015.5885",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "C",
+  "key_findings": "Exercise therapy has the best evidence; treat with exercise for at least 3 months before other options. Recovery can take up to a year and recurrence is common, especially during return to sport. Plan return using extent of injury, age, sex, symptoms, impairments and sport demands.",
+  "id": "silbernagel2015-achilles-rts",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "injury",
+   "Achilles tendinopathy",
+   "return to sport"
+  ],
+  "label": "Silbernagel 2015"
  }
 ]
