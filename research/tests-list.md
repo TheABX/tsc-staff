@@ -36,8 +36,8 @@ Order = most used first.
 - [x] growth – Growth check, juniors 9–17 (GROW)
 
 ## Next round – tests TSP could add (from the cards' gap sections)
-- [ ] adductor_squeeze – Adductor squeeze / long-lever adduction (groin screening; biggest gap)
-- [ ] medball_throw – Seated or standing medicine-ball throw (upper-body power)
-- [ ] shoulder_rotation – Shoulder ER/IR strength and range (overhead athletes)
+- [x] adductor_squeeze – Adductor squeeze / long-lever adduction (groin screening; biggest gap)
+- [x] medball_throw – Seated or standing medicine-ball throw (upper-body power)
+- [x] shoulder_rotation – Shoulder ER/IR strength and range (overhead athletes)
 - [ ] run_2km – 2 km time trial for maximal aerobic speed
-- [ ] heel_raise – Single-leg heel-raise endurance (calf return to running)
+- [x] heel_raise – Single-leg heel-raise endurance (calf return to running)
