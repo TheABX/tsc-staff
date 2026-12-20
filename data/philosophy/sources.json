@@ -19847,5 +19847,1430 @@
    "testing"
   ],
   "label": "Pontillo 2026"
+ },
+ {
+  "authors": "Pietsch S, Green B, Schache AG, Pizzari T.",
+  "year": 2024,
+  "title": "Epidemiology of quadriceps muscle strain injuries in elite male Australian football players",
+  "journal": "Scand J Med Sci Sports 34(1):e14542",
+  "type": "cohort",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/37994173/",
+  "doi": "10.1111/sms.14542",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 122,
+  "evidence": "B",
+  "key_findings": "AFL Soft Tissue Injury Registry 2014-2020: 164 quadriceps strains in 122 players (134 index, 30 re-injuries). 91.3% involved rectus femoris; 48.4% occurred kicking; 72% in the dominant kicking leg; 64.6% at training. All re-injuries were rectus femoris, 63% from kicking, 70% within 6 months of the previous injury. Mean return to play 25.4 days (95% CI 22.6-28.2); rectus femoris about 14 days longer than vasti; kicking injuries the longest.",
+  "id": "pietsch2024-quad-epi-afl",
+  "sports": [
+   "aussie-rules"
+  ],
+  "topics": [
+   "quadriceps",
+   "rectus femoris",
+   "injury",
+   "return to play",
+   "kicking"
+  ],
+  "label": "Pietsch 2024"
+ },
+ {
+  "authors": "Pietsch S, Green B, Schache AG, Rotstein A, MacBain M, Paks M, Pizzari T.",
+  "year": 2026,
+  "title": "Imaging and Clinical Factors Associated With Return to Play and Recurrence After Quadriceps Muscle Strain Injury",
+  "journal": "Sports Health (online ahead of print)",
+  "type": "cross-sectional",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/42661294/",
+  "doi": "10.1177/19417381261476889",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 127,
+  "evidence": "B",
+  "key_findings": "163 quadriceps strains in 127 elite AFL players. Return to play was longest for rectus femoris proximal free tendon injuries (50.4 +/- 16.2 days) and central aponeurosis injuries (33.7 +/- 20.4 days); disruption of the central aponeurosis lengthened return further. No clinical or MRI factor predicted recurrence. Level 4.",
+  "id": "pietsch2026-rf-mri-rtp",
+  "sports": [
+   "aussie-rules"
+  ],
+  "topics": [
+   "quadriceps",
+   "rectus femoris",
+   "return to play",
+   "MRI"
+  ],
+  "label": "Pietsch 2026"
+ },
+ {
+  "authors": "Pietsch S, Pizzari T.",
+  "year": 2022,
+  "title": "Risk Factors for Quadriceps Muscle Strain Injuries in Sport: A Systematic Review",
+  "journal": "J Orthop Sports Phys Ther 52(6):389-400",
+  "type": "systematic review",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/35647880/",
+  "doi": "10.2519/jospt.2022.10870",
+  "read": "abstract",
+  "studies_pooled": 16,
+  "participants_pooled": 11719,
+  "evidence": "A",
+  "key_findings": "16 prospective studies, 2,408 quadriceps injuries in 11,719 athletes (no meta-analysis, best-evidence synthesis). Risk factors: dominant kicking leg, previous quadriceps injury, recent hamstring strain, preseason period and competitive match play; higher competition level lowered risk. Age, weight and flexibility were not associated.",
+  "id": "pietsch2022-quad-risk-sr",
+  "sports": [
+   "general",
+   "soccer",
+   "aussie-rules"
+  ],
+  "topics": [
+   "quadriceps",
+   "injury risk",
+   "kicking"
+  ],
+  "label": "Pietsch 2022"
+ },
+ {
+  "authors": "Orchard JW.",
+  "year": 2001,
+  "title": "Intrinsic and extrinsic risk factors for muscle strains in Australian football",
+  "journal": "Am J Sports Med 29(3):300-303",
+  "type": "cohort",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/11394599/",
+  "doi": "10.1177/03635465010290030801",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "B",
+  "key_findings": "AFL 1992-1999, 83,503 player-matches: 672 hamstring, 163 quadriceps, 140 calf strains. Strongest risk factor for each: recent history of the same injury, then past history. Age raised hamstring and calf but not quadriceps risk. Quadriceps strains more common in shorter players, after less rain at the venue the previous week (harder ground), and in the dominant kicking leg.",
+  "id": "orchard2001-muscle-strain-risk-afl",
+  "sports": [
+   "aussie-rules"
+  ],
+  "topics": [
+   "quadriceps",
+   "hamstring",
+   "calf",
+   "injury risk"
+  ],
+  "label": "Orchard 2001"
+ },
+ {
+  "authors": "Hägglund M, Waldén M, Ekstrand J.",
+  "year": 2013,
+  "title": "Risk factors for lower extremity muscle injury in professional soccer: the UEFA Injury Study",
+  "journal": "Am J Sports Med 41(2):327-335",
+  "type": "cohort",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/23263293/",
+  "doi": "10.1177/0363546512470634",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 1401,
+  "evidence": "B",
+  "key_findings": "26 European pro clubs, 1,401 players, 9 seasons; 394 quadriceps injuries. 63% of quadriceps injuries were in the kicking leg. A previous quadriceps injury in the preceding season: HR 3.10 (95% CI 2.21-4.36). Age not associated with quadriceps injury. Quadriceps injuries were more frequent in preseason.",
+  "id": "hagglund2013-muscle-injury-risk-uefa",
+  "sports": [
+   "soccer"
+  ],
+  "topics": [
+   "quadriceps",
+   "injury risk",
+   "kicking"
+  ],
+  "label": "Hägglund 2013"
+ },
+ {
+  "authors": "Ekstrand J, Hägglund M, Waldén M.",
+  "year": 2011,
+  "title": "Epidemiology of muscle injuries in professional football (soccer)",
+  "journal": "Am J Sports Med 39(6):1226-1232",
+  "type": "cohort",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/21335353/",
+  "doi": "10.1177/0363546510395879",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 2299,
+  "evidence": "B",
+  "key_findings": "51 teams, 2,299 male pro players, 2001-2009; 2,908 muscle injuries. Muscle injuries were 31% of all injuries; a squad of 25 can expect about 15 per season. Of muscle injuries: hamstrings 37%, adductors 23%, quadriceps 19%, calf 13%. 16% were reinjuries (longer absence). Quadriceps incidence did not rise with age.",
+  "id": "ekstrand2011-muscle-injury-epi",
+  "sports": [
+   "soccer"
+  ],
+  "topics": [
+   "muscle injury",
+   "quadriceps",
+   "epidemiology"
+  ],
+  "label": "Ekstrand 2011"
+ },
+ {
+  "authors": "Hallén A, Tomás R, Ekstrand J, Bengtsson H, Van den Steen E, Hägglund M, Waldén M.",
+  "year": 2024,
+  "title": "UEFA Women's Elite Club Injury Study: a prospective study on 1527 injuries over four consecutive seasons 2018/2019 to 2021/2022 reveals thigh muscle injuries to be most common and ACL injuries most burdensome",
+  "journal": "Br J Sports Med 58(3):128-135",
+  "type": "cohort",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/38182274/",
+  "doi": "10.1136/bjsports-2023-107133",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 596,
+  "evidence": "B",
+  "key_findings": "596 players, 15 elite European women's teams, 4 seasons: 1,527 injuries, 6.7 per 1000 h (match 18.4 vs training 4.8). Thigh muscle injuries most frequent: hamstrings 12% and quadriceps 11% of all injuries. ACL had the highest burden.",
+  "id": "hallen2024-uefa-women-injury",
+  "sports": [
+   "soccer"
+  ],
+  "topics": [
+   "women",
+   "injury",
+   "quadriceps",
+   "epidemiology"
+  ],
+  "label": "Hallén 2024"
+ },
+ {
+  "authors": "Bogwasi L, Holtzhausen L, Janse van Rensburg DC, Jansen van Rensburg A, Botha T.",
+  "year": 2023,
+  "title": "Management of proximal rectus femoris injuries - do we know what we're doing?: A systematic review",
+  "journal": "Biol Sport 40(2):497-512",
+  "type": "systematic review",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/37077795/",
+  "doi": "10.5114/biolsport.2023.116454",
+  "read": "abstract",
+  "studies_pooled": 38,
+  "participants_pooled": 152,
+  "evidence": "A",
+  "key_findings": "38 studies, 152 participants (91% male). 80% of proximal rectus femoris injuries from kicking, 20% sprinting. Sites: myotendinous (27), free tendon (34), AIIS avulsion (91). Conservative care returned to sport in about 1 month (myotendinous), 4 months (free tendon) and 2.9 months (AIIS avulsion); surgery 2-9 months (18 with labral injury). Low certainty.",
+  "id": "bogwasi2023-rf-management-sr",
+  "sports": [
+   "soccer",
+   "general"
+  ],
+  "topics": [
+   "rectus femoris",
+   "avulsion",
+   "return to sport"
+  ],
+  "label": "Bogwasi 2023"
+ },
+ {
+  "authors": "Molina LL, Block AM, Carsen S, Crepeau AE, Stavinoha TJ, Chau MM, Nepple JJ, PRiSM Hip Research Interest Group.",
+  "year": 2027,
+  "title": "Outcomes of Conservative Versus Surgical Treatment of Adolescent Pelvic and Hip Avulsion Fractures: A Systematic Review and Meta-Analysis",
+  "journal": "J Pediatr Orthop 47(1):51-57",
+  "type": "meta-analysis",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/42084198/",
+  "doi": "10.1097/bpo.0000000000003305",
+  "read": "abstract",
+  "studies_pooled": 24,
+  "participants_pooled": 849,
+  "evidence": "A",
+  "key_findings": "24 studies, 852 adolescent pelvic/hip avulsion fractures (mean age 14.4 +/- 1.7 y, 79% male). Sites: ASIS 33.1%, AIIS 30.4% (rectus femoris origin), ischial tuberosity 15.5%, lesser trochanter 13.5%, iliac crest 7.5%. 86.6% managed non-operatively; return to sport in nearly all; persistent pain highest in ischial (10.9-27.3%) and non-operative AIIS (13.8%).",
+  "id": "molina2027-pelvic-avulsion-ma",
+  "sports": [
+   "youth"
+  ],
+  "topics": [
+   "avulsion",
+   "apophysis",
+   "adolescent",
+   "hip"
+  ],
+  "label": "Molina 2027"
+ },
+ {
+  "authors": "Della Villa F, Bengtsson H, Hägglund M, Seil R, Hamrin Senorski E, Ekstrand J, Waldén M.",
+  "year": 2025,
+  "title": "A Higher Thigh Muscle Injury Incidence in Professional Male Soccer Players Returning to Play After Anterior Cruciate Ligament Reconstruction: Analysis of 110 Cases From the UEFA Elite Club Injury Study",
+  "journal": "Am J Sports Med 53(10):2440-2446",
+  "type": "cohort",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/40624968/",
+  "doi": "10.1177/03635465251353213",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 5447,
+  "evidence": "B",
+  "key_findings": "5,447 players, 74 clubs, 2001-2022; 110 ACLR cases. Thigh muscle injury incidence RR 1.6 within 2 years after return vs uninjured players, and RR 2.0 vs the same players before ACL injury. Patellar-tendon graft: quadriceps injury RR 3.5 (95% CI 1.4-8.8) after return vs before.",
+  "id": "dellavilla2025-thigh-injury-after-aclr",
+  "sports": [
+   "soccer"
+  ],
+  "topics": [
+   "quadriceps",
+   "ACL",
+   "muscle injury"
+  ],
+  "label": "Della Villa 2025"
+ },
+ {
+  "authors": "Forsythe B, Hand C, Bohn C, Khazi-Syed D, Chang J, Hand F, Singh H, Savoia A, Spaan J, Giza E, Putukian M, Mandelbaum BR.",
+  "year": 2026,
+  "title": "Quadriceps Injuries in Major League Soccer: A 10-Year Analysis of Injury Rate, Return-to-Play, and Performance Metrics",
+  "journal": "Arthrosc Sports Med Rehabil 8(3):e70022",
+  "type": "cohort",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/42382324/",
+  "doi": "10.1002/ars2.70022",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 1550,
+  "evidence": "B",
+  "key_findings": "MLS 2010-2021, 1,550 players: 7.7% (2010-15) and 6.5% (2016-21) of players had a quadriceps injury per period; mean return 14.4 then 23.0 days. Non-contact injuries took 27.0 days vs 9.6 for contact. Retrospective, level III.",
+  "id": "forsythe2026-quad-mls",
+  "sports": [
+   "soccer"
+  ],
+  "topics": [
+   "quadriceps",
+   "return to play"
+  ],
+  "label": "Forsythe 2026"
+ },
+ {
+  "authors": "Fousekis K, Tsepis E, Poulmedis P, Athanasopoulos S, Vagenas G.",
+  "year": 2011,
+  "title": "Intrinsic risk factors of non-contact quadriceps and hamstring strains in soccer: a prospective study of 100 professional players",
+  "journal": "Br J Sports Med 45(9):709-714",
+  "type": "cohort",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/21119022/",
+  "doi": "10.1136/bjsm.2010.077560",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 100,
+  "evidence": "B",
+  "key_findings": "100 pro players screened preseason; 7 non-contact quadriceps strains. Quadriceps eccentric strength asymmetry (OR 5.01, 95% CI 0.92-27.1) and flexibility asymmetry (OR 4.98, 0.78-31.8), heavier and shorter players trended to higher risk; all CIs very wide (few cases).",
+  "id": "fousekis2011-quad-ham-risk",
+  "sports": [
+   "soccer"
+  ],
+  "topics": [
+   "quadriceps",
+   "hamstring",
+   "asymmetry",
+   "injury risk"
+  ],
+  "label": "Fousekis 2011"
+ },
+ {
+  "authors": "Mendiguchia J, Alentorn-Geli E, Idoate F, Myer GD.",
+  "year": 2013,
+  "title": "Rectus femoris muscle injuries in football: a clinically relevant review of mechanisms of injury, risk factors and preventive strategies",
+  "journal": "Br J Sports Med 47(6):359-366",
+  "type": "narrative review",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/22864009/",
+  "doi": "10.1136/bjsports-2012-091250",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "C",
+  "key_findings": "Narrative review: quadriceps strains are frequent in sports with repetitive kicking and sprinting (all football codes); rectus femoris, being biarticular, is the usual site. Proposes prevention framework (no trial).",
+  "id": "mendiguchia2013-rf-review",
+  "sports": [
+   "soccer",
+   "aussie-rules"
+  ],
+  "topics": [
+   "rectus femoris",
+   "mechanism",
+   "prevention"
+  ],
+  "label": "Mendiguchia 2013"
+ },
+ {
+  "authors": "Magistrali M, Maffiuletti NA, Pedret C, Stefanini L, Marchini A, Mariani F, Minetto MA.",
+  "year": 2026,
+  "title": "Rectus femoris scarring as a marker of greater muscle injury risk in young football players: a prospective observational study",
+  "journal": "Sci Med Footb (online ahead of print) 1-12",
+  "type": "cohort",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/42720151/",
+  "doi": "10.1080/24733938.2026.2726162",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 176,
+  "evidence": "B",
+  "key_findings": "176 academy players (U15 to second team), 262 player-seasons: 24% had an ultrasound rectus femoris scar. Scars went with more muscle injuries, but not after adjusting for age and previous injury (p=0.35). Exploratory.",
+  "id": "magistrali2026-rf-scar-youth",
+  "sports": [
+   "soccer",
+   "youth"
+  ],
+  "topics": [
+   "rectus femoris",
+   "youth",
+   "injury risk"
+  ],
+  "label": "Magistrali 2026"
+ },
+ {
+  "authors": "Moen MH, Tol JL, Weir A, Steunebrink M, De Winter TC.",
+  "year": 2009,
+  "title": "Medial tibial stress syndrome: a critical review",
+  "journal": "Sports Med 39(7):523-546",
+  "type": "narrative review",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/19530750/",
+  "doi": "10.2165/00007256-200939070-00002",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "C",
+  "key_findings": "MTSS incidence 4-35% in military and athletes. Definition: exercise pain on the posteromedial tibial border with palpation pain over >=5 cm. Cause is bone resorption outpacing formation in the tibial cortex (not periostitis). Diagnosis is clinical; imaging of limited value. Risk: foot pronation, female sex (multiple prospective studies), higher BMI, hip ROM, calf girth, previous MTSS. Rest equal to any treatment in 3 RCTs.",
+  "id": "moen2009-mtss-review",
+  "sports": [
+   "general",
+   "middle-distance"
+  ],
+  "topics": [
+   "MTSS",
+   "shin pain",
+   "bone"
+  ],
+  "label": "Moen 2009"
+ },
+ {
+  "authors": "Winters M, Bakker EWP, Moen MH, Barten CC, Teeuwen R, Weir A.",
+  "year": 2018,
+  "title": "Medial tibial stress syndrome can be diagnosed reliably using history and physical examination",
+  "journal": "Br J Sports Med 52(19):1267-1272",
+  "type": "reliability study",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/28179260/",
+  "doi": "10.1136/bjsports-2016-097037",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 46,
+  "evidence": "B",
+  "key_findings": "46 athletes with non-traumatic lower-leg pain, 2 blinded clinicians: MTSS prevalence 74%; inter-rater kappa 0.89. 32% of those with MTSS had a concurrent lower-leg injury.",
+  "id": "winters2018-mtss-diagnosis",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "MTSS",
+   "diagnosis",
+   "reliability"
+  ],
+  "label": "Winters 2018"
+ },
+ {
+  "authors": "Winters M.",
+  "year": 2020,
+  "title": "The diagnosis and management of medial tibial stress syndrome: An evidence update",
+  "journal": "Unfallchirurg 123(Suppl 1):15-19",
+  "type": "narrative review",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/31098646/",
+  "doi": "10.1007/s00113-019-0667-z",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "C",
+  "key_findings": "MTSS is a common overuse injury in running and jumping athletes, defined as exercise-induced pain along the distal posteromedial tibial border with recognisable pain on palpation over 5 cm or more.",
+  "id": "winters2020-mtss-update",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "MTSS",
+   "diagnosis"
+  ],
+  "label": "Winters 2020"
+ },
+ {
+  "authors": "Winters M, Eskes M, Weir A, Moen MH, Backx FJ, Bakker EW.",
+  "year": 2013,
+  "title": "Treatment of medial tibial stress syndrome: a systematic review",
+  "journal": "Sports Med 43(12):1315-1333",
+  "type": "systematic review",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/23979968/",
+  "doi": "10.1007/s40279-013-0087-0",
+  "read": "abstract",
+  "studies_pooled": 11,
+  "participants_pooled": null,
+  "evidence": "A",
+  "key_findings": "11 trials, all at high risk of bias. Lower-leg braces and iontophoresis: no effect when pooled. Stretching and strengthening, compression stockings, braces, laser and electromagnetic fields not proven effective. Shockwave (ESWT) most promising. No treatment recommendable with confidence.",
+  "id": "winters2013-mtss-treatment-sr",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "MTSS",
+   "treatment"
+  ],
+  "label": "Winters 2013"
+ },
+ {
+  "authors": "Moen MH, Holtslag L, Bakker E, Barten C, Weir A, Tol JL, Backx F.",
+  "year": 2012,
+  "title": "The treatment of medial tibial stress syndrome in athletes; a randomized clinical trial",
+  "journal": "Sports Med Arthrosc Rehabil Ther Technol 4:12",
+  "type": "RCT",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/22464032/",
+  "doi": "10.1186/1758-2555-4-12",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 74,
+  "evidence": "B",
+  "key_findings": "74 athletes randomised to a graded running program alone, plus calf stretching/strengthening, or plus a compression stocking. Endpoint: able to run 18 min at high intensity. No difference between groups in time to complete the program; 18.9% dropped out for lack of progress.",
+  "id": "moen2012-mtss-rct",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "MTSS",
+   "return to run",
+   "RCT"
+  ],
+  "label": "Moen 2012a"
+ },
+ {
+  "authors": "Moen MH, Rayer S, Schipper M, Schmikli S, Weir A, Tol JL, Backx FJ.",
+  "year": 2012,
+  "title": "Shockwave treatment for medial tibial stress syndrome in athletes; a prospective controlled study",
+  "journal": "Br J Sports Med 46(4):253-257",
+  "type": "cohort",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/21393260/",
+  "doi": "10.1136/bjsm.2010.081992",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 42,
+  "evidence": "B",
+  "key_findings": "42 athletes, non-randomised: graded running program alone took 91.6 +/- 43.0 days to full recovery (18 min pain-free running at fixed intensity) vs 59.7 +/- 25.8 days with added shockwave.",
+  "id": "moen2012-mtss-eswt",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "MTSS",
+   "return to run",
+   "recovery time"
+  ],
+  "label": "Moen 2012b"
+ },
+ {
+  "authors": "Lopes AD, Hespanhol Júnior LC, Yeung SS, Costa LO.",
+  "year": 2012,
+  "title": "What are the main running-related musculoskeletal injuries? A Systematic Review",
+  "journal": "Sports Med 42(10):891-905",
+  "type": "systematic review",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/22827721/",
+  "doi": "10.1007/bf03262301",
+  "read": "abstract",
+  "studies_pooled": 8,
+  "participants_pooled": 3500,
+  "evidence": "A",
+  "key_findings": "8 studies, 3,500 runners. MTSS was the main running injury: incidence 13.6-20.0%, prevalence 9.5%; then Achilles tendinopathy (incidence 9.1-10.9%) and plantar fasciitis.",
+  "id": "lopes2012-running-injuries-sr",
+  "sports": [
+   "middle-distance",
+   "general"
+  ],
+  "topics": [
+   "running injury",
+   "MTSS",
+   "epidemiology"
+  ],
+  "label": "Lopes 2012"
+ },
+ {
+  "authors": "Plisky MS, Rauh MJ, Heiderscheit B, Underwood FB, Tank RT.",
+  "year": 2007,
+  "title": "Medial tibial stress syndrome in high school cross-country runners: incidence and risk factors",
+  "journal": "J Orthop Sports Phys Ther 37(2):40-47",
+  "type": "cohort",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/17366958/",
+  "doi": "10.2519/jospt.2007.2343",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "B",
+  "key_findings": "High-school cross-country runners, one season: MTSS 2.8 per 1000 athlete-exposures; girls 4.3 vs boys 1.7 (n.s.). Only BMI stayed associated after controlling for orthotic use; navicular drop did not predict MTSS.",
+  "id": "plisky2007-mtss-hs-xc",
+  "sports": [
+   "middle-distance",
+   "youth"
+  ],
+  "topics": [
+   "MTSS",
+   "adolescent",
+   "incidence"
+  ],
+  "label": "Plisky 2007"
+ },
+ {
+  "authors": "Yagi S, Muneta T, Sekiya I.",
+  "year": 2013,
+  "title": "Incidence and risk factors for medial tibial stress syndrome and tibial stress fracture in high school runners",
+  "journal": "Knee Surg Sports Traumatol Arthrosc 21(3):556-563",
+  "type": "cohort",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/22875369/",
+  "doi": "10.1007/s00167-012-2160-x",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 230,
+  "evidence": "B",
+  "key_findings": "230 Japanese high-school runners from age 15 followed 3 years: 102 MTSS and 21 tibial stress fractures. In girls, BMI and hip internal rotation were associated with MTSS; in boys, limited straight-leg raise with stress fracture.",
+  "id": "yagi2013-mtss-hs-runners",
+  "sports": [
+   "middle-distance",
+   "youth"
+  ],
+  "topics": [
+   "MTSS",
+   "adolescent",
+   "stress fracture"
+  ],
+  "label": "Yagi 2013"
+ },
+ {
+  "authors": "Becker J, Nakajima M, Wu WFW.",
+  "year": 2018,
+  "title": "Factors Contributing to Medial Tibial Stress Syndrome in Runners: A Prospective Study",
+  "journal": "Med Sci Sports Exerc 50(10):2092-2100",
+  "type": "cohort",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/29787473/",
+  "doi": "10.1249/mss.0000000000001674",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 24,
+  "evidence": "B",
+  "key_findings": "24 NCAA D1 cross-country runners over 2 years. Those who developed MTSS had weaker hip abductors (ES 1.51), tighter ITB, more contralateral pelvic drop, more medial foot pressure and longer rearfoot eversion; each 1% longer eversion OR 1.38. Small sample.",
+  "id": "becker2018-mtss-prospective",
+  "sports": [
+   "middle-distance"
+  ],
+  "topics": [
+   "MTSS",
+   "hip strength",
+   "running mechanics"
+  ],
+  "label": "Becker 2018"
+ },
+ {
+  "authors": "Mendez-Rebolledo G, Figueroa-Ureta R, Moya-Mura F, Guzmán-Muñoz E, Ramirez-Campillo R, Lloyd RS.",
+  "year": 2021,
+  "title": "The Protective Effect of Neuromuscular Training on the Medial Tibial Stress Syndrome in Youth Female Track-and-Field Athletes: A Clinical Trial and Cohort Study",
+  "journal": "J Sport Rehabil 30(7):1019-1027",
+  "type": "RCT",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/33883301/",
+  "doi": "10.1123/jsr.2020-0376",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 22,
+  "evidence": "B",
+  "key_findings": "22 female track athletes aged about 15; 6-week preseason neuromuscular program (jumps, landings, running, strength, balance, core) vs conventional training. Lower-limb injuries 6.58 vs 17.89 per 1000 h (RR 0.38); MTSS 0.82 vs 5.96 per 1000 h (RR 0.17, 95% CI 0.02-1.12). CMJ and 30 m sprint improved. Very small trial.",
+  "id": "mendezrebolledo2021-nmt-mtss-youth",
+  "sports": [
+   "youth",
+   "sprinting",
+   "middle-distance"
+  ],
+  "topics": [
+   "MTSS",
+   "neuromuscular training",
+   "prevention",
+   "youth"
+  ],
+  "label": "Mendez-Rebolledo 2021"
+ },
+ {
+  "authors": "Lee I, Jeon HG, Ha S, Jeong H, Lee SY.",
+  "year": 2025,
+  "title": "How Medial Tibial Stress Syndrome Is Affected by Alignment, Range of Motion, Strength, and Gait Biomechanics: A Systematic Review and Meta-Analysis",
+  "journal": "J Sport Rehabil 34(2):134-155",
+  "type": "meta-analysis",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/39577407/",
+  "doi": "10.1123/jsr.2024-0031",
+  "read": "abstract",
+  "studies_pooled": 21,
+  "participants_pooled": null,
+  "evidence": "A",
+  "key_findings": "21 studies. MTSS associated with higher foot posture index (SMD 1.23), larger intercondylar interval (0.29), more inversion range (0.37), greater eversion strength (0.37) and more dynamic arch height change when walking (1.05). Some publication bias.",
+  "id": "lee2025-mtss-risk-ma",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "MTSS",
+   "risk factors",
+   "foot posture"
+  ],
+  "label": "Lee 2025"
+ },
+ {
+  "authors": "Mattock JPM, Steele JR, Mickle KJ.",
+  "year": 2021,
+  "title": "Are Leg Muscle, Tendon and Functional Characteristics Associated with Medial Tibial Stress Syndrome? A Systematic Review",
+  "journal": "Sports Med Open 7(1):71",
+  "type": "systematic review",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/34626247/",
+  "doi": "10.1186/s40798-021-00362-2",
+  "read": "abstract",
+  "studies_pooled": 17,
+  "participants_pooled": 1026,
+  "evidence": "A",
+  "key_findings": "17 mostly case-control studies (332 MTSS, 694 controls). Lower lean leg girth and higher peak soleus activity in propulsion most strongly linked to MTSS; people with MTSS also had lower plantarflexor endurance. Cause vs effect unclear.",
+  "id": "mattock2021-mtss-muscle-sr",
+  "sports": [
+   "middle-distance",
+   "general"
+  ],
+  "topics": [
+   "MTSS",
+   "calf",
+   "soleus",
+   "endurance"
+  ],
+  "label": "Mattock 2021"
+ },
+ {
+  "authors": "Newman P, Witchalls J, Waddington G, Adams R.",
+  "year": 2013,
+  "title": "Risk factors associated with medial tibial stress syndrome in runners: a systematic review and meta-analysis",
+  "journal": "Open Access J Sports Med 4:229-241",
+  "type": "meta-analysis",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/24379729/",
+  "doi": "10.2147/oajsm.s39331",
+  "read": "abstract",
+  "studies_pooled": 10,
+  "participants_pooled": null,
+  "evidence": "A",
+  "key_findings": "10 studies in runners. MTSS risk: previous MTSS (RR 3.74), prior orthotic use (RR 2.31), female sex (RR 1.71), fewer years of running (SMD -0.74), higher BMI (SMD 0.24), navicular drop (SMD 0.26; >10 mm RR 1.99), more hip external rotation in males (SMD 0.67). MTSS affects 5-35% of runners.",
+  "id": "newman2013-mtss-risk-ma",
+  "sports": [
+   "middle-distance"
+  ],
+  "topics": [
+   "MTSS",
+   "risk factors"
+  ],
+  "label": "Newman 2013"
+ },
+ {
+  "authors": "Naderi A, Fallah Mohammadi M, Heidaralizadeh A, Moen MH.",
+  "year": 2025,
+  "title": "Effects of Integrating Lower-Leg Exercises Into a Multimodal Therapeutic Approach on Medial Tibial Stress Syndrome Management Among Recreational Runners: A Randomized Controlled Study",
+  "journal": "Orthop J Sports Med 13(2):23259671241311849",
+  "type": "RCT",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/39958697/",
+  "doi": "10.1177/23259671241311849",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 40,
+  "evidence": "B",
+  "key_findings": "40 recreational runners with MTSS (mean 24 y); all had ice massage, orthoses and shockwave; adding lower-leg exercise (stretching, strengthening, sensorimotor, foam roller) improved foot posture and quality of life but not pain or MTSS severity at 6 and 12 weeks.",
+  "id": "naderi2025-mtss-lower-leg-exercise",
+  "sports": [
+   "middle-distance",
+   "general"
+  ],
+  "topics": [
+   "MTSS",
+   "treatment",
+   "strengthening"
+  ],
+  "label": "Naderi 2025"
+ },
+ {
+  "authors": "Smith BE, Selfe J, Thacker D, Hendrick P, Bateman M, Moffatt F, Rathleff MS, Smith TO, Logan P.",
+  "year": 2018,
+  "title": "Incidence and prevalence of patellofemoral pain: A systematic review and meta-analysis",
+  "journal": "PLoS One 13(1):e0190892",
+  "type": "meta-analysis",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/29324820/",
+  "doi": "10.1371/journal.pone.0190892",
+  "read": "abstract",
+  "studies_pooled": 23,
+  "participants_pooled": null,
+  "evidence": "A",
+  "key_findings": "23 studies. Annual prevalence 22.7% (general population) and 28.9% (adolescents). Point prevalence in adolescents 7.2% (95% CI 6.3-8.3); in female adolescent athletes 22.7% (17.4-28.0). Adolescent amateur athletes: incidence 5.1-14.9% over one season.",
+  "id": "smith2018-pfp-incidence-ma",
+  "sports": [
+   "youth",
+   "general"
+  ],
+  "topics": [
+   "patellofemoral pain",
+   "epidemiology",
+   "adolescent"
+  ],
+  "label": "Smith 2018"
+ },
+ {
+  "authors": "Crossley KM, Stefanik JJ, Selfe J, Collins NJ, Davis IS, Powers CM, McConnell J, Vicenzino B, Bazett-Jones DM, Esculier JF, et al.",
+  "year": 2016,
+  "title": "2016 Patellofemoral pain consensus statement from the 4th International Patellofemoral Pain Research Retreat, Manchester. Part 1: Terminology, definitions, clinical examination, natural history, patellofemoral osteoarthritis and patient-reported outcome measures",
+  "journal": "Br J Sports Med 50(14):839-843",
+  "type": "consensus statement",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4975817/",
+  "doi": "10.1136/bjsports-2016-096384",
+  "read": "full text",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "A",
+  "key_findings": "PFP = pain around or behind the patella aggravated by at least one loaded flexed-knee activity (squatting, stairs, running, jumping). No definitive test; pain during a squat is the best available (about 80% of positives have PFP). Adolescent prevalence 7-28%, incidence 9.2%. Single-sport specialisation RR 1.5 vs multisport. PFP often persists for years.",
+  "id": "crossley2016-pfp-consensus-part1",
+  "sports": [
+   "general",
+   "youth"
+  ],
+  "topics": [
+   "patellofemoral pain",
+   "diagnosis",
+   "consensus"
+  ],
+  "label": "Crossley 2016"
+ },
+ {
+  "authors": "Collins NJ, Barton CJ, van Middelkoop M, Callaghan MJ, Rathleff MS, Vicenzino BT, Davis IS, Powers CM, Macri EM, Hart HF, et al.",
+  "year": 2018,
+  "title": "2018 Consensus statement on exercise therapy and physical interventions (orthoses, taping and manual therapy) to treat patellofemoral pain: recommendations from the 5th International Patellofemoral Pain Research Retreat, Gold Coast, Australia, 2017",
+  "journal": "Br J Sports Med 52(18):1170-1178",
+  "type": "consensus statement",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/29925502/",
+  "doi": "10.1136/bjsports-2018-099397",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "A",
+  "key_findings": "41-expert panel: exercise therapy (especially hip-focused plus knee-focused exercise), combined interventions and foot orthoses are recommended for pain/function. Isolated mobilisations and electrophysical agents not recommended. Taping/bracing, dry needling, soft-tissue techniques, blood-flow restriction and gait retraining uncertain.",
+  "id": "collins2018-pfp-exercise-consensus",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "patellofemoral pain",
+   "exercise therapy",
+   "consensus"
+  ],
+  "label": "Collins 2018"
+ },
+ {
+  "authors": "Neal BS, Lack SD, Lankhorst NE, Raye A, Morrissey D, van Middelkoop M.",
+  "year": 2019,
+  "title": "Risk factors for patellofemoral pain: a systematic review and meta-analysis",
+  "journal": "Br J Sports Med 53(5):270-281",
+  "type": "meta-analysis",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/30242107/",
+  "doi": "10.1136/bjsports-2017-098890",
+  "read": "abstract",
+  "studies_pooled": 18,
+  "participants_pooled": 4818,
+  "evidence": "A",
+  "key_findings": "18 prospective studies, 4,818 people, 483 new PFP (10%). Age, height, weight, BMI, body fat and Q angle NOT risk factors. Quadriceps weakness a risk factor in military recruits (SMD -0.69, normalised to BMI). Hip weakness not a risk factor; in adolescents, HIGHER hip abduction strength predicted PFP (SMD 0.71).",
+  "id": "neal2019-pfp-risk-ma",
+  "sports": [
+   "general",
+   "youth"
+  ],
+  "topics": [
+   "patellofemoral pain",
+   "risk factors",
+   "strength"
+  ],
+  "label": "Neal 2019"
+ },
+ {
+  "authors": "Nascimento LR, Teixeira-Salmela LF, Souza RB, Resende RA.",
+  "year": 2018,
+  "title": "Hip and Knee Strengthening Is More Effective Than Knee Strengthening Alone for Reducing Pain and Improving Activity in Individuals With Patellofemoral Pain: A Systematic Review With Meta-analysis",
+  "journal": "J Orthop Sports Phys Ther 48(1):19-31",
+  "type": "meta-analysis",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/29034800/",
+  "doi": "10.2519/jospt.2018.7365",
+  "read": "abstract",
+  "studies_pooled": 14,
+  "participants_pooled": 673,
+  "evidence": "A",
+  "key_findings": "14 trials, 673 participants. Hip + knee strengthening vs no training: pain -3.3/10 (95% CI -5.6 to -1.1), activity SMD 1.4. Hip + knee vs knee alone: pain -1.5/10 (-2.3 to -0.8), activity SMD 0.7; effects lasted beyond the program. No significant change in measured strength.",
+  "id": "nascimento2018-hip-knee-pfp-ma",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "patellofemoral pain",
+   "hip strengthening",
+   "knee strengthening"
+  ],
+  "label": "Nascimento 2018"
+ },
+ {
+  "authors": "Hansen R, Brushøj C, Rathleff MS, Magnusson SP, Henriksen M.",
+  "year": 2023,
+  "title": "Quadriceps or hip exercises for patellofemoral pain? A randomised controlled equivalence trial",
+  "journal": "Br J Sports Med 57(20):1287-1294",
+  "type": "RCT",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/37137673/",
+  "doi": "10.1136/bjsports-2022-106197",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 200,
+  "evidence": "B",
+  "key_findings": "200 adults (mean 27 y, 69% women), 12 weeks quadriceps-focused vs hip-focused exercise: equivalent AKPS change (7.6 vs 7.0 points), though neither reached the minimal important change.",
+  "id": "hansen2023-quad-vs-hip-pfp-rct",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "patellofemoral pain",
+   "exercise",
+   "RCT"
+  ],
+  "label": "Hansen 2023"
+ },
+ {
+  "authors": "Culvenor AG, van Middelkoop M, Macri EM, Crossley KM.",
+  "year": 2020,
+  "title": "Is patellofemoral pain preventable? A systematic review and meta-analysis of randomised controlled trials",
+  "journal": "Br J Sports Med (online) bjsports-2020-102973",
+  "type": "meta-analysis",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/33115705/",
+  "doi": "10.1136/bjsports-2020-102973",
+  "read": "abstract",
+  "studies_pooled": 13,
+  "participants_pooled": null,
+  "evidence": "A",
+  "key_findings": "13 RCTs (mostly military recruits and young athletes). Low certainty: knee braces RR 0.40 and running retraining to run softer RR 0.21 reduced PFP. Multicomponent strengthening/neuromuscular programs RR 0.49 (95% CI 0.18-1.36, not significant; 4 trials, 3,364 people). Foot orthoses RR 0.63 (n.s.). Stretching and intensity-progressed running no effect.",
+  "id": "culvenor2020-pfp-prevention-ma",
+  "sports": [
+   "general",
+   "youth"
+  ],
+  "topics": [
+   "patellofemoral pain",
+   "prevention"
+  ],
+  "label": "Culvenor 2020"
+ },
+ {
+  "authors": "Rathleff MS, Graven-Nielsen T, Hölmich P, Winiarski L, Krommes K, Holden S, Thorborg K.",
+  "year": 2019,
+  "title": "Activity Modification and Load Management of Adolescents With Patellofemoral Pain: A Prospective Intervention Study Including 151 Adolescents",
+  "journal": "Am J Sports Med 47(7):1629-1637",
+  "type": "cohort",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/31095417/",
+  "doi": "10.1177/0363546519843915",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 151,
+  "evidence": "B",
+  "key_findings": "151 adolescents aged 10-14 with PFP, uncontrolled. 12 weeks: activity modification with an activity ladder and pain monitoring (weeks 1-4), home exercise (5-8), return-to-sport guidance (9-12). Success 86% at 12 weeks, 81% at 12 months; hip and knee torque +20-33%; back in sport 68% at 3 months, 81% at 12 months.",
+  "id": "rathleff2019-pfp-activity-modification",
+  "sports": [
+   "youth"
+  ],
+  "topics": [
+   "patellofemoral pain",
+   "adolescent",
+   "load management"
+  ],
+  "label": "Rathleff 2019"
+ },
+ {
+  "authors": "Rathleff MS, Rathleff CR, Olesen JL, Rasmussen S, Roos EM.",
+  "year": 2016,
+  "title": "Is Knee Pain During Adolescence a Self-limiting Condition? Prognosis of Patellofemoral Pain and Other Types of Knee Pain",
+  "journal": "Am J Sports Med 44(5):1165-1171",
+  "type": "cohort",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/26792702/",
+  "doi": "10.1177/0363546515622456",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 2200,
+  "evidence": "B",
+  "key_findings": "Danish cohort of 2,200 adolescents aged 15-19; 504 with knee pain, 153 with PFP. 55.9% still had knee pain 2 years later; PFP RR 1.26 vs other knee pain, and more likely to reduce or stop sport.",
+  "id": "rathleff2016-adolescent-knee-pain-prognosis",
+  "sports": [
+   "youth"
+  ],
+  "topics": [
+   "patellofemoral pain",
+   "adolescent",
+   "prognosis"
+  ],
+  "label": "Rathleff 2016"
+ },
+ {
+  "authors": "Rathleff MS, Roos EM, Olesen JL, Rasmussen S.",
+  "year": 2015,
+  "title": "Exercise during school hours when added to patient education improves outcome for 2 years in adolescent patellofemoral pain: a cluster randomised trial",
+  "journal": "Br J Sports Med 49(6):406-412",
+  "type": "RCT",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/25388552/",
+  "doi": "10.1136/bjsports-2014-093929",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 121,
+  "evidence": "B",
+  "key_findings": "121 adolescents aged 15-19. Education plus supervised exercise 3x/week for 3 months vs education alone: recovery OR 1.73 at 12 months (NNT 11) and OR 2.52 at 24 months (NNT 5). More weekly sessions, better odds of recovery.",
+  "id": "rathleff2015-pfp-school-exercise-rct",
+  "sports": [
+   "youth"
+  ],
+  "topics": [
+   "patellofemoral pain",
+   "adolescent",
+   "exercise therapy"
+  ],
+  "label": "Rathleff 2015"
+ },
+ {
+  "authors": "Myer GD, Ford KR, Barber Foss KD, Goodman A, Ceasar A, Rauh MJ, Divine JG, Hewett TE.",
+  "year": 2010,
+  "title": "The incidence and potential pathomechanics of patellofemoral pain in female athletes",
+  "journal": "Clin Biomech 25(7):700-707",
+  "type": "cohort",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/20466469/",
+  "doi": "10.1016/j.clinbiomech.2010.04.001",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 240,
+  "evidence": "B",
+  "key_findings": "240 middle- and high-school female basketball players: preseason PFP point prevalence 16.3 per 100; new PFP 9.66 per 100 athletes (1.09 per 1000 exposures), all in middle-school players. New cases had larger knee abduction moments at landing.",
+  "id": "myer2010-pfp-female-basketball",
+  "sports": [
+   "basketball",
+   "youth"
+  ],
+  "topics": [
+   "patellofemoral pain",
+   "female",
+   "landing"
+  ],
+  "label": "Myer 2010"
+ },
+ {
+  "authors": "Briani RV, Hoglund L, Waiteman MC, Arın-Bal G, Boling M, Dos Santos Lopes H, et al.",
+  "year": 2026,
+  "title": "Bridging the Gap: A Systematic Evidence and Gap Map of Risk Factors and Preventive Strategies for Patellofemoral Pain",
+  "journal": "J Orthop Sports Phys Ther 56(2):85-97",
+  "type": "systematic review",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41620838/",
+  "doi": "10.2519/jospt.2025.13489",
+  "read": "abstract",
+  "studies_pooled": 36,
+  "participants_pooled": null,
+  "evidence": "A",
+  "key_findings": "36 prospective studies (24 cohorts, 12 RCTs). Research is dominated by biomechanical risk factors; load, behaviour and psychology barely studied. Prevention trials are few, small and mostly moderate-high risk of bias.",
+  "id": "briani2026-pfp-risk-gap-map",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "patellofemoral pain",
+   "prevention",
+   "evidence map"
+  ],
+  "label": "Briani 2026"
+ },
+ {
+  "authors": "IOC REDs consensus authors (Mountjoy M, Stellingwerff T, et al.)",
+  "year": 2023,
+  "title": "International Olympic Committee Relative Energy Deficiency in Sport Clinical Assessment Tool 2 (IOC REDs CAT2)",
+  "journal": "Br J Sports Med 57(17):1068-1072",
+  "type": "guideline",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/37752003/",
+  "doi": "10.1136/bjsports-2023-107549",
+  "read": "full text",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "A",
+  "key_findings": "Three steps: (1) screen (LEAF-Q, LEAM-Q, RST, SEAQ-I, EDE-Q, SCOFF, exercise-dependence scales) at annual health checks and when an athlete shows disordered eating, weight loss/fluctuation, lack of normal growth, recurrent injury/illness, BSI, falling performance or mood change; (2) physician-led severity scoring into green/yellow/orange/red; (3) physician diagnosis. Green: full training. Yellow: treatment and follow-up, full training. Orange: close monitoring (~monthly), some training/competition modified. Red: immediate treatment, usually removal from training and competition. Primary indicators include amenorrhoea 3-11 cycles, low testosterone/T3, high-risk or repeated BSI, low BMD Z-score, a deviation from a junior's growth trajectory, elevated EDE-Q. Hormonal contraception: do not score menstrual items. Read from a copy of the tool PDF (third-party host).",
+  "id": "ioc2023-reds-cat2-tool",
+  "sports": [
+   "general",
+   "youth"
+  ],
+  "topics": [
+   "REDs",
+   "screening",
+   "energy availability"
+  ],
+  "label": "IOC REDs CAT2 2023"
+ },
+ {
+  "authors": "Stellingwerff T, Mountjoy M, McCluskey WT, Ackerman KE, Verhagen E, Heikura IA.",
+  "year": 2023,
+  "title": "Review of the scientific rationale, development and validation of the International Olympic Committee Relative Energy Deficiency in Sport Clinical Assessment Tool: V.2 (IOC REDs CAT2)-by a subgroup of the IOC consensus on REDs",
+  "journal": "Br J Sports Med 57(17):1109-1118",
+  "type": "consensus statement",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/37752002/",
+  "doi": "10.1136/bjsports-2023-106914",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "A",
+  "key_findings": "There is no single validated diagnostic test for REDs. CAT2 uses screening, then weighted primary/secondary indicators for a 4-level traffic-light severity/risk with sport participation guidance, then a physician-led diagnosis and plan with athlete, coach and team.",
+  "id": "stellingwerff2023-reds-cat2-review",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "REDs",
+   "screening",
+   "consensus"
+  ],
+  "label": "Stellingwerff 2023"
+ },
+ {
+  "authors": "Heikura IA, McCluskey WTP, Tsai MC, Johnson L, Murray H, Mountjoy M, Ackerman KE, Fliss M, Stellingwerff T.",
+  "year": 2024,
+  "title": "Application of the IOC Relative Energy Deficiency in Sport (REDs) Clinical Assessment Tool version 2 (CAT2) across 200+ elite athletes",
+  "journal": "Br J Sports Med 59(1):24-35",
+  "type": "cohort",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/39164063/",
+  "doi": "10.1136/bjsports-2024-108121",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 213,
+  "evidence": "B",
+  "key_findings": "143 female and 70 male elite athletes (about 23 y): CAT2 green 55%, yellow 36%, orange 5%, red 4%. Future self-reported BSI over 6-24 months: orange vs green OR 7.71; severe amenorrhoea OR 4.6; males with low sex drive OR 16.0 (very wide CIs).",
+  "id": "heikura2024-cat2-elite",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "REDs",
+   "bone stress injury",
+   "screening"
+  ],
+  "label": "Heikura 2024"
+ },
+ {
+  "authors": "Gallant TL, Ong LF, Wong L, Sparks M, Wilson E, Puglisi JL, Gerriets VA.",
+  "year": 2025,
+  "title": "Low Energy Availability and Relative Energy Deficiency in Sport: A Systematic Review and Meta-analysis",
+  "journal": "Sports Med 55(2):325-339",
+  "type": "meta-analysis",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/39485653/",
+  "doi": "10.1007/s40279-024-02130-0",
+  "read": "abstract",
+  "studies_pooled": 59,
+  "participants_pooled": 6118,
+  "evidence": "A",
+  "key_findings": "59 studies. LEA in 44.7% of 6,118 athletes (44.2% of females, 49.4% of males); 63.0% of 730 athletes at risk of REDs (8 studies). LEA linked to lower run and endurance performance, training response, coordination, concentration, power and agility, and more illness; most studies found impaired bone health and more BSI, mixed results for injury overall.",
+  "id": "gallant2025-lea-prevalence-ma",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "REDs",
+   "low energy availability",
+   "prevalence",
+   "performance"
+  ],
+  "label": "Gallant 2025"
+ },
+ {
+  "authors": "Heikura IA, Uusitalo ALT, Stellingwerff T, Bergland D, Mero AA, Burke LM.",
+  "year": 2018,
+  "title": "Low Energy Availability Is Difficult to Assess but Outcomes Have Large Impact on Bone Injury Rates in Elite Distance Athletes",
+  "journal": "Int J Sport Nutr Exerc Metab 28(4):403-411",
+  "type": "cross-sectional",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/29252050/",
+  "doi": "10.1123/ijsnem.2017-0313",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "B",
+  "key_findings": "National/world-class female and male distance runners and race walkers: 37% of females amenorrhoeic, 40% of males low testosterone. These groups had lower sex hormones, T3 and (females) BMD, and about 4.5-fold more bone injuries. Current reproductive function was a more practical marker than diet/training-diary energy availability.",
+  "id": "heikura2018-lea-distance-athletes",
+  "sports": [
+   "middle-distance"
+  ],
+  "topics": [
+   "REDs",
+   "bone stress injury",
+   "males",
+   "females"
+  ],
+  "label": "Heikura 2018"
+ },
+ {
+  "authors": "Holtzman B, Kelly RK, Saville GH, McCall L, Adelzedah KA, Sarafin SR, Nikam P, et al.",
+  "year": 2024,
+  "title": "Low energy availability surrogates are associated with Relative Energy Deficiency in Sport outcomes in male athletes",
+  "journal": "Br J Sports Med 59(1):48-55",
+  "type": "cross-sectional",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/39461735/",
+  "doi": "10.1136/bjsports-2024-109165",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "B",
+  "key_findings": "Male athletes aged 15-30 at sports clinics: low EA surrogates associated with cardiovascular dysfunction (OR 2.87), psychological illness (OR 3.23), reduced training response (OR 2.64) and endurance performance (OR 2.26), plus lower strength, judgement and coordination.",
+  "id": "holtzman2024-lea-male",
+  "sports": [
+   "general",
+   "youth"
+  ],
+  "topics": [
+   "REDs",
+   "males",
+   "performance"
+  ],
+  "label": "Holtzman 2024"
+ },
+ {
+  "authors": "Ackerman KE, Holtzman B, Cooper KM, Flynn EF, Bruinvels G, Tenforde AS, Popp KL, Simpkin AJ, Parziale AL.",
+  "year": 2019,
+  "title": "Low energy availability surrogates correlate with health and performance consequences of Relative Energy Deficiency in Sport",
+  "journal": "Br J Sports Med 53(10):628-633",
+  "type": "cross-sectional",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/29860237/",
+  "doi": "10.1136/bjsports-2017-098958",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 1000,
+  "evidence": "B",
+  "key_findings": "1,000 female athletes aged 15-30: low EA (by questionnaire) associated with more menstrual dysfunction, poor bone health, metabolic, haematological, psychological, cardiovascular and GI problems, and with decreased training response, judgement, coordination, concentration and endurance performance.",
+  "id": "ackerman2019-lea-female-surrogates",
+  "sports": [
+   "general",
+   "youth"
+  ],
+  "topics": [
+   "REDs",
+   "females",
+   "performance"
+  ],
+  "label": "Ackerman 2019"
+ },
+ {
+  "authors": "Melin A, Tornberg AB, Skouby S, Faber J, Ritz C, Sjödin A, Sundgot-Borgen J.",
+  "year": 2014,
+  "title": "The LEAF questionnaire: a screening tool for the identification of female athletes at risk for the female athlete triad",
+  "journal": "Br J Sports Med 48(7):540-545",
+  "type": "reliability study",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/24563388/",
+  "doi": "10.1136/bjsports-2013-093240",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 84,
+  "evidence": "B",
+  "key_findings": "25-item LEAF-Q (injuries, GI and reproductive function) developed in 84 female athletes aged 18-39 training >=5 times/week: sensitivity 78%, specificity 90% for current low EA and/or menstrual dysfunction and/or low bone health. Not validated in under-18s.",
+  "id": "melin2014-leafq",
+  "sports": [
+   "general",
+   "middle-distance"
+  ],
+  "topics": [
+   "LEAF-Q",
+   "REDs",
+   "screening"
+  ],
+  "label": "Melin 2014"
+ },
+ {
+  "authors": "Rogers MA, Drew MK, Appaneal R, Lovell G, Lundy B, Hughes D, Vlahovich N, Waddington G, Burke LM.",
+  "year": 2021,
+  "title": "The Utility of the Low Energy Availability in Females Questionnaire to Detect Markers Consistent With Low Energy Availability-Related Conditions in a Mixed-Sport Cohort",
+  "journal": "Int J Sport Nutr Exerc Metab 31(5):427-437",
+  "type": "cross-sectional",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/34284349/",
+  "doi": "10.1123/ijsnem.2020-0233",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 75,
+  "evidence": "B",
+  "key_findings": "75 Australian female athletes (18-32 y, mixed sports): 55% scored >=8 on LEAF-Q. Low specificity, so the score cannot label athletes high risk or diagnose LEA; high negative predictive values (76.5-100%) make it useful to rule OUT risk.",
+  "id": "rogers2021-leafq-mixed-sport",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "LEAF-Q",
+   "REDs",
+   "screening"
+  ],
+  "label": "Rogers 2021"
+ },
+ {
+  "authors": "Lundy B, Torstveit MK, Stenqvist TB, Burke LM, Garthe I, Slater GJ, Ritz C, Melin AK.",
+  "year": 2022,
+  "title": "Screening for Low Energy Availability in Male Athletes: Attempted Validation of LEAM-Q",
+  "journal": "Nutrients 14(9):1873",
+  "type": "reliability study",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/35565840/",
+  "doi": "10.3390/nu14091873",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "B",
+  "key_findings": "International male cohort (endurance and weight-sensitive sports). Of candidate items, only low sex drive distinguished low-EA cases from controls and tracked clinical markers; dizziness, illness and fatigue were retained for sensitivity. Internal consistency 0.71.",
+  "id": "lundy2022-leamq",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "LEAM-Q",
+   "REDs",
+   "males",
+   "screening"
+  ],
+  "label": "Lundy 2022"
+ },
+ {
+  "authors": "Melin AK, Areta JL, Heikura IA, Stellingwerff T, Torstveit MK, Hackney AC.",
+  "year": 2024,
+  "title": "Direct and indirect impact of low energy availability on sports performance",
+  "journal": "Scand J Med Sci Sports 34(1):e14327",
+  "type": "narrative review",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/36894187/",
+  "doi": "10.1111/sms.14327",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "C",
+  "key_findings": "Short, supervised periods of moderate LEA can be adaptable; severe or prolonged LEA impairs endocrine, metabolic, immune, cardiovascular and psychological systems, leading to direct (lower strength, endurance) and indirect (poorer training response, more injury) performance losses.",
+  "id": "melin2024-lea-performance",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "REDs",
+   "performance"
+  ],
+  "label": "Melin 2024"
+ },
+ {
+  "authors": "DeJong Lempke AF, Smulligan KL, Desai GA, Hagan KE, Oldham JR, Islam LZ, Whitney KE.",
+  "year": 2026,
+  "title": "Impaired neuromusculoskeletal response to training stimuli associated with low energy availability: a systematic review",
+  "journal": "Br J Sports Med 60(1):55-66",
+  "type": "systematic review",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41087038/",
+  "doi": "10.1136/bjsports-2025-110096",
+  "read": "abstract",
+  "studies_pooled": 21,
+  "participants_pooled": 536,
+  "evidence": "A",
+  "key_findings": "21 studies, 536 people aged >=10 (44% male). With LEA, 10 studies found impaired lean/fat-free mass response (-1 to -5%); 6 found functional/sport-specific impairment (-4 to -10%); strength and other adaptations were impaired. No pooling (heterogeneous). Relevant to strength and rehab programs.",
+  "id": "dejonglempke2026-lea-training-response",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "REDs",
+   "strength training",
+   "adaptation"
+  ],
+  "label": "DeJong Lempke 2026"
+ },
+ {
+  "authors": "Nattiv A, De Souza MJ, Koltun KJ, Misra M, Kussman A, Williams NI, Barrack MT, Kraus E, Joy E, Fredericson M.",
+  "year": 2021,
+  "title": "The Male Athlete Triad-A Consensus Statement From the Female and Male Athlete Triad Coalition Part 1: Definition and Scientific Basis",
+  "journal": "Clin J Sport Med 31(4):335-348",
+  "type": "consensus statement",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/34091537/",
+  "doi": "10.1097/jsm.0000000000000946",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "A",
+  "key_findings": "Male Athlete Triad: low EA (with or without disordered eating), functional hypothalamic hypogonadism, and low BMD/BSI; most common in adolescent and young adult male endurance and weight-class athletes. A more severe energy deficit seems needed to affect male reproductive and bone health than in females.",
+  "id": "nattiv2021-male-triad",
+  "sports": [
+   "general",
+   "middle-distance"
+  ],
+  "topics": [
+   "REDs",
+   "males",
+   "bone"
+  ],
+  "label": "Nattiv 2021"
+ },
+ {
+  "authors": "Whitney KE, DeJong Lempke AF, Stellingwerff T, Burke LM, Holtzman B, et al.",
+  "year": 2025,
+  "title": "Boston Marathon athlete performance outcomes and intra-event medical encounter risk associated with low energy availability indicators",
+  "journal": "Br J Sports Med 59(4):222-230",
+  "type": "cohort",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/39532316/",
+  "doi": "10.1136/bjsports-2024-108181",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 1030,
+  "evidence": "B",
+  "key_findings": "1,030 Boston Marathon runners: LEA indicators in 42.5% of women and 17.6% of men. Those with indicators ran slower (adjusted) and had RR 1.99 for any and 2.86 for a major medical encounter during the race.",
+  "id": "whitney2025-boston-lea",
+  "sports": [
+   "middle-distance"
+  ],
+  "topics": [
+   "REDs",
+   "performance",
+   "running"
+  ],
+  "label": "Whitney 2025"
+ },
+ {
+  "authors": "Desbrow B, McCormack J, Burke LM, Cox GR, Fallon K, Hislop M, Logan R, Marino N, Sawyer SM, Shaw G, Star A, Vidgen H, Leveritt M.",
+  "year": 2014,
+  "title": "Sports Dietitians Australia position statement: sports nutrition for the adolescent athlete",
+  "journal": "Int J Sport Nutr Exerc Metab 24(5):570-584",
+  "type": "position stand",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/24668620/",
+  "doi": "10.1123/ijsnem.2014-0031",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "A",
+  "key_findings": "Adolescent athletes need energy for training plus growth. Advice should reinforce eating for long-term health: regular spread of quality carbohydrate and protein through the day, especially after training; attention to calcium, vitamin D and iron; core foods rather than supplements.",
+  "id": "desbrow2014-sda-adolescent",
+  "sports": [
+   "youth"
+  ],
+  "topics": [
+   "nutrition",
+   "adolescent",
+   "energy"
+  ],
+  "label": "Desbrow 2014"
+ },
+ {
+  "authors": "Łuszczki E, Jagielski P, Bartosiewicz A, Kuchciak M, Dereń K, Stolarczyk A, Pakosz P, Oleksy L.",
+  "year": 2021,
+  "title": "The LEAF questionnaire is a good screening tool for the identification of the Female Athlete Triad/Relative Energy Deficiency in Sport among young football players",
+  "journal": "PeerJ 9:e12118",
+  "type": "cross-sectional",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/34557358/",
+  "doi": "10.7717/peerj.12118",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "C",
+  "key_findings": "Youth female footballers: 64.7% classed at risk by LEAF-Q. At-risk girls ate less (about 1,773 vs 2,054 kcal/day); BMD, body composition and REE did not differ. Girls not meeting energy-intake recommendations were 10x as likely to be in the at-risk group.",
+  "id": "luszczki2021-leafq-youth-football",
+  "sports": [
+   "soccer",
+   "youth"
+  ],
+  "topics": [
+   "LEAF-Q",
+   "REDs",
+   "youth",
+   "female"
+  ],
+  "label": "Łuszczki 2021"
+ },
+ {
+  "authors": "Grygorowicz M, Maksym-Krzesa S, Zakliczyńska H, Ussorowska-Krokosz A, Wiernicka M, Wiernicka M.",
+  "year": 2026,
+  "title": "Exploring the presence of Relative Energy Deficiency in Sport (REDs) risk factors in talented Polish youth female football players: A single-team study using the IOC REDs CAT2 tool",
+  "journal": "J Sci Med Sport (online ahead of print)",
+  "type": "cross-sectional",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/42414137/",
+  "doi": "10.1016/j.jsams.2026.06.012",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 29,
+  "evidence": "C",
+  "key_findings": "29 talented U15-U17 female footballers assessed with CAT2 (incl. DXA and bloods): 44.8% at mild REDs-related risk (yellow); stress-fracture history and disordered-eating attitudes associated with risk. Small, exploratory.",
+  "id": "grygorowicz2026-cat2-youth-football",
+  "sports": [
+   "soccer",
+   "youth"
+  ],
+  "topics": [
+   "REDs",
+   "youth",
+   "female",
+   "CAT2"
+  ],
+  "label": "Grygorowicz 2026"
  }
 ]

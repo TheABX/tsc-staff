@@ -24,9 +24,9 @@ middle distance) and in juniors.
 - [x] growth-related-injury-risk (PHV, load in a spurt) — 2026-12-19, 20 sources
 
 ## Next round
-- [ ] hip-flexor-quad-strain (kicking)
-- [ ] medial-tibial-stress-syndrome
-- [ ] patellofemoral-pain
+- [x] hip-flexor-quad-strain (kicking) — 2026-12-19, 18 sources
+- [x] medial-tibial-stress-syndrome — 2026-12-19, 23 sources
+- [x] patellofemoral-pain — 2026-12-19, 16 sources
 - [ ] low-back-pain-adolescent-athletes (non-specific)
 - [ ] wrist-and-elbow-overuse (tennis, cricket)
-- [ ] reds-low-energy-availability
+- [x] reds-low-energy-availability — 2026-12-19, 20 sources

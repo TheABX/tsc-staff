@@ -99,3 +99,10 @@ Card: [Growth check](/philosophy/library/tests/growth), [Growth-related injury r
 - Fast bowlers with a lumbar stress fracture: Cricket Australia waits for MRI-proven healing (usually 4–6 months). The bowling log and CA limits matter more than any gym test. [Lumbar stress fracture](/philosophy/library/injuries/lumbar-stress-fracture-fast-bowlers)
 - Runners' bone stress injuries: return time depends on the site (posteromedial tibia about 44 days; femoral neck 107; navicular 127). Low-energy (REDs/Triad) risk scores predict injury in both sexes. [Bone stress](/philosophy/library/injuries/bone-stress-injury-runners)
 - Refer: any back pain in a junior fast bowler; lasting back pain in any junior; shoulder pain in throwers aged 11–15; sudden knee pain after a jump in a junior.
+
+## 9. Added 2026-12-21 (scheduled run 1)
+- **Quad strain (kicking):** 91% of AFL quad strains are rectus femoris, mostly the kicking leg, clustered in pre-season; 70% of re-injuries come within 6 months. Grade long-kicking volume in pre-season and after return; add long-length quad work. Sudden front-of-hip pain at 12–17 years may be an avulsion: refer. [Hip flexor / quad strain](/philosophy/library/injuries/hip-flexor-quad-strain)
+- **Shin splints (MTSS):** previous MTSS, being female and few years of running are the risk factors; neuromuscular training prevents it. Pain at one spot on the bone: refer to rule out a stress fracture. [MTSS](/philosophy/library/injuries/medial-tibial-stress-syndrome)
+- **Patellofemoral pain:** about 23% of female adolescent athletes at any time. Hip plus knee strengthening beats knee alone; for 10–14-year-olds cut load for 4 weeks before strengthening. [Patellofemoral pain](/philosophy/library/injuries/patellofemoral-pain)
+- **REDs:** about 45% of athletes have low energy availability, males included. A junior falling off their growth curve is a primary indicator, so the 3-monthly growth checks and stalling IMTP/CMJ trends are TSP's best early signals. Refer rather than run LEAF-Q with under-18s (not validated there). [REDs](/philosophy/library/injuries/reds-low-energy-availability)
+
