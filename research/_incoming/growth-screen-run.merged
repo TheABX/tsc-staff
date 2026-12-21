@@ -1,0 +1,637 @@
+[
+ {
+  "authors": "Kemper GL, van der Sluis A, Brink MS, Visscher C, Frencken WG, Elferink-Gemser MT",
+  "year": 2015,
+  "title": "Anthropometric Injury Risk Factors in Elite-standard Youth Soccer",
+  "journal": "International Journal of Sports Medicine 36(13):1112-1117",
+  "type": "cohort",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/26258817/",
+  "doi": "10.1055/s-0035-1555778",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 101,
+  "evidence": "B",
+  "key_findings": "101 elite youth male soccer players aged 11-19, height and mass measured monthly for one season. Growth of 0.6 cm or more per month (about 7.2 cm/yr) raised injury odds (OR 1.63, 95% CI 1.06-2.52); so did a BMI rise of 0.3 kg/m2 or more per month (OR 1.61) and low body fat (OR 1.81). This is the origin of the 7.2 cm/yr (0.6 cm/month) growth-rate flag. Boys only.",
+  "id": "kemper2015-growth-injury-soccer",
+  "sports": [
+   "soccer",
+   "youth"
+  ],
+  "topics": [
+   "growth",
+   "maturation",
+   "injury risk",
+   "junior"
+  ],
+  "label": "Kemper 2015"
+ },
+ {
+  "authors": "Malina RM, Martinho DV, Oliveira T, Celis-Moreno JM, Figueiredo AJ, Seabra A, Konarski JM, Cumming SP, Coelho-e-Silva MJ",
+  "year": 2025,
+  "title": "Estimated annual increments in stature and weight among soccer players 11-18 years",
+  "journal": "Biology of Sport 42(2):151-160",
+  "type": "cohort",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11963133/",
+  "doi": "10.5114/biolsport.2025.144294",
+  "read": "full text",
+  "studies_pooled": null,
+  "participants_pooled": 159,
+  "evidence": "B",
+  "key_findings": "Mixed-longitudinal Portuguese male soccer players (87 U13, 72 U15; 409 annual increments). Intra-observer TEM for height 0.27 cm, mass 0.47 kg. Peak annual height increment: mean 7.4 cm/yr, median 7.2 cm/yr at about 13 y; largest individual 15.6 cm/yr. Increments matched the general population. Short-interval increments are affected by measurement error and seasonal variation and are poorly correlated with long-term velocity; height after intense training can be lower than after rest; authors recommend annual increments to remove the seasonal effect.",
+  "id": "malina2025-annual-height-increments",
+  "sports": [
+   "soccer",
+   "youth"
+  ],
+  "topics": [
+   "growth",
+   "growth velocity",
+   "measurement error",
+   "junior"
+  ],
+  "label": "Malina 2025"
+ },
+ {
+  "authors": "Malina RM, Coelho-e-Silva MJ, Martinho DV, Sousa-e-Silva P, Figueiredo AJ, Cumming SP, Kralik M, Koziel SM",
+  "year": 2021,
+  "title": "Observed and predicted ages at peak height velocity in soccer players",
+  "journal": "PLoS One 16(7):e0254659",
+  "type": "cohort",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8312932/",
+  "doi": "10.1371/journal.pone.0254659",
+  "read": "full text",
+  "studies_pooled": null,
+  "participants_pooled": 58,
+  "evidence": "B",
+  "key_findings": "58 U13 club soccer boys measured annually (single observer; TEM height 0.27 cm, sitting height 0.31 cm, mass 0.47 kg), age at PHV from SITAR. Predicted maturity offset rose with the age at prediction; predicted ages at PHV were later than observed in early maturers and earlier than observed in late maturers, and later than observed on average in on-time maturers; large intra-individual variation. Questions maturity offset as a valid indicator of maturity timing or status.",
+  "id": "malina2021-predicted-aphv-soccer",
+  "sports": [
+   "soccer",
+   "youth"
+  ],
+  "topics": [
+   "maturation",
+   "maturity offset",
+   "PHV",
+   "measurement error",
+   "junior"
+  ],
+  "label": "Malina 2021"
+ },
+ {
+  "authors": "Mirwald RL, Baxter-Jones AD, Bailey DA, Beunen GP",
+  "year": 2002,
+  "title": "An assessment of maturity from anthropometric measurements",
+  "journal": "Medicine and Science in Sports and Exercise 34(4):689-694",
+  "type": "cohort",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/11932580/",
+  "doi": "10.1097/00005768-200204000-00020",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 152,
+  "evidence": "B",
+  "key_findings": "Sex-specific equations predicting years from PHV (maturity offset) from age, height, sitting height, leg length and mass, built on 152 Canadian children aged 8-16 and cross-validated in Canadian and Flemish samples. R2 0.92 boys, 0.91 girls; SEE 0.49 and 0.50 y. Mean error in validation samples 0.24 (SD 0.65) y boys and 0.001 (SD 0.68) y girls. Authors advise treating offset as a category, not a continuous value.",
+  "id": "mirwald2002-maturity-offset",
+  "sports": [
+   "youth"
+  ],
+  "topics": [
+   "maturation",
+   "maturity offset",
+   "PHV",
+   "junior"
+  ],
+  "label": "Mirwald 2002"
+ },
+ {
+  "authors": "Moore SA, McKay HA, Macdonald H, Nettlefold L, Baxter-Jones AD, Cameron N, Brasher PM",
+  "year": 2015,
+  "title": "Enhancing a Somatic Maturity Prediction Model",
+  "journal": "Medicine and Science in Sports and Exercise 47(8):1755-1764",
+  "type": "cohort",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/25423445/",
+  "doi": "10.1249/MSS.0000000000000588",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 302,
+  "evidence": "B",
+  "key_findings": "Refit of the Mirwald equations (original equations overfitted). New models: boys age x sitting height (R2 0.91, SEE 0.51 y), girls age x height (R2 0.90, SEE 0.52 y), plus an age x height alternative for boys. External calibration RMSE 0.85-0.89 y (boys) and 0.65-0.70 y (girls). Equations as reproduced by Koziel 2018: girls -7.709133 + 0.0042232 x (age x height); boys -8.128741 + 0.0070346 x (age x sitting height); boys alternative -7.999994 + 0.0036124 x (age x height).",
+  "id": "moore2015-maturity-offset",
+  "sports": [
+   "youth"
+  ],
+  "topics": [
+   "maturation",
+   "maturity offset",
+   "PHV",
+   "junior"
+  ],
+  "label": "Moore 2015"
+ },
+ {
+  "authors": "Khamis HJ, Roche AF",
+  "year": 1994,
+  "title": "Predicting adult stature without using skeletal age: the Khamis-Roche method",
+  "journal": "Pediatrics 94(4 Pt 1):504-507",
+  "type": "cohort",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/7936860/",
+  "doi": "10.1542/peds.94.4.504",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 433,
+  "evidence": "B",
+  "key_findings": "Predicts adult stature from the child's age, height, mass and mid-parent height (no skeletal age), developed on Fels Longitudinal Study data (223 boys, 210 girls, white American). Errors only slightly larger than the Roche-Wainer-Thissen method that uses skeletal age. Applicability limited to white American children without growth-altering conditions. The abstract gives no error values in cm.",
+  "id": "khamis1994-adult-height-prediction",
+  "sports": [
+   "youth"
+  ],
+  "topics": [
+   "maturation",
+   "predicted adult height",
+   "%PAH",
+   "junior"
+  ],
+  "label": "Khamis 1994"
+ },
+ {
+  "authors": "Laukhardt F, Engeroff T, Schneider S, Haser C, Niederer D, Groneberg D, Banzer W",
+  "year": 2026,
+  "title": "Associations between maturation assessment methods and growth-related injury occurrence in a German Bundesliga youth football academy",
+  "journal": "Scientific Reports 16(1):27686",
+  "type": "cohort",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13542068/",
+  "doi": "10.1038/s41598-026-69051-y",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 205,
+  "evidence": "B",
+  "key_findings": "205 U9-U16 academy boys, 619 quarterly assessments over one year; nine maturity methods (Mirwald, Moore, Fransen, Khamis-Roche %PAH 85-96% or 88-96%, ultrasound bone age). Only the ultrasound-defined PHV period was associated with growth-related injury (lower odds pre- and post-PHV vs PHV: OR 0.33 and 0.17). Most methods showed higher odds of non-contact injury with advancing maturity. Single academy, no exposure data; preliminary.",
+  "id": "laukhardt2026-maturity-methods-injury",
+  "sports": [
+   "soccer",
+   "youth"
+  ],
+  "topics": [
+   "maturation",
+   "maturity offset",
+   "%PAH",
+   "injury risk",
+   "junior"
+  ],
+  "label": "Laukhardt 2026"
+ },
+ {
+  "authors": "Ulijaszek SJ, Kerr DA",
+  "year": 1999,
+  "title": "Anthropometric measurement error and the assessment of nutritional status",
+  "journal": "British Journal of Nutrition 82(3):165-177",
+  "type": "narrative review",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/10655963/",
+  "doi": "10.1017/S0007114599001348",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "C",
+  "key_findings": "Review of anthropometric measurement error. Technical error of measurement (TEM), %TEM, coefficient of reliability R and ICC describe imprecision; aim for R > 0.95. Height and mass are the most precise measures. TEM is age dependent. Measurement error can be used to judge whether a change within an individual over time is larger than imprecision.",
+  "id": "ulijaszek1999-anthropometric-error",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "measurement error",
+   "anthropometry",
+   "reliability",
+   "growth"
+  ],
+  "label": "Ulijaszek 1999"
+ },
+ {
+  "authors": "Bonazza NA, Smuin D, Onks CA, Silvis ML, Dhawan A",
+  "year": 2017,
+  "title": "Reliability, Validity, and Injury Predictive Value of the Functional Movement Screen: A Systematic Review and Meta-analysis",
+  "journal": "American Journal of Sports Medicine 45(3):725-732",
+  "type": "meta-analysis",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/27159297/",
+  "doi": "10.1177/0363546516641937",
+  "read": "abstract",
+  "studies_pooled": 20,
+  "participants_pooled": null,
+  "evidence": "A",
+  "key_findings": "11 reliability, 5 validity and 9 injury studies (6 and 9 pooled). FMS composite ICC 0.81 intrarater (95% CI 0.69-0.92) and 0.81 interrater (0.70-0.92). Score of 14 or less: injury OR 2.74 (1.70-4.43). Significant concerns about internal and external validity.",
+  "id": "bonazza2017-fms-meta",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "movement screen",
+   "FMS",
+   "reliability",
+   "injury risk"
+  ],
+  "label": "Bonazza 2017"
+ },
+ {
+  "authors": "Moran RW, Schneiders AG, Mason J, Sullivan SJ",
+  "year": 2017,
+  "title": "Do Functional Movement Screen (FMS) composite scores predict subsequent injury? A systematic review with meta-analysis",
+  "journal": "British Journal of Sports Medicine 51(23):1661-1669",
+  "type": "meta-analysis",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/28360142/",
+  "doi": "10.1136/bjsports-2016-096938",
+  "read": "abstract",
+  "studies_pooled": 24,
+  "participants_pooled": null,
+  "evidence": "A",
+  "key_findings": "24 prospective cohorts. In male military personnel, strong evidence of only a small association between FMS score of 14 or less and injury (pooled RR 1.47, 95% CI 1.22-1.77). Moderate evidence against using the FMS composite to predict injury in soccer; limited or conflicting evidence elsewhere. Conclusion: does not support use as an injury prediction tool.",
+  "id": "moran2017-fms-injury-meta",
+  "sports": [
+   "general",
+   "soccer"
+  ],
+  "topics": [
+   "movement screen",
+   "FMS",
+   "injury risk",
+   "screening"
+  ],
+  "label": "Moran 2017c"
+ },
+ {
+  "authors": "Moore E, Chalmers S, Milanese S, Fuller JT",
+  "year": 2019,
+  "title": "Factors Influencing the Relationship Between the Functional Movement Screen and Injury Risk in Sporting Populations: A Systematic Review and Meta-analysis",
+  "journal": "Sports Medicine 49(9):1449-1463",
+  "type": "meta-analysis",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/31104227/",
+  "doi": "10.1007/s40279-019-01126-5",
+  "read": "abstract",
+  "studies_pooled": 29,
+  "participants_pooled": null,
+  "evidence": "A",
+  "key_findings": "29 studies (composite score). FMS composite not associated with injury in junior athletes (OR 1.03, 0.67-1.59) but was in seniors (OR 1.80, 1.17-2.78); asymmetry also weaker in juniors (OR 1.21, NS) than seniors (OR 1.78). Pain during the FMS: juniors OR 1.71 (1.16-2.50). Specificity higher than sensitivity; effects small except rugby, ice hockey and American football.",
+  "id": "moore2019-fms-injury-meta",
+  "sports": [
+   "general",
+   "youth"
+  ],
+  "topics": [
+   "movement screen",
+   "FMS",
+   "injury risk",
+   "junior"
+  ],
+  "label": "Moore 2019"
+ },
+ {
+  "authors": "Dorrel BS, Long T, Shaffer S, Myer GD",
+  "year": 2015,
+  "title": "Evaluation of the Functional Movement Screen as an Injury Prediction Tool Among Active Adult Populations: A Systematic Review and Meta-analysis",
+  "journal": "Sports Health 7(6):532-537",
+  "type": "meta-analysis",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4622382/",
+  "doi": "10.1177/1941738115607445",
+  "read": "abstract",
+  "studies_pooled": 7,
+  "participants_pooled": null,
+  "evidence": "A",
+  "key_findings": "7 studies in active adults. FMS sensitivity 24.7%, specificity 85.7%, PPV 42.8%, NPV 72.5%, AUC 0.587 (LR+ 1.7, LR- 0.87). Findings do not support the predictive validity of the FMS.",
+  "id": "dorrel2015-fms-prediction-meta",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "movement screen",
+   "FMS",
+   "injury risk"
+  ],
+  "label": "Dorrel 2015"
+ },
+ {
+  "authors": "Teyhen DS, Shaffer SW, Lorenson CL, Halfpap JP, Donofry DF, Walker MJ, Dugan JL, Childs JD",
+  "year": 2012,
+  "title": "The Functional Movement Screen: a reliability study",
+  "journal": "Journal of Orthopaedic and Sports Physical Therapy 42(6):530-540",
+  "type": "reliability study",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/22585621/",
+  "doi": "10.2519/jospt.2012.3838",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 64,
+  "evidence": "B",
+  "key_findings": "64 active-duty service members (25 y), novice raters. FMS composite (0-21) ICC 0.76 intrarater over 48-72 h and 0.74 interrater; MDC95 2.1 points (interrater) and 2.5 points (intrarater). Component agreement weighted kappa 0.45-0.82.",
+  "id": "teyhen2012-fms-reliability",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "movement screen",
+   "FMS",
+   "reliability",
+   "MDC"
+  ],
+  "label": "Teyhen 2012"
+ },
+ {
+  "authors": "Rogers SA, Hassmen P, Roberts AH, Alcock A, Gilleard WL, Warmenhoven JS",
+  "year": 2019,
+  "title": "Development and Reliability of an Athlete Introductory Movement Screen for Use in Emerging Junior Athletes",
+  "journal": "Pediatric Exercise Science 31(4):448-457",
+  "type": "reliability study",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/30982436/",
+  "doi": "10.1123/pes.2018-0244",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 28,
+  "evidence": "B",
+  "key_findings": "4-task screen (overhead squat, lunge, push-up, prone brace with shoulder touches), 3-point scale, 8 filmed reps, scored from video. 28 mixed-sport juniors (15.7 y). Sum score intrarater ICC 0.97 (CV 2.8%), interrater ICC 0.88 (CV 5.6%); per-movement agreement kappa 0.31-0.89. 7-day and 6-month test-retest CV 10% or less for sum scores.",
+  "id": "rogers2019-aims-junior-screen",
+  "sports": [
+   "general",
+   "youth"
+  ],
+  "topics": [
+   "movement screen",
+   "reliability",
+   "junior",
+   "overhead squat",
+   "lunge"
+  ],
+  "label": "Rogers 2019"
+ },
+ {
+  "authors": "Ressman J, Grooten WJA, Rasmussen Barr E",
+  "year": 2019,
+  "title": "Visual assessment of movement quality in the single leg squat test: a review and meta-analysis of inter-rater and intrarater reliability",
+  "journal": "BMJ Open Sport and Exercise Medicine 5(1):e000541",
+  "type": "meta-analysis",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6579566/",
+  "doi": "10.1136/bmjsem-2019-000541",
+  "read": "abstract",
+  "studies_pooled": 31,
+  "participants_pooled": null,
+  "evidence": "A",
+  "key_findings": "31 studies of visually rated single-leg squat (incl. step-down tests). Pooled interrater ICC/kappa 0.58 (95% CI 0.50-0.65, moderate) and intrarater 0.68 (0.60-0.74, substantial); range 0.00-0.95. Scales with 3 points or fewer gave higher interrater agreement. Most studies had methodological bias.",
+  "id": "ressman2019-sls-reliability-meta",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "movement screen",
+   "single-leg squat",
+   "reliability"
+  ],
+  "label": "Ressman 2019"
+ },
+ {
+  "authors": "Crossley KM, Zhang WJ, Schache AG, Bryant A, Cowan SM",
+  "year": 2011,
+  "title": "Performance on the single-leg squat task indicates hip abductor muscle function",
+  "journal": "American Journal of Sports Medicine 39(4):866-873",
+  "type": "reliability study",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/21335344/",
+  "doi": "10.1177/0363546510395456",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 34,
+  "evidence": "B",
+  "key_findings": "34 healthy adults (24 y). Clinicians rated single-leg squat as good/fair/poor against a consensus panel: agreement 73-87% (kappa 0.60-0.80); intrarater kappa 0.61-0.80. Good performers had earlier gluteus medius onset and greater hip abduction torque (+0.47 N.m/BW) than poor performers.",
+  "id": "crossley2011-single-leg-squat",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "movement screen",
+   "single-leg squat",
+   "reliability",
+   "hip"
+  ],
+  "label": "Crossley 2011"
+ },
+ {
+  "authors": "Gomes DA, da Costa GV, Martins EC, Silva DO, Haupenthal A, Ruschel C, de Castro MP, Fontana HB",
+  "year": 2023,
+  "title": "Are visual assessments of the single-leg squat valid to be used in clinical practice? A systematic review of measurement properties based on the COSMIN guideline",
+  "journal": "Physical Therapy in Sport 63:118-125",
+  "type": "systematic review",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/37549590/",
+  "doi": "10.1016/j.ptsp.2023.07.009",
+  "read": "abstract",
+  "studies_pooled": 10,
+  "participants_pooled": null,
+  "evidence": "A",
+  "key_findings": "10 studies of three visual single-leg squat scales (Crossley, Whatman, medial knee displacement). Very low to moderate certainty that they have insufficient discriminative validity for surrogate outcomes and groups; only the Crossley scale had (very low certainty) sufficient discriminative validity for patient outcomes; no convergent validity data. Use with caution.",
+  "id": "gomes2023-sls-validity-sr",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "movement screen",
+   "single-leg squat",
+   "validity"
+  ],
+  "label": "Gomes 2023"
+ },
+ {
+  "authors": "Dobbs IJ, Oliver JL, Wong MA, Moore IS, Myer GD, Lloyd RS",
+  "year": 2021,
+  "title": "Effects of a 4-Week Neuromuscular Training Program on Movement Competency During the Back-Squat Assessment in Pre- and Post-Peak Height Velocity Male Athletes",
+  "journal": "Journal of Strength and Conditioning Research 35(10):2698-2705",
+  "type": "RCT",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9641668/",
+  "doi": "10.1519/JSC.0000000000003210",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 48,
+  "evidence": "B",
+  "key_findings": "26 pre-PHV and 22 post-PHV boys. Back-squat assessment intrarater ICC 0.81 or more pre-PHV (with systematic bias between sessions 1-2) and 0.97 or more post-PHV; criterion kappa 0.31+ pre-PHV vs 0.62+ post-PHV. Twice-weekly 4-week neuromuscular training improved total fault score (pre-PHV 5.0 to 3.0, ES 0.68; post-PHV 2.0 to 1.0, ES 0.82); controls unchanged. Hip position improved most.",
+  "id": "dobbs2021-back-squat-assessment-youth",
+  "sports": [
+   "general",
+   "youth"
+  ],
+  "topics": [
+   "movement screen",
+   "squat",
+   "reliability",
+   "maturation",
+   "neuromuscular training",
+   "junior"
+  ],
+  "label": "Dobbs 2021"
+ },
+ {
+  "authors": "Bebich-Philip MD, Thornton AL, Reid SL, Wright KE, Furzer BJ",
+  "year": 2016,
+  "title": "Adaptation of the Resistance Training Skills Battery for Use in Children Across the Motor Proficiency Spectrum",
+  "journal": "Pediatric Exercise Science 28(3):473-480",
+  "type": "reliability study",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/27046935/",
+  "doi": "10.1123/pes.2015-0216",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 20,
+  "evidence": "B",
+  "key_findings": "Resistance Training Skills Battery for Children (6 skills), 20 children aged about 8. Interrater ICC 0.92 for the total quotient (0.82-0.94 per skill) across 3 trained raters of varied experience; intrarater ICC 0.97 (0.87-0.95 per skill).",
+  "id": "bebichphilip2016-rtsb-children",
+  "sports": [
+   "general",
+   "youth"
+  ],
+  "topics": [
+   "movement screen",
+   "movement competency",
+   "reliability",
+   "junior"
+  ],
+  "label": "Bebich-Philip 2016"
+ },
+ {
+  "authors": "Lloyd RS, Oliver JL, Radnor JM, Rhodes BC, Faigenbaum AD, Myer GD",
+  "year": 2015,
+  "title": "Relationships between functional movement screen scores, maturation and physical performance in young soccer players",
+  "journal": "Journal of Sports Sciences 33(1):11-19",
+  "type": "cross-sectional",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/24857046/",
+  "doi": "10.1080/02640414.2014.918642",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 30,
+  "evidence": "C",
+  "key_findings": "30 boys aged 11-16. Deep overhead squat, in-line lunge, active straight leg raise and rotary stability correlated with all performance tests. In-line lunge explained most variance in reactive strength index (adj R2 47%) and reactive agility (38%); maturation was the strongest predictor of squat jump (46%).",
+  "id": "lloyd2015-fms-maturation-soccer",
+  "sports": [
+   "soccer",
+   "youth"
+  ],
+  "topics": [
+   "movement screen",
+   "FMS",
+   "maturation",
+   "junior"
+  ],
+  "label": "Lloyd 2015c"
+ },
+ {
+  "authors": "Hopkins WG, Schabort EJ, Hawley JA",
+  "year": 2001,
+  "title": "Reliability of power in physical performance tests",
+  "journal": "Sports Medicine 31(3):211-234",
+  "type": "meta-analysis",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/11286357/",
+  "doi": "10.2165/00007256-200131030-00005",
+  "read": "abstract",
+  "studies_pooled": 101,
+  "participants_pooled": null,
+  "evidence": "A",
+  "key_findings": "Meta-analysis of 101 reliability studies in healthy adults. CV of mean power in constant-power tests lasting 1 min to 3 h: 0.9-2.0%; field sprint about 0.9%; jumps about 2.0%. CVs 1.3x larger in non-athletes and 1.4x in female vs male non-athletes. CV between the first two trials was 1.3x that of later trials, and performance improved 1.2% from trial 1 to 2 (0.2% after), so a practice trial matters.",
+  "id": "hopkins2001-reliability-performance-tests",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "reliability",
+   "testing",
+   "time trial",
+   "familiarisation"
+  ],
+  "label": "Hopkins 2001"
+ },
+ {
+  "authors": "Laursen PB, Francis GT, Abbiss CR, Newton MJ, Nosaka K",
+  "year": 2007,
+  "title": "Reliability of time-to-exhaustion versus time-trial running tests in runners",
+  "journal": "Medicine and Science in Sports and Exercise 39(8):1374-1379",
+  "type": "reliability study",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/17762371/",
+  "doi": "10.1249/mss.0b013e31806010f5",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 8,
+  "evidence": "B",
+  "key_findings": "8 endurance-trained male runners, treadmill, after familiarisation. Typical error (CV) 3.3% for a 1500 m time trial and 2.0% for 5 km, vs 13.2% and 15.1% for matched time-to-exhaustion tests. Time trials are far more reliable than time-to-exhaustion tests.",
+  "id": "laursen2007-time-trial-reliability",
+  "sports": [
+   "middle-distance"
+  ],
+  "topics": [
+   "reliability",
+   "time trial",
+   "running"
+  ],
+  "label": "Laursen 2007"
+ },
+ {
+  "authors": "Brandt T, Ebel C, Lebahn C, Schmidt A",
+  "year": 2025,
+  "title": "Acute physiological responses and performance determinants in Hyrox - a new running-focused high intensity functional fitness trend",
+  "journal": "Frontiers in Physiology 16:1519240",
+  "type": "cross-sectional",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11994925/",
+  "doi": "10.3389/fphys.2025.1519240",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 11,
+  "evidence": "C",
+  "key_findings": "11 recreational Hyrox athletes, simulated Open race: median 86.5 min, of which runs 51.2 min and stations 32.8 min. Faster finish correlated with higher VO2max, more endurance training volume and lower body fat. Most of the race at hard to very hard heart rates; highest lactate and RPE at wall balls.",
+  "id": "brandt2025-hyrox-determinants",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "Hyrox",
+   "aerobic",
+   "running",
+   "VO2max"
+  ],
+  "label": "Brandt 2025"
+ },
+ {
+  "authors": "Rappelt L, Wiedenmann T, Held S, Heinke L, Micke F, Wicker P, Donath L",
+  "year": 2026,
+  "title": "Longitudinal performance development in PRO and ELITE HYROX competitions across the first seven competitive seasons",
+  "journal": "Frontiers in Physiology 17:1847569",
+  "type": "cohort",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13409289/",
+  "doi": "10.3389/fphys.2026.1847569",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 39696,
+  "evidence": "B",
+  "key_findings": "Public race results (11,842 female, 27,854 male PRO/ELITE results, 2018/19-2024/25). Running consistently made up about 50% of total race time and its ranking matched overall ranking closely; Top-100 improvements (about 13 min men, 17 min women) came largely from faster running (about 8 and 10 min). Strength stations cost slower athletes disproportionately more time. ELITE median 57:17 (men) and 63:22 (women) in 2024/25.",
+  "id": "rappelt2026-hyrox-performance-trends",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "Hyrox",
+   "running",
+   "performance"
+  ],
+  "label": "Rappelt 2026"
+ },
+ {
+  "authors": "Gutierrez-Hellin J, Alonso-Dominguez S, Gil-Cabrera J, Arazola-Lopez D, Sainz-Perez M, Larnaudie-Faura C, et al.",
+  "year": 2027,
+  "title": "Relative Running Intensity and Pacing During an Official HYROX PRO MEN Competition: The HYScience Study",
+  "journal": "International Journal of Sports Physiology and Performance 22(1):46-53",
+  "type": "cohort",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/42697540/",
+  "doi": "10.1123/ijspp.2026-0098",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 24,
+  "evidence": "B",
+  "key_findings": "24 PRO men (race 69:58 +/- 5:05). Lab: VO2max 51.6 mL/kg/min, VT2 16.4 km/h, vVO2max 18.1 km/h. Race run speed fell from 16.1 km/h (run 1) to 13.6 km/h (run 8); mean across runs plus Roxzone 76% of vVO2max and 84% of VT2. Sustaining a higher relative intensity went with shorter running time.",
+  "id": "gutierrezhellin2027-hyrox-run-pacing",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "Hyrox",
+   "running",
+   "pacing",
+   "MAS"
+  ],
+  "label": "Gutierrez-Hellin 2027"
+ }
+]

@@ -1,0 +1,561 @@
+[
+ {
+  "authors": "Rathleff MS, Winiarski L, Krommes K, Graven-Nielsen T, Hölmich P, Olesen JL, Holden S, Thorborg K",
+  "year": 2020,
+  "title": "Activity Modification and Knee Strengthening for Osgood-Schlatter Disease: A Prospective Cohort Study",
+  "journal": "Orthopaedic Journal of Sports Medicine 8(4):2325967120911106",
+  "type": "cohort",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7137138/",
+  "doi": "10.1177/2325967120911106",
+  "read": "full text",
+  "studies_pooled": null,
+  "participants_pooled": 51,
+  "evidence": "B",
+  "key_findings": "51 adolescents aged 10-14 (mean 12.7, 51% girls) with Osgood-Schlatter, mean 21 months of pain; uncontrolled. Weeks 0-4: cut sport and pain-provoking activity, quadriceps static holds 10 x 30 s daily plus bridges; weeks 5-12: 3-level home strengthening (isometric holds to squats to lunges) and an activity ladder with pain monitoring; return to sport only after level 3. 80% reported success at 12 weeks, 90% at 12 months; only 16% back in sport at 12 weeks, 67% at 6 months, 69% at 12 months (usually at lower volume). Knee extension strength +32%, hip abduction +24%, single-leg vertical jump +19%; pain NRS median 7 to 2. About half still had some knee pain at 12 months.",
+  "id": "rathleff2020-osgood-activity-modification",
+  "sports": [
+   "youth",
+   "soccer",
+   "basketball",
+   "netball"
+  ],
+  "topics": [
+   "Osgood-Schlatter",
+   "apophysitis",
+   "activity modification",
+   "return to sport",
+   "youth"
+  ],
+  "label": "Rathleff 2020"
+ },
+ {
+  "authors": "Hernandez-Lucas P, Leirós-Rodríguez R, García-Liñeira J, Diez-Buil H",
+  "year": 2024,
+  "title": "Conservative Treatment of Sever's Disease: A Systematic Review",
+  "journal": "Journal of Clinical Medicine 13(5):1391",
+  "type": "systematic review",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10932217/",
+  "doi": "10.3390/jcm13051391",
+  "read": "full text",
+  "studies_pooled": 8,
+  "participants_pooled": null,
+  "evidence": "A",
+  "key_findings": "8 RCTs (about 665 children aged 7-15, mostly boys). Heel cups/wedges, heel raises, custom orthoses, physiotherapy and kinesio taping all lowered pain; between-treatment differences were inconsistent and no trial measured return to sport. Background figures: about 3.7 per 1000 patients; 2-16% of sports clinic visits; peak 10-12 y. No meta-analysis possible; no clinical guideline exists.",
+  "id": "hernandezlucas2024-sever-sr",
+  "sports": [
+   "youth",
+   "soccer",
+   "basketball"
+  ],
+  "topics": [
+   "Sever's disease",
+   "calcaneal apophysitis",
+   "heel pain",
+   "orthoses",
+   "youth"
+  ],
+  "label": "Hernandez-Lucas 2024"
+ },
+ {
+  "authors": "Wiegerinck JI, Zwiers R, Sierevelt IN, van Weert HC, van Dijk CN, Struijs PA",
+  "year": 2016,
+  "title": "Treatment of Calcaneal Apophysitis: Wait and See Versus Orthotic Device Versus Physical Therapy: A Pragmatic Therapeutic Randomized Clinical Trial",
+  "journal": "Journal of Pediatric Orthopedics 36(2):152-157",
+  "type": "RCT",
+  "url": "https://europepmc.org/article/MED/25985369",
+  "doi": "10.1097/BPO.0000000000000417",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 101,
+  "evidence": "B",
+  "key_findings": "101 children aged 8-15 with at least 4 weeks of heel pain: wait-and-see vs heel raise inlay vs supervised eccentric exercise, 10 weeks. Heel raise and physiotherapy were better than wait-and-see on some measures at 6 weeks; all three groups improved clinically by 3 months with no relevant difference between them.",
+  "id": "wiegerinck2016-sever-rct",
+  "sports": [
+   "youth"
+  ],
+  "topics": [
+   "Sever's disease",
+   "calcaneal apophysitis",
+   "heel raise",
+   "eccentric",
+   "RCT"
+  ],
+  "label": "Wiegerinck 2016"
+ },
+ {
+  "authors": "Hanlon SL, Seymore KD, Potter MN, Bley BC, Silbernagel KG",
+  "year": 2026,
+  "title": "The feasibility of a novel exercise therapy and activity modification intervention for patients with Sever's disease",
+  "journal": "Pilot and Feasibility Studies 12:125",
+  "type": "cohort",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13520403/",
+  "doi": "10.1186/s40814-026-01850-6",
+  "read": "full text",
+  "studies_pooled": null,
+  "participants_pooled": 13,
+  "evidence": "C",
+  "key_findings": "Pilot, 13 children aged 8-15, no control. 12 weeks of heel raises (double/single leg, seated, eccentric) and rebounding, plus activity modification (light/moderate/heavy days; up to 3 easier days after a heavy day; activity ladder from Rathleff). Pain rule: stop if pain > 5/10; pain must not exceed 5/10 during, after or next day, or rise week to week; add load when phase 1 pain < 2/10. Adherence about 91%; hop pain -2.1/10; heel-rise work +546 J; 67% nearly recovered and 33% completely recovered at 12 weeks.",
+  "id": "hanlon2026-sever-exercise-feasibility",
+  "sports": [
+   "youth"
+  ],
+  "topics": [
+   "Sever's disease",
+   "calcaneal apophysitis",
+   "pain monitoring",
+   "activity modification",
+   "calf strength"
+  ],
+  "label": "Hanlon 2026"
+ },
+ {
+  "authors": "Williams CM, Krommes K, Paterson KL, Haines T, Caserta A, Thorborg K",
+  "year": 2026,
+  "title": "Non-surgical treatment for lower limb apophyseal injuries",
+  "journal": "Cochrane Database of Systematic Reviews 2026(7):CD015156",
+  "type": "systematic review",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13370774/",
+  "doi": "10.1002/14651858.CD015156.pub2",
+  "read": "full text",
+  "studies_pooled": 10,
+  "participants_pooled": 654,
+  "evidence": "A",
+  "key_findings": "10 RCTs, 654 children (mean age 10.3-13.3, 73% boys): 7 Sever's, 3 Osgood-Schlatter, none on Sinding-Larsen-Johansson. Foot orthoses vs heel lifts: no difference in pain or function (moderate certainty). Taping, dexamethasone and heel cushioning: very low certainty, no clear benefit. No trial measured quality of life; evidence for any non-surgical treatment is low to very low certainty.",
+  "id": "williams2026-cochrane-apophyseal",
+  "sports": [
+   "youth"
+  ],
+  "topics": [
+   "apophysitis",
+   "Sever's disease",
+   "Osgood-Schlatter",
+   "treatment",
+   "Cochrane"
+  ],
+  "label": "Williams 2026"
+ },
+ {
+  "authors": "Wilczyński B, Taraszkiewicz M, de Tillier K, Biały M, Zorena K",
+  "year": 2024,
+  "title": "Sinding-Larsen-Johansson disease. Clinical features, imaging findings, conservative treatments and research perspectives: a scoping review",
+  "journal": "PeerJ 12:e17996",
+  "type": "systematic review",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11438430/",
+  "doi": "10.7717/peerj.17996",
+  "read": "full text",
+  "studies_pooled": 14,
+  "participants_pooled": 23,
+  "evidence": "C",
+  "key_findings": "Scoping review of 14 case reports/series (23 patients, 20 boys), aged 9-17 (mean about 12), soccer most common. Pain and tenderness at the inferior pole of the patella, worse with sport, stairs, kneeling. In one academy (Materne 2022) SLJ was 16 cases in 551 players over 4 years; 10 of 80 imaged painful soccer players in another. Treatment is activity limitation plus strengthening; return to sport 2-8 months in case reports. X-ray mainly to exclude fracture; ultrasound useful. Authors suggest following Osgood-Schlatter management until trials exist. Evidence level very low.",
+  "id": "wilczynski2024-slj-scoping",
+  "sports": [
+   "youth",
+   "soccer"
+  ],
+  "topics": [
+   "Sinding-Larsen-Johansson",
+   "apophysitis",
+   "knee pain",
+   "youth"
+  ],
+  "label": "Wilczyński 2024"
+ },
+ {
+  "authors": "Hall R, Barber Foss K, Hewett TE, Myer GD",
+  "year": 2015,
+  "title": "Sport specialization's association with an increased risk of developing anterior knee pain in adolescent female athletes",
+  "journal": "Journal of Sport Rehabilitation 24(1):31-35",
+  "type": "cohort",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4247342/",
+  "doi": "10.1123/jsr.2013-0101",
+  "read": "full text",
+  "studies_pooled": null,
+  "participants_pooled": 546,
+  "evidence": "B",
+  "key_findings": "546 US female basketball, soccer and volleyball players (middle and high school; 189 single-sport, 357 multi-sport). Single-sport specialisation: 1.5x cumulative patellofemoral pain (95% CI 1.0-2.2), about 4x Sinding-Larsen-Johansson/patellar tendinopathy (95% CI 1.5-10.1) and about 4x Osgood-Schlatter (95% CI 1.5-10.1). Retrospective; sample description partly unclear.",
+  "id": "hall2015-specialisation-knee-pain",
+  "sports": [
+   "youth",
+   "basketball",
+   "soccer"
+  ],
+  "topics": [
+   "specialisation",
+   "Osgood-Schlatter",
+   "Sinding-Larsen-Johansson",
+   "anterior knee pain",
+   "girls"
+  ],
+  "label": "Hall 2015"
+ },
+ {
+  "authors": "Lucenti L, Sapienza M, Caldaci A, de Cristo C, Testa G, Pavone V",
+  "year": 2022,
+  "title": "The Etiology and Risk Factors of Osgood-Schlatter Disease: A Systematic Review",
+  "journal": "Children (Basel) 9(6):826",
+  "type": "systematic review",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9222097/",
+  "doi": "10.3390/children9060826",
+  "read": "full text",
+  "studies_pooled": 16,
+  "participants_pooled": null,
+  "evidence": "C",
+  "key_findings": "16 studies, mostly small case-control. Prevalence about 9.8%; onset 10-15 y in boys and 8-13 y in girls; boys:girls about 3:1; bilateral in 20-30%. Associated factors: regular sport, rectus femoris/quadriceps tightness, calf tightness and ankle dorsiflexion < 10 deg, increased posterior tibial slope, previous Sever's. BMI not a clear factor. Self-limiting once the growth plate closes. No effect sizes pooled.",
+  "id": "lucenti2022-osgood-risk-sr",
+  "sports": [
+   "youth"
+  ],
+  "topics": [
+   "Osgood-Schlatter",
+   "risk factors",
+   "apophysitis",
+   "youth"
+  ],
+  "label": "Lucenti 2022"
+ },
+ {
+  "authors": "Materne O, Chamari K, Farooq A, Weir A, Hölmich P, Bahr R, Greig M, McNaughton LR",
+  "year": 2021,
+  "title": "Association of Skeletal Maturity and Injury Risk in Elite Youth Soccer Players: A 4-Season Prospective Study With Survival Analysis",
+  "journal": "Orthopaedic Journal of Sports Medicine 9(3):2325967121999113",
+  "type": "cohort",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8020116/",
+  "doi": "10.1177/2325967121999113",
+  "read": "full text",
+  "studies_pooled": null,
+  "participants_pooled": 283,
+  "evidence": "B",
+  "key_findings": "283 male academy players aged 12-18 (Qatar), 4 seasons, skeletal age by hand-wrist X-ray. 198 growth-related injuries, 94% at a lower-limb apophysis; 61 Osgood-Schlatter, 11 Sever's. Early maturers had the highest overall injury risk (HR 1.26 vs normal). Skeletally mature players had about half the risk of lower-limb apophyseal injury (HR 0.39-0.55 vs other groups) but still got hip/pelvis apophyseal injuries.",
+  "id": "materne2021-skeletal-maturity-injury",
+  "sports": [
+   "youth",
+   "soccer"
+  ],
+  "topics": [
+   "maturation",
+   "apophysitis",
+   "Osgood-Schlatter",
+   "injury risk",
+   "skeletal age"
+  ],
+  "label": "Materne 2021"
+ },
+ {
+  "authors": "Overley SC, McAnany SJ, Andelman S, Kim J, Merrill RK, Cho SK, Qureshi SA, Hecht AC",
+  "year": 2018,
+  "title": "Return to Play in Adolescent Athletes With Symptomatic Spondylolysis Without Listhesis: A Meta-Analysis",
+  "journal": "Global Spine Journal 8(2):190-197",
+  "type": "meta-analysis",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5898678/",
+  "doi": "10.1177/2192568217734520",
+  "read": "full text",
+  "studies_pooled": 11,
+  "participants_pooled": 319,
+  "evidence": "A",
+  "key_findings": "11 studies (7 non-operative, 4 operative; about 319 athletes, mostly adolescents, under 25). Return to play 92.2% with non-operative care (mean 5.9 months from start of treatment) and 90.3% after surgery (6.5 months); 15 of 74 operated patients had complications. Small, low-quality studies; bracing not analysed separately.",
+  "id": "overley2018-spondylolysis-rtp-meta",
+  "sports": [
+   "youth",
+   "general"
+  ],
+  "topics": [
+   "spondylolysis",
+   "low back pain",
+   "return to sport",
+   "youth"
+  ],
+  "label": "Overley 2018"
+ },
+ {
+  "authors": "Selhorst M, Sweeney E, Martin LC, Yang J, Benedict J, Brna M, Fischer AN; Spondylolysis Physician Group",
+  "year": 2025,
+  "title": "Immediate physical therapy is beneficial for adolescent athletes with active lumbar spondylolysis: a multicentre randomised trial",
+  "journal": "British Journal of Sports Medicine 60(2):e110606",
+  "type": "RCT",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12911598/",
+  "doi": "10.1136/bjsports-2025-110606",
+  "read": "full text",
+  "studies_pooled": null,
+  "participants_pooled": 64,
+  "evidence": "B",
+  "key_findings": "64 athletes aged 10-19 (median 14, 40% girls) with MRI-active spondylolysis; all stopped sport, no brace. Immediate physiotherapy (within 1 week, criteria-based 3-phase functional progression, 2 x 1 h/wk) vs rest until pain-free for 2 days (median 28 days) then the same program. Return to sport median 74 vs 112 days (38 days sooner). MRI healing at 3 months 84% vs 71% (NS). Recurrent back pain needing care at 12 months 3% vs 29%. Multifidus atrophy 20% vs 50%. No adverse events. RTS criteria: pain-free repeated end-range lumbar motion in all directions, 2 weeks of pain-free sport drills, Micheli Functional Scale 0.",
+  "id": "selhorst2025-spondylolysis-immediate-pt-rct",
+  "sports": [
+   "youth",
+   "general"
+  ],
+  "topics": [
+   "spondylolysis",
+   "low back pain",
+   "rehabilitation",
+   "return to sport",
+   "RCT"
+  ],
+  "label": "Selhorst 2025"
+ },
+ {
+  "authors": "Sweeney EA, Fischer A, Brna M, Martin L, Yang J, Selhorst M",
+  "year": 2026,
+  "title": "Rest Before Physical Therapy Is Not Necessary to Achieve Bony Healing of Lumbar Spondylolysis in Adolescent Athletes",
+  "journal": "Orthopaedic Journal of Sports Medicine 14(4):23259671261421595",
+  "type": "RCT",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13145073/",
+  "doi": "10.1177/23259671261421595",
+  "read": "full text",
+  "studies_pooled": null,
+  "participants_pooled": 53,
+  "evidence": "B",
+  "key_findings": "Secondary analysis of the Selhorst RCT, 53 athletes (mean 14.1 y). MRI healing at 3 months 84% immediate PT vs 79% rest-first (NS); no rigid brace. Days out of sport 76 vs 108. Athletes who healed on MRI were more often pain-free at 3 months (98% vs 67%) and had fewer recurrences within 12 months (7% vs 50%).",
+  "id": "sweeney2026-spondylolysis-healing",
+  "sports": [
+   "youth",
+   "general"
+  ],
+  "topics": [
+   "spondylolysis",
+   "bone healing",
+   "rehabilitation",
+   "return to sport"
+  ],
+  "label": "Sweeney 2026"
+ },
+ {
+  "authors": "Riederer M, Hollabaugh W, Achar S, Gregory A, MacDonald J, MacEachern M, McHorse K, Pomerantz A, Selhorst M, Rizzone K, Sweeney E, Teramoto M",
+  "year": 2026,
+  "title": "The Prevalence of Isthmic Spondylolysis in Young Athletes: A Systematic Review and Meta-Analysis",
+  "journal": "Orthopaedic Journal of Sports Medicine 14(6 suppl5) (conference abstract)",
+  "type": "meta-analysis",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13283592/",
+  "doi": "10.1177/2325967126S00217",
+  "read": "abstract",
+  "studies_pooled": 93,
+  "participants_pooled": null,
+  "evidence": "B",
+  "key_findings": "Conference abstract. 93 studies of athletes aged 10-19: pooled spondylolysis prevalence 28% (95% CI 24-32%); baseball 45%, hockey 43% (sport type not specified in abstract), track and field 36%, cricket 35%. Boys 33% vs girls 15%. Mean age of affected athletes 15.4 y. Not yet peer-reviewed in full; symptomatic and asymptomatic not separated in the abstract.",
+  "id": "riederer2026-spondylolysis-prevalence-meta",
+  "sports": [
+   "youth",
+   "cricket",
+   "sprinting"
+  ],
+  "topics": [
+   "spondylolysis",
+   "prevalence",
+   "low back pain",
+   "youth"
+  ],
+  "label": "Riederer 2026"
+ },
+ {
+  "authors": "Micheli LJ, Wood R",
+  "year": 1995,
+  "title": "Back pain in young athletes. Significant differences from adults in causes and patterns",
+  "journal": "Archives of Pediatrics and Adolescent Medicine 149(1):15-18",
+  "type": "cross-sectional",
+  "url": "https://europepmc.org/article/MED/7827653",
+  "doi": "10.1001/archpedi.1995.02170130017004",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 200,
+  "evidence": "C",
+  "key_findings": "100 adolescent athletes (12-18 y, mean 15.8) with low back pain vs 100 adults: 47% of adolescents had a pars interarticularis stress fracture (spondylolysis) vs 5% of adults; disc causes 11% vs 48%; muscle strain 6% vs 27%. Clinic sample, so prevalence is higher than in the community.",
+  "id": "micheli1995-back-pain-young-athletes",
+  "sports": [
+   "youth",
+   "general"
+  ],
+  "topics": [
+   "spondylolysis",
+   "low back pain",
+   "youth",
+   "diagnosis"
+  ],
+  "label": "Micheli 1995"
+ },
+ {
+  "authors": "Weber L, Kurtz P, Risch L, Cassel M",
+  "year": 2026,
+  "title": "Prevalence and Incidence of Lumbar Bone Stress Injuries in Adolescent Athletes: A Systematic Review",
+  "journal": "Sportverletzung Sportschaden 40(2):82-90",
+  "type": "systematic review",
+  "url": "https://europepmc.org/article/MED/41125101",
+  "doi": "10.1055/a-2623-3380",
+  "read": "abstract",
+  "studies_pooled": 9,
+  "participants_pooled": 572,
+  "evidence": "A",
+  "key_findings": "9 MRI studies, 572 athletes aged 11-19: lumbar bone stress injury prevalence 10.5-54% and incidence 21-27%; highest in cricket fast bowlers. Prevalence rose with older adolescent age (r = 0.80), especially in cricket. Mostly L5 (24-86%) then L4. Too few girls to analyse sex.",
+  "id": "weber2026-lumbar-bsi-adolescent-sr",
+  "sports": [
+   "youth",
+   "cricket"
+  ],
+  "topics": [
+   "spondylolysis",
+   "bone stress injury",
+   "low back pain",
+   "fast bowling"
+  ],
+  "label": "Weber 2026"
+ },
+ {
+  "authors": "White T, Alway P, Brooke-Wavell K, Wedatilake T, King M, Peirce N",
+  "year": 2025,
+  "title": "MRI Screening for lumbar bone stress injuries in young male cricket fast bowlers: a 15-year retrospective cohort study",
+  "journal": "British Journal of Sports Medicine 59(24)",
+  "type": "cohort",
+  "url": "https://europepmc.org/article/MED/41033749",
+  "doi": "10.1136/bjsports-2025-110221",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 142,
+  "evidence": "B",
+  "key_findings": "England and Wales Cricket Board, 2009-2024: 197 lumbar bone stress injuries in 142 male fast bowlers aged 16-24 (mean 19.4). MRI-screening-detected injuries were earlier-stage (stress reactions), had shorter return to play and 100% returned with conservative care; complete fractures were only found after symptoms. Over 5 years only 51-67% stayed reinjury-free.",
+  "id": "white2025-mri-screening-fast-bowlers",
+  "sports": [
+   "cricket",
+   "youth"
+  ],
+  "topics": [
+   "fast bowling",
+   "bone stress injury",
+   "spondylolysis",
+   "MRI",
+   "return to play"
+  ],
+  "label": "White 2025"
+ },
+ {
+  "authors": "Johnson DM, Williams S, Bradley B, Sayer S, Murray Fisher J, Cumming S",
+  "year": 2020,
+  "title": "Growing pains: Maturity associated variation in injury risk in academy football",
+  "journal": "European Journal of Sport Science 20(4):544-552",
+  "type": "cohort",
+  "url": "https://europepmc.org/article/MED/31215359",
+  "doi": "10.1080/17461391.2019.1633416",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 76,
+  "evidence": "B",
+  "key_findings": "76 male academy players over 2 seasons, maturity by %PAH (Khamis-Roche). Circa-PHV match injury incidence 24.5/1000 h vs pre-PHV 11.5 (RR 2.15, 95% CI 1.37-3.38) for non-contact and overuse injuries; maturity timing (early/late) made no significant difference. Recommends regular maturity assessment and individualised training.",
+  "id": "johnson2020-growing-pains",
+  "sports": [
+   "youth",
+   "soccer"
+  ],
+  "topics": [
+   "maturation",
+   "PHV",
+   "injury risk",
+   "growth"
+  ],
+  "label": "Johnson 2020"
+ },
+ {
+  "authors": "Parry GN, Williams S, McKay CD, Johnson DJ, Bergeron MF, Cumming SP",
+  "year": 2024,
+  "title": "Associations between growth, maturation and injury in youth athletes engaged in elite pathways: a scoping review",
+  "journal": "British Journal of Sports Medicine 58(17):1001-1010",
+  "type": "systematic review",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11420720/",
+  "doi": "10.1136/bjsports-2024-108233",
+  "read": "full text",
+  "studies_pooled": 30,
+  "participants_pooled": null,
+  "evidence": "A",
+  "key_findings": "30 studies (19 soccer; 24 male-only, none female-only). Injury incidence and burden rise with maturity; growth-related (apophyseal) injuries peak circa-PHV and move distal to proximal (Sever's, then Osgood-Schlatter, then hip); muscle, cartilage and ligament injuries more common post-PHV. Non-contact injury burden peaked at 92-95% of predicted adult height. Faster growth linked to more overall, overuse and growth-related injury; maturity status matters more than timing. Study quality low (Downs & Black median 14/32); no intervention trials; maturity data should support health, not selection.",
+  "id": "parry2024-growth-injury-scoping",
+  "sports": [
+   "youth",
+   "soccer",
+   "sprinting"
+  ],
+  "topics": [
+   "maturation",
+   "growth velocity",
+   "PHV",
+   "injury risk",
+   "apophysitis"
+  ],
+  "label": "Parry 2024"
+ },
+ {
+  "authors": "Bult HJ, Barendrecht M, Tak IJR",
+  "year": 2018,
+  "title": "Injury Risk and Injury Burden Are Related to Age Group and Peak Height Velocity Among Talented Male Youth Soccer Players",
+  "journal": "Orthopaedic Journal of Sports Medicine 6(12):2325967118811042",
+  "type": "cohort",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6293374/",
+  "doi": "10.1177/2325967118811042",
+  "read": "full text",
+  "studies_pooled": null,
+  "participants_pooled": 170,
+  "evidence": "B",
+  "key_findings": "170 Dutch male academy players (U12-U19), mean age at PHV 14.4 (range 12.8-16.5). In the 6 months after PHV injury incidence was 31% higher (IR 1.31) and burden 53% higher (1.53); more than 12 months before PHV risk was lower (IR 0.77). U15 had the highest risk (IR 1.49) and U16 the highest burden.",
+  "id": "bult2018-phv-injury-soccer",
+  "sports": [
+   "youth",
+   "soccer"
+  ],
+  "topics": [
+   "PHV",
+   "injury risk",
+   "maturation",
+   "growth"
+  ],
+  "label": "Bult 2018"
+ },
+ {
+  "authors": "Pakarinen O, Ponkilainen VT, Kuitunen I",
+  "year": 2025,
+  "title": "Association of Peak Height Velocity and Skeletal Maturity to Injury Incidence in Male Elite Adolescent Football (Soccer) Players: A Systematic Review",
+  "journal": "Health Science Reports 8(7):e71096",
+  "type": "systematic review",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12277657/",
+  "doi": "10.1002/hsr2.71096",
+  "read": "full text",
+  "studies_pooled": 12,
+  "participants_pooled": null,
+  "evidence": "A",
+  "key_findings": "12 cohort studies of elite male youth soccer players (PHV: 8 studies, about 1000 players). Circa-PHV usually had the highest injury incidence and burden and pre-PHV the lowest (e.g. Bult 7.0/9.6/8.7 per 1000 h pre/circa/post), but GRADE certainty very low; effect of skeletal maturity unclear. Not applicable to girls or amateurs; no training-load recommendations.",
+  "id": "pakarinen2025-phv-injury-sr",
+  "sports": [
+   "youth",
+   "soccer"
+  ],
+  "topics": [
+   "PHV",
+   "maturation",
+   "injury risk",
+   "systematic review"
+  ],
+  "label": "Pakarinen 2025"
+ },
+ {
+  "authors": "Lundberg TR, Parry GN, Cumming SP",
+  "year": 2026,
+  "title": "Growth and Maturation Assessment in Youth Sport: Balancing Benefits and Risks",
+  "journal": "Scandinavian Journal of Medicine and Science in Sports 36(8):e70361",
+  "type": "narrative review",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13481284/",
+  "doi": "10.1111/sms.70361",
+  "read": "full text",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "C",
+  "key_findings": "Measure stature, sitting height and mass every 3-6 months in the circumpubertal years, and every 6-8 weeks around PHV (indicative). The period during and about 12 months after PHV is the most vulnerable: modify load, scale content, target strengthening, monitor closely, cover energy/protein/calcium (and iron for girls). Bio-banding gives more even groupings. Risks: misclassification, labelling, body image; use private (blinded) weighing, voluntary participation, trained assessors, share data with other coaches. Evidence that assessment programmes cut injury is limited. No growth-velocity threshold given.",
+  "id": "lundberg2026-maturation-assessment",
+  "sports": [
+   "youth",
+   "general"
+  ],
+  "topics": [
+   "maturation",
+   "growth",
+   "bio-banding",
+   "monitoring",
+   "ethics"
+  ],
+  "label": "Lundberg 2026"
+ }
+]

@@ -1,0 +1,718 @@
+[
+ {
+  "authors": "Haugen T, Buchheit M",
+  "year": 2016,
+  "title": "Sprint Running Performance Monitoring: Methodological and Practical Considerations",
+  "journal": "Sports Medicine 46(5):641-656",
+  "type": "narrative review",
+  "url": "https://link.springer.com/doi/10.1007/s40279-015-0446-0",
+  "doi": "10.1007/s40279-015-0446-0",
+  "read": "full text",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "A",
+  "key_findings": "Single-beam photocells: ~0.03 s SEM and ~2% CV for short sprints; dual-beam: ~0.02 s SEM and ~1% CV for 10-20 m; single vs dual beam differ by -0.05 to 0.06 s over 0-20 m. Chest-height single beams are broken twice in 60% of runs vs 4% at hip height; mount gates at least above hip height. Start distance matters: 10 m is 0.13-0.15 s faster from 1.5 m than 0.5 m behind the gate, 0.18-0.20 s from 2 m; 20 m 0.19-0.22 s faster from 2 m. Wind +-2 m/s, altitude, temperature: <=0.02 s over 20 m (trivial); track vs grass 40 yd 0.12-0.15 s; spikes vs shoes 20 m 0.03-0.05 s. Pooled TE (CV): 5 m 5.1%, 10 m 1.6%, 20 m 1.9%, 40 m 0.7%, max sprint speed 2.9%. Team-sport SWC from 0.2 x SD ~1.5% (5 m) and ~1.0% (10-40 m, MSS); 'win-a-ball' SWC ~2% at 10 m, ~1% at 20 m. TE falls by sqrt(n trials); 15 x 20 m with 60 s rest caused no fatigue in juniors, but 40 m sprints showed fatigue after 3-4 reps even with 6 min rest.",
+  "id": "haugen2016-sprint-monitoring",
+  "sports": [
+   "general",
+   "sprinting",
+   "soccer"
+  ],
+  "topics": [
+   "testing",
+   "sprint",
+   "timing gates",
+   "reliability"
+  ],
+  "label": "Haugen 2016"
+ },
+ {
+  "authors": "Darrall-Jones JD, Jones B, Roe G, Till K",
+  "year": 2016,
+  "title": "Reliability and Usefulness of Linear Sprint Testing in Adolescent Rugby Union and League Players",
+  "journal": "Journal of Strength and Conditioning Research 30(5):1359-1364",
+  "type": "reliability study",
+  "url": "https://eprints.leedsbeckett.ac.uk/id/eprint/2503/",
+  "doi": "10.1519/JSC.0000000000001233",
+  "read": "full text",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "B",
+  "key_findings": "28 academy rugby players (17.7 y), single-beam Brower gates, two-point start 50 cm behind first gate, best of 3 with 3 min rest, 3 days apart. Means: 10 m 1.80, 20 m 3.11, 30 m 4.34, 40 m 5.57 s. Between-day TE: 10 m 0.05 s (3.05%), 20 m 0.06 s (1.82%), 30 m 0.08 s (1.95%), 40 m 0.07 s (1.33%). SWC (0.2 x SD) 0.01-0.04 s (0.59-0.67%); TE > SWC at every split, so usefulness 'marginal'.",
+  "id": "darralljones2016-sprint-reliability-youth",
+  "sports": [
+   "youth",
+   "general"
+  ],
+  "topics": [
+   "testing",
+   "sprint",
+   "timing gates",
+   "reliability"
+  ],
+  "label": "Darrall-Jones 2016"
+ },
+ {
+  "authors": "Mendez-Villanueva A, Buchheit M, Kuitunen S, Douglas A, Peltola E, Bourdon P",
+  "year": 2011,
+  "title": "Age-related differences in acceleration, maximum running speed, and repeated-sprint performance in young soccer players",
+  "journal": "Journal of Sports Sciences 29(5):477-484",
+  "type": "cross-sectional",
+  "url": "https://doi.org/10.1080/02640414.2010.536248",
+  "doi": "10.1080/02640414.2010.536248",
+  "read": "full text",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "B",
+  "key_findings": "61 highly trained academy boys (Qatar), dual-beam gates, crouched standing start 0.5 m behind first gate; flying 20 m = 20-40 m of a 40 m sprint; repeated sprints 10 x 30 m with 30 s active recovery. U14 (12.7 y, -1.7 y from PHV): 10 m 1.93 +- 0.11 s, flying 20 m 2.85 +- 0.23 s, RSA mean 5.04 +- 0.28 s. U16 (14.9 y): 1.80 +- 0.06, 2.53 +- 0.11, 4.62 +- 0.17. U18 (17.0 y): 1.73 +- 0.06, 2.34 +- 0.08, 4.39 +- 0.12. Age differences largely disappeared after adjusting for age at PHV; 10 m, flying 20 m and RSA were inter-correlated r = 0.55-0.96.",
+  "id": "mendezvillanueva2011-youth-soccer-speed",
+  "sports": [
+   "youth",
+   "soccer"
+  ],
+  "topics": [
+   "sprint",
+   "maximal velocity",
+   "repeated sprint",
+   "maturation",
+   "norms"
+  ],
+  "label": "Mendez-Villanueva 2011"
+ },
+ {
+  "authors": "Gaudion SL, Doma K, Sinclair W, Banyard HB, Woods CT",
+  "year": 2017,
+  "title": "Identifying the physical fitness, anthropometric and athletic movement qualities discriminant of developmental level in elite junior Australian football: implications for the development of talent",
+  "journal": "Journal of Strength and Conditioning Research 31(7):1830-1839",
+  "type": "cross-sectional",
+  "url": "https://researchonline.jcu.edu.au/46204/",
+  "doi": "10.1519/JSC.0000000000001682",
+  "read": "full text",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "B",
+  "key_findings": "77 state-academy junior Australian footballers. 20 m sprint (Swift gates at start line and 20 m, stationary upright start with lead foot on the line): U16 (15.6-15.9 y) 3.11 +- 0.12 s, U18 (17.1-17.9 y) 3.06 +- 0.09 s. Repeated sprints 6 x 30 m on a 20 s cycle (total time): U16 27.64 +- 0.81 s, U18 26.89 +- 0.98 s. Body mass, non-dominant-leg running jump, repeat-sprint time and 20 m shuttle score best discriminated U16 from U18.",
+  "id": "gaudion2017-junior-afl-fitness",
+  "sports": [
+   "aussie-rules",
+   "youth"
+  ],
+  "topics": [
+   "sprint",
+   "repeated sprint",
+   "norms",
+   "talent identification"
+  ],
+  "label": "Gaudion 2017"
+ },
+ {
+  "authors": "Emmonds S, Till K, Redgrave J, Murray E, Turner L, Robinson C, Jones B",
+  "year": 2018,
+  "title": "Influence of age on the anthropometric and performance characteristics of high-level youth female soccer players",
+  "journal": "International Journal of Sports Science and Coaching 13(5):779-786",
+  "type": "cross-sectional",
+  "url": "https://eprints.leedsbeckett.ac.uk/id/eprint/4656/",
+  "doi": "10.1177/1747954118757437",
+  "read": "full text",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "B",
+  "key_findings": "157 English regional-academy girls U10-U16. Sprint: single-beam Brower gates, start 0.5 m behind first gate, best of 3: reliability 10 m ICC 0.76, CV 4.8%; 30 m ICC 0.78, CV 3.9%. 505 (gates 10 m from start, turn at 15 m): ICC 0.99, CV 2.2%. U16 10 m 1.96 +- 0.14 s and 505 2.53 +- 0.09 s. 10 m and 30 m times fell most between U10-U12 and U14-U16; 505 improved most between U12-U14. (Per-age tables were not in the accepted manuscript read.)",
+  "id": "emmonds2018-youth-female-soccer",
+  "sports": [
+   "soccer",
+   "youth"
+  ],
+  "topics": [
+   "sprint",
+   "change of direction",
+   "reliability",
+   "norms",
+   "female"
+  ],
+  "label": "Emmonds 2018"
+ },
+ {
+  "authors": "Nimphius S, Callaghan SJ, Spiteri T, Lockie RG",
+  "year": 2016,
+  "title": "Change of Direction Deficit: A More Isolated Measure of Change of Direction Performance Than Total 505 Time",
+  "journal": "Journal of Strength and Conditioning Research 30(11):3024-3032",
+  "type": "cross-sectional",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/26982972/",
+  "doi": "10.1519/JSC.0000000000001421",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "C",
+  "key_findings": "17 cricketers. COD deficit = mean 505 time minus 10 m sprint time. COD deficit correlated with 505 time (r = 0.74-0.81) but not with sprint time (r = -0.11 to 0.10); 505 time correlated with sprint time (r = 0.52-0.70). 5 of 17 athletes were ranked differently for COD ability by 505 time vs COD deficit.",
+  "id": "nimphius2016-cod-deficit",
+  "sports": [
+   "general",
+   "cricket"
+  ],
+  "topics": [
+   "change of direction",
+   "505",
+   "testing"
+  ],
+  "label": "Nimphius 2016"
+ },
+ {
+  "authors": "Dos'Santos T, Thomas C, Jones PA, Comfort P",
+  "year": 2019,
+  "title": "Assessing Asymmetries in Change of Direction Speed Performance: Application of Change of Direction Deficit",
+  "journal": "Journal of Strength and Conditioning Research 33(11):2953-2961",
+  "type": "cross-sectional",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/29373434/",
+  "doi": "10.1519/JSC.0000000000002438",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "C",
+  "key_findings": "43 youth netballers (15.4 y). Asymmetry was much larger for COD deficit than for 505 time (g = 1.03): only 2 athletes had >=10% asymmetry on 505 time but 21 did on COD deficit. Faster 10 m sprinters had longer COD deficits (r = -0.54 to -0.63). 9 athletes were ranked differently by 505 time vs COD deficit.",
+  "id": "dossantos2019-cod-asymmetry",
+  "sports": [
+   "netball",
+   "youth"
+  ],
+  "topics": [
+   "change of direction",
+   "505",
+   "asymmetry"
+  ],
+  "label": "Dos'Santos 2019"
+ },
+ {
+  "authors": "Stewart PF, Turner AN, Miller SC",
+  "year": 2014,
+  "title": "Reliability, factorial validity, and interrelationships of five commonly used change of direction speed tests",
+  "journal": "Scandinavian Journal of Medicine and Science in Sports 24(3):500-506",
+  "type": "reliability study",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/23176602/",
+  "doi": "10.1111/sms.12019",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "B",
+  "key_findings": "44 team-sport students (16.7 y, 24 male, 20 female). Illinois, L-run, pro-agility, T-test and 505 all had ICC 0.88-0.95 and typical percentage error 1.95-2.40%; all tests loaded on one factor (89.5% of variance).",
+  "id": "stewart2014-cod-reliability",
+  "sports": [
+   "youth",
+   "general"
+  ],
+  "topics": [
+   "change of direction",
+   "505",
+   "reliability"
+  ],
+  "label": "Stewart 2014"
+ },
+ {
+  "authors": "Dugdale JH, Sanders D, Hunter AM",
+  "year": 2020,
+  "title": "Reliability of Change of Direction and Agility Assessments in Youth Soccer Players",
+  "journal": "Sports 8(4):51",
+  "type": "reliability study",
+  "url": "https://doi.org/10.3390/sports8040051",
+  "doi": "10.3390/sports8040051",
+  "read": "full text",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "B",
+  "key_findings": "86 Scottish academy boys (13.6 +- 2.0 y), 7 days apart, dual-beam Witty gates at hip height, 0.7 m staggered crouch start. Modified 505 (10 m run-in, timed last 5 m + turn + 5 m): U11/U12 2.61 s, ICC 0.88, CV 1.8%, SEM 0.05 s; U13/U14 2.43 s, ICC 0.84, CV 1.6%, SEM 0.04 s; U15-U17 2.33 s, ICC 0.89, CV 1.6%, SEM 0.03 s. Younger, less mature players had larger between-session differences on the agility tests.",
+  "id": "dugdale2020-cod-reliability-youth",
+  "sports": [
+   "soccer",
+   "youth"
+  ],
+  "topics": [
+   "change of direction",
+   "505",
+   "reliability",
+   "maturation"
+  ],
+  "label": "Dugdale 2020"
+ },
+ {
+  "authors": "Sammoud S, Bouguezzi R, Negra Y, Chaabene H",
+  "year": 2021,
+  "title": "The Reliability and Sensitivity of Change of Direction Deficit and Its Association with Linear Sprint Speed in Prepubertal Male Soccer Players",
+  "journal": "Journal of Functional Morphology and Kinesiology 6(2):41",
+  "type": "reliability study",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/34066724/",
+  "doi": "10.3390/jfmk6020041",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "B",
+  "key_findings": "89 prepubertal boys, one week apart. 505: ICC 0.75, TEM < 5% (0.07 s) vs SWC 0.04 s (marginal). COD deficit (505 minus 10-20 m interval): ICC 0.47, TEM 10.55% (0.12 s) vs SWC 0.04 s; authors advise not using COD deficit in prepubertal players.",
+  "id": "sammoud2021-codd-reliability-prepubertal",
+  "sports": [
+   "soccer",
+   "youth"
+  ],
+  "topics": [
+   "change of direction",
+   "505",
+   "reliability"
+  ],
+  "label": "Sammoud 2021"
+ },
+ {
+  "authors": "Glaister M, Howatson G, Pattison JR, McInnes G",
+  "year": 2008,
+  "title": "The reliability and validity of fatigue measures during multiple-sprint work: an issue revisited",
+  "journal": "Journal of Strength and Conditioning Research 22(5):1597-1601",
+  "type": "reliability study",
+  "url": "https://research.stmarys.ac.uk/id/eprint/107/",
+  "doi": "10.1519/JSC.0b013e318181ab80",
+  "read": "full text",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "B",
+  "key_findings": "10 active men, 12 x 30 m every 35 s or 65 s, twin-beam photocells. Eight fatigue formulas: CV 0.8-145.7%, ICC 0.09-0.75. Percentage decrement = 100 x (total sprint time / (number of sprints x fastest sprint)) - 100 judged most valid and reliable, but its CV was still 31.7% (35 s) and 37.4% (65 s), ICC 0.51 and 0.44; mean decrement 4.4% and 2.0%.",
+  "id": "glaister2008-rsa-fatigue-reliability",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "repeated sprint",
+   "reliability",
+   "testing"
+  ],
+  "label": "Glaister 2008"
+ },
+ {
+  "authors": "Pyne DB, Saunders PU, Montgomery PG, Hewitt AJ, Sheehan K",
+  "year": 2008,
+  "title": "Relationships between repeated sprint testing, speed, and endurance",
+  "journal": "Journal of Strength and Conditioning Research 22(5):1633-1637",
+  "type": "cross-sectional",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/18714221/",
+  "doi": "10.1519/JSC.0b013e318181fe7a",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "B",
+  "key_findings": "60 well-trained junior Australian footballers (18.1 y), 6 x 30 m on a 20 s cycle. First to last sprint 4.16 +- 0.10 to 4.42 +- 0.11 s (decrement 6.3%). Total time correlated with fastest 20 m sprint (r = 0.66) but not 20 m shuttle run (r = -0.20). Percent decrement from predicted correlated with total time (r = 0.91); first-to-last change did not agree with either. Methods of analysis are not interchangeable.",
+  "id": "pyne2008-rsa-junior-afl",
+  "sports": [
+   "aussie-rules",
+   "youth"
+  ],
+  "topics": [
+   "repeated sprint",
+   "norms",
+   "testing"
+  ],
+  "label": "Pyne 2008"
+ },
+ {
+  "authors": "Girard O, Mendez-Villanueva A, Bishop D",
+  "year": 2011,
+  "title": "Repeated-sprint ability - part I: factors contributing to fatigue",
+  "journal": "Sports Medicine 41(8):673-694",
+  "type": "narrative review",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/21780851/",
+  "doi": "10.2165/11590550-000000000-00000",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "C",
+  "key_findings": "Fatigue in repeated sprints shows as a fall in sprint speed; decrements are inversely related to initial sprint performance (faster athletes fatigue more). Limits: phosphocreatine, anaerobic glycolysis, oxidative metabolism, H+ accumulation and neural factors; task details change the fatigue pattern.",
+  "id": "girard2011-rsa-part1",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "repeated sprint",
+   "physiology"
+  ],
+  "label": "Girard 2011"
+ },
+ {
+  "authors": "Bishop D, Girard O, Mendez-Villanueva A",
+  "year": 2011,
+  "title": "Repeated-sprint ability - part II: recommendations for training",
+  "journal": "Sports Medicine 41(9):741-756",
+  "type": "narrative review",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/21846163/",
+  "doi": "10.2165/11590560-000000000-00000",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "C",
+  "key_findings": "No single training type best improves RSA. Include (i) training for single-sprint performance (sprint, strength/power) and (ii) high-intensity intervals at 80-90% VO2max to improve recovery between sprints.",
+  "id": "bishop2011-rsa-training",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "repeated sprint",
+   "training"
+  ],
+  "label": "Bishop 2011"
+ },
+ {
+  "authors": "Impellizzeri FM, Rampinini E, Castagna C, Bishop D, Ferrari Bravo D, Tibaudi A, Wisloff U",
+  "year": 2008,
+  "title": "Validity of a repeated-sprint test for football",
+  "journal": "International Journal of Sports Medicine 29(11):899-905",
+  "type": "reliability study",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/18415931/",
+  "doi": "10.1055/s-2008-1038491",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "B",
+  "key_findings": "108 football players. 6 x 40 m shuttle sprints, 20 s recovery: CV for mean time 0.8% (short term) and 0.9% (over a season), best time 1.3% and 1.2%; SWC 0.5% for both. Professionals beat amateurs. Mean time detects large, not small, changes.",
+  "id": "impellizzeri2008-rsa-football",
+  "sports": [
+   "soccer"
+  ],
+  "topics": [
+   "repeated sprint",
+   "reliability"
+  ],
+  "label": "Impellizzeri 2008"
+ },
+ {
+  "authors": "Sandford GN, Allen SV, Kilding AE, Ross A, Laursen PB",
+  "year": 2019,
+  "title": "Anaerobic Speed Reserve: A Key Component of Elite Male 800-m Running",
+  "journal": "International Journal of Sports Physiology and Performance 14(4):501-508",
+  "type": "cross-sectional",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/30300023/",
+  "doi": "10.1123/ijspp.2018-0163",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "C",
+  "key_findings": "19 elite male 800/1500 m runners; MSS from a 50 m sprint, MAS predicted from 1500 m race. For the same MAS, MSS and ASR related very strongly to 800 m time (r = -0.74). Speed reserve ratio (MSS/MAS) groups: 400-800 m type >= 1.58, 800 m type 1.48-1.57, 800-1500 m type 1.36-1.47.",
+  "id": "sandford2019-asr-800m",
+  "sports": [
+   "middle-distance"
+  ],
+  "topics": [
+   "speed reserve",
+   "maximal velocity",
+   "testing"
+  ],
+  "label": "Sandford 2019a"
+ },
+ {
+  "authors": "Sandford GN, Rogers SA, Sharma AP, Kilding AE, Ross A, Laursen PB",
+  "year": 2019,
+  "title": "Implementing Anaerobic Speed Reserve Testing in the Field: Validation of vVO2max Prediction From 1500-m Race Performance in Elite Middle-Distance Runners",
+  "journal": "International Journal of Sports Physiology and Performance 14(8):1147-1150",
+  "type": "validity study",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/30702359/",
+  "doi": "10.1123/ijspp.2018-0553",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "C",
+  "key_findings": "12 national/international middle-distance runners: 1500 m race speed was 2.06 +- 1.03 km/h faster than lab vVO2max; vVO2max (km/h) = (1500 m speed - 14.921) / 0.4266 (r = 0.90). MSS measured by radar.",
+  "id": "sandford2019-asr-field-1500",
+  "sports": [
+   "middle-distance"
+  ],
+  "topics": [
+   "speed reserve",
+   "maximal aerobic speed",
+   "testing"
+  ],
+  "label": "Sandford 2019b"
+ },
+ {
+  "authors": "Sandford GN, Laursen PB, Buchheit M",
+  "year": 2021,
+  "title": "Anaerobic Speed/Power Reserve and Sport Performance: Scientific Basis, Current Applications and Future Directions",
+  "journal": "Sports Medicine 51(10):2017-2028",
+  "type": "narrative review",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/34398445/",
+  "doi": "10.1007/s40279-021-01523-9",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "C",
+  "key_findings": "ASR = MSS - MAS. Above MAS, the proportion of the ASR used matters more than %MAS. Recommends up-front locomotor profiling (speed, endurance or hybrid types) to set interval formats and recovery.",
+  "id": "sandford2021-asr-review",
+  "sports": [
+   "middle-distance",
+   "general"
+  ],
+  "topics": [
+   "speed reserve",
+   "training"
+  ],
+  "label": "Sandford 2021"
+ },
+ {
+  "authors": "Bellenger CR, Fuller JT, Nelson MJ, Hartland M, Buckley JD, Debenedictis TA",
+  "year": 2015,
+  "title": "Predicting maximal aerobic speed through set distance time-trials",
+  "journal": "European Journal of Applied Physiology 115(12):2593-2598",
+  "type": "validity study",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/26242778/",
+  "doi": "10.1007/s00421-015-3233-6",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "B",
+  "key_findings": "28 Australian footballers. Average speed in 1200 m and 1400 m time trials was higher than MAS; 1600-2200 m did not differ; 2000 m agreed best (r = 0.69-0.84 across distances).",
+  "id": "bellenger2015-mas-time-trial",
+  "sports": [
+   "aussie-rules",
+   "middle-distance"
+  ],
+  "topics": [
+   "maximal aerobic speed",
+   "testing"
+  ],
+  "label": "Bellenger 2015"
+ },
+ {
+  "authors": "Blondel N, Berthoin S, Billat V, Lensel G",
+  "year": 2001,
+  "title": "Relationship between run times to exhaustion at 90, 100, 120, and 140% of vVO2max and velocity expressed relatively to critical velocity and maximal velocity",
+  "journal": "International Journal of Sports Medicine 22(1):27-33",
+  "type": "cross-sectional",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/11258638/",
+  "doi": "10.1055/s-2001-11357",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "C",
+  "key_findings": "10 subjects: time to exhaustion at 120% and 140% vVO2max correlated with speed expressed as % of the anaerobic speed reserve (r = -0.83 and -0.94) better than as % vVO2max.",
+  "id": "blondel2001-asr-tlim",
+  "sports": [
+   "middle-distance",
+   "general"
+  ],
+  "topics": [
+   "speed reserve",
+   "physiology"
+  ],
+  "label": "Blondel 2001"
+ },
+ {
+  "authors": "Selmi MA, Al-Haddabi B, Yahmed MH, Sassi RH",
+  "year": 2020,
+  "title": "Does Maturity Status Affect the Relationship Between Anaerobic Speed Reserve and Multiple Sprint Sets Performance in Young Soccer Players?",
+  "journal": "Journal of Strength and Conditioning Research 34(12):3600-3606",
+  "type": "cross-sectional",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/29194185/",
+  "doi": "10.1519/JSC.0000000000002266",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "C",
+  "key_findings": "179 boys 11.1-17.8 y (pre-, circa-, post-PHV). MAS from shuttle test, max speed from 30 m sprint, ASR = difference. ASR differed by maturity group; ASR related to repeated-sprint sum time r = -0.76 to -0.86 pre/circa-PHV but only r = -0.45 post-PHV.",
+  "id": "selmi2020-asr-maturity",
+  "sports": [
+   "soccer",
+   "youth"
+  ],
+  "topics": [
+   "speed reserve",
+   "repeated sprint",
+   "maturation"
+  ],
+  "label": "Selmi 2020"
+ },
+ {
+  "authors": "Altmann S, Spielmann M, Engel FA, Neumann R, Ringhof S, Oriwol D, Haertel S",
+  "year": 2017,
+  "title": "Validity of Single-Beam Timing Lights at Different Heights",
+  "journal": "Journal of Strength and Conditioning Research 31(7):1994-1999",
+  "type": "validity study",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/28277431/",
+  "doi": "10.1519/JSC.0000000000001889",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "B",
+  "key_findings": "15 active men, 30 m (5 and 10 m splits), high-speed video reference. Single-beam gates at 0.64 m vs 0.25 m start / 1.00 m after gave different times at every split; validity questionable at 5 and 10 m, acceptable at 30 m. Results from different gate heights are not comparable.",
+  "id": "altmann2017-gate-height",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "timing gates",
+   "sprint",
+   "validity"
+  ],
+  "label": "Altmann 2017"
+ },
+ {
+  "authors": "Altmann S, Hoffmann M, Kurz G, Neumann R, Woll A, Haertel S",
+  "year": 2015,
+  "title": "Different Starting Distances Affect 5-m Sprint Times",
+  "journal": "Journal of Strength and Conditioning Research 29(8):2361-2366",
+  "type": "validity study",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/25647648/",
+  "doi": "10.1519/JSC.0000000000000865",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "B",
+  "key_findings": "13 sports students, single-beam gates 1 m high. 5 m time: 1.09 s from 0.3 m, 1.05 s from 0.5 m, 0.98 s from 1.0 m behind the first gate; gate error did not differ. Recommend a fixed start distance (0.3 m).",
+  "id": "altmann2015-start-distance",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "timing gates",
+   "sprint",
+   "testing"
+  ],
+  "label": "Altmann 2015"
+ },
+ {
+  "authors": "Altmann S, Ringhof S, Becker B, Woll A, Neumann R",
+  "year": 2018,
+  "title": "Error-Correction Processing in Timing Lights for Measuring Sprint Performance: Does It Work?",
+  "journal": "International Journal of Sports Physiology and Performance 13(10):1400-1402",
+  "type": "validity study",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/29809060/",
+  "doi": "10.1123/ijspp.2017-0596",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "C",
+  "key_findings": "15 male students, 5 and 10 m, video reference. Error-correction gates removed all false signals at 5 and 10 m; 4 of 120 start-gate false triggers remained (errors up to 0.263 s), linked to forward lean at the start.",
+  "id": "altmann2018-error-correction",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "timing gates",
+   "sprint",
+   "validity"
+  ],
+  "label": "Altmann 2018"
+ },
+ {
+  "authors": "Haugen T, Tonnessen E, Seiler S",
+  "year": 2015,
+  "title": "Correction Factors for Photocell Sprint Timing With Flying Start",
+  "journal": "International Journal of Sports Physiology and Performance 10(8):1055-1057",
+  "type": "validity study",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/25803102/",
+  "doi": "10.1123/ijspp.2014-0415",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "B",
+  "key_findings": "44 junior soccer players (18.2 y). Start distances 0.5-15 m behind the first gate changed 10 m and 20 m times at every step; small changes in start distance cause differences larger than typical training gains. Correction equations provided.",
+  "id": "haugen2015-flying-start-correction",
+  "sports": [
+   "soccer",
+   "youth"
+  ],
+  "topics": [
+   "timing gates",
+   "sprint",
+   "testing"
+  ],
+  "label": "Haugen 2015"
+ },
+ {
+  "authors": "Papaiakovou G, Giannakos A, Michailidis C, Patikas D, Bassa E, Kalopisis V, Anthrakidis N, Kotzamanidis C",
+  "year": 2009,
+  "title": "The effect of chronological age and gender on the development of sprint performance during childhood and puberty",
+  "journal": "Journal of Strength and Conditioning Research 23(9):2568-2573",
+  "type": "cross-sectional",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/19910817/",
+  "doi": "10.1519/JSC.0b013e3181c0d8ec",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "C",
+  "key_findings": "360 untrained Greek pupils 7-18 y (15 per age and sex), 30 m with photocells every 10 m. Speed rose with age in all phases; 18-y boys faster than boys <=15 y, 18-y girls faster than girls <=12-13 y; boys faster than girls in every phase and the gap widens after 15 y.",
+  "id": "papaiakovou2009-sprint-age-sex",
+  "sports": [
+   "youth",
+   "general"
+  ],
+  "topics": [
+   "sprint",
+   "norms",
+   "sex differences"
+  ],
+  "label": "Papaiakovou 2009"
+ },
+ {
+  "authors": "Meyers RW, Oliver JL, Hughes MG, Cronin JB, Lloyd RS",
+  "year": 2015,
+  "title": "Maximal sprint speed in boys of increasing maturity",
+  "journal": "Pediatric Exercise Science 27(1):85-94",
+  "type": "cross-sectional",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/25054903/",
+  "doi": "10.1123/pes.2013-0096",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "B",
+  "key_findings": "336 boys 11-15 y in five maturity bands. Max speed did not differ from >2.5 y to 0.5 y before PHV; boys within 0.5 y of PHV and 0.5-1.5 y after were faster, driven by stride length as stride frequency and contact time stabilise.",
+  "id": "meyers2015-mss-maturity",
+  "sports": [
+   "youth"
+  ],
+  "topics": [
+   "maximal velocity",
+   "maturation"
+  ],
+  "label": "Meyers 2015"
+ },
+ {
+  "authors": "Meyers RW, Oliver JL, Hughes MG, Lloyd RS, Cronin JB",
+  "year": 2016,
+  "title": "The Influence of Maturation on Sprint Performance in Boys over a 21-Month Period",
+  "journal": "Medicine and Science in Sports and Exercise 48(12):2555-2562",
+  "type": "cohort",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/27434083/",
+  "doi": "10.1249/MSS.0000000000001049",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "B",
+  "key_findings": "189 boys tested 21 months apart. Boys who passed through PHV gained 10.4% max speed vs 5.6% in boys who stayed pre-PHV. Changes in relative stiffness and maximal force explained 79-83% of speed change.",
+  "id": "meyers2016-sprint-phv-longitudinal",
+  "sports": [
+   "youth"
+  ],
+  "topics": [
+   "maximal velocity",
+   "maturation"
+  ],
+  "label": "Meyers 2016"
+ },
+ {
+  "authors": "Vescovi JD, Rupf R, Brown TD, Marques MC",
+  "year": 2011,
+  "title": "Physical performance characteristics of high-level female soccer players 12-21 years of age",
+  "journal": "Scandinavian Journal of Medicine and Science in Sports 21(5):670-678",
+  "type": "cross-sectional",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/21917018/",
+  "doi": "10.1111/j.1600-0838.2009.01081.x",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "B",
+  "key_findings": "414 high-level female soccer players 12-21 y, 36.6 m sprint with 9.1 m splits. Early (0-9.1 m) speed was similar across ages; late-split speed, CMJ and agility improved until about 15-16 y, with smaller gains after 16.",
+  "id": "vescovi2011-female-soccer-12-21",
+  "sports": [
+   "soccer",
+   "youth"
+  ],
+  "topics": [
+   "sprint",
+   "norms",
+   "female",
+   "agility"
+  ],
+  "label": "Vescovi 2011"
+ }
+]

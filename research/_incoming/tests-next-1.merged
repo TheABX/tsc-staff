@@ -1,0 +1,1186 @@
+[
+  {
+    "authors": "Light N, Thorborg K",
+    "year": 2016,
+    "title": "The precision and torque production of common hip adductor squeeze tests used in elite football",
+    "journal": "Journal of Science and Medicine in Sport 19(11):888-892",
+    "type": "reliability study",
+    "url": "https://eprints.chi.ac.uk/id/eprint/1735/",
+    "doi": "10.1016/j.jsams.2015.12.009",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "B",
+    "key_findings": "20 elite footballers aged 16-33, handheld dynamometer, sessions 2 weeks apart. Long-lever (ankles, 0 deg hip flexion), short-lever in adduction (45 deg) and short-lever in abduction/ER: ICC 0.84-0.97, MDC 6.6-19.5%. Long-lever best (ICC 0.97, MDC 6.6%) and gave 69% more torque than short-lever adduction and 11% more than short-lever abduction/ER. No systematic bias.",
+    "id": "light2016-squeeze-positions",
+    "sports": [
+      "soccer"
+    ],
+    "topics": [
+      "testing",
+      "adductor squeeze",
+      "reliability",
+      "groin"
+    ],
+    "label": "Light 2016"
+  },
+  {
+    "authors": "Ishøi L, Petersen J, Thornton K, DeLang M",
+    "year": 2025,
+    "title": "Maximal Strength Testing Using the Long-Lever Hip Adduction Squeeze Test in Youth Elite Football (Soccer) Players: A Four-Week Reliability Study",
+    "journal": "International Journal of Sports Physical Therapy 20(6):824-831",
+    "type": "reliability study",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12129639/",
+    "doi": "10.26603/001c.138472",
+    "read": "full text",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "B",
+    "key_findings": "79 male academy players U13-U19 (mean 16.4 y, 64.3 kg); 161 pain-free tests from 53 players, weekly on match day +2. Portable squeeze device (load cells 5 cm above the medial malleoli), supine long-lever, 1 practice + 2 maximal ~5 s efforts, best trial. Mean about 240-260 N. Week-to-week ICC 0.90-0.93, SEM 19-21 N (7.7-8.7%), individual MDC 21-24% (overall ~22%), group MDC 3.3-5.8%. Authors suggest a ~20% drop as a meaningful individual change.",
+    "id": "ishoi2025-long-lever-squeeze-youth",
+    "sports": [
+      "youth",
+      "soccer"
+    ],
+    "topics": [
+      "testing",
+      "adductor squeeze",
+      "reliability",
+      "groin",
+      "monitoring"
+    ],
+    "label": "Ishøi 2025"
+  },
+  {
+    "authors": "DeLang MD, Garrison JC, Hannon JP, Ishøi L, Thorborg K",
+    "year": 2023,
+    "title": "Weekly screening of youth male football players: a 14-week longitudinal investigation of interactions between groin pain and long lever adductor squeeze strength",
+    "journal": "Journal of Science and Medicine in Sport 26(3):159-163",
+    "type": "cohort",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36813698/",
+    "doi": "10.1016/j.jsams.2023.02.003",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "B",
+    "key_findings": "53 male academy players (14.4 +/- 1.6 y), weekly long-lever squeeze for 14 weeks. Baseline not different between players who did (4.35 +/- 0.89 N/kg) and did not (4.33 +/- 0.90 N/kg) develop groin pain. In those who did: 3.91 N/kg the week before pain (about 10% down) and 3.58 N/kg at onset (about 17% down; percentages our calculation), back to 4.06 N/kg (not different from baseline) when pain settled. Pain-free players stayed stable.",
+    "id": "delang2023-weekly-squeeze-youth",
+    "sports": [
+      "youth",
+      "soccer"
+    ],
+    "topics": [
+      "adductor squeeze",
+      "groin",
+      "monitoring"
+    ],
+    "label": "DeLang 2023"
+  },
+  {
+    "authors": "DeLang MD, Garrison JC, Hannon JP, McGovern RP, Christoforetti J, Thorborg K",
+    "year": 2020,
+    "title": "Short and long lever adductor squeeze strength values in 100 elite youth soccer players: Does age and previous groin pain matter?",
+    "journal": "Physical Therapy in Sport 46:243-248",
+    "type": "cross-sectional",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33049480/",
+    "doi": "10.1016/j.ptsp.2020.10.001",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "B",
+    "key_findings": "100 elite youth soccer players (14.5 +/- 1.9 y, 60.7 kg). Raw squeeze force (N) rose with age (short r = 0.52, long r = 0.46) but not when normalised to body mass (N/kg). Previous groin pain made no difference. Long-lever reference value 3.59 +/- 0.77 Nm/kg.",
+    "id": "delang2020-squeeze-norms-youth",
+    "sports": [
+      "youth",
+      "soccer"
+    ],
+    "topics": [
+      "adductor squeeze",
+      "norms",
+      "groin"
+    ],
+    "label": "DeLang 2020"
+  },
+  {
+    "authors": "Wollin M, Thorborg K, Welvaert M, Pizzari T",
+    "year": 2018,
+    "title": "In-season monitoring of hip and groin strength, health and function in elite youth soccer: Implementing an early detection and management strategy over two consecutive seasons",
+    "journal": "Journal of Science and Medicine in Sport 21(10):988-993",
+    "type": "cohort",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29555148/",
+    "doi": "10.1016/j.jsams.2018.03.004",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "B",
+    "key_findings": "27 elite male youth soccer players (15.1 +/- 0.7 y), two seasons. Adductor strength and adductor/abductor ratio were lowest at pre-season and rose by month 2 (+0.26 N/kg; ratio +0.09). Alert thresholds: adductor strength drop >15%, add/abd ratio <0.90, any HAGOS subscale <75; 105 alerts in 70% of players (40% strength, 60% HAGOS); 87% of time-loss was minimal or mild. Thresholds were triggers for review, not validated predictors.",
+    "id": "wollin2018-youth-groin-monitoring",
+    "sports": [
+      "youth",
+      "soccer"
+    ],
+    "topics": [
+      "adductor squeeze",
+      "groin",
+      "monitoring"
+    ],
+    "label": "Wollin 2018"
+  },
+  {
+    "authors": "Mosler AB, Crossley KM, Thorborg K, Whiteley RJ, Weir A, Serner A, Hölmich P",
+    "year": 2017,
+    "title": "Hip strength and range of motion: Normal values from a professional football league",
+    "journal": "Journal of Science and Medicine in Sport 20(4):339-343",
+    "type": "cross-sectional",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28185809/",
+    "doi": "10.1016/j.jsams.2016.05.010",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "B",
+    "key_findings": "394 asymptomatic male professional footballers (Qatar, 18-40 y), handheld dynamometer. Squeeze at 45 deg hip flexion 3.6 +/- 0.8 N/kg; eccentric side-lying adduction 3.0 +/- 0.6 Nm/kg, abduction 2.6 +/- 0.4 Nm/kg, ratio 1.2 +/- 0.2. Leg dominance, past injury and ethnicity had no relevant effect; squeeze fell 0.03 N/kg per year of age.",
+    "id": "mosler2017-hip-strength-norms",
+    "sports": [
+      "soccer"
+    ],
+    "topics": [
+      "adductor squeeze",
+      "norms",
+      "groin"
+    ],
+    "label": "Mosler 2017"
+  },
+  {
+    "authors": "Heijboer WMP, Thijs KM, Weir A, Serner A, Tol JL, Goedhart EA, Groot FP",
+    "year": 2024,
+    "title": "Normal hip strength and range of motion values in youth and adult female national football teams: Data from 504 assessments",
+    "journal": "Physical Therapy in Sport 69:51-58",
+    "type": "cohort",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39032327/",
+    "doi": "10.1016/j.ptsp.2024.06.005",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "B",
+    "key_findings": "344 asymptomatic female national-team footballers (504 assessments). Peak hip adduction strength 122 +/- 28 N at 13 y vs 170 +/- 53 N at 20+ y (39% higher); normalised adduction torque 2.3 +/- 0.5 vs 2.5 +/- 0.8 Nm/kg (9% higher). Strength rose with age; position and dominance made no clinically relevant difference.",
+    "id": "heijboer2024-female-hip-norms",
+    "sports": [
+      "soccer",
+      "youth"
+    ],
+    "topics": [
+      "adductor strength",
+      "norms",
+      "female"
+    ],
+    "label": "Heijboer 2024"
+  },
+  {
+    "authors": "Thorborg K, Branci S, Nielsen MP, Langelund MT, Hölmich P",
+    "year": 2017,
+    "title": "Copenhagen five-second squeeze: a valid indicator of sports-related hip and groin function",
+    "journal": "British Journal of Sports Medicine 51(7):594-599",
+    "type": "cohort",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27935487/",
+    "doi": "10.1136/bjsports-2016-096675",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "B",
+    "key_findings": "667 sub-elite male footballers (24 y). Pain (0-10) during a 5-second maximal long-lever squeeze correlated with HAGOS Sport (rho -0.61); responsive (rho -0.51); test-retest concordance 0.90 (n = 10). Pain 6-10/10 = substantially impaired function (median HAGOS Sport 47). Traffic light: 0-2, 3-5, 6-10.",
+    "id": "thorborg2017-5-second-squeeze",
+    "sports": [
+      "soccer"
+    ],
+    "topics": [
+      "adductor squeeze",
+      "groin",
+      "pain",
+      "monitoring"
+    ],
+    "label": "Thorborg 2017"
+  },
+  {
+    "authors": "Delahunt E, McEntee BL, Kennelly C, Green BS, Coughlan GF",
+    "year": 2011,
+    "title": "Intrarater reliability of the adductor squeeze test in gaelic games athletes",
+    "journal": "Journal of Athletic Training 46(3):241-245",
+    "type": "reliability study",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3419551/",
+    "doi": "10.4085/1062-6050-46.3.241",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "B",
+    "key_findings": "18 male Gaelic games athletes, sphygmomanometer squeeze at 0, 45 and 90 deg hip flexion, days >=1 week apart: ICC 0.89 (0 deg), 0.92 (45 deg), 0.90 (90 deg). Highest values at 45 deg.",
+    "id": "delahunt2011-squeeze-sphygmomanometer",
+    "sports": [
+      "general"
+    ],
+    "topics": [
+      "adductor squeeze",
+      "reliability",
+      "sphygmomanometer"
+    ],
+    "label": "Delahunt 2011"
+  },
+  {
+    "authors": "Delahunt E, Fitzpatrick H, Blake C",
+    "year": 2017,
+    "title": "Pre-season adductor squeeze test and HAGOS function sport and recreation subscale scores predict groin injury in Gaelic football players",
+    "journal": "Physical Therapy in Sport 23:1-6",
+    "type": "cohort",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27636987/",
+    "doi": "10.1016/j.ptsp.2016.07.002",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "C",
+    "key_findings": "55 elite male Gaelic footballers (24 y), one team, 10 time-loss groin injuries. Pre-season sphygmomanometer squeeze <225 mmHg: OR 7.78 for groin injury; HAGOS sport <87.5: OR 8.94; each extra point of pain during the squeeze: OR 2.16. Small sample, preliminary.",
+    "id": "delahunt2017-squeeze-gaelic-predict",
+    "sports": [
+      "general"
+    ],
+    "topics": [
+      "adductor squeeze",
+      "groin",
+      "injury risk",
+      "sphygmomanometer"
+    ],
+    "label": "Delahunt 2017"
+  },
+  {
+    "authors": "O'Connor C, McIntyre M, Delahunt E, Thorborg K",
+    "year": 2023,
+    "title": "Reliability and validity of common hip adduction strength measures: The ForceFrame strength testing system versus the sphygmomanometer",
+    "journal": "Physical Therapy in Sport 59:162-167",
+    "type": "reliability study",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36566587/",
+    "doi": "10.1016/j.ptsp.2022.12.010",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "B",
+    "key_findings": "50 asymptomatic field-sport athletes. Bilateral adduction squeeze reliability good-excellent on both devices at 0 deg (ICC 0.87-0.90) and 45 deg (ICC 0.81-0.91). Agreement between ForceFrame and sphygmomanometer only r = 0.63 (0 deg) and r = 0.40 (45 deg): devices not interchangeable.",
+    "id": "oconnor2023-forceframe-vs-sphygmo",
+    "sports": [
+      "general"
+    ],
+    "topics": [
+      "adductor squeeze",
+      "reliability",
+      "sphygmomanometer",
+      "ForceFrame"
+    ],
+    "label": "O'Connor 2023"
+  },
+  {
+    "authors": "Nielsen MF, Thorborg K, Krommes K, Thornton KB, Hölmich P, Peñalver JJJ, Ishøi L",
+    "year": 2022,
+    "title": "Hip adduction strength and provoked groin pain: A comparison of long-lever squeeze testing using the ForceFrame and the Copenhagen 5-Second-Squeeze test",
+    "journal": "Physical Therapy in Sport 55:28-36",
+    "type": "cross-sectional",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35176620/",
+    "doi": "10.1016/j.ptsp.2022.02.002",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "B",
+    "key_findings": "83 elite male soccer players U13-senior (16 +/- 2.7 y). Long-lever strength 16% lower in the ForceFrame than the 5-second squeeze device (bias -0.47 Nm/kg; 95% LoA -1.31 to 0.39 Nm/kg). Pain provoked in 27% (ForceFrame) vs 61% (5SST). Methods not interchangeable.",
+    "id": "nielsen2022-forceframe-vs-5sst",
+    "sports": [
+      "youth",
+      "soccer"
+    ],
+    "topics": [
+      "adductor squeeze",
+      "ForceFrame",
+      "groin"
+    ],
+    "label": "Nielsen 2022"
+  },
+  {
+    "authors": "Lonie TA, Brade CJ, Finucane ME, Jacques A, Grisbrook TL",
+    "year": 2020,
+    "title": "Hip adduction and abduction strength and adduction-to-abduction ratio changes across an Australian Football League season",
+    "journal": "Journal of Science and Medicine in Sport 23(1):2-6",
+    "type": "cohort",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31445951/",
+    "doi": "10.1016/j.jsams.2019.08.002",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "B",
+    "key_findings": "38 uninjured elite AFL players, unilateral isometric adduction/abduction by belt-fixed handheld dynamometer at start and end of pre-season, mid-season and post-season. Adduction +22.7 N and ratio +0.15 at mid-season vs start of pre-season; adduction -18.6 N and abduction -24.7 N post-season. No kicking-leg difference in strength. Training load not associated. Test in season, not just pre-season.",
+    "id": "lonie2020-afl-hip-strength-season",
+    "sports": [
+      "aussie-rules"
+    ],
+    "topics": [
+      "adductor strength",
+      "monitoring",
+      "groin"
+    ],
+    "label": "Lonie 2020"
+  },
+  {
+    "authors": "DeLang MD, Thorborg K, Hölmich P, Ishøi L",
+    "year": 2026,
+    "title": "Are Pain and Strength During Adductor Squeeze Testing Associated With On-Pitch Football Performance and Pain in Male and Female Academy Players?-A Nine-Week Longitudinal Explorative Study",
+    "journal": "Scandinavian Journal of Medicine & Science in Sports 36(3):e70248",
+    "type": "cohort",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41796990/",
+    "doi": "10.1111/sms.70248",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "B",
+    "key_findings": "69 male (16.2 y) and 45 female (15.4 y) academy footballers, 621 weekly 5-second squeeze tests over 9 weeks. Each 1-point rise in squeeze pain: OR about 2.3 for on-pitch performance deficits and 2.3-2.7 for groin pain in football, in both sexes. In males, each 1 N/kg more squeeze strength: OR 0.54 for on-pitch groin pain.",
+    "id": "delang2026-5sst-academy",
+    "sports": [
+      "youth",
+      "soccer"
+    ],
+    "topics": [
+      "adductor squeeze",
+      "groin",
+      "pain",
+      "female",
+      "monitoring"
+    ],
+    "label": "DeLang 2026"
+  },
+  {
+    "authors": "Schoffl J, Dooley K, Miller P, Miller J, Snodgrass SJ",
+    "year": 2021,
+    "title": "Factors Associated with Hip and Groin Pain in Elite Youth Football Players: A Cohort Study",
+    "journal": "Sports Medicine - Open 7(1):97",
+    "type": "cohort",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8685189/",
+    "doi": "10.1186/s40798-021-00392-w",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "B",
+    "key_findings": "105 elite youth footballers aged 11-15 (58 boys, 47 girls, Australia). 21.9% reported in-season hip/groin pain. Pre-season adductor and abductor strength and HAGOS scores did not predict in-season pain; higher BMI (OR 1.32) and male sex (OR 5.71) did. Historical pain associated with lower HAGOS QoL and higher abductor torque.",
+    "id": "schoffl2021-youth-groin-pain-cohort",
+    "sports": [
+      "youth",
+      "soccer"
+    ],
+    "topics": [
+      "adductor strength",
+      "groin",
+      "injury risk"
+    ],
+    "label": "Schoffl 2021"
+  },
+  {
+    "authors": "DeLang MD, Garrison JC, Thorborg K",
+    "year": 2021,
+    "title": "Screening to Detect Hip and Groin Problems in Elite Adolescent Football (Soccer) Players - Friend or Foe?",
+    "journal": "International Journal of Sports Physical Therapy 16(2):591-593",
+    "type": "narrative review",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8016431/",
+    "doi": "10.26603/001c.21525",
+    "read": "full text",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "C",
+    "key_findings": "US academy football: in a retrospective survey 77% reported groin pain but only 58% reported it at weekly check-ins; 41% feared that reporting pain would stop them training or playing; 26% thought hip/groin pain was normal. Trust between players and staff is needed for monitoring to work.",
+    "id": "delang2021-groin-screening-commentary",
+    "sports": [
+      "youth",
+      "soccer"
+    ],
+    "topics": [
+      "groin",
+      "monitoring",
+      "pain reporting"
+    ],
+    "label": "DeLang 2021"
+  },
+  {
+    "authors": "González-Devesa D, Varela S, Diz-Gómez JC, López-Amoedo D, Ayán-Pérez C",
+    "year": 2025,
+    "title": "Reliability and validity of the medicine ball throw test in children and adolescents: a systematic review and meta-analysis",
+    "journal": "Kinesiology 57(1):122-135",
+    "type": "meta-analysis",
+    "url": "https://hrcak.srce.hr/en/332713",
+    "doi": "10.26582/k.57.1.11",
+    "read": "abstract",
+    "studies_pooled": 9,
+    "participants_pooled": 293,
+    "evidence": "A",
+    "key_findings": "Children and adolescents: test-retest ICC 0.80 (95% CI 0.72-0.86; 9 studies, n = 293) across protocols; standing chest throw ICC 0.72 (4 studies, n = 129); seated chest throw ICC 0.84 (95% CI 0.48-0.96; 3 studies, n = 193). Validity (especially criterion) thinly studied; no single protocol recommended.",
+    "id": "gonzalezdevesa2025-mbt-youth-ma",
+    "sports": [
+      "youth"
+    ],
+    "topics": [
+      "testing",
+      "medicine ball throw",
+      "reliability",
+      "upper-body power"
+    ],
+    "label": "González-Devesa 2025"
+  },
+  {
+    "authors": "Cools AM, Stubbe J, Vanden Bosch D, Carlier L, Notable C, Borms D",
+    "year": 2026,
+    "title": "Reference Values and Construct Validity for 4 Upper Limb Physical Performance Tests in Junior Tennis Players",
+    "journal": "Sports Health 18(1):22-30",
+    "type": "cross-sectional",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11840830/",
+    "doi": "10.1177/19417381251320097",
+    "read": "full text",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "B",
+    "key_findings": "99 junior tennis players 9-18 y. Seated 2 kg chest throw against a wall, distance minus an arm-length zero point, mean of 4 throws: boys 1.85 +/- 0.31 m (9-12 y), 2.71 +/- 0.48 (13-15), 3.20 +/- 0.37 (16-18); girls 1.70 +/- 0.31, 2.42 +/- 0.34, 2.51 +/- 0.31. Handheld dynamometer isometric ER/IR (N/kg; make test, mean of 3): e.g. boys 16-18 ER 1.67 D / 1.66 ND, IR 2.52 D / 2.17 ND, ER/IR 0.69 D / 0.78 ND; girls 13-15 ER/IR 0.68 D / 0.82 ND; ER/IR 0.68-0.83 across groups. Seated throw correlated with ER (r 0.85) and IR (r 0.83) strength. ICC: seated throw 0.985, HHD ER 0.987-0.990.",
+    "id": "cools2026-junior-tennis-ppt",
+    "sports": [
+      "tennis",
+      "youth"
+    ],
+    "topics": [
+      "medicine ball throw",
+      "shoulder strength",
+      "norms",
+      "ER/IR"
+    ],
+    "label": "Cools 2026"
+  },
+  {
+    "authors": "Biggar C, Larson A, DeBeliso M",
+    "year": 2022,
+    "title": "Establishing normative reference values for the Utah seated medicine ball throw protocol in adolescents",
+    "journal": "The Sport Journal",
+    "type": "cross-sectional",
+    "url": "https://thesportjournal.org/article/establishing-normative-reference-values-for-the-utah-seated-medicine-ball-throw-protocol-in-adolescents/",
+    "doi": null,
+    "read": "full text",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "C",
+    "key_findings": "About 110 US physical-education students. 2 kg ball, seated on the floor, back against a wall, legs straight, 3 throws: boys 12-13 y 4.3 +/- 0.7 m, 14-15 y 5.2 +/- 0.8 m; girls 12-13 y 3.4 +/- 0.5 m, 14-15 y 3.7 +/- 0.5 m. Trial-to-trial r 0.85-0.97. Not athletes; small groups (25-31 each).",
+    "id": "biggar2022-utah-smbt-norms",
+    "sports": [
+      "youth"
+    ],
+    "topics": [
+      "medicine ball throw",
+      "norms"
+    ],
+    "label": "Biggar 2022"
+  },
+  {
+    "authors": "Martín-Ruiz J, Leiva-Arcas A, Aguilar-Prima A, Ruiz-Sanchis L",
+    "year": 2026,
+    "title": "Reliability, Concurrent Validity, and Side-to-Side Asymmetry of a Unilateral Rotational Medicine Ball Throw Test in Adolescents",
+    "journal": "Children 13(11):1525",
+    "type": "reliability study",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13801065/",
+    "doi": "10.3390/children13111525",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "B",
+    "key_findings": "204 students (14.1 y). Rotational throw between days: ICC 0.90 boys, 0.70-0.82 girls; SEM 0.34-0.44 m; MDC95 0.94-1.21 m; scores rose from day 1 to day 2 (learning effect). r = 0.81 with the Eurofit throw but not interchangeable (bias 0.53 m). Group left-right asymmetry 7.5% but the asymmetry index was not reliable (ICC 0.22, kappa 0.14).",
+    "id": "martinruiz2026-rotational-mbt-youth",
+    "sports": [
+      "youth"
+    ],
+    "topics": [
+      "medicine ball throw",
+      "rotational power",
+      "reliability",
+      "asymmetry"
+    ],
+    "label": "Martín-Ruiz 2026"
+  },
+  {
+    "authors": "Jarnig G, Kliegl R, Kerbl R, van Poppel MNM",
+    "year": 2026,
+    "title": "Medicine ball throw distance weighted with height-to-mass ratio aligns with other physical fitness tasks",
+    "journal": "Scientific Reports 16:28114",
+    "type": "cross-sectional",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13554187/",
+    "doi": "10.1038/s41598-026-58353-w",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "B",
+    "key_findings": "821 children (8.3 y) and 354 adolescents (14.4 y). Raw medicine-ball throw distance favours taller, heavier children, unlike other fitness tests; multiplying distance by the height-to-mass ratio aligned it best with the other tests.",
+    "id": "jarnig2026-mbt-body-size",
+    "sports": [
+      "youth"
+    ],
+    "topics": [
+      "medicine ball throw",
+      "body size",
+      "norms"
+    ],
+    "label": "Jarnig 2026"
+  },
+  {
+    "authors": "Fett J, Ulbricht A, Ferrauti A",
+    "year": 2020,
+    "title": "Impact of Physical Performance and Anthropometric Characteristics on Serve Velocity in Elite Junior Tennis Players",
+    "journal": "Journal of Strength and Conditioning Research 34(1):192-202",
+    "type": "cross-sectional",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29912079/",
+    "doi": "10.1519/jsc.0000000000002641",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "B",
+    "key_findings": "1,019 German junior squad players (625 boys, 394 girls). Medicine-ball throws correlated with serve velocity r 0.49-0.60 (boys) and 0.20-0.60 (girls); grip r 0.43-0.59 / 0.27-0.37; CMJ less important. Throws + grip + arm span + mass explained 41-66% of serve speed in boys, 19-45% in girls.",
+    "id": "fett2020-serve-velocity-juniors",
+    "sports": [
+      "tennis",
+      "youth"
+    ],
+    "topics": [
+      "medicine ball throw",
+      "serve speed",
+      "upper-body power"
+    ],
+    "label": "Fett 2020"
+  },
+  {
+    "authors": "Ulbricht A, Fernandez-Fernandez J, Mendez-Villanueva A, Ferrauti A",
+    "year": 2016,
+    "title": "Impact of Fitness Characteristics on Tennis Performance in Elite Junior Tennis Players",
+    "journal": "Journal of Strength and Conditioning Research 30(4):989-998",
+    "type": "cross-sectional",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26605803/",
+    "doi": "10.1519/jsc.0000000000001267",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "B",
+    "key_findings": "902 German junior players aged 11-16. Serve velocity and upper-body power (overhead, forehand and backhand medicine-ball throws; r with ranking -0.20 to -0.49) were the fitness measures most related to national ranking. National vs regional players differed most in serve velocity (ES 0.78-1.04) and medicine-ball throws (ES 0.66-1.04).",
+    "id": "ulbricht2016-junior-tennis-fitness",
+    "sports": [
+      "tennis",
+      "youth"
+    ],
+    "topics": [
+      "medicine ball throw",
+      "talent",
+      "upper-body power"
+    ],
+    "label": "Ulbricht 2016"
+  },
+  {
+    "authors": "Bilić Z, Martić P, Barbaros P, Sinković F, Novak D",
+    "year": 2024,
+    "title": "Neuromuscular Fitness Is Associated with Serve Speed in Young Female Tennis Players",
+    "journal": "Sports 12(4):97",
+    "type": "cross-sectional",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11054964/",
+    "doi": "10.3390/sports12040097",
+    "read": "full text",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "C",
+    "key_findings": "20 girls (13.1 y). Serve speed 108 +/- 12 km/h; standing one-arm 2 kg medicine-ball shot put 7.07 +/- 0.80 m (r 0.75 with serve speed); standing overhead throw 6.29 +/- 0.53 m (r 0.70); grip r 0.71. Shot put alone explained 51% of serve speed. No reliability data.",
+    "id": "bilic2024-serve-speed-girls",
+    "sports": [
+      "tennis",
+      "youth"
+    ],
+    "topics": [
+      "medicine ball throw",
+      "serve speed"
+    ],
+    "label": "Bilić 2024"
+  },
+  {
+    "authors": "Davis KL, Kang M, Boswell BB, DuBose KD, Altman SR, Binkley HM",
+    "year": 2008,
+    "title": "Validity and reliability of the medicine ball throw for kindergarten children",
+    "journal": "Journal of Strength and Conditioning Research 22(6):1958-1963",
+    "type": "reliability study",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18815570/",
+    "doi": "10.1519/JSC.0b013e3181821b20",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "C",
+    "key_findings": "105 children aged 5-7. Seated chest-pass throw, 3 trials: within-day ICC 0.93-0.94, between-day ICC 0.88. 6-year-olds threw further than 5-year-olds (136 vs 112 cm); r 0.34 with height and weight.",
+    "id": "davis2008-mbt-kindergarten",
+    "sports": [
+      "youth"
+    ],
+    "topics": [
+      "medicine ball throw",
+      "reliability"
+    ],
+    "label": "Davis 2008"
+  },
+  {
+    "authors": "Roe G, Shaw W, Darrall-Jones J, Phibbs PJ, Read D, Weakley JJ, Till K, Jones B",
+    "year": 2018,
+    "title": "Reliability and Validity of a Medicine Ball-Contained Accelerometer for Measuring Upper-Body Neuromuscular Performance",
+    "journal": "Journal of Strength and Conditioning Research 32(7):1915-1918",
+    "type": "reliability study",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29389696/",
+    "doi": "10.1519/jsc.0000000000002470",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "C",
+    "key_findings": "10 professional rugby union players; accelerometer inside the medicine ball, best of 2 x 3 throws, 7 days apart. Between-day error 2.2% (90% CI 2.0-4.6%); r 0.91 with optoelectronic criterion but mean bias 7.9% and standard error 4.9%. Good for tracking one athlete over time, not for absolute values.",
+    "id": "roe2018-medball-accelerometer",
+    "sports": [
+      "general"
+    ],
+    "topics": [
+      "medicine ball throw",
+      "reliability",
+      "velocity"
+    ],
+    "label": "Roe 2018"
+  },
+  {
+    "authors": "Stockbrugger BA, Haennel RG",
+    "year": 2001,
+    "title": "Validity and reliability of a medicine ball explosive power test",
+    "journal": "Journal of Strength and Conditioning Research 15(4):431-438",
+    "type": "reliability study",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/11726253/",
+    "doi": "10.1519/1533-4287(2001)015<0431:VAROAM>2.0.CO;2",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "C",
+    "key_findings": "20 competitive sand volleyball players. Backward overhead medicine-ball toss: test-retest r 0.996; distance correlated r 0.906 with CMJ power index. A whole-body (legs + trunk + arms) power test, not an upper-body test.",
+    "id": "stockbrugger2001-backward-mbt",
+    "sports": [
+      "general"
+    ],
+    "topics": [
+      "medicine ball throw",
+      "reliability",
+      "power"
+    ],
+    "label": "Stockbrugger 2001"
+  },
+  {
+    "authors": "Fredriksen AB, van den Tillaar R",
+    "year": 2024,
+    "title": "The Effect of Specific Strength Training on Throwing Velocity in Overarm Throwing: A Systematic Review",
+    "journal": "Sports Medicine - Open 10:122",
+    "type": "systematic review",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11550301/",
+    "doi": "10.1186/s40798-024-00785-7",
+    "read": "abstract",
+    "studies_pooled": 17,
+    "participants_pooled": null,
+    "evidence": "A",
+    "key_findings": "17 studies in overarm-throwing sports. Resistance-band and forearm-loading training raised throwing velocity 3.7-26%, but only half beat controls. Train >=6 weeks with enough workload; band throwing helps junior/less experienced throwers; underweight balls of similar size help; other methods conflicting.",
+    "id": "fredriksen2024-throw-velocity-training-sr",
+    "sports": [
+      "cricket",
+      "general"
+    ],
+    "topics": [
+      "throwing velocity",
+      "training",
+      "upper-body power"
+    ],
+    "label": "Fredriksen 2024"
+  },
+  {
+    "authors": "Cools AM, Vanderstukken F, Vereecken F, Duprez M, Heyman K, Goethals N, Johansson F",
+    "year": 2016,
+    "title": "Eccentric and isometric shoulder rotator cuff strength testing using a hand-held dynamometer: reference values for overhead athletes",
+    "journal": "Knee Surgery, Sports Traumatology, Arthroscopy 24(12):3838-3847",
+    "type": "cross-sectional",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26294055/",
+    "doi": "10.1007/s00167-015-3755-9",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "B",
+    "key_findings": "201 adult overhead athletes (tennis, volleyball, handball; 18-50 y), handheld dynamometer, isometric ER/IR and eccentric ER in several positions. Side, sex and sport differences; sex differences mostly disappear when normalised to body weight; stronger on the dominant side, in men and in handball. Normalise to body weight and use ER/IR ratios.",
+    "id": "cools2016-hhd-shoulder-norms",
+    "sports": [
+      "tennis",
+      "general"
+    ],
+    "topics": [
+      "shoulder strength",
+      "norms",
+      "ER/IR",
+      "dynamometer"
+    ],
+    "label": "Cools 2016"
+  },
+  {
+    "authors": "Cools AM, De Wilde L, Van Tongel A, Ceyssens C, Ryckewaert R, Cambier DC",
+    "year": 2014,
+    "title": "Measuring shoulder external and internal rotation strength and range of motion: comprehensive intra-rater and inter-rater reliability study of several testing protocols",
+    "journal": "Journal of Shoulder and Elbow Surgery 23(10):1454-1461",
+    "type": "reliability study",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24726484/",
+    "doi": "10.1016/j.jse.2014.01.006",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "B",
+    "key_findings": "30 healthy adults (22 y), 2 examiners. Goniometer and inclinometer IR/ER ROM and handheld-dynamometer isometric IR/ER strength in several positions: ICC 0.85-0.99. Some systematic differences between trials/testers; position and equipment change the values, so keep one protocol.",
+    "id": "cools2014-shoulder-rotation-reliability",
+    "sports": [
+      "general"
+    ],
+    "topics": [
+      "shoulder strength",
+      "shoulder ROM",
+      "reliability"
+    ],
+    "label": "Cools 2014"
+  },
+  {
+    "authors": "Chen B, Liu L, Bin Chen L, Cao X, Han P, Wang C, Qi Q",
+    "year": 2021,
+    "title": "Concurrent Validity and Reliability of a Handheld Dynamometer in Measuring Isometric Shoulder Rotational Strength",
+    "journal": "Journal of Sport Rehabilitation 30(6):965-968",
+    "type": "reliability study",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33465764/",
+    "doi": "10.1123/jsr.2020-0021",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "B",
+    "key_findings": "39 healthy young adults, supine 90 deg abduction, 90 deg elbow flexion. Handheld dynamometer intrarater ICC 0.87 (ER) and 0.90 (IR); interrater 0.91 (ER), 0.84 (IR). Correlation with isokinetic r 0.79 (ER), 0.66 (IR).",
+    "id": "chen2021-hhd-shoulder-rotation",
+    "sports": [
+      "general"
+    ],
+    "topics": [
+      "shoulder strength",
+      "reliability",
+      "dynamometer"
+    ],
+    "label": "Chen 2021"
+  },
+  {
+    "authors": "Job TDW, Cross MR, Cronin JB",
+    "year": 2025,
+    "title": "Comparison of Shoulder Rotation Strength and Test-Retest Reliability in 3 Test Positions With Swimmers",
+    "journal": "Journal of Sport Rehabilitation 34(5):492-498",
+    "type": "reliability study",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39662447/",
+    "doi": "10.1123/jsr.2024-0150",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "B",
+    "key_findings": "19 national-level swimmers (16.8 y), portable load cell, 3 sessions 7-14 days apart, seated 0 deg, supine 0 deg and supine 90 deg. Peak force (sessions 2-3) ICC 0.89-0.96, CV 5.2-8.8%; RFD ICC 0.74-0.90, CV 11.5-18.1%. IR stronger than ER in every position; supine 90 deg most consistent.",
+    "id": "job2025-shoulder-loadcell-swimmers",
+    "sports": [
+      "youth",
+      "general"
+    ],
+    "topics": [
+      "shoulder strength",
+      "reliability",
+      "load cell",
+      "ER/IR"
+    ],
+    "label": "Job 2025"
+  },
+  {
+    "authors": "Johansson FR, Skillgate E, Lapauw ML, Clijmans D, Deneulin VP, Palmans T, Engineer HK, Cools AM",
+    "year": 2015,
+    "title": "Measuring Eccentric Strength of the Shoulder External Rotators Using a Handheld Dynamometer: Reliability and Validity",
+    "journal": "Journal of Athletic Training 50(7):719-725",
+    "type": "reliability study",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4532183/",
+    "doi": "10.4085/1062-6050-49.3.72",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "B",
+    "key_findings": "25 healthy adults, 2 testers, handheld dynamometer eccentric ER test (30 deg/s over 90 deg) vs isokinetic. Intratester ICC 0.86-0.88; intertester ICC 0.71; r 0.70-0.78 with isokinetic.",
+    "id": "johansson2015-eccentric-er-hhd",
+    "sports": [
+      "general"
+    ],
+    "topics": [
+      "shoulder strength",
+      "reliability",
+      "dynamometer"
+    ],
+    "label": "Johansson 2015"
+  },
+  {
+    "authors": "Gouveia K, Kay J, Memon M, Simunovic N, Ayeni OR",
+    "year": 2022,
+    "title": "Glenohumeral Internal Rotation Deficit in the Adolescent Overhead Athlete: A Systematic Review and Meta-Analysis",
+    "journal": "Clinical Journal of Sport Medicine 32(5):546-554",
+    "type": "meta-analysis",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34173779/",
+    "doi": "10.1097/jsm.0000000000000945",
+    "read": "abstract",
+    "studies_pooled": 25,
+    "participants_pooled": 2522,
+    "evidence": "A",
+    "key_findings": "25 studies, 2,522 adolescent overhead athletes. Dominant arm: IR deficit 9.6 deg (95% CI 7.9-11.3), ER gain 6.8 deg, total ROM deficit 1.8 deg (NS) - a normal adaptation. Pathological GIRD = larger IR loss without ER gain, total ROM deficit near 15 deg. Link between GIRD and shoulder/elbow injury not clearly defined.",
+    "id": "gouveia2022-gird-adolescent-ma",
+    "sports": [
+      "youth",
+      "tennis",
+      "cricket"
+    ],
+    "topics": [
+      "shoulder ROM",
+      "GIRD",
+      "norms"
+    ],
+    "label": "Gouveia 2022"
+  },
+  {
+    "authors": "Wilk KE, Macrina LC, Fleisig GS, Aune KT, Porterfield RA, Harker P, Evans TJ, Andrews JR",
+    "year": 2015,
+    "title": "Deficits in Glenohumeral Passive Range of Motion Increase Risk of Shoulder Injury in Professional Baseball Pitchers: A Prospective Study",
+    "journal": "American Journal of Sports Medicine 43(10):2379-2385",
+    "type": "cohort",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26272516/",
+    "doi": "10.1177/0363546515594380",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "B",
+    "key_findings": "296 professional pitchers, 505 pre-season exams over 8 seasons, bubble goniometer supine at 90 deg abduction. GIRD, total-rotation deficit and flexion deficit did not predict shoulder injury; insufficient ER (<5 deg more ER on the throwing side) gave 2.2x the risk of shoulder injury and 4.0x the risk of surgery. Adults.",
+    "id": "wilk2015-rom-shoulder-pitchers",
+    "sports": [
+      "general"
+    ],
+    "topics": [
+      "shoulder ROM",
+      "GIRD",
+      "injury risk"
+    ],
+    "label": "Wilk 2015"
+  },
+  {
+    "authors": "Ismaily HA, Elsaid TF, Alabid I, et al.",
+    "year": 2026,
+    "title": "Shoulder-Focused Exercise for External-Rotator Capacity and Rotator-Cuff Strength Balance in Overhead Athletes: A Systematic Review and Meta-Analysis",
+    "journal": "Medical Sciences 14(7):696",
+    "type": "meta-analysis",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13805469/",
+    "doi": "10.3390/medsci14070696",
+    "read": "abstract",
+    "studies_pooled": 10,
+    "participants_pooled": null,
+    "evidence": "A",
+    "key_findings": "10 RCTs in overhead athletes. Shoulder-focused exercise vs control: isometric ER SMD 0.25 (95% CI -0.48 to 0.98; very low certainty), concentric ER 0.25 (-0.29 to 0.80), eccentric ER 0.47 (-1.76 to 2.71); ER:IR ratios MD 0.03-0.06 - all CIs included no effect. Evidence does not establish that these programs raise ER strength or ratios.",
+    "id": "ismaily2026-er-training-ma",
+    "sports": [
+      "general"
+    ],
+    "topics": [
+      "shoulder strength",
+      "ER/IR",
+      "training"
+    ],
+    "label": "Ismaily 2026"
+  },
+  {
+    "authors": "Iida N, Velasquez Garcia A, Kuroiwa T, Hsu KL, Selim OA",
+    "year": 2026,
+    "title": "Role of stretching interventions in enhancing the shoulder range of motion in overhead athletes with glenohumeral internal rotation deficit: A systematic review and meta-analysis",
+    "journal": "PM&R 18(2):200-209",
+    "type": "meta-analysis",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40843660/",
+    "doi": "10.1002/pmrj.13453",
+    "read": "abstract",
+    "studies_pooled": 6,
+    "participants_pooled": 255,
+    "evidence": "A",
+    "key_findings": "6 RCTs, 255 overhead athletes with GIRD. Sleeper stretch (alone or with cross-body stretch) vs control: IR ROM +7 deg (95% CI 1-13), horizontal adduction +6 deg (1-11).",
+    "id": "iida2026-gird-stretching-ma",
+    "sports": [
+      "general"
+    ],
+    "topics": [
+      "shoulder ROM",
+      "GIRD",
+      "stretching"
+    ],
+    "label": "Iida 2026"
+  },
+  {
+    "authors": "Ulupınar S, İnce İ, Gençoğlu C, Asan S, Çabuk S, Özbay S",
+    "year": 2025,
+    "title": "Validity and Reliability of the Athletic Shoulder Test: A Brief Systematic Review and Meta-Analysis",
+    "journal": "Journal of Musculoskeletal & Neuronal Interactions 25(3):351-363",
+    "type": "meta-analysis",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12401466/",
+    "doi": "10.22540/jmni-25-351",
+    "read": "abstract",
+    "studies_pooled": 7,
+    "participants_pooled": null,
+    "evidence": "A",
+    "key_findings": "7 studies on the Athletic Shoulder (ASH: I, Y, T) test on force plates/dynamometers. Pooled validity r 0.92, reliability r 0.96, high heterogeneity (I2 >85%). SEM 0.85-20.4 N, MDC 2.4-56.6 N.",
+    "id": "ulupinar2025-ash-test-ma",
+    "sports": [
+      "general"
+    ],
+    "topics": [
+      "shoulder strength",
+      "Athletic Shoulder test",
+      "reliability",
+      "force plate"
+    ],
+    "label": "Ulupınar 2025"
+  },
+  {
+    "authors": "Ashworth B, Hank M, Khaiyat O, Coyles G, Fallon Verbruggen F, Zemkova E, Zahalka F, Maly T",
+    "year": 2025,
+    "title": "Early Rate of Force Development and Maximal Strength at Different Positions of the Athletic Shoulder Test in Baseball Players",
+    "journal": "Sports 13(9):300",
+    "type": "reliability study",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12473965/",
+    "doi": "10.3390/sports13090300",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "C",
+    "key_findings": "17 male baseball players (22.7 y). ASH-I peak force 182 +/- 41 N (2.15 N/kg), 25% above Y and T. Peak force ICC 0.86-0.93, smallest worthwhile change ~5%; RFD ICC 0.75-0.81, SWC ~15%.",
+    "id": "ashworth2025-ash-baseball",
+    "sports": [
+      "general"
+    ],
+    "topics": [
+      "shoulder strength",
+      "Athletic Shoulder test",
+      "reliability"
+    ],
+    "label": "Ashworth 2025"
+  },
+  {
+    "authors": "Ashworth B, Hank M, Khaiyat O, Coyles G, Miratsky P, Verbruggen FF, Zahalka F, Maly T",
+    "year": 2025,
+    "title": "Muscle activity relationships during isometric shoulder internal and external rotation using the ForceFrame dynamometer and athletic shoulder tests in baseball athletes",
+    "journal": "Frontiers in Physiology 16:1632248",
+    "type": "cross-sectional",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12519364/",
+    "doi": "10.3389/fphys.2025.1632248",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "C",
+    "key_findings": "17 male national-team baseball players, surface EMG of 9 muscles. Infraspinatus, deltoids and upper trapezius more active in isolated ER/IR tests; external obliques and pectoralis major more active in the Athletic Shoulder (I/Y/T) test. Only moderate relationships between the two kinds of test: they measure different things.",
+    "id": "ashworth2025-ash-emg-rotation",
+    "sports": [
+      "general"
+    ],
+    "topics": [
+      "shoulder strength",
+      "Athletic Shoulder test",
+      "EMG"
+    ],
+    "label": "Ashworth 2025b"
+  },
+  {
+    "authors": "Lunsford BR, Perry J",
+    "year": 1995,
+    "title": "The standing heel-rise test for ankle plantar flexion: criterion for normal",
+    "journal": "Physical Therapy 75(8):694-698",
+    "type": "cross-sectional",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/7644573/",
+    "doi": "10.1093/ptj/75.8.694",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "B",
+    "key_findings": "203 adults aged 20-59. Single-leg standing heel rises to fatigue: mean 27.9 (SD 11.1, range 6-70), no sex difference; lower 99% CI 25, so 25 reps proposed as 'normal'.",
+    "id": "lunsford1995-heel-rise-normal",
+    "sports": [
+      "general"
+    ],
+    "topics": [
+      "heel raise",
+      "norms",
+      "calf"
+    ],
+    "label": "Lunsford 1995"
+  },
+  {
+    "authors": "Visser TSS, O'Neill S, Hébert-Losier K, Eygendaal D, de Vos RJ",
+    "year": 2025,
+    "title": "Normative values for calf muscle strength-endurance in the general population assessed with the Calf Raise Application: A large international cross-sectional study",
+    "journal": "Brazilian Journal of Physical Therapy 29(3):101188",
+    "type": "cross-sectional",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11923623/",
+    "doi": "10.1016/j.bjpt.2025.101188",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "B",
+    "key_findings": "500 adults without Achilles problems (55% female, 88% active), single-leg heel-rise endurance test with the Calf Raise app. Median 25 (dominant) / 24 (non-dominant) reps, total work 1374/1325 J, peak height 9.3/9.6 cm; no leg difference. Lower activity, female sex and higher BMI = lower scores. Online norm calculator.",
+    "id": "visser2025-heel-rise-norms",
+    "sports": [
+      "general"
+    ],
+    "topics": [
+      "heel raise",
+      "norms",
+      "calf"
+    ],
+    "label": "Visser 2025"
+  },
+  {
+    "authors": "Hébert-Losier K, Pandit Y, Wilson OWA, Clarke J",
+    "year": 2025,
+    "title": "Looking Beyond the Number of Repetitions: An Observational Cross-Sectional Study on Calf Raise Test Outcomes in Children Aged 10-17 Years",
+    "journal": "Physical & Occupational Therapy in Pediatrics 45(2):240-255",
+    "type": "cross-sectional",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39308158/",
+    "doi": "10.1080/01942638.2024.2404463",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "B",
+    "key_findings": "165 healthy children 10-17 y (50% girls), single-leg calf raises on a 10 deg incline, Calf Raise app. No leg difference; median about 26 reps; total work 640-1460 J (rises with age); peak height 10.1 cm in active children. Reps related to BMI centile; no difference by sex or maturation.",
+    "id": "hebertlosier2025-calf-raise-children",
+    "sports": [
+      "youth"
+    ],
+    "topics": [
+      "heel raise",
+      "norms",
+      "calf",
+      "maturation"
+    ],
+    "label": "Hébert-Losier 2025a"
+  },
+  {
+    "authors": "Hébert-Losier K, Fernandez MR, Athens J, Kubo M, O'Neill S",
+    "year": 2025,
+    "title": "A Randomized Crossover Trial on the Effects of Cadence on Calf Raise Test Outcomes: Cadence Does Matter",
+    "journal": "Journal of Applied Biomechanics 41(2):179-188",
+    "type": "RCT",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39970923/",
+    "doi": "10.1123/jab.2024-0104",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "B",
+    "key_findings": "36 healthy adults, single-leg calf raises to exhaustion at 30, 60 and 120 beats/min (randomised, 7 days apart). Cadence changed all outcomes except repetitions; 60 beats/min (30 reps/min) gave the most displacement and work. Higher BMI = fewer reps.",
+    "id": "hebertlosier2025-calf-raise-cadence",
+    "sports": [
+      "general"
+    ],
+    "topics": [
+      "heel raise",
+      "protocol",
+      "calf"
+    ],
+    "label": "Hébert-Losier 2025b"
+  },
+  {
+    "authors": "Hébert-Losier K, Fernandez MR, Athens J, Kubo M, O'Neill S",
+    "year": 2024,
+    "title": "A randomised crossover trial on the effects of foot starting position on calf raise test outcomes: Position does matter",
+    "journal": "Foot 60:102112",
+    "type": "RCT",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38905944/",
+    "doi": "10.1016/j.foot.2024.102112",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "B",
+    "key_findings": "49 healthy young adults (21 y), flat vs 10 deg incline vs step. Foot position changed every outcome: repetitions and work highest flat, lowest on a step; peak height highest on the incline. Males and lower BMI did more reps.",
+    "id": "hebertlosier2024-calf-raise-foot-position",
+    "sports": [
+      "general"
+    ],
+    "topics": [
+      "heel raise",
+      "protocol",
+      "calf"
+    ],
+    "label": "Hébert-Losier 2024"
+  },
+  {
+    "authors": "Hébert-Losier K, Ngawhika TM, Gill N, Balsalobre-Fernandez C",
+    "year": 2025,
+    "title": "Validity, reliability, and normative data on calf muscle function in rugby union players from the Calf Raise application",
+    "journal": "Sports Biomechanics 24(2):403-424",
+    "type": "reliability study",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36121030/",
+    "doi": "10.1080/14763141.2022.2118158",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "B",
+    "key_findings": "120 male rugby union players. Calf Raise app valid vs 3D motion/force plates (CV <=6.6%, ICC >=0.84); test-retest after familiarisation CV <10%, ICC >=0.83 (n = 18). Backs did 3 more endurance reps than forwards. Norm equations by position and level.",
+    "id": "hebertlosier2025-calf-raise-rugby",
+    "sports": [
+      "general"
+    ],
+    "topics": [
+      "heel raise",
+      "reliability",
+      "norms",
+      "calf"
+    ],
+    "label": "Hébert-Losier 2025c"
+  },
+  {
+    "authors": "Schrefl A, Kolokythas N, Erlacher D, Schärli A",
+    "year": 2026,
+    "title": "Association Between Single-Leg Heel Rise Performance and Lower Leg, Ankle, and Foot Injuries in Adolescent Ballet Dancers: A Prospective Cohort Study",
+    "journal": "Journal of Strength and Conditioning Research 40(9):e1006-e1012",
+    "type": "cohort",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41925545/",
+    "doi": "10.1519/jsc.0000000000005470",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "B",
+    "key_findings": "70 adolescent vocational ballet students, 36-week season. Poor eccentric control (OR 4.49) was linked to lower-leg/ankle/foot injury; failing 30 reps was a non-significant trend (OR 2.71). Model of movement quality + 30-rep threshold: AUC 0.69-0.73, sensitivity 0.60-0.69, specificity 0.70-0.80.",
+    "id": "schrefl2026-heel-rise-ballet-injury",
+    "sports": [
+      "youth"
+    ],
+    "topics": [
+      "heel raise",
+      "injury risk",
+      "calf"
+    ],
+    "label": "Schrefl 2026"
+  },
+  {
+    "authors": "Ferreira VMLM, Pinto RZ, Simoneau G, Pogetti LS, Resende RA, Ocarino JM",
+    "year": 2025,
+    "title": "Achilles tendinopathy physical impairments evaluated through clinician-friendly measures: a systematic review with meta-analysis and GRADE recommendations",
+    "journal": "Brazilian Journal of Physical Therapy 29(4):101212",
+    "type": "meta-analysis",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12139408/",
+    "doi": "10.1016/j.bjpt.2025.101212",
+    "read": "abstract",
+    "studies_pooled": 17,
+    "participants_pooled": null,
+    "evidence": "A",
+    "key_findings": "17 studies (12 pooled). People with Achilles tendinopathy vs controls: 10.5 fewer heel-raise reps (95% CI 7.2-13.8), 5.2 deg less knee-bent dorsiflexion, weaker hip extension, worse hops. Low-moderate certainty.",
+    "id": "ferreira2025-achilles-impairments-ma",
+    "sports": [
+      "general",
+      "middle-distance"
+    ],
+    "topics": [
+      "heel raise",
+      "Achilles tendinopathy",
+      "calf"
+    ],
+    "label": "Ferreira 2025"
+  }
+]

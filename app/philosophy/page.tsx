@@ -49,6 +49,10 @@ export default function PhilosophyOverview() {
           <strong>Source database</strong>
           <p className="muted" style={{ margin: "6px 0 0" }}>All {s.total} publications, searchable and filterable by sport, evidence grade and type, with the key findings of each.</p>
         </Link>
+        <Link href="/philosophy/library" className="card cardlink">
+          <strong>Research library</strong>
+          <p className="muted" style={{ margin: "6px 0 0" }}>One card per test, exercise and injury: protocols, reliability and the smallest real change, norms, return-to-play criteria.</p>
+        </Link>
         <Link href="/philosophy/missed" className="card cardlink">
           <strong>What you might have missed</strong>
           <p className="muted" style={{ margin: "6px 0 0" }}>What the evidence says TSP could do differently, tests worth adding, and the gaps to research next.</p>

@@ -71,6 +71,26 @@ export function renderMarkdown(md: string): { html: string; headings: Heading[] 
       continue;
     }
 
+    // Fenced code block (the research cards end with a ```json block of numbers).
+    if (/^\s*```/.test(line)) {
+      flushPara();
+      const code: string[] = [];
+      i++;
+      while (i < lines.length && !/^\s*```/.test(lines[i])) code.push(lines[i++]);
+      i++;
+      out.push(`<pre class="mdcode"><code>${esc(code.join("\n"))}</code></pre>`);
+      continue;
+    }
+
+    // Blockquote: consecutive "> " lines become one quote.
+    if (/^\s*>\s?/.test(line)) {
+      flushPara();
+      const q: string[] = [];
+      while (i < lines.length && /^\s*>\s?/.test(lines[i])) q.push(lines[i++].replace(/^\s*>\s?/, ""));
+      out.push(`<blockquote>${inline(q.join(" "))}</blockquote>`);
+      continue;
+    }
+
     const fig = /^\s*\[\[figure:([a-z0-9-]+)\]\]\s*$/.exec(line);
     if (fig) { flushPara(); if (FIGURES[fig[1]]) out.push(FIGURES[fig[1]]); i++; continue; }
 
@@ -112,7 +132,7 @@ function renderList(block: string[]): string {
   const items: Item[] = [];
   for (const l of block) {
     const m = /^(\s*)([-*]|\d+\.)\s+(.*)$/.exec(l);
-    if (m) items.push({ indent: m[1].replace(/\t/g, "  ").length, ordered: /\d/.test(m[2]), text: m[3] });
+    if (m) items.push({ indent: m[1].replace(/\t/g, "  ").length, ordered: /\d/.test(m[2]), text: m[3].replace(/^\[ \]\s+/, "☐ ").replace(/^\[x\]\s+/i, "☑ ") });
     else if (items.length) items[items.length - 1].text += " " + l.trim();
   }
   let html = "";

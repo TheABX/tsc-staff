@@ -1,0 +1,727 @@
+[
+  {
+    "authors": "Contreras B, Vigotsky AD, Schoenfeld BJ, Beardsley C, McMaster DT, Reyneke JHT, Cronin JB",
+    "year": 2017,
+    "title": "Effects of a Six-Week Hip Thrust vs. Front Squat Resistance Training Program on Performance in Adolescent Males: A Randomized Controlled Trial",
+    "journal": "J Strength Cond Res 31(4):999-1008",
+    "type": "RCT",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27253835/",
+    "doi": "10.1519/JSC.0000000000001510",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "B",
+    "key_findings": "Adolescent male athletes, 6 weeks, twice weekly (4 x 12 tapering to 4-6 reps per Lin 2026 table). Front squat 'potentially' better for front squat 3RM and vertical jump; hip thrust 'potentially' better for 10 m and 20 m sprint, likely better for normalised IMTP and very likely for hip thrust 3RM and absolute IMTP. No clear difference for horizontal jump. Magnitude-based inference, small sample.",
+    "id": "contreras2017-hipthrust-vs-frontsquat",
+    "sports": [
+      "youth",
+      "general"
+    ],
+    "topics": [
+      "hip thrust",
+      "squat",
+      "sprint",
+      "IMTP",
+      "youth"
+    ],
+    "label": "Contreras 2017"
+  },
+  {
+    "authors": "Lin S, Cheng M, Yi X, Li Y, Liu R",
+    "year": 2026,
+    "title": "Acute and long-term effects of hip thrust training on athletic performance: a systematic review and meta-analysis",
+    "journal": "PeerJ 14:e20785",
+    "type": "meta-analysis",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41777686/",
+    "doi": "10.7717/peerj.20785",
+    "read": "full text",
+    "studies_pooled": 20,
+    "participants_pooled": 482,
+    "evidence": "A",
+    "key_findings": "22 studies (154 acute, 328 long-term participants), 20 pooled. Acute hip thrust PAPE on sprint ES 0.55 (multiple sets, >=4 min rest). Long-term: hip thrust strength ES 0.53; no transfer to squat strength or jumping; COD ES 0.25; linear sprint ES 0.31 overall, larger in <18 y (ES 0.50, few studies), isolated hip thrust only ES 0.22 (p=0.05). Programs 4-20 weeks, 1-4 sessions/wk. Certainty low to very low.",
+    "id": "lin2026-hipthrust-meta",
+    "sports": [
+      "general",
+      "youth"
+    ],
+    "topics": [
+      "hip thrust",
+      "sprint",
+      "jump",
+      "COD"
+    ],
+    "label": "Lin 2026"
+  },
+  {
+    "authors": "Asghari SH, Wong A, Comfort P, Mirghani SJ, Sharifian S, Ghaderi M",
+    "year": 2025,
+    "title": "Comparing the impact of hip thrust versus squat training on lower limb performance in sub-elite athletes: a systematic review and meta-analysis",
+    "journal": "Sports Biomech 24(12):3473-3492",
+    "type": "meta-analysis",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40988435/",
+    "doi": "10.1080/14763141.2025.2553700",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "A",
+    "key_findings": "Squat training improved vertical jump height more than hip thrust. Neither squat nor hip thrust had a significant effect on horizontal jump, short sprint or COD in sub-elite athletes; no conclusive preference for sprint. Low-quality trials.",
+    "id": "asghari2025-hipthrust-vs-squat-meta",
+    "sports": [
+      "general"
+    ],
+    "topics": [
+      "hip thrust",
+      "squat",
+      "sprint",
+      "jump"
+    ],
+    "label": "Asghari 2025"
+  },
+  {
+    "authors": "Neto WK, Vieira TL, Gama EF",
+    "year": 2019,
+    "title": "Barbell Hip Thrust, Muscular Activation and Performance: A Systematic Review",
+    "journal": "J Sports Sci Med 18(2):198-206",
+    "type": "systematic review",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31191088/",
+    "doi": null,
+    "read": "abstract",
+    "studies_pooled": 12,
+    "participants_pooled": null,
+    "evidence": "C",
+    "key_findings": "12 studies in trained people: gluteus maximus and biceps femoris activation higher in hip thrust than squat; straight-bar deadlift gives more biceps femoris activation than hip thrust. Acute sprint improvement after hip thrust in 4 studies; chronic sprint transfer in 2 of 4 studies. EMG-based, mixed quality.",
+    "id": "neto2019-hipthrust-sr",
+    "sports": [
+      "general"
+    ],
+    "topics": [
+      "hip thrust",
+      "EMG",
+      "sprint"
+    ],
+    "label": "Neto 2019"
+  },
+  {
+    "authors": "Speirs DE, Bennett MA, Finn CV, Turner AP",
+    "year": 2016,
+    "title": "Unilateral vs. Bilateral Squat Training for Strength, Sprints, and Agility in Academy Rugby Players",
+    "journal": "J Strength Cond Res 30(2):386-392",
+    "type": "RCT",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26200193/",
+    "doi": "10.1519/JSC.0000000000001096",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": 18,
+    "evidence": "B",
+    "key_findings": "18 academy rugby players (18.1 y), 5 weeks, 2x/wk at %1RM: rear-foot-elevated split squat only vs back squat only. Both improved back squat 1RM (d 0.84-0.92), RFESS 1RM (d 0.89-0.94), 40 m sprint (d 0.47-0.67) and pro-agility (d 0.77-0.89); 10 m sprint not significant. No group differences.",
+    "id": "speirs2016-uni-vs-bilateral-squat",
+    "sports": [
+      "general"
+    ],
+    "topics": [
+      "split squat",
+      "squat",
+      "unilateral",
+      "sprint",
+      "COD"
+    ],
+    "label": "Speirs 2016"
+  },
+  {
+    "authors": "Xin X, Liu Q, Guo Y, Wang P, Li X, Hu Z, Wu B, et al.",
+    "year": 2026,
+    "title": "Comparative effects of unilateral versus bilateral training on performance adaptations: a systematic review and multilevel meta-analysis",
+    "journal": "BMC Sports Sci Med Rehabil 18(1):475",
+    "type": "meta-analysis",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42458613/",
+    "doi": "10.1186/s13102-026-01834-2",
+    "read": "abstract",
+    "studies_pooled": 24,
+    "participants_pooled": null,
+    "evidence": "A",
+    "key_findings": "24 RCTs. Unilateral training better for unilateral strength (g 0.42) and unilateral jump (g 0.35); bilateral better for bilateral strength (g -0.28). No difference for hypertrophy, bilateral jump, sprint or COD. No moderators found.",
+    "id": "xin2026-unilateral-bilateral-meta",
+    "sports": [
+      "general"
+    ],
+    "topics": [
+      "unilateral",
+      "split squat",
+      "strength",
+      "sprint"
+    ],
+    "label": "Xin 2026"
+  },
+  {
+    "authors": "Wu B, Yin M, Song Z, Tao M, Xu K, Nassis GP, Bishop C, Girard O",
+    "year": 2026,
+    "title": "Effects of unilateral and bilateral training on performance in team sports athletes: a systematic review and meta-analysis",
+    "journal": "Biol Sport 43:1019-1039",
+    "type": "meta-analysis",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42422381/",
+    "doi": "10.5114/biolsport.2026.159564",
+    "read": "abstract",
+    "studies_pooled": 15,
+    "participants_pooled": 355,
+    "evidence": "A",
+    "key_findings": "15 studies, 355 team-sport athletes (basketball, soccer, rugby, ice hockey). No overall UT vs BT difference in strength, jumping, sprint or agility. UT better for unilateral strength (g 0.68), single-leg CMJ (g 0.37) and single-leg horizontal jump (g 0.45). No difference in RSI. In basketball, UT favoured for sprint (g -0.37) and agility (g -0.77).",
+    "id": "wu2026-unilateral-bilateral-teamsport-meta",
+    "sports": [
+      "general",
+      "basketball",
+      "soccer"
+    ],
+    "topics": [
+      "unilateral",
+      "split squat",
+      "single-leg",
+      "COD"
+    ],
+    "label": "Wu 2026"
+  },
+  {
+    "authors": "Swinton PA, Stewart A, Agouris I, Keogh JW, Lloyd R",
+    "year": 2011,
+    "title": "A biomechanical analysis of straight and hexagonal barbell deadlifts using submaximal loads",
+    "journal": "J Strength Cond Res 25(7):2000-2009",
+    "type": "cross-sectional",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21659894/",
+    "doi": "10.1519/JSC.0b013e3181e73f87",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": 19,
+    "evidence": "B",
+    "key_findings": "19 male powerlifters: 1RM higher with hexagonal (trap) bar 265 vs 245 kg. Trap bar gave lower peak moments at lumbar spine, hip and ankle and higher at the knee; higher peak force, velocity and power across 10-80% 1RM (max peak power 4,872 vs 4,388 W).",
+    "id": "swinton2011-hexbar-vs-straight",
+    "sports": [
+      "general"
+    ],
+    "topics": [
+      "trap bar deadlift",
+      "biomechanics",
+      "power"
+    ],
+    "label": "Swinton 2011"
+  },
+  {
+    "authors": "Stahl CA, Regni G, Tanguay J, McElfresh M, Trihy E, Diggin D, King DL",
+    "year": 2024,
+    "title": "A Biomechanical Comparison of the Back Squat and Hexagonal Barbell Deadlift",
+    "journal": "J Strength Cond Res 38(5):815-824",
+    "type": "cross-sectional",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38662880/",
+    "doi": "10.1519/JSC.0000000000004729",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": 16,
+    "evidence": "B",
+    "key_findings": "16 resistance-trained adults (6 men, 10 women): greater 1RM in trap-bar deadlift than back squat (d -1.75); trap bar had more trunk lean, less knee flexion; back squat had higher peak hip extension moment; knee extension moments similar. Trap bar balances hip and knee moment arms.",
+    "id": "stahl2024-hexbar-vs-backsquat",
+    "sports": [
+      "general"
+    ],
+    "topics": [
+      "trap bar deadlift",
+      "back squat",
+      "biomechanics"
+    ],
+    "label": "Stahl 2024"
+  },
+  {
+    "authors": "De Witt JK, English KL, Crowell JB, Kalogera KL, Guilliams ME, Nieschwitz BE, Hanson AM, Ploutz-Snyder LL",
+    "year": 2018,
+    "title": "Isometric Midthigh Pull Reliability and Relationship to Deadlift One Repetition Maximum",
+    "journal": "J Strength Cond Res 32(2):528-533",
+    "type": "reliability study",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27548797/",
+    "doi": "10.1519/JSC.0000000000001605",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": 9,
+    "evidence": "C",
+    "key_findings": "9 adults (40.6 y): IMTP peak force ICC 0.98/0.97 within and 0.89 between sessions; IMTP peak force correlated with deadlift 1RM r = 0.88; RFD measures did not. Small adult sample.",
+    "id": "dewitt2018-imtp-deadlift",
+    "sports": [
+      "general"
+    ],
+    "topics": [
+      "IMTP",
+      "deadlift",
+      "reliability"
+    ],
+    "label": "De Witt 2018"
+  },
+  {
+    "authors": "Turner TS, Tobin DP, Delahunt E",
+    "year": 2015,
+    "title": "Optimal loading range for the development of peak power output in the hexagonal barbell jump squat",
+    "journal": "J Strength Cond Res 29(6):1627-1632",
+    "type": "cross-sectional",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25486301/",
+    "doi": "10.1519/JSC.0000000000000802",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": 17,
+    "evidence": "C",
+    "key_findings": "17 professional rugby union players: peak power in the trap-bar jump squat was highest at 10-20% of box-squat 1RM (tested 10-40%).",
+    "id": "turner2015-hexbar-jumpsquat-load",
+    "sports": [
+      "general"
+    ],
+    "topics": [
+      "trap bar",
+      "jump squat",
+      "power"
+    ],
+    "label": "Turner 2015"
+  },
+  {
+    "authors": "Lopes Dos Santos M, Mann JB, Berton R, Alvar BA, Lockie RG, Dawes JJ",
+    "year": 2023,
+    "title": "Using the Load-Velocity Profile for Predicting the 1RM of the Hexagonal Barbell Deadlift Exercise",
+    "journal": "J Strength Cond Res 37(1):220-223",
+    "type": "reliability study",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36515609/",
+    "doi": "10.1519/JSC.0000000000004216",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": 22,
+    "evidence": "C",
+    "key_findings": "22 collegiate male ice hockey players: mean concentric velocity vs %1RM R2 = 0.85 in trap-bar deadlift; predicted vs actual 1RM r = 0.93, typical error 5.11 kg, CV 2.53% (linear position transducer).",
+    "id": "lopesdossantos2023-hexbar-lv",
+    "sports": [
+      "general"
+    ],
+    "topics": [
+      "trap bar deadlift",
+      "VBT",
+      "1RM"
+    ],
+    "label": "Lopes dos Santos 2023"
+  },
+  {
+    "authors": "Keiner M, Sander A, Wirth K, Caruso O, Immesberger P, Zawieja M",
+    "year": 2013,
+    "title": "Strength performance in youth: trainability of adolescents and children in the back and front squats",
+    "journal": "J Strength Cond Res 27(2):357-362",
+    "type": "cohort",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22505128/",
+    "doi": "10.1519/JSC.0b013e3182576fbf",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": 246,
+    "evidence": "B",
+    "key_findings": "141 elite youth soccer players (11-19 y), ~2 years of added strength training vs soccer only, plus 105 young weightlifters. Strength group parallel front squat relative 1RM: U19 1.7, U17 1.6, U15 1.4, U13 0.9 x BW; trained group significantly stronger than controls. Authors propose minimum parallel squat relative 1RM of 2.0 (16-19 y), 1.5 (13-15 y), 0.7 (11-12 y) for long-term-trained young athletes (expert targets, German academy).",
+    "id": "keiner2013-youth-squat-strength",
+    "sports": [
+      "youth",
+      "soccer"
+    ],
+    "topics": [
+      "back squat",
+      "front squat",
+      "norms",
+      "youth"
+    ],
+    "label": "Keiner 2013"
+  },
+  {
+    "authors": "Hartmann H, Wirth K, Klusemann M, Dalic J, Matuschek C, Schmidtbleicher D",
+    "year": 2012,
+    "title": "Influence of squatting depth on jumping performance",
+    "journal": "J Strength Cond Res 26(12):3243-3261",
+    "type": "RCT",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22344055/",
+    "doi": "10.1519/JSC.0b013e31824ede62",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": 75,
+    "evidence": "B",
+    "key_findings": "59 trained adults (24 y) + 16 controls, 10 weeks 2x/wk: deep front and deep back squats improved squat jump and CMJ; quarter back squat did not, despite larger quarter-squat 1RM gains. Deep squat groups had higher CMJ than quarter squat and control.",
+    "id": "hartmann2012-squat-depth-jump",
+    "sports": [
+      "general"
+    ],
+    "topics": [
+      "back squat",
+      "depth",
+      "CMJ"
+    ],
+    "label": "Hartmann 2012"
+  },
+  {
+    "authors": "Myer GD, Kushner AM, Brent JL, Schoenfeld BJ, Hugentobler J, Lloyd RS, Vermeil A, Chu DA, Harbin J, McGill SM",
+    "year": 2014,
+    "title": "The back squat: A proposed assessment of functional deficits and technical factors that limit performance",
+    "journal": "Strength Cond J 36(6):4-27",
+    "type": "narrative review",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4262933/",
+    "doi": "10.1519/SSC.0000000000000103",
+    "read": "full text",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "C",
+    "key_findings": "10-item back squat assessment (dowel, 10 reps): head neutral, chest up, trunk parallel to tibia, hips level, knees not caving (outer knee not inside medial malleolus), shins not excessively past toes, whole foot down, hip-hinge descent, thighs at least parallel, shoulders and hips rise together. Stance about shoulder width, toes out <=10 deg. No evidence of a harmful knee-past-toe point; below-parallel squatting not shown to raise knee ligament or meniscus injury risk. Refer if pain.",
+    "id": "myer2014-back-squat-assessment",
+    "sports": [
+      "general",
+      "youth"
+    ],
+    "topics": [
+      "back squat",
+      "technique",
+      "screening"
+    ],
+    "label": "Myer 2014"
+  },
+  {
+    "authors": "Quatman CE, Myer GD, Khoury J, Wall EJ, Hewett TE",
+    "year": 2009,
+    "title": "Sex differences in 'weightlifting' injuries presenting to United States emergency rooms",
+    "journal": "J Strength Cond Res 23(7):2061-2067",
+    "type": "cross-sectional",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19855331/",
+    "doi": "10.1519/JSC.0b013e3181b86cb9",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": 3713,
+    "evidence": "B",
+    "key_findings": "US emergency data 2002-2005, 14-30 y, 3,713 patients: trunk was the most injured region (men 36.9%, women 27.4%); men had more sprains/strains, women more accidental (dropped weight, foot/leg) injuries. Setting mostly unsupervised.",
+    "id": "quatman2009-weightlifting-injuries",
+    "sports": [
+      "general",
+      "youth"
+    ],
+    "topics": [
+      "injury",
+      "resistance training",
+      "safety"
+    ],
+    "label": "Quatman 2009"
+  },
+  {
+    "authors": "Lloyd RS, Oliver JL, Hughes MG, Williams CA",
+    "year": 2012,
+    "title": "Age-related differences in the neural regulation of stretch-shortening cycle activities in male youths during maximal and sub-maximal hopping",
+    "journal": "J Electromyogr Kinesiol 22(1):37-43",
+    "type": "cross-sectional",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22000942/",
+    "doi": "10.1016/j.jelekin.2011.09.008",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": 32,
+    "evidence": "C",
+    "key_findings": "32 boys aged 9, 12 and 15: 12- and 15-year-olds had higher maximal-hopping RSI than 9-year-olds; 15-year-olds had higher sub-maximal leg stiffness than 12 and 9 y and more soleus pre-activation. Older boys rely more on feed-forward and short-latency reflexes.",
+    "id": "lloyd2012-youth-hopping-neural",
+    "sports": [
+      "youth"
+    ],
+    "topics": [
+      "hopping",
+      "RSI",
+      "stiffness",
+      "youth"
+    ],
+    "label": "Lloyd 2012c"
+  },
+  {
+    "authors": "Lloyd RS, Oliver JL, Hughes MG, Williams CA",
+    "year": 2011,
+    "title": "The influence of chronological age on periods of accelerated adaptation of stretch-shortening cycle performance in pre and postpubescent boys",
+    "journal": "J Strength Cond Res 25(7):1889-1897",
+    "type": "cross-sectional",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21499135/",
+    "doi": "10.1519/JSC.0b013e3181e7faa8",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": 250,
+    "evidence": "B",
+    "key_findings": "250 boys aged 7-17: largest between-age jumps 10->11 y for SJ (~22%), CMJ (~21%) and RSI (~27%), and 12->13 y for SJ/CMJ (~15-16%); dips 11->12 y in CMJ (-7.7%) and RSI (-11.5%); leg stiffness followed a different pattern (dip 10->11 y). Cross-sectional, boys only.",
+    "id": "lloyd2011-ssc-age-adaptation",
+    "sports": [
+      "youth"
+    ],
+    "topics": [
+      "RSI",
+      "stiffness",
+      "youth",
+      "maturation"
+    ],
+    "label": "Lloyd 2011"
+  },
+  {
+    "authors": "Lloyd RS, Radnor JM, De Ste Croix MB, Cronin JB, Oliver JL",
+    "year": 2016,
+    "title": "Changes in Sprint and Jump Performances After Traditional, Plyometric, and Combined Resistance Training in Male Youth Pre- and Post-Peak Height Velocity",
+    "journal": "J Strength Cond Res 30(5):1239-1247",
+    "type": "RCT",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26422612/",
+    "doi": "10.1519/JSC.0000000000001216",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": 80,
+    "evidence": "B",
+    "key_findings": "80 school boys pre- or post-PHV, 6 weeks 2x/wk plyometric, traditional strength, combined or control. All modes improved sprint and jump. Plyometrics gave the largest gains pre-PHV; combined training the largest post-PHV. Plyometrics improved SJ and acceleration more pre- than post-PHV.",
+    "id": "lloyd2016-trad-plyo-combined-phv",
+    "sports": [
+      "youth"
+    ],
+    "topics": [
+      "plyometrics",
+      "strength",
+      "maturation",
+      "RSI",
+      "sprint"
+    ],
+    "label": "Lloyd 2016b"
+  },
+  {
+    "authors": "Ebben WP, Simenz C, Jensen RL",
+    "year": 2008,
+    "title": "Evaluation of plyometric intensity using electromyography",
+    "journal": "J Strength Cond Res 22(3):861-868",
+    "type": "cross-sectional",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18438229/",
+    "doi": "10.1519/JSC.0b013e31816a834b",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": 23,
+    "evidence": "C",
+    "key_findings": "23 athletes did ankle hops, cone hops, tuck/pike/box jumps, loaded squat jumps and 30/61 cm depth jumps. Muscle activation differed between drills, but depth jumps sometimes recruited less than drills thought to be low intensity; EMG ranking does not match traditional intensity ladders.",
+    "id": "ebben2008-plyo-emg",
+    "sports": [
+      "general"
+    ],
+    "topics": [
+      "plyometrics",
+      "intensity",
+      "EMG"
+    ],
+    "label": "Ebben 2008"
+  },
+  {
+    "authors": "Jensen RL, Ebben WP",
+    "year": 2007,
+    "title": "Quantifying plyometric intensity via rate of force development, knee joint, and ground reaction forces",
+    "journal": "J Strength Cond Res 21(3):763-767",
+    "type": "cross-sectional",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17685678/",
+    "doi": "10.1519/R-18735.1",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": 6,
+    "evidence": "C",
+    "key_findings": "6 NCAA athletes: depth jumps (46, 61 cm), tuck, pike, single-leg, CMJ, squat jumps. Eccentric RFD and knee joint reaction forces differed between drills, but peak ground reaction force (absolute and per BW) did not. Very small sample.",
+    "id": "jensen2007-plyo-intensity",
+    "sports": [
+      "general"
+    ],
+    "topics": [
+      "plyometrics",
+      "intensity",
+      "drop jump",
+      "knee load"
+    ],
+    "label": "Jensen 2007"
+  },
+  {
+    "authors": "Ramirez-delaCruz M, Bravo-Sanchez A, Esteban-Garcia P, Jimenez F, Abian-Vicen J",
+    "year": 2022,
+    "title": "Effects of Plyometric Training on Lower Body Muscle Architecture, Tendon Structure, Stiffness and Physical Performance: A Systematic Review and Meta-analysis",
+    "journal": "Sports Med Open 8(1):40",
+    "type": "meta-analysis",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35312884/",
+    "doi": "10.1186/s40798-022-00431-0",
+    "read": "abstract",
+    "studies_pooled": 32,
+    "participants_pooled": null,
+    "evidence": "A",
+    "key_findings": "32 studies, healthy adults, >=8 sessions: plyometric training increased tendon stiffness (SMD 0.55), muscle thickness (0.59), fascicle length (0.51), jumping (0.61) and strength (0.57).",
+    "id": "ramirezdelacruz2022-plyo-tendon-meta",
+    "sports": [
+      "general"
+    ],
+    "topics": [
+      "plyometrics",
+      "tendon",
+      "stiffness"
+    ],
+    "label": "Ramirez-delaCruz 2022"
+  },
+  {
+    "authors": "Johnson BA, Salzberg CL, Stevenson DA",
+    "year": 2011,
+    "title": "A systematic review: plyometric training programs for young children",
+    "journal": "J Strength Cond Res 25(9):2623-2633",
+    "type": "systematic review",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21849911/",
+    "doi": "10.1519/JSC.0b013e318204caa0",
+    "read": "abstract",
+    "studies_pooled": 7,
+    "participants_pooled": null,
+    "evidence": "A",
+    "key_findings": "7 low-quality studies, prepubertal children 5-14 y: plyometrics had large effects on running and jumping. Largest changes with 2x/wk for 8-10 weeks starting at 50-60 jumps per session and increasing weekly; safe with consent and built-in safety rules. Low-intensity longer programs as an alternative.",
+    "id": "johnson2011-plyo-children-sr",
+    "sports": [
+      "youth"
+    ],
+    "topics": [
+      "plyometrics",
+      "children",
+      "dose",
+      "safety"
+    ],
+    "label": "Johnson 2011"
+  },
+  {
+    "authors": "Kadlubowski B, Keiner M, Wirth K, Csapo R",
+    "year": 2024,
+    "title": "Association between Sprint and Jump Performance and Maximum Strength in Standing Calf Raise or Squat in Elite Youth Soccer Players",
+    "journal": "Sports (Basel) 12(4):87",
+    "type": "cross-sectional",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38668555/",
+    "doi": "10.3390/sports12040087",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": 45,
+    "evidence": "C",
+    "key_findings": "45 elite youth soccer players (16.6 y): back squat 1RM correlated with 5-30 m sprint times (r -0.60 to -0.61); calf raise 1RM correlated with drop jump from 45 and 60 cm (r 0.36-0.46) but not sprint.",
+    "id": "kadlubowski2024-calf-squat-youth-soccer",
+    "sports": [
+      "youth",
+      "soccer"
+    ],
+    "topics": [
+      "back squat",
+      "calf",
+      "drop jump",
+      "sprint"
+    ],
+    "label": "Kadlubowski 2024"
+  },
+  {
+    "authors": "Marshall BM, Moran KA",
+    "year": 2013,
+    "title": "Which drop jump technique is most effective at enhancing countermovement jump ability, 'countermovement' drop jump or 'bounce' drop jump?",
+    "journal": "J Sports Sci 31(12):1368-1374",
+    "type": "RCT",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23631690/",
+    "doi": "10.1080/02640414.2013.789921",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": 103,
+    "evidence": "B",
+    "key_findings": "103 participants, 8 weeks: countermovement-style drop jump training raised CMJ height 2.9 cm (6%), significant vs control; bounce drop jump training did not significantly change CMJ height.",
+    "id": "marshall2013-dj-technique",
+    "sports": [
+      "general"
+    ],
+    "topics": [
+      "drop jump",
+      "technique",
+      "CMJ"
+    ],
+    "label": "Marshall 2013"
+  },
+  {
+    "authors": "Ramirez-Campillo R, Alvarez C, Garcia-Pinillos F, Sanchez-Sanchez J, Yanci J, Castillo D, Loturco I, Chaabene H, Moran J, Izquierdo M",
+    "year": 2018,
+    "title": "Optimal Reactive Strength Index: Is It an Accurate Variable to Optimize Plyometric Training Effects on Measures of Physical Fitness in Young Soccer Players?",
+    "journal": "J Strength Cond Res 32(4):885-893",
+    "type": "RCT",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29389692/",
+    "doi": "10.1519/JSC.0000000000002467",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": 73,
+    "evidence": "B",
+    "key_findings": "Youth soccer players (~13-14 y), 7 weeks drop-jump training: individual optimal box height (10-40 cm, best RSI) vs fixed 30 cm vs control. Optimal group gained more: CMJ +16.7% vs +7.4%, DJ +36.1% vs +19.2%, 5RM squat +18.1% vs +10.5%, and 20 m sprint -3.7% (fixed group no sprint change).",
+    "id": "ramirezcampillo2018-optimal-rsi-height",
+    "sports": [
+      "youth",
+      "soccer"
+    ],
+    "topics": [
+      "drop jump",
+      "RSI",
+      "drop height",
+      "youth"
+    ],
+    "label": "Ramirez-Campillo 2018"
+  },
+  {
+    "authors": "Garganis LW, Davids CJ, Talpey SW, Huynh M, James LP",
+    "year": 2026,
+    "title": "Resistance Training and Drop Jump Derived Reactive Strength Index: A Systematic Review and Meta-Analysis of Training Modality Effects",
+    "journal": "Sports (Basel) 14(11):524",
+    "type": "meta-analysis",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43083392/",
+    "doi": "10.3390/sports14110524",
+    "read": "abstract",
+    "studies_pooled": 30,
+    "participants_pooled": null,
+    "evidence": "A",
+    "key_findings": "30 studies (48 arms), healthy adults, >=4 weeks: DJ RSI improved g 0.42 overall (0.27 after trim-and-fill). Plyometric 0.59, combined 0.52, ballistic 0.41, strength 0.31; no significant difference between modalities.",
+    "id": "garganis2026-rsi-training-meta",
+    "sports": [
+      "general"
+    ],
+    "topics": [
+      "drop jump",
+      "RSI",
+      "plyometrics",
+      "strength"
+    ],
+    "label": "Garganis 2026"
+  },
+  {
+    "authors": "Turner TS, Tobin DP, Delahunt E",
+    "year": 2015,
+    "title": "Peak power in the hexagonal barbell jump squat and its relationship to jump performance and acceleration in elite rugby union players",
+    "journal": "J Strength Cond Res 29(5):1234-1239",
+    "type": "cross-sectional",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25436621/",
+    "doi": "10.1519/JSC.0000000000000770",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": 17,
+    "evidence": "C",
+    "key_findings": "17 professional rugby union players: relative peak power in the trap-bar jump squat correlated with 10 m (r -0.70) and 20 m (r -0.75) sprint time and with CMJ height (r 0.80). With CMJ height it explained 46% (10 m) and 59% (20 m) of sprint variance.",
+    "id": "turner2015b-hexbar-power-sprint",
+    "sports": [
+      "general"
+    ],
+    "topics": [
+      "trap bar",
+      "jump squat",
+      "sprint",
+      "power"
+    ],
+    "label": "Turner 2015b"
+  },
+  {
+    "authors": "Zhang F, Liu Y, Shi S, Wang H, Liu J, Yeremenko O",
+    "year": 2026,
+    "title": "Comparative effects of unilateral and bilateral plyometric training on physical fitness in adolescent team-sport athletes: a systematic review and meta-analysis",
+    "journal": "Front Physiol 17:1820331",
+    "type": "meta-analysis",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42125197/",
+    "doi": "10.3389/fphys.2026.1820331",
+    "read": "abstract",
+    "studies_pooled": 11,
+    "participants_pooled": 388,
+    "evidence": "A",
+    "key_findings": "11 studies, 388 adolescent team-sport athletes: no difference between unilateral and bilateral plyometric training for CMJ, standing long jump, <=10 m or >=20 m sprint or COD. Unilateral plyometrics gave bigger gains in single-leg CMJ (SMD 0.34) and single-leg COD (SMD -0.61).",
+    "id": "zhang2026-unilateral-plyo-adolescent-meta",
+    "sports": [
+      "youth"
+    ],
+    "topics": [
+      "unilateral",
+      "plyometrics",
+      "youth",
+      "single-leg"
+    ],
+    "label": "Zhang 2026"
+  }
+]

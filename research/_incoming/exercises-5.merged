@@ -1,0 +1,756 @@
+[
+ {
+  "authors": "Fernández-Galván LM, Casado A, García-Ramos A, Haff GG",
+  "year": 2022,
+  "title": "Effects of Vest and Sled Resisted Sprint Training on Sprint Performance in Young Soccer Players: A Systematic Review and Meta-analysis",
+  "journal": "J Strength Cond Res 36(7):2023-2034",
+  "type": "meta-analysis",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/35510888/",
+  "doi": "10.1519/JSC.0000000000004255",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "A",
+  "key_findings": "Young (<20 y) soccer players: resisted sprint training improved acceleration time (SMD -0.41; vest -0.70, sled -0.27; loads <20% BM -0.55, >=20% BM -0.31) and full sprint time (SMD -0.36); max-velocity phase small and non-significant (SMD -0.25). No significant difference vs control groups doing soccer only or unresisted sprints (acceleration SMD 0.05, full sprint 0.08).",
+  "id": "fernandezgalvan2022-rst-youth-soccer-meta",
+  "sports": [
+   "soccer",
+   "youth"
+  ],
+  "topics": [
+   "resisted sprint",
+   "sled",
+   "acceleration",
+   "youth"
+  ],
+  "label": "Fernández-Galván 2022"
+ },
+ {
+  "authors": "Cahill MJ, Oliver JL, Cronin JB, Clark KP, Cross MR, Lloyd RS",
+  "year": 2019,
+  "title": "Sled-Pull Load-Velocity Profiling and Implications for Sprint Training Prescription in Young Male Athletes",
+  "journal": "Sports (Basel) 7(5):119",
+  "type": "cross-sectional",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6572326/",
+  "doi": "10.3390/sports7050119",
+  "read": "full text",
+  "studies_pooled": null,
+  "participants_pooled": 70,
+  "evidence": "B",
+  "key_findings": "70 post-PHV high-school rugby/lacrosse males (16.7 y). Load-velocity relationship linear (r>0.95; slope CV 3.1%). Mean sled load for velocity decrement: 10% = 18% BM, 25% = 45% BM, 50% = 89% BM (range 69-96% BM between athletes), 75% = 133% BM. Load not related to maturity, body mass or Vmax; wide between-athlete variation, so profile individually. 20-30% BM gave <20% decrement. Authors suggest technical (~10%) loads for pre-PHV (untested).",
+  "id": "cahill2019-sled-load-velocity-youth",
+  "sports": [
+   "youth",
+   "aussie-rules",
+   "general"
+  ],
+  "topics": [
+   "resisted sprint",
+   "sled",
+   "velocity decrement",
+   "load-velocity",
+   "youth"
+  ],
+  "label": "Cahill 2019"
+ },
+ {
+  "authors": "Cahill MJ, Oliver JL, Cronin JB, Clark KP, Cross MR, Lloyd RS",
+  "year": 2020,
+  "title": "Influence of resisted sled-push training on the sprint force-velocity profile of male high school athletes",
+  "journal": "Scand J Med Sci Sports 30(3):442-449",
+  "type": "RCT",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/31742795/",
+  "doi": "10.1111/sms.13600",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 50,
+  "evidence": "B",
+  "key_findings": "50 high-school male athletes, 8 weeks, 2 sled-push sessions/week. Loads causing 25%, 50%, 75% velocity decrement all improved 5-20 m splits (d 0.34-1.16); unresisted sprinting did not. Gains largest over first 5 m (d 0.67-0.84) and largest with the heavy (75%) load. FV profile changes small, non-significant.",
+  "id": "cahill2020-sled-push-youth",
+  "sports": [
+   "youth",
+   "general"
+  ],
+  "topics": [
+   "resisted sprint",
+   "sled push",
+   "velocity decrement",
+   "acceleration",
+   "youth"
+  ],
+  "label": "Cahill 2020"
+ },
+ {
+  "authors": "Morin JB, Petrakos G, Jiménez-Reyes P, Brown SR, Samozino P, Cross MR",
+  "year": 2017,
+  "title": "Very-Heavy Sled Training for Improving Horizontal-Force Output in Soccer Players",
+  "journal": "Int J Sports Physiol Perform 12(6):840-844",
+  "type": "RCT",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/27834560/",
+  "doi": "10.1123/ijspp.2016-0444",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 16,
+  "evidence": "C",
+  "key_findings": "Pilot: 16 amateur male soccer players, 8 weeks, 16 sessions of 10 x 20 m with an 80% BM sled vs unresisted. Max horizontal force ES 0.80 vs 0.20 (unclear between groups); force-application effectiveness ES 0.95 vs -0.11 (moderate between-group). 5 m and 20 m gains moderate/small vs small/trivial.",
+  "id": "morin2017-very-heavy-sled",
+  "sports": [
+   "soccer"
+  ],
+  "topics": [
+   "resisted sprint",
+   "heavy sled",
+   "horizontal force"
+  ],
+  "label": "Morin 2017"
+ },
+ {
+  "authors": "Cross MR, Brughelli M, Samozino P, Brown SR, Morin JB",
+  "year": 2017,
+  "title": "Optimal Loading for Maximizing Power During Sled-Resisted Sprinting",
+  "journal": "Int J Sports Physiol Perform 12(8):1069-1077",
+  "type": "reliability study",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/28051333/",
+  "doi": "10.1123/ijspp.2016-0362",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 27,
+  "evidence": "B",
+  "key_findings": "12 recreational team-sport athletes and 15 sprinters. Sled loads that maximised power: 78 +/- 6% and 82 +/- 8% BM (69-96% BM depending on friction), at about half of max velocity; much heavier than guideline loads of ~7-20% BM. Sled FV profiles reliable (ICC 0.73-0.97, CV 1.0-5.4%).",
+  "id": "cross2017-sled-optimal-load",
+  "sports": [
+   "sprinting",
+   "general"
+  ],
+  "topics": [
+   "resisted sprint",
+   "sled",
+   "optimal load",
+   "force-velocity"
+  ],
+  "label": "Cross 2017"
+ },
+ {
+  "authors": "Li C, Chen L, Zhang Q",
+  "year": 2025,
+  "title": "Effects of resisted sprint training on sprint, jump, and change-of-direction performance in athletes: a systematic review and meta-analysis",
+  "journal": "Front Physiol 16:1711992",
+  "type": "meta-analysis",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41384249/",
+  "doi": "10.3389/fphys.2025.1711992",
+  "read": "abstract",
+  "studies_pooled": 16,
+  "participants_pooled": 404,
+  "evidence": "A",
+  "key_findings": "16 studies, 404 athletes. Resisted sprint training improved linear sprint (SMD 0.65), vertical jump and COD (SMD 1.10); unresisted sprinting improved sprint (SMD 0.42) and COD (0.60). Vs unresisted: not significantly better for linear sprint overall (p=0.057) but better for COD and, in subgroups, for 0-10 m and in youth athletes. GRADE certainty appraised.",
+  "id": "li2025-rst-meta",
+  "sports": [
+   "general",
+   "youth"
+  ],
+  "topics": [
+   "resisted sprint",
+   "acceleration",
+   "change of direction"
+  ],
+  "label": "Li 2025"
+ },
+ {
+  "authors": "Loturco I, Freitas TT, Zabaloy S, Pereira LA, Moura TBMA, Fernandes V, Mercer VP, Alcaraz PE, Zajac A, Bishop C",
+  "year": 2023,
+  "title": "Speed Training Practices of Brazilian Olympic Sprint and Jump Coaches: Toward a Deeper Understanding of Their Choices and Insights (Part II)",
+  "journal": "J Hum Kinet 89:187-211",
+  "type": "narrative review",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/38053953/",
+  "doi": "10.5114/jhk/174071",
+  "read": "full text",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "C",
+  "key_findings": "Survey of Olympic sprint/jump coaches plus narrative review. Form running/drills used by 74% (warm-up, posture; no training studies of transfer cited); resisted sprinting 68% (47% prescribe by velocity decrement, 37% by %BM; most use light 2.5-10% or moderate 10-30% Vdec, none heavy); uphill/downhill 53%. Speed falls ~2% per 1% incline (Delaney 2022, cited); suggests uphill <=10% grade (5-10% for early-acceleration posture, <5% for late acceleration) and downhill <=6-7 degrees. Loads >~50% BM (~30% Vdec) alter mechanics most.",
+  "id": "loturco2023-speed-methods-coaches",
+  "sports": [
+   "sprinting",
+   "general"
+  ],
+  "topics": [
+   "sprint drills",
+   "resisted sprint",
+   "hill sprints",
+   "coaching practice"
+  ],
+  "label": "Loturco 2023"
+ },
+ {
+  "authors": "Yoshimoto T, Takai Y, Kanehisa H",
+  "year": 2016,
+  "title": "Acute effects of different conditioning activities on running performance of sprinters",
+  "journal": "SpringerPlus 5(1):1203",
+  "type": "RCT",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/27516941/",
+  "doi": "10.1186/s40064-016-2860-7",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 10,
+  "evidence": "C",
+  "key_findings": "Randomised crossover, 10 male collegiate sprinters. Running over 10 mini-hurdles (22 cm) acutely raised max sprint velocity 3.2% and max step frequency 3.3% in a following 60 m sprint; bounding and free sprint did not; step length unchanged. Acute only, no training study.",
+  "id": "yoshimoto2016-mini-hurdles-acute",
+  "sports": [
+   "sprinting"
+  ],
+  "topics": [
+   "wickets",
+   "mini-hurdles",
+   "max velocity",
+   "step frequency"
+  ],
+  "label": "Yoshimoto 2016"
+ },
+ {
+  "authors": "Whelan N, Kenny IC, Harrison AJ",
+  "year": 2016,
+  "title": "An insight into track and field coaches' knowledge and use of sprinting drills to improve performance",
+  "journal": "Int J Sports Sci Coach 11(2):182-190",
+  "type": "cross-sectional",
+  "url": "https://doi.org/10.1177/1747954116636716",
+  "doi": "10.1177/1747954116636716",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 209,
+  "evidence": "C",
+  "key_findings": "Online survey of 209 track and field coaches: coaches believe drills are vital to improve sprint performance and should be specific to sprint technique; earlier literature suggests some drills do not replicate sprint movement or muscle activation.",
+  "id": "whelan2016-coaches-sprint-drills",
+  "sports": [
+   "sprinting"
+  ],
+  "topics": [
+   "sprint drills",
+   "A-skip",
+   "coaching practice"
+  ],
+  "label": "Whelan 2016"
+ },
+ {
+  "authors": "Matijasevic P, Males J, Cikojevic L, Zuvela F, Kuvacic G",
+  "year": 2025,
+  "title": "Development and Validation of a Running Drill Test Battery to Predict 5 m and 20 m Sprint Performance",
+  "journal": "Int J Exerc Sci 18(8):1269-1285",
+  "type": "cross-sectional",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41209369/",
+  "doi": "10.70252/LYKE8231",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 63,
+  "evidence": "C",
+  "key_findings": "63 young men (21 y). Video-scored drill quality reliable between raters (A-skip ICC 0.90, B-skip 0.81). B-skip quality was the strongest predictor of 5 m (beta -0.53) and 20 m (beta -0.32) sprint time. Correlational: drill quality relates to sprint ability, not proof that drills improve sprinting.",
+  "id": "matijasevic2025-running-drills-sprint",
+  "sports": [
+   "sprinting",
+   "general"
+  ],
+  "topics": [
+   "sprint drills",
+   "A-skip",
+   "B-skip"
+  ],
+  "label": "Matijasevic 2025"
+ },
+ {
+  "authors": "Lupo C, Ungureanu AN, Varalda M, Brustio PR",
+  "year": 2019,
+  "title": "Running technique is more effective than soccer-specific training for improving the sprint and agility performances with ball possession of prepubescent soccer players",
+  "journal": "Biol Sport 36(3):249-255",
+  "type": "cohort",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/31624419/",
+  "doi": "10.5114/biolsport.2019.87046",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 95,
+  "evidence": "C",
+  "key_findings": "95 boys ~10 y (U9-U13), non-randomised; 2 sessions/week for 12 weeks of running-technique training vs soccer-specific training. Running-technique group improved 20 m sprint with ball (-7.9%, ES 0.85) and COD with ball (-5.9%, ES 0.33); soccer-only group did not improve.",
+  "id": "lupo2019-running-technique-prepubescent",
+  "sports": [
+   "soccer",
+   "youth"
+  ],
+  "topics": [
+   "sprint drills",
+   "running technique",
+   "children"
+  ],
+  "label": "Lupo 2019"
+ },
+ {
+  "authors": "Haugen T, Tønnessen E, Øksenholt Ø, Haugen FL, Paulsen G, Enoksen E, Seiler S",
+  "year": 2015,
+  "title": "Sprint conditioning of junior soccer players: effects of training intensity and technique supervision",
+  "journal": "PLoS One 10(3):e0121827",
+  "type": "RCT",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/25798601/",
+  "doi": "10.1371/journal.pone.0121827",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 45,
+  "evidence": "B",
+  "key_findings": "45 male junior soccer players (17 y), 7 weeks, one extra sprint session/week (15 x 20 m at 100% or 30 x 20 m at 90%, supervised or not). No significant differences between groups; technique supervision did not enhance sprint performance.",
+  "id": "haugen2015-junior-sprint-supervision",
+  "sports": [
+   "soccer",
+   "youth"
+  ],
+  "topics": [
+   "sprint training",
+   "technique coaching",
+   "youth"
+  ],
+  "label": "Haugen 2015"
+ },
+ {
+  "authors": "Paradisis GP, Cooke CB",
+  "year": 2001,
+  "title": "Kinematic and postural characteristics of sprint running on sloping surfaces",
+  "journal": "J Sports Sci 19(2):149-159",
+  "type": "cross-sectional",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/11217013/",
+  "doi": "10.1080/026404101300036370",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 8,
+  "evidence": "C",
+  "key_findings": "8 male students sprinting on 3 degree slopes: uphill 3.0% slower than flat (step length -5.2%, posture changes), downhill 9.2% faster (step length +7.1%). Posture changes may reduce specificity.",
+  "id": "paradisis2001-sloping-kinematics",
+  "sports": [
+   "sprinting"
+  ],
+  "topics": [
+   "hill sprints",
+   "kinematics"
+  ],
+  "label": "Paradisis 2001"
+ },
+ {
+  "authors": "Paradisis GP, Cooke CB",
+  "year": 2006,
+  "title": "The effects of sprint running training on sloping surfaces",
+  "journal": "J Strength Cond Res 20(4):767-777",
+  "type": "RCT",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/17194229/",
+  "doi": "10.1519/R-16834.1",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 35,
+  "evidence": "B",
+  "key_findings": "35 students, 6 weeks on 3 degree slopes. Combined uphill-downhill raised 35 m max speed 3.5% and step rate 3.4%; downhill 1.1%; uphill-only and flat groups did not change significantly.",
+  "id": "paradisis2006-sloping-training",
+  "sports": [
+   "sprinting",
+   "general"
+  ],
+  "topics": [
+   "hill sprints",
+   "uphill-downhill",
+   "max velocity"
+  ],
+  "label": "Paradisis 2006"
+ },
+ {
+  "authors": "Bissas A, Paradisis GP, Nicholson G, Walker J, Hanley B, Havenetidis K, Cooke CB",
+  "year": 2022,
+  "title": "Development and Maintenance of Sprint Training Adaptations: An Uphill-Downhill Study",
+  "journal": "J Strength Cond Res 36(1):90-98",
+  "type": "RCT",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/32032229/",
+  "doi": "10.1519/JSC.0000000000003409",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 28,
+  "evidence": "B",
+  "key_findings": "28 men, 3x/week for 6 weeks on an 80 m platform with 3 degree slopes. Uphill-downhill: max running speed +3.7%, stride rate +3.1%, knee-extensor isometric force +21%; flat and control unchanged. Performance dipped weeks 1-4 before rising; gains held after 3 weeks detraining. Minimum 6 weeks.",
+  "id": "bissas2022-uphill-downhill",
+  "sports": [
+   "sprinting",
+   "general"
+  ],
+  "topics": [
+   "hill sprints",
+   "uphill-downhill",
+   "max velocity"
+  ],
+  "label": "Bissas 2022"
+ },
+ {
+  "authors": "Jakeman JR, McMullan J, Babraj JA",
+  "year": 2016,
+  "title": "Efficacy of a Four-Week Uphill Sprint Training Intervention in Field Hockey Players",
+  "journal": "J Strength Cond Res 30(10):2761-2766",
+  "type": "RCT",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/26863586/",
+  "doi": "10.1519/JSC.0000000000001373",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 14,
+  "evidence": "C",
+  "key_findings": "14 semi-professional hockey players; 6 uphill high-intensity sprint sessions over 4 weeks (progressive volume) improved straight-line sprint ~3% and max sprint speed over 22.9 m; slalom sprint unchanged; controls unchanged. Small sample.",
+  "id": "jakeman2016-uphill-hockey",
+  "sports": [
+   "hockey"
+  ],
+  "topics": [
+   "hill sprints",
+   "uphill",
+   "sprint"
+  ],
+  "label": "Jakeman 2016"
+ },
+ {
+  "authors": "Sanpasitt C, Intiraporn C, Yimlamai T",
+  "year": 2025,
+  "title": "Effects of Complex Training on Sprint Acceleration and Neuromuscular Performance in Young Male Sprinters: A Comparison Between Incline and Level Speed Bounding",
+  "journal": "Int J Sports Physiol Perform 20(7):925-933",
+  "type": "RCT",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/40360150/",
+  "doi": "10.1123/ijspp.2024-0243",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 30,
+  "evidence": "B",
+  "key_findings": "30 male sprinters aged 14-16; 3 back squats at 85% 1RM then speed bounding on 9 degree incline or flat, 2x/week for 6 weeks. Both improved 10 and 20 m vs control; incline group had greater 10 m velocity.",
+  "id": "sanpasitt2025-incline-bounding-youth",
+  "sports": [
+   "sprinting",
+   "youth"
+  ],
+  "topics": [
+   "hill sprints",
+   "incline",
+   "complex training",
+   "youth"
+  ],
+  "label": "Sanpasitt 2025"
+ },
+ {
+  "authors": "Kinoshita M, Maeo S, Kobayashi Y, Eihara Y, Ono M, Sato M, Sugiyama T, Kanehisa H, Isaka T",
+  "year": 2023,
+  "title": "Triceps surae muscle hypertrophy is greater after standing versus seated calf-raise training",
+  "journal": "Front Physiol 14:1272106",
+  "type": "RCT",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/38156065/",
+  "doi": "10.3389/fphys.2023.1272106",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 14,
+  "evidence": "B",
+  "key_findings": "14 untrained adults, one leg standing (knee straight) and one leg seated (knee 90 deg), 70% 1RM, 5 x 10, 2x/week, 12 weeks, MRI. Standing vs seated volume gain: lateral gastrocnemius 12.4% vs 1.7%, medial gastrocnemius 9.2% vs 0.6%, whole triceps surae 5.6% vs 2.1%; soleus similar (2.1% vs 2.9%).",
+  "id": "kinoshita2023-standing-vs-seated-calf",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "calf raise",
+   "gastrocnemius",
+   "soleus",
+   "hypertrophy"
+  ],
+  "label": "Kinoshita 2023"
+ },
+ {
+  "authors": "Hébert-Losier K, Wessman C, Alricsson M, Svantesson U",
+  "year": 2017,
+  "title": "Updated reliability and normative values for the standing heel-rise test in healthy adults",
+  "journal": "Physiotherapy 103(4):446-452",
+  "type": "reliability study",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/28886865/",
+  "doi": "10.1016/j.physio.2017.03.002",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 566,
+  "evidence": "B",
+  "key_findings": "566 adults aged 20-81; single-leg heel rises to fatigue on a 10 deg incline. ICC 1.0 both legs; between-day limits of agreement about +/-6 reps. Median 24 reps males vs 21 females; younger, more active males do the most.",
+  "id": "hebertlosier2017-heel-rise-norms",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "heel-rise test",
+   "calf endurance",
+   "norms",
+   "reliability"
+  ],
+  "label": "Hébert-Losier 2017"
+ },
+ {
+  "authors": "Mishra R, Aranha VP, Samuel AJ",
+  "year": 2023,
+  "title": "Reliability and Reference Norms of Single Heel-Rise Test Among Children: A Cross-sectional Study",
+  "journal": "J Foot Ankle Surg 62(3):426-431",
+  "type": "reliability study",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/36396548/",
+  "doi": "10.1053/j.jfas.2022.10.007",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 500,
+  "evidence": "B",
+  "key_findings": "About 500 healthy children aged 8-12 (India). Single heel-rise test mean 20.6 +/- 4.8 reps; intrarater ICC 0.81, test-retest 0.70, inter-rater 0.57; SEm 2, MDC 3 reps. Age, weight and calf girth related to reps.",
+  "id": "mishra2023-heel-rise-children",
+  "sports": [
+   "youth"
+  ],
+  "topics": [
+   "heel-rise test",
+   "calf endurance",
+   "children",
+   "norms"
+  ],
+  "label": "Mishra 2023"
+ },
+ {
+  "authors": "Albracht K, Arampatzis A",
+  "year": 2013,
+  "title": "Exercise-induced changes in triceps surae tendon stiffness and muscle strength affect running economy in humans",
+  "journal": "Eur J Appl Physiol 113(6):1605-1615",
+  "type": "RCT",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/23328797/",
+  "doi": "10.1007/s00421-012-2585-4",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 26,
+  "evidence": "B",
+  "key_findings": "26 adult runners; 14-week triceps surae resistance program raised max plantarflexion strength ~7% and tendon-aponeurosis stiffness ~16% and cut oxygen cost of running ~4% (running economy improved); controls unchanged.",
+  "id": "albracht2013-triceps-surae-running-economy",
+  "sports": [
+   "middle-distance",
+   "general"
+  ],
+  "topics": [
+   "calf raise",
+   "tendon stiffness",
+   "running economy"
+  ],
+  "label": "Albracht 2013"
+ },
+ {
+  "authors": "Harper DJ, Carling C, Kiely J",
+  "year": 2019,
+  "title": "High-Intensity Acceleration and Deceleration Demands in Elite Team Sports Competitive Match Play: A Systematic Review and Meta-Analysis of Observational Studies",
+  "journal": "Sports Med 49(12):1923-1947",
+  "type": "meta-analysis",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6851047/",
+  "doi": "10.1007/s40279-019-01170-1",
+  "read": "abstract",
+  "studies_pooled": 19,
+  "participants_pooled": null,
+  "evidence": "A",
+  "key_findings": "19 studies in 7 elite sports (incl. Australian football, hockey, soccer, rugby). In every sport except American football, high (>2.5 m/s2) and very high (>3.5 m/s2) intensity decelerations were more frequent than accelerations; largest gap in soccer (SMD -1.74 high, -3.19 very high). Recommends exposing players to comparable demands in training.",
+  "id": "harper2019-accel-decel-demands",
+  "sports": [
+   "soccer",
+   "aussie-rules",
+   "hockey",
+   "general"
+  ],
+  "topics": [
+   "deceleration",
+   "match demands",
+   "GPS"
+  ],
+  "label": "Harper 2019"
+ },
+ {
+  "authors": "Harper DJ, McBurnie AJ, Dos'Santos T, Eriksrud O, Evans M, Cohen DD, Rhodes D, Carling C, Kiely J",
+  "year": 2022,
+  "title": "Biomechanical and Neuromuscular Performance Requirements of Horizontal Deceleration: A Review with Implications for Random Intermittent Multi-Directional Sports",
+  "journal": "Sports Med 52(10):2321-2354",
+  "type": "narrative review",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/35643876/",
+  "doi": "10.1007/s40279-022-01693-0",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "C",
+  "key_findings": "Horizontal decelerations have high impact peak forces and loading rates, highest in early stance (<50 ms) and up to 2.7x those in the first steps of maximal acceleration. Key qualities: braking force control and attenuation; eccentric, plus concentric, isometric and reactive strength and braking technique.",
+  "id": "harper2022-deceleration-review",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "deceleration",
+   "braking",
+   "eccentric strength"
+  ],
+  "label": "Harper 2022"
+ },
+ {
+  "authors": "McBurnie AJ, Harper DJ, Jones PA, Dos'Santos T",
+  "year": 2022,
+  "title": "Deceleration Training in Team Sports: Another Potential 'Vaccine' for Sports-Related Injury?",
+  "journal": "Sports Med 52(1):1-12",
+  "type": "narrative review",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8761154/",
+  "doi": "10.1007/s40279-021-01583-x",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "C",
+  "key_findings": "Current opinion: intense decelerations are frequent, mechanically demanding (high impact peaks and loading rates) and fatiguing; training should build skill to dissipate braking loads, robust tissues and frequent graded exposure to high-intensity decelerations. No injury trial of deceleration training cited (opinion).",
+  "id": "mcburnie2022-deceleration-training",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "deceleration",
+   "injury prevention"
+  ],
+  "label": "McBurnie 2022"
+ },
+ {
+  "authors": "Dos'Santos T, Thomas C, Comfort P, Jones PA",
+  "year": 2022,
+  "title": "Biomechanical Effects of a 6-Week Change of Direction Speed and Technique Modification Intervention: Implications for Change of Direction Side step Performance",
+  "journal": "J Strength Cond Res 36(10):2780-2791",
+  "type": "cohort",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/33651735/",
+  "doi": "10.1519/JSC.0000000000003950",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 27,
+  "evidence": "B",
+  "key_findings": "Non-randomised controlled: 15 male multidirectional athletes (23.5 y) did 2 x 30-min COD speed and technique sessions/week for 6 weeks vs 12 controls. Faster 45 and 90 deg cuts, shorter contact, higher exit velocity (g 0.83-1.35 vs controls).",
+  "id": "dossantos2022-cod-technique-modification",
+  "sports": [
+   "general",
+   "soccer"
+  ],
+  "topics": [
+   "change of direction",
+   "technique",
+   "deceleration"
+  ],
+  "label": "Dos'Santos 2022"
+ },
+ {
+  "authors": "Thieschäfer L, Dos'Santos T, Büsch D",
+  "year": 2024,
+  "title": "Cutting Technique Modification: A Way to Improve Movement Quality and Develop Agility in Youth?",
+  "journal": "J Strength Cond Res 38(9):1596-1606",
+  "type": "cohort",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/39074239/",
+  "doi": "10.1519/JSC.0000000000004837",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 22,
+  "evidence": "B",
+  "key_findings": "22 adolescent American football players, non-randomised: 25-min cutting technique sessions 2x/week for 6 weeks improved Cutting Movement Assessment Score (g -1.75 to -2.30; controls worsened at 90 deg) without changing COD deficit (agility neither better nor worse).",
+  "id": "thieschafer2024-cutting-technique-youth",
+  "sports": [
+   "youth",
+   "general"
+  ],
+  "topics": [
+   "cutting technique",
+   "movement quality",
+   "ACL",
+   "youth"
+  ],
+  "label": "Thieschäfer 2024"
+ },
+ {
+  "authors": "Nakamura H, Yamashita D, Nishiumi D, Nakaichi N, Hirose N",
+  "year": 2025,
+  "title": "Acute effect of technique modification training on 180 degree change of direction performance and kinematics in adolescent male soccer players",
+  "journal": "Front Sports Act Living 7:1453859",
+  "type": "RCT",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/40007637/",
+  "doi": "10.3389/fspor.2025.1453859",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 29,
+  "evidence": "C",
+  "key_findings": "29 junior-high soccer boys: one 15-min COD technique session changed some deceleration kinematics (final-foot deceleration g 0.64, contact time g 0.80) but not pro-agility time, COD deficit or 20 m sprint.",
+  "id": "nakamura2025-cod-technique-acute-youth",
+  "sports": [
+   "soccer",
+   "youth"
+  ],
+  "topics": [
+   "change of direction",
+   "deceleration",
+   "technique",
+   "youth"
+  ],
+  "label": "Nakamura 2025"
+ },
+ {
+  "authors": "Chen Z, Gu Z, Lyu M, Bishop C, Harper DJ, Ainsworth B, Dai B, Li Y",
+  "year": 2025,
+  "title": "Relationships between knee and ankle strength and horizontal deceleration performance at different sprint distances in multi-directional sports athletes",
+  "journal": "Sports Biomech 24(8):2328-2341",
+  "type": "cross-sectional",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/39882763/",
+  "doi": "10.1080/14763141.2025.2458477",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 57,
+  "evidence": "C",
+  "key_findings": "57 youth team-sport athletes (41 M, 16 F). Concentric (60 deg/s) and eccentric knee-extensor strength related to 5 m and 10 m deceleration (r -0.50 to -0.63); concentric plantarflexor strength related to 5 m deceleration (r -0.52 to -0.53) but not 10 m.",
+  "id": "chen2025-strength-deceleration-youth",
+  "sports": [
+   "youth",
+   "general"
+  ],
+  "topics": [
+   "deceleration",
+   "knee extensor strength",
+   "plantarflexor strength"
+  ],
+  "label": "Chen 2025"
+ },
+ {
+  "authors": "Gokeler A, Neuhaus D, Benjaminse A, Grooms DR, Baumeister J",
+  "year": 2019,
+  "title": "Principles of Motor Learning to Support Neuroplasticity After ACL Injury: Implications for Optimizing Performance and Reducing Risk of Second ACL Injury",
+  "journal": "Sports Med 49(6):853-865",
+  "type": "narrative review",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/30719683/",
+  "doi": "10.1007/s40279-019-01058-0",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "C",
+  "key_findings": "Narrative review: proposes external focus of attention, implicit learning, differential learning, self-controlled learning and contextual interference to improve movement retention and transfer after ACL injury; up to 20% of young athletes returning after ACLR in the first year have a second ACL rupture.",
+  "id": "gokeler2019-motor-learning-acl",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "motor learning",
+   "ACL",
+   "landing",
+   "coaching cues"
+  ],
+  "label": "Gokeler 2019"
+ },
+ {
+  "authors": "Kavaliauskas M, Jakeman J, Babraj J",
+  "year": 2018,
+  "title": "Early Adaptations to a Two-Week Uphill Run Sprint Interval Training and Cycle Sprint Interval Training",
+  "journal": "Sports (Basel) 6(3):72",
+  "type": "RCT",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6162401/",
+  "doi": "10.3390/sports6030072",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 17,
+  "evidence": "C",
+  "key_findings": "17 recreationally active men (28 y). Uphill sprint interval training (4 x 30 s all-out on a 10% slope, 4 min active rest, 3x/week, 2 weeks) raised time to exhaustion (495 to 551 s) and ventilatory threshold; VO2peak unchanged. Small groups (n=5-6).",
+  "id": "kavaliauskas2018-uphill-sit",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "hill sprints",
+   "sprint interval training",
+   "conditioning"
+  ],
+  "label": "Kavaliauskas 2018"
+ }
+]

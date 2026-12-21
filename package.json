@@ -6,7 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "test:pipeline": "tsx scripts/test-pipeline.ts"
+    "test:pipeline": "tsx scripts/test-pipeline.ts",
+    "research:check": "node scripts/research-check.mjs"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.20.0",

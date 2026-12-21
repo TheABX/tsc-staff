@@ -1,0 +1,828 @@
+[
+  {
+    "authors": "Wellsandt E, Failla MJ, Snyder-Mackler L",
+    "year": 2017,
+    "title": "Limb Symmetry Indexes Can Overestimate Knee Function After Anterior Cruciate Ligament Injury",
+    "journal": "J Orthop Sports Phys Ther 47(5):334-338",
+    "type": "cohort",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5483854/",
+    "doi": "10.2519/jospt.2017.7285",
+    "read": "full text",
+    "studies_pooled": null,
+    "participants_pooled": 70,
+    "evidence": "B",
+    "key_findings": "70 athletes 14-55 y after ACLR, isometric quadriceps at 90 deg with burst superimposition. At 6 months 57.1% met 90% LSI on quads + 4 hop tests but only 28.6% met 90% of estimated pre-injury capacity (EPIC). 11 second ACL injuries: EPIC more sensitive (0.82) than LSI (0.27). LSI overestimates function because the uninvolved limb also declines.",
+    "id": "wellsandt2017-lsi-overestimate",
+    "sports": [
+      "general"
+    ],
+    "topics": [
+      "testing",
+      "knee extension",
+      "ACL",
+      "return to sport",
+      "limb symmetry"
+    ],
+    "label": "Wellsandt 2017"
+  },
+  {
+    "authors": "Padulo J, Trajković N, Cular D, Grgantov Z, Madić DM, Di Vico R, Traficante A, Alin L, Ardigò LP, Russo L",
+    "year": 2020,
+    "title": "Validity and Reliability of Isometric-Bench for Knee Isometric Assessment",
+    "journal": "Int J Environ Res Public Health 17(12):4326",
+    "type": "reliability study",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7345336/",
+    "doi": "10.3390/ijerph17124326",
+    "read": "full text",
+    "studies_pooled": null,
+    "participants_pooled": 17,
+    "evidence": "C",
+    "key_findings": "17 male football players 16.5 y; portable load-cell bench vs Biodex at 90 deg, 4 s efforts, best of 2. Knee extension ICC 0.990 (L) and 0.879 (R). Extension force bench 379-395 N vs Biodex 403-415 N, differences 5.1-5.9% (ns). No CV/SEM/MDC reported.",
+    "id": "padulo2020-isometric-bench-knee",
+    "sports": [
+      "soccer",
+      "youth"
+    ],
+    "topics": [
+      "testing",
+      "knee extension",
+      "load cell",
+      "reliability",
+      "validity"
+    ],
+    "label": "Padulo 2020"
+  },
+  {
+    "authors": "Oranchuk DJ, Juneau C, Diewald S, Neville J, Cronin J",
+    "year": 2024,
+    "title": "The Validity of a Portable Strain-Gauge Apparatus Versus a Commercial Isokinetic Dynamometer for Evaluating Knee Extension Kinetics",
+    "journal": "Int J Sports Phys Ther 19(3):258-267",
+    "type": "reliability study",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10909301/",
+    "doi": "10.26603/001c.92742",
+    "read": "full text",
+    "studies_pooled": null,
+    "participants_pooled": 14,
+    "evidence": "C",
+    "key_findings": "14 adults 30 y; isometric knee extension at 90 deg, strain gauge on a plinth vs Humac dynamometer, fixed pre-tension, 3 explosive MVCs. Peak force 537 +/- 117 N (strain gauge) vs 565 +/- 143 N. Cites prior strain-gauge RFD reliability: inter-session ICC 0.48-0.88, CV 10-24.5%.",
+    "id": "oranchuk2024-strain-gauge-knee",
+    "sports": [
+      "general"
+    ],
+    "topics": [
+      "testing",
+      "knee extension",
+      "load cell",
+      "validity",
+      "RFD"
+    ],
+    "label": "Oranchuk 2024"
+  },
+  {
+    "authors": "Zöger M, Nimmerichter A, Baca A, Wirth K",
+    "year": 2025,
+    "title": "Bilateral strength asymmetry in knee extension: a reliability and consistency analysis for scientific and practical applications",
+    "journal": "Front Sports Act Living 7:1635685",
+    "type": "reliability study",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12479436/",
+    "doi": "10.3389/fspor.2025.1635685",
+    "read": "full text",
+    "studies_pooled": null,
+    "participants_pooled": 29,
+    "evidence": "B",
+    "key_findings": "29 active adults, dynamometer, 2 sessions. Knee-extension asymmetry reliability low: isometric 100 deg ICC 0.70, SEM 5.0%, MDC 13.9 percentage points; 140 deg ICC 0.33, SEM 6.3%, MDC 17.4. Stronger limb flipped between sessions in 20.7% and 37.9%. Questions fixed 10-15% asymmetry thresholds.",
+    "id": "zoger2025-knee-asymmetry-reliability",
+    "sports": [
+      "general"
+    ],
+    "topics": [
+      "testing",
+      "knee extension",
+      "asymmetry",
+      "reliability"
+    ],
+    "label": "Zöger 2025"
+  },
+  {
+    "authors": "Šarabon N, Kozinc Ž, Perman M",
+    "year": 2021,
+    "title": "Establishing Reference Values for Isometric Knee Extension and Flexion Strength",
+    "journal": "Front Physiol 12:767941",
+    "type": "meta-analysis",
+    "url": "https://www.frontiersin.org/articles/10.3389/fphys.2021.767941/full",
+    "doi": "10.3389/fphys.2021.767941",
+    "read": "full text",
+    "studies_pooled": 411,
+    "participants_pooled": 13893,
+    "evidence": "A",
+    "key_findings": "Isometric knee extension torque (Nm/kg). Adult non-athletes, knee 80-110 deg: men 2.78 (2.50-3.06), women 2.37 (2.04-2.71); 50-70 deg: men 3.19, women 2.38. Children at 90 deg: boys 1.86 (1.45-2.27), girls 1.37 (1.02-1.73) (359 children, 12 studies). Athlete values in supplement only; no sport-specific norms possible.",
+    "id": "sarabon2021-knee-strength-norms",
+    "sports": [
+      "general",
+      "youth"
+    ],
+    "topics": [
+      "testing",
+      "knee extension",
+      "norms"
+    ],
+    "label": "Šarabon 2021"
+  },
+  {
+    "authors": "Zecchin, Marzliak Pozzi de Castro, Bonavena de Oliveira, Fuini Puggina",
+    "year": 2026,
+    "title": "Validity and Reliability of a Low-Cost Load Cell for Isometric Knee Extension and Flexion in Professional Soccer Players",
+    "journal": "Rev Andal Med Deporte",
+    "type": "reliability study",
+    "url": "https://ws154.juntadeandalucia.es/ojs/index.php/ramd/article/download/1231/1556?inline=1",
+    "doi": null,
+    "read": "full text",
+    "studies_pooled": null,
+    "participants_pooled": 31,
+    "evidence": "C",
+    "key_findings": "31 pro U20 male soccer players (17.8 y, 71 kg); crane-scale load cell strapped at the ankle vs Biodex, 90 deg, 3 x 5 s. Load cell extension ICC 0.91, CV 7.2%, SEM 93.9 N, MDC95 260 N. Load cell read ~1,055-1,098 N vs ~685-700 N on Biodex: reliable but not valid (consistent overestimate). Year and author initials taken from the journal page; DOI not shown.",
+    "id": "zecchin2026-loadcell-knee-soccer",
+    "sports": [
+      "soccer",
+      "youth"
+    ],
+    "topics": [
+      "testing",
+      "knee extension",
+      "load cell",
+      "reliability",
+      "validity"
+    ],
+    "label": "Zecchin 2026"
+  },
+  {
+    "authors": "Paterno MV, Schmitt LC, Ford KR, Rauh MJ, Myer GD, Huang B, Hewett TE",
+    "year": 2010,
+    "title": "Biomechanical measures during landing and postural stability predict second anterior cruciate ligament injury after anterior cruciate ligament reconstruction and return to sport",
+    "journal": "Am J Sports Med 38(10):1968-1978",
+    "type": "cohort",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4920967/",
+    "doi": "10.1177/0363546510376053",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": 56,
+    "evidence": "B",
+    "key_findings": "56 athletes after ACLR screened before return to pivoting sport; 13 second ACL injuries in 12 months. Hip rotation moment, knee valgus motion, asymmetry in knee extensor moment at initial contact and a single-leg postural stability deficit of the involved limb (Biodex) predicted second injury (C 0.94, sensitivity 0.92, specificity 0.88).",
+    "id": "paterno2010-second-acl-landing",
+    "sports": [
+      "general"
+    ],
+    "topics": [
+      "ACL",
+      "landing",
+      "balance",
+      "return to sport"
+    ],
+    "label": "Paterno 2010"
+  },
+  {
+    "authors": "Ortega FB, Leskošek B, Blagus R, Gil-Cosano JJ, Mäestu J, Tomkinson GR, Ruiz JR, et al.",
+    "year": 2023,
+    "title": "European fitness landscape for children and adolescents: updated reference values, fitness maps and country rankings based on nearly 8 million test results from 34 countries gathered by the FitBack network",
+    "journal": "Br J Sports Med 57(5):299-310",
+    "type": "systematic review",
+    "url": "https://repository.essex.ac.uk/35891/",
+    "doi": "10.1136/bjsports-2022-106176",
+    "read": "full text",
+    "studies_pooled": 106,
+    "participants_pooled": null,
+    "evidence": "A",
+    "key_findings": "Handgrip reference centiles (kg, average of both hands' maxima) from 787,966 European children 6-18 y. Median girls 14.1 kg at 9 y, 24.5 at 13, 28.6 at 17; boys 15.4 at 9, 28.0 at 13, 44.6 at 17. P20/P80 tabulated by year. 0.6 kg mean difference between hands in Spanish children.",
+    "id": "ortega2023-fitback-youth-norms",
+    "sports": [
+      "general",
+      "youth"
+    ],
+    "topics": [
+      "testing",
+      "grip",
+      "norms",
+      "youth fitness"
+    ],
+    "label": "Ortega 2023"
+  },
+  {
+    "authors": "Tomkinson GR, Lang JJ, Rubín L, McGrath R, Gower B, Boyle T, et al. (iGRIPS Group)",
+    "year": 2025,
+    "title": "International norms for adult handgrip strength: A systematic review of data on 2.4 million adults aged 20 to 100+ years from 69 countries and regions",
+    "journal": "J Sport Health Sci 14:101014",
+    "type": "systematic review",
+    "url": "https://jyx.jyu.fi/bitstreams/b680ed2a-34a9-494e-acdb-760092f43fbc/download",
+    "doi": "10.1016/j.jshs.2024.101014",
+    "read": "full text",
+    "studies_pooled": 100,
+    "participants_pooled": 2405863,
+    "evidence": "A",
+    "key_findings": "Adult grip norms (kg) harmonised to hydraulic dynamometer, seated, elbow 90 deg, 3 reps per hand, maximum of either hand. Peak at 30-39 y: median 49.7 kg men, 29.7 kg women. Men 20-24 y P20/P50/P80 40.5/48.0/56.0; women 24.0/28.6/33.6.",
+    "id": "tomkinson2025-adult-grip-norms",
+    "sports": [
+      "general"
+    ],
+    "topics": [
+      "testing",
+      "grip",
+      "norms"
+    ],
+    "label": "Tomkinson 2025"
+  },
+  {
+    "authors": "Mathews LO, Jaekel HR, Ridgers ND, Catley MJ, Tomkinson GR",
+    "year": 2026,
+    "title": "Test-retest reliability of handgrip muscle function among Australian rules football athletes",
+    "journal": "J Exerc Sci Fit 24(3):200476",
+    "type": "reliability study",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13127334/",
+    "doi": "10.1016/j.jesf.2026.200476",
+    "read": "full text",
+    "studies_pooled": null,
+    "participants_pooled": 85,
+    "evidence": "B",
+    "key_findings": "85 AFL/AFLW and SANFL athletes 18-36 y, VALD DynaMo, seated elbow 90 deg, max of both hands, 7 days apart. Grip ICC 0.96, typical error 2.6 kg (5.4%); change thresholds 1.5-2.0 x TE (~8-11%). Means: men 62 +/- 9 kg, women 40 +/- 6 kg. Handgrip RFD less reliable (moderate random error).",
+    "id": "mathews2026-grip-reliability-afl",
+    "sports": [
+      "aussie-rules"
+    ],
+    "topics": [
+      "testing",
+      "grip",
+      "reliability"
+    ],
+    "label": "Mathews 2026"
+  },
+  {
+    "authors": "Gąsior JS, Pawłowski M, Jeleń PJ, Rameckers EA, Williams CA, Makuch R, Werner B",
+    "year": 2020,
+    "title": "Test-Retest Reliability of Handgrip Strength Measurement in Children and Preadolescents",
+    "journal": "Int J Environ Res Public Health 17(21):8026",
+    "type": "reliability study",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7663254/",
+    "doi": "10.3390/ijerph17218026",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": 338,
+    "evidence": "B",
+    "key_findings": "338 children 7-13 y, Jamar Plus+, one day apart. Dominant hand: ICC 0.95 (children) vs 0.98 (preadolescents); SEM 0.74 vs 0.78 kg (5.48% vs 3.44%); smallest detectable difference 2.05 vs 2.16 kg (15.5% vs 9.6%).",
+    "id": "gasior2020-grip-reliability-children",
+    "sports": [
+      "youth"
+    ],
+    "topics": [
+      "testing",
+      "grip",
+      "reliability"
+    ],
+    "label": "Gąsior 2020"
+  },
+  {
+    "authors": "Gerodimos V",
+    "year": 2012,
+    "title": "Reliability of handgrip strength test in basketball players",
+    "journal": "J Hum Kinet 31:25-36",
+    "type": "reliability study",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3588655/",
+    "doi": "10.2478/v10078-012-0003-y",
+    "read": "full text",
+    "studies_pooled": null,
+    "participants_pooled": 90,
+    "evidence": "B",
+    "key_findings": "90 male basketballers (9.8, 14.4, 26.1 y), Jamar, seated elbow 90 deg, best of 3, one day apart. ICC 0.94-0.98 all ages; SEM 0.82-1.12 kg (9.8 y), 1.19-1.20 kg (14.4 y), 1.46-1.60 kg (adults). Preferred hand 20.1, 42.1, 66.5 kg; non-preferred 0.3-0.8 kg lower.",
+    "id": "gerodimos2012-grip-reliability-basketball",
+    "sports": [
+      "basketball",
+      "youth"
+    ],
+    "topics": [
+      "testing",
+      "grip",
+      "reliability",
+      "norms"
+    ],
+    "label": "Gerodimos 2012"
+  },
+  {
+    "authors": "España-Romero V, Ortega FB, Vicente-Rodríguez G, Artero EG, Rey JP, Ruiz JR",
+    "year": 2010,
+    "title": "Elbow position affects handgrip strength in adolescents: validity and reliability of Jamar, DynEx, and TKK dynamometers",
+    "journal": "J Strength Cond Res 24(1):272-277",
+    "type": "reliability study",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:19966590",
+    "doi": "10.1519/JSC.0b013e3181b296a5",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": 66,
+    "evidence": "B",
+    "key_findings": "66 adolescents 12-16 y: highest grip with the elbow fully extended and the TKK dynamometer. Bias against known weights -1.92 kg (Jamar), -1.43 (DynEx), +0.49 (TKK); test-retest bias 0.02-0.26 kg (ns). Recommends elbow extended, TKK.",
+    "id": "espanaromero2010-grip-elbow-adolescents",
+    "sports": [
+      "youth"
+    ],
+    "topics": [
+      "testing",
+      "grip",
+      "protocol",
+      "validity"
+    ],
+    "label": "España-Romero 2010"
+  },
+  {
+    "authors": "Ortega FB, Artero EG, Ruiz JR, Vicente-Rodriguez G, Bergman P, Hagströmer M, et al. (HELENA Study Group)",
+    "year": 2008,
+    "title": "Reliability of health-related physical fitness tests in European adolescents. The HELENA Study",
+    "journal": "Int J Obes 32(Suppl 5):S49-S57",
+    "type": "reliability study",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:19011654",
+    "doi": "10.1038/ijo.2008.183",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": 123,
+    "evidence": "B",
+    "key_findings": "123 adolescents 13.6 y tested twice 2 weeks apart (handgrip, jumps, sprints, shuttle run). Systematic error near 0 for all tests; no learning or fatigue effect; reliability did not differ by sex.",
+    "id": "ortega2008-helena-fitness-reliability",
+    "sports": [
+      "youth"
+    ],
+    "topics": [
+      "testing",
+      "grip",
+      "reliability"
+    ],
+    "label": "Ortega 2008"
+  },
+  {
+    "authors": "Greig L, Aspe RR, Hall A, Comfort P, Cooper K, Swinton PA",
+    "year": 2023,
+    "title": "The Predictive Validity of Individualised Load-Velocity Relationships for Predicting 1RM: A Systematic Review and Individual Participant Data Meta-analysis",
+    "journal": "Sports Med 53(9):1693-1708",
+    "type": "meta-analysis",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10432349/",
+    "doi": "10.1007/s40279-023-01854-9",
+    "read": "full text",
+    "studies_pooled": 26,
+    "participants_pooled": 434,
+    "evidence": "A",
+    "key_findings": "Load-velocity 1RM prediction: pooled SEE 9.8%; bench 8.5 kg (9.9%), deadlift 13.3 kg (8%), squat 18.6 kg (12.3%). Predictions overestimate 1RM by 4.5 kg (3.7%). Number of loads and group vs individual MVT made little difference. Recommends direct 1RM where feasible; L-V useful for trends.",
+    "id": "greig2023-lv-1rm-ipd-meta",
+    "sports": [
+      "general"
+    ],
+    "topics": [
+      "testing",
+      "VBT",
+      "1RM",
+      "validity"
+    ],
+    "label": "Greig 2023"
+  },
+  {
+    "authors": "Stevens LJ, Carey DL, Gastin PB, James LP",
+    "year": 2027,
+    "title": "Validity and Reliability of a 3-Point Load-Velocity Profile for Predicting Hex Bar Deadlift 1 Repetition Maximum",
+    "journal": "J Strength Cond Res 41(1):6-12",
+    "type": "reliability study",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42507495",
+    "doi": "10.1519/JSC.0000000000005628",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": 19,
+    "evidence": "B",
+    "key_findings": "19 resistance-trained adults, hex-bar deadlift, 3 loads, 2 sessions. L0 between-session CV 5.2%, ICC 0.97; V0 CV 6.0%, ICC 0.70. Prediction model R2 0.975 but limits of agreement +/-15.7 kg vs actual 1RM: not interchangeable with direct 1RM.",
+    "id": "stevens2027-hexbar-lv-1rm",
+    "sports": [
+      "general"
+    ],
+    "topics": [
+      "testing",
+      "VBT",
+      "trap bar deadlift",
+      "1RM",
+      "reliability"
+    ],
+    "label": "Stevens 2027"
+  },
+  {
+    "authors": "Gantois P, Fonseca FS, Nakamura FY, Fortes LS, Fernandez-Fernandez J, Batista GR",
+    "year": 2023,
+    "title": "Analysis of velocity- and power-load relationships of the free-weight back-squat and hexagonal bar deadlift exercises",
+    "journal": "Biol Sport 40(1):201-208",
+    "type": "cross-sectional",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9806758/",
+    "doi": "10.5114/biolsport.2023.112966",
+    "read": "full text",
+    "studies_pooled": null,
+    "participants_pooled": 25,
+    "evidence": "C",
+    "key_findings": "25 trained men, linear encoder (MPV). Back squat MPV 0.97/0.75/0.52/0.42/0.30 m/s at 40/60/80/90/100% 1RM; hex bar 1.14/0.86/0.57/0.43/0.29 m/s. R2 0.963 (squat), 0.967 (hex bar). 1RM 1.54 +/- 0.24 xBW squat, 1.86 +/- 0.29 xBW hex bar.",
+    "id": "gantois2023-squat-hexbar-lv",
+    "sports": [
+      "general"
+    ],
+    "topics": [
+      "testing",
+      "VBT",
+      "trap bar deadlift",
+      "squat"
+    ],
+    "label": "Gantois 2023"
+  },
+  {
+    "authors": "Huang Y, Chen Z, Weakley J, Fitas A, Li Z, Li D, Jia B, García-Ramos A",
+    "year": 2026,
+    "title": "Predicting the Free-Weight Back Squat 1-Repetition Maximum: Comparing Regression Models and Minimum Velocity Thresholds Across Sexes",
+    "journal": "Eur J Sport Sci 26:e70254",
+    "type": "reliability study",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13744422/",
+    "doi": "10.1002/ejsc.70254",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": 30,
+    "evidence": "B",
+    "key_findings": "30 trained men and women, loads 40/55/70/85%. General 0.30 m/s MVT overestimated 1RM; individual and average optimal MVTs avoided bias (raw error <=2.2 kg, absolute error 4.5-8.3% vs 8.0-12.4%). Optimal MVT 0.38 (men) and 0.36 m/s (women), poor reliability; unified 0.37 m/s recommended. Wide limits of agreement for all methods.",
+    "id": "huang2026-squat-mvt-sex",
+    "sports": [
+      "general"
+    ],
+    "topics": [
+      "testing",
+      "VBT",
+      "squat",
+      "1RM",
+      "MVT"
+    ],
+    "label": "Huang 2026"
+  },
+  {
+    "authors": "Sevilla-Arrabal I, Alonso-Aubin DA, García-Ramos A, Courel-Ibáñez J",
+    "year": 2026,
+    "title": "Load-Velocity Relationship and 1RM Estimation of the Free-Weight Squat in Untrained Early-Adolescent Females",
+    "journal": "Sports (Basel) 14(2):64",
+    "type": "reliability study",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12944617/",
+    "doi": "10.3390/sports14020064",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": 34,
+    "evidence": "C",
+    "key_findings": "34 untrained girls 10-14 y, back squat. MPV fell near-linearly (R2 ~0.996) from 1.00 m/s at ~40% to 0.30 m/s at 1RM. Actual and general (0.30) MVTs overestimated 1RM by 5.1 kg; individual optimal MVT (~0.38 m/s) removed bias (+0.6 kg). Two-point as accurate as multi-point.",
+    "id": "sevillaarrabal2026-lv-adolescent-girls",
+    "sports": [
+      "youth"
+    ],
+    "topics": [
+      "testing",
+      "VBT",
+      "squat",
+      "youth"
+    ],
+    "label": "Sevilla-Arrabal 2026"
+  },
+  {
+    "authors": "Dello Stritto E, Romagnoli R, Nocchi M, Piacentini MF",
+    "year": 2025,
+    "title": "How Does Load Selection and Sex Influence 1RM Prediction Using the Minimal Velocity Threshold During Free-Weight Back Squat?",
+    "journal": "Sports (Basel) 13(7):224",
+    "type": "cross-sectional",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12298702/",
+    "doi": "10.3390/sports13070224",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": 50,
+    "evidence": "C",
+    "key_findings": "25 men, 25 women, back squat. MVT 0.30 m/s predicted 1RM without bias in men and 0.25 m/s in women; 0.30 underestimated in women and 0.40 underestimated in both. Avoid loads faster than 1 m/s in the regression.",
+    "id": "dellostritto2025-squat-mvt-loads",
+    "sports": [
+      "general"
+    ],
+    "topics": [
+      "testing",
+      "VBT",
+      "squat",
+      "MVT"
+    ],
+    "label": "Dello Stritto 2025"
+  },
+  {
+    "authors": "Wannouch YJ, Leahey SR, Ramírez-Campillo R, Banyard HG, Dorrell HS, Stern S, et al.",
+    "year": 2025,
+    "title": "A systematic review using a multi-layered criteria framework for assessing the validity and reliability of velocity monitoring devices in resistance training",
+    "journal": "PLoS One 20(6):e0324606",
+    "type": "systematic review",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12416690/",
+    "doi": "10.1371/journal.pone.0324606",
+    "read": "abstract",
+    "studies_pooled": 75,
+    "participants_pooled": null,
+    "evidence": "A",
+    "key_findings": "75 studies of VBT devices: only 5 of 66 validity studies and 16 of 56 reliability studies met all criteria. Most promising: GymAware LPT, Perch camera, Flex optical, VmaxPro.",
+    "id": "wannouch2025-vbt-device-review",
+    "sports": [
+      "general"
+    ],
+    "topics": [
+      "testing",
+      "VBT",
+      "devices",
+      "reliability"
+    ],
+    "label": "Wannouch 2025"
+  },
+  {
+    "authors": "Vindiš M, Kozinc Ž, Nedović N",
+    "year": 2026,
+    "title": "Test-Retest Reliability of Postural Sway Measures Using a Portable Low-Cost Force Plate in Healthy Adults",
+    "journal": "Physiother Res Int 31(3):e70270",
+    "type": "reliability study",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13326530/",
+    "doi": "10.1002/pri.70270",
+    "read": "full text",
+    "studies_pooled": null,
+    "participants_pooled": 27,
+    "evidence": "C",
+    "key_findings": "27 young adults, 3 x 30 s single-leg stance averaged, 7-10 days apart. Single-leg CoP mean velocity ICC 0.85-0.90, TE 3.3 mm/s, CV 7.9-8.5%; ML/AP displacement CV 7.2-10.3%; ellipse area CV 16.5-22.7%. Bipedal stance much worse (velocity ICC 0.47, CV 20.4%).",
+    "id": "vindis2026-cop-reliability",
+    "sports": [
+      "general"
+    ],
+    "topics": [
+      "testing",
+      "balance",
+      "force plate",
+      "reliability"
+    ],
+    "label": "Vindiš 2026"
+  },
+  {
+    "authors": "Dingirdan Gultekinler B, Arslan SG",
+    "year": 2026,
+    "title": "The reliability of the Meloq EasyBase force platform for assessing jump performance and balance parameters in adolescent male basketball players",
+    "journal": "BMC Pediatr 26:1145",
+    "type": "reliability study",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13749660/",
+    "doi": "10.1186/s12887-026-07523-w",
+    "read": "full text",
+    "studies_pooled": null,
+    "participants_pooled": 41,
+    "evidence": "B",
+    "key_findings": "41 male basketballers 12-18 y, single-leg stance 30 s, eyes open, hands on hips, 7-10 days apart. Total CoP displacement ICC 0.81-0.87, SEM 9.3-11.9%, MDC95 25.6-33.0%; ML displacement MDC95 24.5-30.1%; ellipse area MDC95 45-47%. CMJ ICC 0.97, MDC95 3.66 cm (12.9%).",
+    "id": "dingirdangultekinler2026-balance-adolescent-reliability",
+    "sports": [
+      "basketball",
+      "youth"
+    ],
+    "topics": [
+      "testing",
+      "balance",
+      "force plate",
+      "reliability"
+    ],
+    "label": "Dingirdan Gultekinler 2026"
+  },
+  {
+    "authors": "McGuine TA, Greene JJ, Best T, Leverson G",
+    "year": 2000,
+    "title": "Balance as a predictor of ankle injuries in high school basketball players",
+    "journal": "Clin J Sport Med 10(4):239-244",
+    "type": "cohort",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:11086748",
+    "doi": "10.1097/00042752-200010000-00003",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": 210,
+    "evidence": "B",
+    "key_findings": "210 high-school basketballers (16 y). Preseason single-leg sway (NeuroCom, 10 s trials eyes open/closed): sprained players 2.01 +/- 0.32 vs 1.74 +/- 0.31 deg/s. Poor balance (high sway) had nearly 7x as many ankle sprains as good balance.",
+    "id": "mcguine2000-balance-ankle-sprain",
+    "sports": [
+      "basketball",
+      "youth"
+    ],
+    "topics": [
+      "balance",
+      "ankle sprain",
+      "injury risk"
+    ],
+    "label": "McGuine 2000"
+  },
+  {
+    "authors": "Gebel A, Lesinski M, Behm DG, Granacher U",
+    "year": 2018,
+    "title": "Effects and Dose-Response Relationship of Balance Training on Balance Performance in Youth: A Systematic Review and Meta-Analysis",
+    "journal": "Sports Med 48(9):2067-2089",
+    "type": "meta-analysis",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:29736728",
+    "doi": "10.1007/s40279-018-0926-0",
+    "read": "abstract",
+    "studies_pooled": 17,
+    "participants_pooled": null,
+    "evidence": "A",
+    "key_findings": "17 studies, healthy youth 6-19 y. Balance training: static SMD 0.71, dynamic 1.03, regardless of age, sex, training status. Adolescents: largest effects with 12 weeks, 2 sessions/week, 24-36 sessions, 31-60 min/week.",
+    "id": "gebel2018-balance-training-youth-meta",
+    "sports": [
+      "youth"
+    ],
+    "topics": [
+      "balance",
+      "training",
+      "youth"
+    ],
+    "label": "Gebel 2018"
+  },
+  {
+    "authors": "Hrysomallis C",
+    "year": 2011,
+    "title": "Balance ability and athletic performance",
+    "journal": "Sports Med 41(3):221-232",
+    "type": "narrative review",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:21395364",
+    "doi": "10.2165/11538560-000000000-00000",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": null,
+    "evidence": "C",
+    "key_findings": "Balance-injury risk link established in many cases; balance-performance link less clear. Gymnasts best, then soccer, swimmers, controls, basketball. Elite better than sub-elite in some sports (soccer, golf, shooting) but not others.",
+    "id": "hrysomallis2011-balance-performance",
+    "sports": [
+      "general"
+    ],
+    "topics": [
+      "balance",
+      "performance"
+    ],
+    "label": "Hrysomallis 2011"
+  },
+  {
+    "authors": "Byrne A, Lodge C, Wallace J",
+    "year": 2021,
+    "title": "Test-Retest Reliability of Single-Leg Time to Stabilization Following a Drop-Landing Task in Healthy Individuals",
+    "journal": "J Sport Rehabil 30(8):1242-1245",
+    "type": "reliability study",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34030121",
+    "doi": "10.1123/jsr.2020-0139",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": 19,
+    "evidence": "C",
+    "key_findings": "19 healthy adults, single-leg 20 cm drop landing, vertical TTS. Within-day ICC 0.715 (MDC 171.6 ms); between-day ICC 0.83 (MDC 123.8 ms).",
+    "id": "byrne2021-tts-reliability",
+    "sports": [
+      "general"
+    ],
+    "topics": [
+      "testing",
+      "landing",
+      "time to stabilisation",
+      "reliability"
+    ],
+    "label": "Byrne 2021"
+  },
+  {
+    "authors": "Kates A, Tsai MC, Klimstra M",
+    "year": 2026,
+    "title": "An Equivalence Testing Approach to the Calculation of Time to Stabilization Following Drop Landing on Force Plates in Athletic Populations",
+    "journal": "Sensors (Basel) 26:4702",
+    "type": "reliability study",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13469908/",
+    "doi": "10.3390/s26154702",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": 26,
+    "evidence": "C",
+    "key_findings": "26 elite freestyle skiers, 5 x 50 cm drop landings. Equivalence (TOST) vertical TTS ICC(2,5) 0.78, SEM 0.035-0.038 s; AP and ML TTS poor to moderate. Sequential-average TTS depends on trial length; polynomial fit overestimates TTS; methods not interchangeable.",
+    "id": "kates2026-tts-equivalence",
+    "sports": [
+      "general"
+    ],
+    "topics": [
+      "testing",
+      "landing",
+      "time to stabilisation",
+      "reliability"
+    ],
+    "label": "Kates 2026"
+  },
+  {
+    "authors": "García-Massó X, Skypala J, Jandacka D, Estevan I",
+    "year": 2019,
+    "title": "Reliability of a new analysis to compute time to stabilization following a single leg drop jump landing in children",
+    "journal": "PLoS One 14(2):e0212124",
+    "type": "reliability study",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6372174/",
+    "doi": "10.1371/journal.pone.0212124",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": 30,
+    "evidence": "C",
+    "key_findings": "30 children 10.2 y, single-leg drop landings from 15, 20 and 25 cm on a force plate. A wavelet-based TTS gave substantial-to-good ICC and low SEM in almost all axes and heights; no earlier TTS method was reliable in every axis.",
+    "id": "garciamasso2019-tts-children",
+    "sports": [
+      "youth"
+    ],
+    "topics": [
+      "testing",
+      "landing",
+      "time to stabilisation",
+      "reliability"
+    ],
+    "label": "García-Massó 2019"
+  },
+  {
+    "authors": "Chen Y, Zheng S, Yu L, Xue X, Wang Z, Sun Y, Hua Y",
+    "year": 2026,
+    "title": "Assessment of Landing Stability in Patients After Anterior Cruciate Ligament Injury and Reconstruction: A Systematic Review and Meta-analysis",
+    "journal": "Sports Health 18(1):162-172",
+    "type": "meta-analysis",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12696313/",
+    "doi": "10.1177/19417381251372976",
+    "read": "abstract",
+    "studies_pooled": 11,
+    "participants_pooled": null,
+    "evidence": "A",
+    "key_findings": "11 studies. In forward jump-landings, ACL-injured/reconstructed knees took longer to stabilise than controls: AP TTS SMD 0.44 (2 studies), vertical TTS SMD 0.66 (3 studies).",
+    "id": "chen2026-landing-stability-acl-meta",
+    "sports": [
+      "general"
+    ],
+    "topics": [
+      "landing",
+      "time to stabilisation",
+      "ACL"
+    ],
+    "label": "Chen 2026"
+  },
+  {
+    "authors": "Rivarola H, Collazo C, Palanconi M, Meninato M, Peñaherrera-Carrillo C, Barros Castro A, Endara Urresta F",
+    "year": 2026,
+    "title": "Association of Persistent Interlimb Kinetic Asymmetry at Return to Sport With Increased Risk of Contralateral Anterior Cruciate Ligament Injury",
+    "journal": "Orthop J Sports Med 14:23259671261477570",
+    "type": "cohort",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42668686",
+    "doi": "10.1177/23259671261477570",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": 500,
+    "evidence": "B",
+    "key_findings": "500 patients after ACLR, single-leg landing on force plates at RTS, mean 36 months follow-up: 24% contralateral ACL injury. Peak vGRF asymmetry: adjusted HR 1.47 per 1 SD. Adding kinetic asymmetry raised C-index from 0.64 to 0.76.",
+    "id": "rivarola2026-landing-asymmetry-contralateral-acl",
+    "sports": [
+      "general"
+    ],
+    "topics": [
+      "landing",
+      "asymmetry",
+      "ACL",
+      "return to sport"
+    ],
+    "label": "Rivarola 2026"
+  },
+  {
+    "authors": "Tait DB, Ball NB, Oon IH, Newman P, Spratford W",
+    "year": 2026,
+    "title": "Prepared to Land: Neuromuscular Capacity and ACL-Relevant Landing Mechanics - A Cross-Sectional Study",
+    "journal": "Int J Sports Phys Ther 21:1200-1214",
+    "type": "cross-sectional",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13829988/",
+    "doi": "10.26603/001c.173816",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": 41,
+    "evidence": "C",
+    "key_findings": "41 recreationally active adults (Australia), single-leg forward hop landing. Across sexes, greater IMTP peak force and ankle proprioception went with lower peak vGRF in the first 40 ms; greater IMTP RFD with higher peak vGRF. Sex-specific links for jump height and calf strength-endurance.",
+    "id": "tait2026-landing-neuromuscular-capacity",
+    "sports": [
+      "general"
+    ],
+    "topics": [
+      "landing",
+      "IMTP",
+      "ACL"
+    ],
+    "label": "Tait 2026"
+  },
+  {
+    "authors": "Kishi S, Nakane Y, Minami T",
+    "year": 2026,
+    "title": "Dynamic balance ability during single-leg drop landing across different age groups of junior gymnasts",
+    "journal": "J Phys Ther Sci 38:236-240",
+    "type": "cross-sectional",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13132648/",
+    "doi": "10.1589/jpts.38.236",
+    "read": "abstract",
+    "studies_pooled": null,
+    "participants_pooled": 40,
+    "evidence": "C",
+    "key_findings": "40 junior gymnasts, 20 cm single-leg drop landing on a force plate. High-school gymnasts had lower peak force, shorter CoP paths (20-200 ms and 20 ms-5 s) and higher buffering than primary and junior-high groups, which did not differ; authors link improvement to post-PHV.",
+    "id": "kishi2026-landing-junior-gymnasts",
+    "sports": [
+      "youth"
+    ],
+    "topics": [
+      "landing",
+      "maturation",
+      "youth"
+    ],
+    "label": "Kishi 2026"
+  }
+]
