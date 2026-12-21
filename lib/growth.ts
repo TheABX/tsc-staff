@@ -7,7 +7,14 @@ export const GROWTH_AGE_FROM = 9;
 export const GROWTH_AGE_TO = 17;
 export const CHECK_EVERY_DAYS = 91; // every 3 months
 export const FAST_GROWTH_CM_YR = 7.2;
-const MIN_GAP_DAYS = 56; // a rate over less than 8 weeks is mostly measurement error
+// Height is measured to about ±0.3 cm, so a rate over 8 weeks carries ±4.9 cm/yr of noise; over 12–13 weeks ±3 cm/yr
+// (research/tests/growth.md). Height changes under 0.8 cm between two checks are within measurement error.
+const MIN_GAP_DAYS = 84;
+export const HEIGHT_NOISE_CM = 0.8;
+// The Moore 2015 maturity offset is only usable for boys of about 13–15; it is biased by up to 1.4 years for early and
+// late maturers and for girls, so it is not shown outside that range.
+const OFFSET_AGE_FROM = 13;
+const OFFSET_AGE_TO = 15;
 
 export type Sex = "female" | "male";
 export interface GrowthRow { id: string; athlete_id: string; measured_on: string; height_cm: number; sitting_height_cm: number | null; mass_kg: number | null; note: string | null }
@@ -38,15 +45,16 @@ export const STAGE_LABEL: Record<Stage, string> = {
 };
 const stageOf = (offset: number): Stage => (offset < -1 ? "pre" : offset > 1 ? "post" : "circa");
 
-export interface GrowthRate { cmPerYear: number; from: string; to: string }
-/** Annualised height change from the latest check back to the most recent check at least 8 weeks earlier. */
+export interface GrowthRate { cmPerYear: number; from: string; to: string; cm: number }
+/** Annualised height change from the latest check back to the most recent check at least 12 weeks earlier. */
 export function growthRate(rows: GrowthRow[]): GrowthRate | null {
   const sorted = [...rows].sort((a, b) => a.measured_on.localeCompare(b.measured_on));
   const last = sorted[sorted.length - 1];
   if (!last) return null;
   const prev = [...sorted].reverse().find((r) => days(r.measured_on, last.measured_on) >= MIN_GAP_DAYS);
   if (!prev) return null;
-  return { cmPerYear: ((last.height_cm - prev.height_cm) / days(prev.measured_on, last.measured_on)) * 365.25, from: prev.measured_on, to: last.measured_on };
+  const cm = last.height_cm - prev.height_cm;
+  return { cmPerYear: (cm / days(prev.measured_on, last.measured_on)) * 365.25, from: prev.measured_on, to: last.measured_on, cm };
 }
 
 export interface GrowthSummary {
@@ -70,7 +78,9 @@ export function summariseGrowth(dob: string | null, sex: Sex | null, rows: Growt
   const age = dob ? decimalAge(dob, today) : null;
   const rate = growthRate(sorted);
   const fast = !!rate && rate.cmPerYear >= FAST_GROWTH_CM_YR;
-  const offset = latest && dob ? maturityOffset(sex, decimalAge(dob, latest.measured_on), latest.height_cm, latest.sitting_height_cm) : null;
+  const ageAtCheck = latest && dob ? decimalAge(dob, latest.measured_on) : null;
+  const offset = latest && ageAtCheck !== null && sex === "male" && ageAtCheck >= OFFSET_AGE_FROM && ageAtCheck < OFFSET_AGE_TO + 1
+    ? maturityOffset(sex, ageAtCheck, latest.height_cm, latest.sitting_height_cm) : null;
   const stage = offset === null ? null : stageOf(offset);
   const nextDue = latest ? new Date(Date.parse(`${latest.measured_on}T00:00:00Z`) + CHECK_EVERY_DAYS * DAY).toISOString().slice(0, 10) : null;
   const due = applies && (!latest || (nextDue !== null && nextDue <= today));
@@ -91,7 +101,8 @@ export function summariseGrowth(dob: string | null, sex: Sex | null, rows: Growt
   if (stage === "post" && !fast) guidance.push("After the spurt: progressive strength becomes the base, then power; hypertrophy now helps.");
   if (applies && !latest) flags.push("No growth check yet. Measure standing height, sitting height and body mass.");
   else if (due) flags.push(`Growth check due (last measured ${latest!.measured_on}).`);
-  if (applies && sorted.length === 1) flags.push("One check so far: the growth rate needs a second check at least 8 weeks later.");
+  if (applies && sorted.length >= 1 && !rate) flags.push("Growth rate needs a second check at least 12 weeks after the first.");
+  if (rate && Math.abs(rate.cm) < HEIGHT_NOISE_CM) flags.push(`Height changed ${rate.cm.toFixed(1)} cm between checks, within measurement error (${HEIGHT_NOISE_CM} cm): treat the rate as rough.`);
   if (applies && age !== null && age >= 16 && rate && rate.cmPerYear < 1) flags.push("Growth has nearly stopped (under 1 cm/yr): checks can ease off.");
   return { applies, age, latest, rate, fast, offset, stage, due, nextDue, flags, guidance };
 }
@@ -103,8 +114,8 @@ export function growthBrief(g: GrowthSummary): string {
   if (!g.latest) parts.push("no height measurements yet, so maturity is unknown; plan conservatively and recommend measuring height, sitting height and mass every 3 months.");
   else {
     parts.push(`latest height ${g.latest.height_cm} cm${g.latest.sitting_height_cm ? `, sitting height ${g.latest.sitting_height_cm} cm` : ""}${g.latest.mass_kg ? `, mass ${g.latest.mass_kg} kg` : ""} on ${g.latest.measured_on}.`);
-    parts.push(g.rate ? `Growth rate ${g.rate.cmPerYear.toFixed(1)} cm/yr (${g.rate.from} to ${g.rate.to})${g.fast ? `: ABOVE the ${FAST_GROWTH_CM_YR} cm/yr flag, so this athlete is in a growth spurt` : ""}.` : "Growth rate not known yet (needs two checks at least 8 weeks apart).");
-    if (g.stage) parts.push(`Estimated maturity: ${STAGE_LABEL[g.stage]}, offset ${g.offset!.toFixed(1)} years from peak height velocity (Moore 2015; a rough estimate, poor for girls and early or late maturers).`);
+    parts.push(g.rate ? `Growth rate ${g.rate.cmPerYear.toFixed(1)} cm/yr (${g.rate.from} to ${g.rate.to})${g.fast ? `: ABOVE the ${FAST_GROWTH_CM_YR} cm/yr flag, so this athlete is in a growth spurt` : ""}.` : "Growth rate not known yet (needs two checks at least 12 weeks apart).");
+    if (g.stage) parts.push(`Estimated maturity: ${STAGE_LABEL[g.stage]}, offset ${g.offset!.toFixed(1)} years from peak height velocity (Moore 2015; a rough estimate, used only for boys 13–15; the growth rate is the main guide).`);
   }
   if (g.guidance.length) parts.push(`Apply: ${g.guidance.join(" ")}`);
   return parts.join(" ");

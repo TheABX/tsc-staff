@@ -119,10 +119,16 @@ function ReportDoc({ athlete: a, sport, rows, interp, images, reportId }: PdfInp
             </View>
             {rows.map((r) => (
               <View key={r.id} style={s.tr} wrap={false}>
-                <Text style={{ width: "34%", fontFamily: "Helvetica-Bold" }}>{r.label}</Text>
+                <View style={{ width: "34%" }}>
+                  <Text style={{ fontFamily: "Helvetica-Bold" }}>{r.label}</Text>
+                  {r.change ? <Text style={{ fontSize: 6.5, color: r.change.better === true ? "#1f7a3a" : r.change.better === false ? "#b3261e" : C.grey }}>{r.change.text}</Text> : null}
+                </View>
                 <Text style={{ width: "15%", fontFamily: "Courier" }}>{r.shown}</Text>
                 <Text style={{ width: "17%", color: C.grey, fontFamily: "Courier", fontSize: 8 }}>{r.benchmark}</Text>
-                <Text style={{ width: "20%", color: C.grey, fontSize: 7.5 }}>{r.source}</Text>
+                <View style={{ width: "20%" }}>
+                  <Text style={{ color: C.grey, fontSize: 7.5 }}>{r.source}</Text>
+                  {r.group && !r.source.includes(r.group) ? <Text style={{ color: C.grey, fontSize: 6.5 }}>{r.group}</Text> : null}
+                </View>
                 <View style={{ width: "14%" }}><Text style={[s.pill, { backgroundColor: STATUS_COLOR[r.status] }]}>{STATUS_LABEL[r.status]}</Text></View>
               </View>
             ))}
@@ -171,7 +177,7 @@ function ReportDoc({ athlete: a, sport, rows, interp, images, reportId }: PdfInp
 
         <View wrap={false} style={{ marginTop: 14 }}>
           <Text style={[s.p, { color: C.grey, fontSize: 7 }]}>
-            Asymmetry = (L − R) ÷ max(L, R) × 100; under 10% on benchmark, 10–15% monitor, over 15% address. Provisional benchmarks will be replaced by TSP percentiles as data builds.
+            Asymmetry = (L - R) ÷ max(L, R) × 100; under 15% on benchmark, 15–20% monitor, 20% or more address (10–15% is monitored only when the same side was lower at the last test). Benchmarks are chosen for the athlete's sex and age where published data exist; otherwise the result is a baseline to retest against. A change since the last test is called real only when it is bigger than the test's normal test-to-test variation.
             {interp.written_by === "claude" ? " Interpretation drafted with AI assistance and reviewed by TSP staff." : ""}
           </Text>
           <View style={{ flexDirection: "row", justifyContent: "space-between", marginTop: 16 }}>

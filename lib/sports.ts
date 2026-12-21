@@ -137,6 +137,20 @@ export const TESTS: Record<string, TestDef> = {
 };
 
 export type Better = "higher" | "lower" | "asym";
+export type BenchmarkSource = "Published · runners" | "Published · athletes" | "Published · Aussie rules" | "Published · AFL (elite ref.)" | "Published · soccer" | "Published · elite academy (ref.)" | "Published · netball" | "Practitioner · field sports" | "Common practice" | "Provisional" | "Baseline";
+export type Sex = "female" | "male";
+
+/** A benchmark for one group of athletes (sex and whole-year age at the test date). Research cards: research/tests/<test>.md, section 5. */
+export interface Band {
+  sex?: Sex;       // omitted = either sex
+  ageMin?: number; // whole years, inclusive; omitted = no lower limit
+  ageMax?: number; // whole years, inclusive; omitted = no upper limit
+  lo?: number;
+  hi?: number;
+  source: BenchmarkSource;
+  group: string;   // shown in the report, e.g. "boys 15–16"
+}
+
 export interface Benchmark {
   label: string; // metric label shown in reports
   unit: string;
@@ -144,8 +158,51 @@ export interface Benchmark {
   /** No lo or hi: no benchmark yet. The result is reported as a baseline, not scored. */
   lo?: number; // minimum on-benchmark value (higher) or fastest "strength" time (lower)
   hi?: number; // strength threshold (higher) or slowest on-benchmark time (lower)
-  source: "Published · runners" | "Published · athletes" | "Published · Aussie rules" | "Published · AFL (elite ref.)" | "Published · soccer" | "Practitioner · field sports" | "Common practice" | "Provisional" | "Baseline";
+  source: BenchmarkSource;
+  /** Group-specific benchmarks. When present, lo/hi above are NOT used: the athlete is scored against the band for their
+   *  sex and age, and reported as a baseline when no band fits (or sex/age are not on file in the CRM). */
+  bands?: Band[];
 }
+
+export interface Profile { sex: Sex | null; age: number | null }
+
+/** The benchmark that applies to this athlete, with the group it was taken from. */
+export function benchmarkFor(b: Benchmark, p: Profile | null | undefined): Benchmark & { group?: string; why?: string } {
+  if (!b.bands) return b;
+  const fits = (x: Band) =>
+    (!x.sex || (p?.sex ? p.sex === x.sex : false)) &&
+    (x.ageMin === undefined || (p?.age != null && p.age >= x.ageMin)) &&
+    (x.ageMax === undefined || (p?.age != null && p.age <= x.ageMax));
+  const band = b.bands.find(fits);
+  if (band) return { ...b, lo: band.lo, hi: band.hi, source: band.source, group: band.group };
+  const why = !p?.sex || p.age == null
+    ? "Age or sex not on file in the CRM, so no group benchmark could be chosen"
+    : `No published benchmark yet for ${p.sex === "female" ? "females" : "males"} aged ${p.age}`;
+  return { ...b, lo: undefined, hi: undefined, source: "Baseline", why };
+}
+
+/** Smallest change that counts as real when an athlete is retested, from the research cards' "Numbers for the report"
+ *  (research/tests/<test>.md). pct = % of the previous value; abs = in the metric's unit. Juniors (under juniorUnder,
+ *  or pre-PHV where the card says so) use juniorPct when given. */
+export const REAL_CHANGE: Record<string, { pct?: number; abs?: number; juniorPct?: number; juniorUnder?: number }> = {
+  cmj_jh: { pct: 8 }, cmj_rsi: { pct: 16 }, cmj_wkg: { pct: 9 },
+  slcmj_L: { pct: 8 }, slcmj_R: { pct: 8 },
+  dj_rsi: { pct: 10, juniorPct: 25, juniorUnder: 14 },
+  hop_rsi: { pct: 12, juniorPct: 20, juniorUnder: 18 },
+  imtp_rel: { pct: 10, juniorPct: 15, juniorUnder: 13 }, imtp_net: { pct: 10, juniorPct: 15, juniorUnder: 13 }, imtp_pf: { pct: 10 },
+  isq_rel: { pct: 11 }, ssq_L: { pct: 15 }, ssq_R: { pct: 15 },
+  sol_L: { abs: 0.15 }, sol_R: { abs: 0.15 },
+  ham_L: { pct: 10, juniorPct: 14, juniorUnder: 18 }, ham_R: { pct: 10, juniorPct: 14, juniorUnder: 18 },
+  knee_L: { pct: 15 }, knee_R: { pct: 15 },
+  grip_L: { pct: 11, juniorPct: 15, juniorUnder: 11 }, grip_R: { pct: 11, juniorPct: 15, juniorUnder: 11 },
+  vbt_rel: { pct: 10 }, vbt_e1rm: { pct: 10 },
+  sprint_10: { pct: 3.2 }, sprint_20: { pct: 3.8 }, sprint_30: { pct: 3.9 },
+  fly_20: { pct: 5.8 }, fly30_mss: { pct: 5.8 },
+  cod_L: { pct: 4, juniorPct: 5, juniorUnder: 13 }, cod_R: { pct: 4, juniorPct: 5, juniorUnder: 13 },
+  rsa_total: { pct: 2 },
+  cmjf_post: { pct: 8 }, cmjf_drop: { abs: 6 },
+  run_1km: { pct: 6.5 },
+};
 
 /** The two ways TSP sells testing. Squad screen tests are listed per sport in SportDef.squad. */
 export const TIERS = {
@@ -173,7 +230,35 @@ export interface SportDef {
   benchmarks: Record<string, Benchmark>;
 }
 
-const ASYM: Benchmark = { label: "", unit: "%", better: "asym", hi: 10, source: "Common practice" };
+const ASYM: Benchmark = { label: "", unit: "%", better: "asym", hi: 15, source: "Common practice" };
+
+// Group benchmarks, from the research cards (research/tests/<test>.md, section 5; summary in research/FINDINGS.md).
+// Rule: a band is mean − 1 SD (on benchmark) to mean + 1 SD (strength) of a published group as close to TSP's athletes
+// as could be found. Groups with no published data are scored as baselines (compared with the athlete's own retests).
+const ELITE = "Published · elite academy (ref.)" as const;
+const SPRINT10_YOUTH: Band[] = [
+  // Elite academy soccer, 0.5 m start, dual-beam gates (Mendez-Villanueva 2011): U14 1.93 ± 0.11, U16 1.80 ± 0.06, U18 1.73 ± 0.06 s.
+  { sex: "male", ageMin: 12, ageMax: 14, lo: 1.82, hi: 2.04, source: ELITE, group: "boys 12–14" },
+  { sex: "male", ageMin: 15, ageMax: 16, lo: 1.74, hi: 1.86, source: ELITE, group: "boys 15–16" },
+  { sex: "male", ageMin: 17, ageMax: 18, lo: 1.67, hi: 1.79, source: ELITE, group: "boys 17–18" },
+  // Academy soccer girls U16, 0.5 m start (Emmonds 2018): 1.96 ± 0.14 s.
+  { sex: "female", ageMin: 14, ageMax: 17, lo: 1.82, hi: 2.10, source: ELITE, group: "girls 14–17" },
+];
+const FLY20_YOUTH: Band[] = [
+  // Elite academy soccer, 20–40 m split of a 40 m sprint (Mendez-Villanueva 2011): U14 2.85 ± 0.23, U16 2.53 ± 0.11, U18 2.34 ± 0.08 s.
+  { sex: "male", ageMin: 12, ageMax: 14, lo: 2.62, hi: 3.08, source: ELITE, group: "boys 12–14" },
+  { sex: "male", ageMin: 15, ageMax: 16, lo: 2.42, hi: 2.64, source: ELITE, group: "boys 15–16" },
+  { sex: "male", ageMin: 17, ageMax: 18, lo: 2.26, hi: 2.42, source: ELITE, group: "boys 17–18" },
+];
+// Hamstring 90:90 on force plates: range of study means, adult soccer (Fahey 2026): men 3.3–4.7, women 2.9–3.4 N/kg.
+const HAM_BANDS: Band[] = [
+  { sex: "male", ageMin: 16, lo: 3.3, hi: 4.7, source: "Published · soccer", group: "men 16+" },
+  { sex: "female", ageMin: 16, lo: 2.9, hi: 3.4, source: "Published · soccer", group: "women 16+" },
+];
+// Seated knee-bent calf strength: 700 athletes 1.63 ± 0.33 ×BW (Green 2026), pro rugby 1.86 (Lee 2023). Card suggests 1.6–2.0 ×BW.
+const SOL_FIELD: Band[] = [{ ageMin: 16, lo: 1.6, hi: 2.0, source: "Practitioner · field sports", group: "athletes 16+" }];
+// IMTP: post-PHV boys and men ≈3.5–3.8 ×BW (Badby 2025); academy netball girls weaker-half to stronger-half mean 26.5–34.9 N/kg gross (Thomas 2017).
+const IMTP_REL_GIRLS: Band = { sex: "female", ageMin: 15, lo: 2.7, hi: 3.55, source: "Published · netball", group: "girls and women 15+" };
 
 export const SPORTS: SportDef[] = [
   {
@@ -197,17 +282,21 @@ export const SPORTS: SportDef[] = [
       { id: "sprint60", why: "Holding speed to the line." },
     ],
     benchmarks: {
-      cmj_jh: { label: "CMJ jump height", unit: "cm", better: "higher", lo: 35, hi: 50, source: "Provisional" },
-      cmj_rsi: { label: "CMJ RSI-modified", unit: "", better: "higher", lo: 0.45, hi: 0.7, source: "Provisional" },
-      cmj_wkg: { label: "CMJ peak power", unit: "W/kg", better: "higher", lo: 50, hi: 65, source: "Provisional" },
-      dj_rsi: { label: "Drop jump RSI", unit: "", better: "higher", lo: 1.8, hi: 2.5, source: "Provisional" },
-      imtp_rel: { label: "Mid-thigh pull, relative", unit: "×BW", better: "higher", lo: 3.2, hi: 4.0, source: "Provisional" },
-      sol_L: { label: "Soleus push, left", unit: "×BW", better: "higher", lo: 2.0, hi: 2.6, source: "Practitioner · field sports" },
-      sol_R: { label: "Soleus push, right", unit: "×BW", better: "higher", lo: 2.0, hi: 2.6, source: "Practitioner · field sports" },
-      ham_L: { label: "Hamstring 90:90, left", unit: "N/kg", better: "higher", lo: 3.3, hi: 4.7, source: "Published · soccer" },
-      ham_R: { label: "Hamstring 90:90, right", unit: "N/kg", better: "higher", lo: 3.3, hi: 4.7, source: "Published · soccer" },
-      sprint_10: { label: "10 m sprint", unit: "s", better: "lower", lo: 1.75, hi: 1.95, source: "Provisional" },
-      fly_20: { label: "Flying 20 m", unit: "s", better: "lower", lo: 1.9, hi: 2.15, source: "Provisional" },
+      // Senior men only: no published junior or female sprinter norms (research/tests/cmj.md, dj.md).
+      cmj_jh: { label: "CMJ jump height", unit: "cm", better: "higher", source: "Provisional", bands: [{ sex: "male", ageMin: 18, lo: 35, hi: 50, source: "Provisional", group: "men 18+" }] },
+      cmj_rsi: { label: "CMJ RSI-modified", unit: "", better: "higher", source: "Provisional", bands: [{ sex: "male", ageMin: 18, lo: 0.45, hi: 0.7, source: "Provisional", group: "men 18+" }] },
+      cmj_wkg: { label: "CMJ peak power", unit: "W/kg", better: "higher", source: "Provisional", bands: [{ sex: "male", ageMin: 18, lo: 50, hi: 65, source: "Provisional", group: "men 18+" }] },
+      dj_rsi: { label: "Drop jump RSI", unit: "", better: "higher", source: "Provisional", bands: [{ sex: "male", ageMin: 18, lo: 1.8, hi: 2.5, source: "Provisional", group: "men 18+" }] },
+      imtp_rel: { label: "Mid-thigh pull, relative", unit: "×BW", better: "higher", source: "Provisional", bands: [
+        { sex: "male", ageMin: 16, lo: 3.2, hi: 4.0, source: "Provisional", group: "boys and men 16+" }, IMTP_REL_GIRLS] },
+      sol_L: { label: "Soleus push, left", unit: "×BW", better: "higher", source: "Practitioner · field sports", bands: SOL_FIELD },
+      sol_R: { label: "Soleus push, right", unit: "×BW", better: "higher", source: "Practitioner · field sports", bands: SOL_FIELD },
+      ham_L: { label: "Hamstring 90:90, left", unit: "N/kg", better: "higher", source: "Published · soccer", bands: HAM_BANDS },
+      ham_R: { label: "Hamstring 90:90, right", unit: "N/kg", better: "higher", source: "Published · soccer", bands: HAM_BANDS },
+      sprint_10: { label: "10 m sprint", unit: "s", better: "lower", source: "Provisional", bands: [
+        ...SPRINT10_YOUTH, { sex: "male", ageMin: 19, lo: 1.67, hi: 1.79, source: ELITE, group: "men 19+ (U18 academy ref.)" }] },
+      fly_20: { label: "Flying 20 m", unit: "s", better: "lower", source: "Provisional", bands: [
+        ...FLY20_YOUTH, { sex: "male", ageMin: 19, lo: 1.9, hi: 2.15, source: "Provisional", group: "men 19+" }] },
     },
   },
   {
@@ -229,13 +318,18 @@ export const SPORTS: SportDef[] = [
       { id: "speed_reserve", why: "Top speed relative to race pace." },
     ],
     benchmarks: {
-      cmj_jh: { label: "CMJ jump height", unit: "cm", better: "higher", lo: 25, hi: 35, source: "Provisional" },
-      cmj_rsi: { label: "CMJ RSI-modified", unit: "", better: "higher", lo: 0.3, hi: 0.45, source: "Published · athletes" },
-      cmj_wkg: { label: "CMJ peak power", unit: "W/kg", better: "higher", lo: 40, hi: 55, source: "Provisional" },
-      dj_rsi: { label: "Drop jump RSI", unit: "", better: "higher", lo: 1.1, hi: 1.4, source: "Published · runners" },
-      imtp_rel: { label: "Mid-thigh pull, relative", unit: "×BW", better: "higher", lo: 3.0, hi: 3.8, source: "Provisional" },
-      sol_L: { label: "Soleus push, left", unit: "×BW", better: "higher", lo: 1.6, hi: 2.2, source: "Published · runners" },
-      sol_R: { label: "Soleus push, right", unit: "×BW", better: "higher", lo: 1.6, hi: 2.2, source: "Published · runners" },
+      // Adult men only; RSImod 0.30–0.45 ≈ 10th–60th centile of male college athletes (Sole 2018), women 0.20–0.43 (10th–90th).
+      cmj_jh: { label: "CMJ jump height", unit: "cm", better: "higher", source: "Provisional", bands: [{ sex: "male", ageMin: 18, lo: 25, hi: 35, source: "Provisional", group: "men 18+" }] },
+      cmj_rsi: { label: "CMJ RSI-modified", unit: "", better: "higher", source: "Published · athletes", bands: [
+        { sex: "male", ageMin: 18, lo: 0.3, hi: 0.45, source: "Published · athletes", group: "men 18+" },
+        { sex: "female", ageMin: 18, lo: 0.2, hi: 0.33, source: "Published · athletes", group: "women 18+" }] },
+      cmj_wkg: { label: "CMJ peak power", unit: "W/kg", better: "higher", source: "Provisional", bands: [{ sex: "male", ageMin: 18, lo: 40, hi: 55, source: "Provisional", group: "men 18+" }] },
+      // The old "Published · runners" label could not be traced; adult male runners scored 1.8–2.1 from 20 cm (Jaen-Carrillo 2021).
+      dj_rsi: { label: "Drop jump RSI", unit: "", better: "higher", source: "Provisional", bands: [{ sex: "male", ageMin: 18, lo: 1.1, hi: 1.4, source: "Provisional", group: "men 18+" }] },
+      imtp_rel: { label: "Mid-thigh pull, relative", unit: "×BW", better: "higher", source: "Provisional", bands: [{ sex: "male", ageMin: 18, lo: 3.0, hi: 3.8, source: "Provisional", group: "men 18+" }] },
+      // No peer-reviewed runner norm found (research/tests/soleus.md): practitioner range, 16+.
+      sol_L: { label: "Soleus push, left", unit: "×BW", better: "higher", source: "Provisional", bands: [{ ageMin: 16, lo: 1.6, hi: 2.2, source: "Provisional", group: "runners 16+" }] },
+      sol_R: { label: "Soleus push, right", unit: "×BW", better: "higher", source: "Provisional", bands: [{ ageMin: 16, lo: 1.6, hi: 2.2, source: "Provisional", group: "runners 16+" }] },
     },
   },
   {
@@ -259,14 +353,22 @@ export const SPORTS: SportDef[] = [
       { id: "rsa", why: "Repeat-effort ability in a game." },
     ],
     benchmarks: {
-      cmj_jh: { label: "CMJ jump height", unit: "cm", better: "higher", lo: 31, hi: 41, source: "Published · Aussie rules" },
-      cmj_rsi: { label: "CMJ RSI-modified", unit: "", better: "higher", lo: 0.41, hi: 0.63, source: "Published · Aussie rules" },
-      cmj_wkg: { label: "CMJ peak power", unit: "W/kg", better: "higher", lo: 50, hi: 65, source: "Provisional" },
-      imtp_net: { label: "Mid-thigh pull, relative net", unit: "N/kg", better: "higher", lo: 24.6, hi: 32.8, source: "Published · AFL (elite ref.)" },
-      ham_L: { label: "Hamstring 90:90, left", unit: "N/kg", better: "higher", lo: 3.3, hi: 4.7, source: "Published · soccer" },
-      ham_R: { label: "Hamstring 90:90, right", unit: "N/kg", better: "higher", lo: 3.3, hi: 4.7, source: "Published · soccer" },
-      sol_L: { label: "Soleus push, left", unit: "×BW", better: "higher", lo: 2.0, hi: 2.6, source: "Practitioner · field sports" },
-      sol_R: { label: "Soleus push, right", unit: "×BW", better: "higher", lo: 2.0, hi: 2.6, source: "Practitioner · field sports" },
+      // Sub-elite Australian football, mean ± 1 SD (Edwards 2025): men 36.0 ± 5.2 cm, RSImod 0.52 ± 0.11; women 25.9 ± 4.2 cm, 0.39 ± 0.09.
+      // No force-plate norms for junior footballers: under 18s are baselines.
+      cmj_jh: { label: "CMJ jump height", unit: "cm", better: "higher", source: "Published · Aussie rules", bands: [
+        { sex: "male", ageMin: 18, lo: 31, hi: 41, source: "Published · Aussie rules", group: "men 18+" },
+        { sex: "female", ageMin: 18, lo: 21.7, hi: 30.1, source: "Published · Aussie rules", group: "women 18+" }] },
+      cmj_rsi: { label: "CMJ RSI-modified", unit: "", better: "higher", source: "Published · Aussie rules", bands: [
+        { sex: "male", ageMin: 18, lo: 0.41, hi: 0.63, source: "Published · Aussie rules", group: "men 18+" },
+        { sex: "female", ageMin: 18, lo: 0.3, hi: 0.48, source: "Published · Aussie rules", group: "women 18+" }] },
+      cmj_wkg: { label: "CMJ peak power", unit: "W/kg", better: "higher", source: "Provisional", bands: [{ sex: "male", ageMin: 18, lo: 50, hi: 65, source: "Provisional", group: "men 18+" }] },
+      // Elite AFL men's mean ± SD (Southey 2026): a senior professional reference, so adult men only.
+      imtp_net: { label: "Mid-thigh pull, relative net", unit: "N/kg", better: "higher", source: "Published · AFL (elite ref.)", bands: [{ sex: "male", ageMin: 18, lo: 24.6, hi: 32.8, source: "Published · AFL (elite ref.)", group: "men 18+" }] },
+      ham_L: { label: "Hamstring 90:90, left", unit: "N/kg", better: "higher", source: "Published · soccer", bands: HAM_BANDS },
+      ham_R: { label: "Hamstring 90:90, right", unit: "N/kg", better: "higher", source: "Published · soccer", bands: HAM_BANDS },
+      sol_L: { label: "Soleus push, left", unit: "×BW", better: "higher", source: "Practitioner · field sports", bands: SOL_FIELD },
+      sol_R: { label: "Soleus push, right", unit: "×BW", better: "higher", source: "Practitioner · field sports", bands: SOL_FIELD },
+      sprint_10: { label: "10 m sprint", unit: "s", better: "lower", source: "Published · elite academy (ref.)", bands: SPRINT10_YOUTH },
     },
   },
   {
@@ -309,7 +411,14 @@ export const SPORTS: SportDef[] = [
   },
 ];
 
-// Asymmetry metrics use the same bands in every sport.
+// Asymmetry metrics use the same bands in every sport (research/FINDINGS.md §3): under 15% on benchmark, 15–20% monitor,
+// 20% or more address. A 10–15% difference counts as "monitor" only when the same side was also 10%+ lower at the last test.
+// Healthy juniors average about 11% single-leg CMJ asymmetry and the weaker side often swaps between sessions.
+export const ASYM_OK = 15;
+export const ASYM_ADDRESS = 20;
+export const ASYM_REPEAT = 10;
+/** Too noisy to score (CMJ landing asymmetry CV 21.5%): reported as a number only. */
+export const ASYM_UNSCORED = new Set(["cmj_asym_land"]);
 export const ASYM_METRICS: Record<string, string> = {
   cmj_asym_push: "CMJ push-off asymmetry",
   cmj_asym_land: "CMJ landing asymmetry",

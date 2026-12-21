@@ -45,6 +45,10 @@ export interface AthleteData {
   trialCount: number;
   notes: string[]; // data-quality notes found while parsing
   growth?: { brief: string; line: string } | null;
+  /** Sex and whole-year age at the test date, from the CRM: picks the benchmark group (lib/sports.ts benchmarkFor). */
+  profile?: { sex: "female" | "male" | null; age: number | null } | null;
+  /** The athlete's previous report for this sport, for "change since last test". */
+  previous?: { date: string; metrics: Record<string, number> } | null;
   curves?: Curve[]; // isometric force-time points for the report graphs (from screenshot reads) // junior growth & maturation, from the CRM (lib/growth.ts)
 }
 

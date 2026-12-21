@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { LAYERS, SPORTS, TESTS, TIERS, getSport, type Layer } from "@/lib/sports";
+import { ASYM_OK, LAYERS, SPORTS, TESTS, TIERS, getSport, type Layer } from "@/lib/sports";
 
 export function generateStaticParams() {
   return SPORTS.map((s) => ({ slug: s.slug }));
@@ -70,27 +70,32 @@ export default function SportPage({ params }: { params: { slug: string } }) {
       })}
 
       <h2>Benchmarks used in reports</h2>
+      <p className="muted">Where a measure has groups, the athlete is scored against the group for their sex and age (from date of birth and sex in the CRM). Anyone outside every group gets a baseline: the result is reported and compared with retests, not scored.</p>
       <table>
-        <thead><tr><th>Measure</th><th>On benchmark</th><th>Strength from</th><th>Source</th></tr></thead>
+        <thead><tr><th>Measure</th><th>Group</th><th>On benchmark</th><th>Strength from</th><th>Source</th></tr></thead>
         <tbody>
-          {Object.values(sport.benchmarks).map((b) => (
-            <tr key={b.label}>
-              <td>{b.label}</td>
-              {b.lo === undefined && b.hi === undefined ? (
-                <td colSpan={2} className="muted">No benchmark yet: reported as a baseline ({b.unit}) and compared with retests</td>
-              ) : (
-                <>
-                  <td>{b.better === "lower" ? `≤ ${b.hi} ${b.unit}` : `≥ ${b.lo} ${b.unit}`}</td>
-                  <td>{b.better === "lower" ? `≤ ${b.lo} ${b.unit}` : `≥ ${b.hi} ${b.unit}`}</td>
-                </>
-              )}
-              <td><span className="tag">{b.source}</span></td>
-            </tr>
-          ))}
-          <tr><td>Left–right asymmetry</td><td>&lt; 10%</td><td>—</td><td><span className="tag">Common practice</span></td></tr>
+          {Object.values(sport.benchmarks).flatMap((b) => {
+            const lines = b.bands ? [...b.bands.map((x) => ({ ...x })), { group: "everyone else", lo: undefined, hi: undefined, source: "Baseline" }] : [{ group: "all", lo: b.lo, hi: b.hi, source: b.source }];
+            return lines.map((x, i) => (
+              <tr key={`${b.label}-${i}`}>
+                <td>{i === 0 ? b.label : ""}</td>
+                <td>{x.group}</td>
+                {x.lo === undefined && x.hi === undefined ? (
+                  <td colSpan={2} className="muted">No benchmark: baseline ({b.unit}), compared with retests</td>
+                ) : (
+                  <>
+                    <td>{b.better === "lower" ? `≤ ${x.hi} ${b.unit}` : `≥ ${x.lo} ${b.unit}`}</td>
+                    <td>{b.better === "lower" ? `≤ ${x.lo} ${b.unit}` : `≥ ${x.hi} ${b.unit}`}</td>
+                  </>
+                )}
+                <td><span className="tag">{x.source}</span></td>
+              </tr>
+            ));
+          })}
+          <tr><td>Left–right asymmetry</td><td>all</td><td>&lt; {ASYM_OK}%</td><td>—</td><td><span className="tag">Common practice</span></td></tr>
         </tbody>
       </table>
-      <p className="muted">Provisional benchmarks will be replaced by TSP&apos;s own percentiles as testing data builds. Edit them in <code>lib/sports.ts</code>.</p>
+      <p className="muted">Asymmetry: 15–20% monitor, 20% or more address; 10–15% is monitored only when the same side was lower at the last test. CMJ landing asymmetry is shown but not scored. Reports also say whether each change since the last test is bigger than the test&apos;s normal variation. Bands come from the research library (Philosophy → Research library); edit them in <code>lib/sports.ts</code>.</p>
     </>
   );
 }

@@ -37,6 +37,17 @@ const BY_SPORT: Record<string, Record<string, number>> = {
 
 export const sampleSports = Object.keys(BY_SPORT);
 
+const SAMPLE_SEX: Record<string, "female" | "male"> = { sprinting: "female", "middle-distance": "male", afl: "male", hyrox: "male" };
+/** A made-up earlier test about 10 weeks before, so the sample shows which changes count as real. */
+const PREVIOUS: Record<string, Record<string, number>> = {
+  sprinting: { cmj_jh: 34.6, cmj_rsi: 0.5, dj_rsi: 1.85, imtp_rel: 3.05, sol_L: 2.15, sol_R: 1.95, ham_L: 3.8, ham_R: 3.3, sprint_10: 1.88, fly_20: 2.07, slcmj_asym: 11.0 },
+  afl: { cmj_jh: 33.0, cmj_rsi: 0.5, imtp_net: 20.1, sol_L: 2.1, sol_R: 1.9, ham_L: 3.8, ham_R: 3.5, knee_L: 3.0, knee_R: 2.9, sprint_10: 1.83, slcmj_asym: 4.0 },
+};
+const sampleExtras = (sport: string, today: string) => {
+  const back = new Date(Date.parse(`${today}T00:00:00Z`) - 70 * 86_400_000).toISOString().slice(0, 10);
+  return { profile: { sex: SAMPLE_SEX[sport] ?? null, age: SAMPLE_AGES[sport] ?? null }, previous: PREVIOUS[sport] ? { date: back, metrics: PREVIOUS[sport] } : null };
+};
+
 /** The AFL sample is a 14-year-old boy in a growth spurt, to show how growth shows up in a report. */
 function sampleGrowth(today: string) {
   const back = (days: number) => new Date(Date.parse(`${today}T00:00:00Z`) - days * 86_400_000).toISOString().slice(0, 10);
@@ -54,11 +65,12 @@ export function sampleAthlete(sport: string): AthleteData | null {
   if (sport === "afl") return {
     key: SAMPLE_NAMES[sport].toLowerCase().replace(/[^a-z]/g, ""), name: SAMPLE_NAMES[sport], massKg: 54, date: today, metrics: { ...m, cmj_jh: 33.5, cmj_wkg: 46.2 }, screenshots: [], curves: sampleCurves(sport), trialCount: 0,
     notes: ["SAMPLE REPORT: made-up results to show the layout. Not a real athlete. This sample is a 14-year-old in a growth spurt. The force-time graphs use example load-cell readings, not this athlete's numbers."],
-    growth: sampleGrowth(today),
+    growth: sampleGrowth(today), ...sampleExtras(sport, today),
   };
   return {
     key: SAMPLE_NAMES[sport].toLowerCase().replace(/[^a-z]/g, ""), name: SAMPLE_NAMES[sport], massKg: 70, date: new Date().toISOString().slice(0, 10),
     metrics: { ...m }, screenshots: [], curves: sampleCurves(sport), trialCount: 0,
     notes: ["SAMPLE REPORT: made-up results to show the layout. Not a real athlete. The force-time graphs use example load-cell readings, not this athlete's numbers."],
+    ...sampleExtras(sport, new Date().toISOString().slice(0, 10)),
   };
 }

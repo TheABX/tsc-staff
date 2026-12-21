@@ -2,7 +2,7 @@
 import Anthropic from "@anthropic-ai/sdk";
 import { logClaude } from "@/lib/costs";
 import type { AthleteData } from "./parse";
-import { ASYM_METRICS, TESTS, asymBenchmark, type Benchmark, type SportDef } from "./sports";
+import { ASYM_ADDRESS, ASYM_METRICS, ASYM_OK, ASYM_REPEAT, ASYM_UNSCORED, REAL_CHANGE, TESTS, asymBenchmark, benchmarkFor, type Benchmark, type SportDef } from "./sports";
 
 export type Status = "strength" | "ok" | "monitor" | "address" | "baseline";
 export const STATUS_LABEL: Record<Status, string> = { strength: "Strength", ok: "On benchmark", monitor: "Monitor", address: "Address", baseline: "Baseline" };
@@ -15,6 +15,20 @@ export interface Row {
   benchmark: string;
   source: string;
   status: Status;
+  /** Group the benchmark was taken from, e.g. "boys 15–16", or why the result is a baseline. */
+  group?: string;
+  /** Change since the athlete's previous test of this sport, when there is one. */
+  change?: Change;
+}
+
+export interface Change {
+  prev: number;
+  prevDate: string;
+  diff: number;          // this − previous, in the metric's unit (for asymmetry: change in % points)
+  pct: number | null;    // % of the previous value
+  real: boolean;         // bigger than the test's smallest real change (lib/sports.ts REAL_CHANGE)
+  better: boolean | null; // null when direction has no "better" (asymmetry) or the change isn't real
+  text: string;          // e.g. "+3.1 cm (+9%) since 2026-09-01: real improvement"
 }
 
 export interface Interpretation {
@@ -33,7 +47,7 @@ export function status(b: Benchmark, v: number): Status {
   if (b.better !== "asym" && b.lo === undefined && b.hi === undefined) return "baseline";
   if (b.better === "asym") {
     const a = Math.abs(v);
-    return a < 10 ? "ok" : a < 15 ? "monitor" : "address";
+    return a < ASYM_OK ? "ok" : a < ASYM_ADDRESS ? "monitor" : "address";
   }
   if (b.better === "lower") {
     if (b.lo !== undefined && v <= b.lo) return "strength";
@@ -45,22 +59,60 @@ export function status(b: Benchmark, v: number): Status {
   return v >= b.lo * 0.9 ? "monitor" : "address";
 }
 
+const fmt = (unit: string, v: number) => (unit === "s" || unit === "" || unit === "×BW" ? v.toFixed(2) : v.toFixed(1));
+
+/** Compares a result with the previous test against the metric's smallest real change. */
+export function changeFor(id: string, b: Benchmark, v: number, a: AthleteData): Change | undefined {
+  const prev = a.previous?.metrics[id];
+  if (prev === undefined || Number.isNaN(prev) || !a.previous) return undefined;
+  const diff = v - prev;
+  const pct = prev !== 0 && b.better !== "asym" ? (diff / Math.abs(prev)) * 100 : null;
+  const rc = REAL_CHANGE[id];
+  let real = false;
+  if (rc) {
+    const age = a.profile?.age ?? null;
+    const junior = rc.juniorUnder !== undefined && age !== null && age < rc.juniorUnder;
+    const lim = junior && rc.juniorPct !== undefined ? rc.juniorPct : rc.pct;
+    real = rc.abs !== undefined ? Math.abs(diff) >= rc.abs : lim !== undefined && pct !== null && Math.abs(pct) >= lim;
+  }
+  const better = !real || b.better === "asym" ? null : b.better === "lower" ? diff < 0 : diff > 0;
+  const sign = diff >= 0 ? "+" : "-"; // plain hyphen: the PDF's standard fonts have no minus sign
+  const amount = b.better === "asym" ? `${sign}${Math.abs(diff).toFixed(0)} points` : `${sign}${fmt(b.unit, Math.abs(diff))}${b.unit ? ` ${b.unit}` : ""}${pct !== null ? ` (${sign}${Math.abs(pct).toFixed(0)}%)` : ""}`;
+  const verdict = !rc ? "no real-change line yet" : !real ? "within test noise" : better === null ? "real change" : better ? "real improvement" : "real drop";
+  return { prev, prevDate: a.previous.date, diff, pct, real, better, text: `${amount} since ${a.previous.date}: ${verdict}` };
+}
+
 export function buildRows(a: AthleteData, sport: SportDef): Row[] {
   const rows: Row[] = [];
-  for (const [id, b] of Object.entries(sport.benchmarks)) {
+  for (const [id, base] of Object.entries(sport.benchmarks)) {
     const v = a.metrics[id];
     if (v === undefined || Number.isNaN(v)) continue;
+    const b = benchmarkFor(base, a.profile);
     rows.push({
       id, label: b.label, value: v, shown: `${dp(b.unit, v)} ${b.unit}`.trim(),
-      benchmark: b.lo === undefined && b.hi === undefined ? "No benchmark yet" : b.better === "lower" ? `≤ ${b.hi} ${b.unit}` : b.hi ? `${b.lo} – ${b.hi} ${b.unit}` : `≥ ${b.lo} ${b.unit}`,
-      source: b.source, status: status(b, v),
+      benchmark: b.lo === undefined && b.hi === undefined ? "No benchmark yet" : b.better === "lower" ? `max ${b.hi} ${b.unit}` : b.hi ? `${b.lo} – ${b.hi} ${b.unit}` : `min ${b.lo} ${b.unit}`,
+      source: b.group ? `${b.source} · ${b.group}` : b.source, status: status(b, v),
+      group: b.group ?? b.why, change: changeFor(id, b, v, a),
     });
   }
   for (const id of Object.keys(ASYM_METRICS)) {
     const v = a.metrics[id];
     if (v === undefined || Number.isNaN(v)) continue;
     const b = asymBenchmark(id);
-    rows.push({ id, label: b.label, value: v, shown: `${Math.abs(v).toFixed(0)}% ${v > 0 ? "L" : "R"}`, benchmark: "< 10%", source: b.source, status: status(b, v) });
+    const shown = `${Math.floor(Math.abs(v))}% ${v > 0 ? "L" : "R"}`;
+    if (ASYM_UNSCORED.has(id)) {
+      rows.push({ id, label: b.label, value: v, shown, benchmark: "Not scored", source: "Too variable between tests to score", status: "baseline" });
+      continue;
+    }
+    let st = status(b, v);
+    let group: string | undefined;
+    // 10–15%: only worth watching when the same side was also clearly lower at the last test.
+    const prev = a.previous?.metrics[id];
+    if (st === "ok" && Math.abs(v) >= ASYM_REPEAT && prev !== undefined && Math.abs(prev) >= ASYM_REPEAT && Math.sign(prev) === Math.sign(v)) {
+      st = "monitor";
+      group = `Same side lower at the last test (${Math.abs(prev).toFixed(0)}% ${prev > 0 ? "L" : "R"})`;
+    }
+    rows.push({ id, label: b.label, value: v, shown, benchmark: `< ${ASYM_OK}%`, source: b.source, status: st, group });
   }
   return rows;
 }
@@ -91,8 +143,16 @@ export function ruleInterpretation(a: AthleteData, sport: SportDef, rows: Row[])
   const bad = rows.filter((r) => r.status === "address").concat(rows.filter((r) => r.status === "monitor"));
   const first = a.name.split(" ")[0];
   const summary = rows.length
-    ? `${first} tested on ${rows.length} measures. ${good.length ? `Strengths: ${good.map((r) => r.label).join(", ")}. ` : ""}${bad.length ? `To work on: ${bad.slice(0, 3).map((r) => r.label).join(", ")}.` : "Everything tested is on benchmark."}`
+    ? `${first} tested on ${rows.length} measures. ${good.length ? `Strengths: ${good.map((r) => r.label).join(", ")}. ` : ""}${bad.length ? `To work on: ${bad.slice(0, 3).map((r) => r.label).join(", ")}.` : rows.some((r) => r.status !== "baseline") ? "Everything scored is on benchmark." : ""}${rows.some((r) => r.status === "baseline") ? ` ${rows.filter((r) => r.status === "baseline").length} results are baselines to retest against (no published benchmark for this age and sex yet).` : ""}`
     : `No scored results were found for ${first}. Check the file names and the backup file.`;
+  const up = rows.filter((r) => r.change?.better === true);
+  const down = rows.filter((r) => r.change?.better === false);
+  const changeLine = rows.some((r) => r.change)
+    ? up.length || down.length
+      ? ` Since the last test: ${up.length ? `real improvements in ${up.map((r) => r.label).join(", ")}` : ""}${up.length && down.length ? "; " : ""}${down.length ? `real drops in ${down.map((r) => r.label).join(", ")}` : ""}. Other changes are within normal test-to-test variation.`
+      : " Since the last test, every change is within normal test-to-test variation."
+    : "";
+  const summaryWithChange = summary + changeLine;
   let recs = Array.from(new Set(bad.map((r) => REC[testOf(r.id)]).filter(Boolean)));
   // In a growth spurt: no heavy plyometrics; growth advice first.
   const spurt = /growth spurt/.test(a.growth?.brief ?? "");
@@ -100,7 +160,7 @@ export function ruleInterpretation(a: AthleteData, sport: SportDef, rows: Row[])
   if (a.growth?.brief && !spurt) recs.push("Keep measuring height, sitting height and body mass every 3 months.");
   recs.push(spurt ? "Measure height again in 3 months; retest in 6–8 weeks, expecting jump and sprint scores to stall while growing." : "Retest in 6–8 weeks to track progress.");
   return {
-    summary,
+    summary: summaryWithChange,
     strengths: good.map((r) => `${r.label}: ${r.shown}`),
     priorities: bad.map((r) => `${r.label}: ${r.shown} (benchmark ${r.benchmark})`),
     test_notes: [],
@@ -128,13 +188,16 @@ export async function claudeInterpretation(
     type: "text",
     text: [
       `You are writing the interpretation for an athlete testing report from ${"Tasmanian Sports Performance"}, a strength and conditioning testing service.`,
-      `Sport: ${sport.name}. Athlete: ${a.name}. Body mass: ${a.massKg ?? "unknown"} kg. Test date: ${a.date ?? "unknown"}.`,
+      `Sport: ${sport.name}. Athlete: ${a.name}. Sex: ${a.profile?.sex ?? "unknown"}. Age: ${a.profile?.age ?? "unknown"}. Body mass: ${a.massKg ?? "unknown"} kg. Test date: ${a.date ?? "unknown"}.`,
       `Coaching model: three layers, 1 movement, 2 strength & power, 3 sport skill & speed.`,
       `Tests in this sport's battery: ${JSON.stringify(tests)}`,
       `Scored results (status already worked out against benchmarks, asymmetry positive = left side higher): ${JSON.stringify(rows)}`,
       `Other raw metrics: ${JSON.stringify(a.metrics)}`,
       `Parser data-quality notes: ${JSON.stringify(a.notes)}`,
       a.growth?.brief ? `${a.growth.brief}\nFactor growth into the interpretation: during a spurt or around peak growth, treat dips in jump, sprint or coordination as expected, and put the growth advice in the recommendations.` : "",
+      "Each scored result was compared with a benchmark for the athlete's own sex and age group where published data exist (the row's 'group'); otherwise it is a baseline. Never compare a junior or a female athlete with adult male numbers.",
+      a.previous ? `Previous test: ${a.previous.date}. Each row's 'change' says whether the change since then is bigger than the test's normal test-to-test variation ('real'). Only call a result improved or dropped when change.real is true; describe smaller changes as steady or within normal variation.` : "This is the athlete's first test for this sport here: describe results as the baseline to retest against.",
+      "Asymmetry: under 15% is normal (healthy juniors average about 11% and the weaker side often swaps between tests); 15–20% monitor; 20%+ address. CMJ landing asymmetry is too variable to score.",
       "Use the screenshots to read any values the scored results miss and to comment on curve shape or left–right differences, but never contradict the scored numbers.",
       "Write for the athlete, a parent or a coach: plain Australian English, short sentences, no jargon without a brief explanation.",
       "Do not diagnose injuries or give medical advice; frame findings as strength screening that supports injury prevention. Mention provisional benchmarks with appropriate caution. Results with status 'baseline' have no benchmark yet: describe them as the starting point to retest against, never as good or poor.",

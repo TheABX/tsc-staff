@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { athleteFolder, buildReport } from "@/lib/pipeline";
 import { readBlob, writeBlob } from "@/lib/blob";
+import { previousReport } from "@/lib/previousReport";
 import { getSport } from "@/lib/sports";
 import type { AthleteData } from "@/lib/parse";
 import { findAthlete, recordReport } from "@/lib/bk/reports";
@@ -30,6 +31,14 @@ export async function POST(req: Request) {
       a.growth = { brief, line: g.stage ? `${line} · ${STAGE_LABEL[g.stage].split(" (")[0].replace("the growth spurt", "spurt").toLowerCase()}` : line };
     }
   }
+  // Sex and age pick the benchmark group; without them, banded results are reported as baselines.
+  const testDate = (a.date ?? new Date().toISOString()).slice(0, 10);
+  const age = crm?.dob ? Math.floor((Date.parse(`${testDate}T00:00:00Z`) - Date.parse(`${crm.dob}T00:00:00Z`)) / (365.25 * 86_400_000)) : null;
+  a.profile = { sex: crm?.sex ?? null, age };
+  if (!crm?.sex || age === null)
+    a.notes.push(crm ? "Add date of birth and sex in the CRM so results are compared with the right age and sex group." : "No CRM record found for this name, so results with age- and sex-specific benchmarks are shown as baselines.");
+  // The last report for this sport, so the report can say which changes are real.
+  a.previous = await previousReport(athleteFolder(a.name), sport.slug, testDate).catch(() => null);
   const { pdf, date, rows, interp } = await buildReport(a, sport, readBlob);
   const folder = athleteFolder(a.name);
   const base = `reports/${folder}/${date}_${sport.slug}`;

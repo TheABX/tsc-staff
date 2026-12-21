@@ -20,7 +20,7 @@ export function GrowthPanel({ athleteId, rows, g, hasDob, hasSex, today }: { ath
         <div className="growth-sum">
           <div><span className="muted">Height</span><strong>{g.latest ? `${g.latest.height_cm} cm` : "—"}</strong></div>
           <div><span className="muted">Growth rate</span><strong>{g.rate ? `${g.rate.cmPerYear.toFixed(1)} cm/yr` : "—"}</strong>{g.fast ? <Badge tone="bad">growth spurt</Badge> : null}</div>
-          <div><span className="muted">Maturity (estimate)</span><strong>{g.stage ? STAGE_LABEL[g.stage].split(" (")[0] : "—"}</strong>{g.offset !== null ? <span className="muted"> {g.offset > 0 ? "+" : ""}{g.offset.toFixed(1)} yrs from peak growth</span> : null}</div>
+          <div><span className="muted">Maturity (estimate)</span><strong>{g.stage ? STAGE_LABEL[g.stage].split(" (")[0] : g.latest ? "Not estimated" : "—"}</strong>{g.offset !== null ? <span className="muted"> {g.offset > 0 ? "+" : ""}{g.offset.toFixed(1)} yrs from peak growth</span> : null}</div>
           <div><span className="muted">Next check</span><strong>{g.nextDue ?? "now"}</strong>{g.due ? <Badge tone="warn">due</Badge> : null}</div>
         </div>
       )}
@@ -31,7 +31,7 @@ export function GrowthPanel({ athleteId, rows, g, hasDob, hasSex, today }: { ath
           <ul>{g.guidance.map((x) => <li key={x}>{x}</li>)}</ul>
         </>
       ) : null}
-      {g.stage ? <p className="muted" style={{ fontSize: 12 }}>Maturity is a rough estimate (Moore 2015). It is less reliable for girls and for early or late developers, so the growth rate is the main guide.</p> : null}
+      {g.stage ? <p className="muted" style={{ fontSize: 12 }}>Maturity is a rough estimate (Moore 2015), shown only for boys aged 13–15: outside that range, and for girls, it can be out by more than a year. The growth rate is the main guide.</p> : null}
 
       <ActionForm action={addGrowth.bind(null, athleteId)} className="form growth-form">
         <label><span>Date</span><input type="date" name="measured_on" defaultValue={today} max={today} required /></label>
