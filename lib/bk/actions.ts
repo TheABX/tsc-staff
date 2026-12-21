@@ -325,8 +325,10 @@ export async function updateAthlete(id: string, _p: StaffState, fd: FormData): P
   const dob = s(fd, "dob", 10);
   if (dob && (!DATE.test(dob) || dob > today())) return { error: "Check the date of birth." };
   const sex = s(fd, "sex", 10);
+  const side = (k: string) => { const v = s(fd, k, 10); return v === "left" || v === "right" || v === "both" ? v : null; };
   await update("athletes", `id=eq.${id}`, {
     dob: dob || before.dob, sex: sex === "female" || sex === "male" ? sex : null,
+    dominant_arm: side("dominant_arm"), kicking_leg: side("kicking_leg"),
     email: orNull(email), phone: orNull(s(fd, "phone", 40)), sport: orNull(s(fd, "sport", 60)), guardian_name: orNull(s(fd, "guardian_name", 120)),
     org_id: UUID.test(s(fd, "org_id", 40)) ? s(fd, "org_id", 40) : null, stage, next_follow_up: orNull(follow), notes: orNull(s(fd, "notes", 4000)),
     marketing_opt_in: optIn, opt_in_at: optIn ? before.opt_in_at ?? new Date().toISOString() : null,

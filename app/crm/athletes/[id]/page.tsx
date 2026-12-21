@@ -86,6 +86,8 @@ export default async function AthletePage({ params }: { params: { id: string } }
               <label><span>Sport</span><input name="sport" defaultValue={a.sport ?? ""} /></label>
               <label><span>Date of birth</span><input type="date" name="dob" defaultValue={a.dob ?? ""} max={t} /></label>
               <label><span>Sex (for growth estimates)</span><select name="sex" defaultValue={a.sex ?? ""}><option value="">—</option><option value="female">Female</option><option value="male">Male</option></select></label>
+              <label><span>Dominant arm (throw / racket / bowl)</span><select name="dominant_arm" defaultValue={a.dominant_arm ?? ""}><option value="">—</option><option value="left">Left</option><option value="right">Right</option><option value="both">Both / no preference</option></select></label>
+              <label><span>Kicking leg</span><select name="kicking_leg" defaultValue={a.kicking_leg ?? ""}><option value="">—</option><option value="left">Left</option><option value="right">Right</option><option value="both">Both / two-footed</option></select></label>
               <label><span>Parent / guardian</span><input name="guardian_name" defaultValue={a.guardian_name ?? ""} /></label>
               <label className="full"><span>Club</span><select name="org_id" defaultValue={a.org_id ?? ""}><option value="">—</option>{orgs.map((o) => <option key={o.id} value={o.id}>{o.name}</option>)}</select></label>
               <label className="full"><span>Notes</span><textarea name="notes" rows={4} defaultValue={a.notes ?? ""} /></label>

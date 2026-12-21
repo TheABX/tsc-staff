@@ -45,7 +45,10 @@ export interface AthleteRow {
   guardian_name: string | null; guardian_email: string | null; org_id: string | null; stage: AthleteStage; marketing_opt_in: boolean;
   opt_in_at: string | null; do_not_contact: boolean; next_follow_up: string | null; notes: string | null; unsub_token: string; created_at: string;
   sex?: "female" | "male" | null; // staff site only, for growth estimates
+  dominant_arm?: Side | null; // staff site only: throwing / racket / bowling arm (asymmetry by sport)
+  kicking_leg?: Side | null;  // staff site only: preferred kicking leg (asymmetry by sport)
 }
+export type Side = "left" | "right" | "both";
 
 export interface ActivityRow {
   id: string; org_id: string | null; athlete_id: string | null; kind: "note" | "email" | "call" | "meeting" | "task" | "stage";
