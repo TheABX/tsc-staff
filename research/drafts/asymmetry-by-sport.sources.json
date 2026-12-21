@@ -1,0 +1,1341 @@
+[
+ {
+  "authors": "Hart NH, Nimphius S, Spiteri T, Newton RU",
+  "year": 2014,
+  "title": "Leg strength and lean mass symmetry influences kicking performance in Australian football",
+  "journal": "J Sports Sci Med 13(1):157-165",
+  "type": "cross-sectional",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3918553",
+  "doi": null,
+  "read": "full text",
+  "studies_pooled": null,
+  "participants_pooled": 31,
+  "evidence": "C",
+  "key_findings": "31 sub-elite WAFL footballers split by drop-punt accuracy. Inaccurate kickers had a support leg about 8% weaker than the kicking leg and about 3-4% less lean mass on the support side; accurate kickers had no significant difference (about -1%). Accurate kickers were also relatively stronger and leaner. Cross-sectional, so cause and effect unknown.",
+  "id": "hart2014-afl-kicking-symmetry",
+  "sports": [
+   "afl"
+  ],
+  "topics": [
+   "asymmetry",
+   "kicking",
+   "strength",
+   "body composition"
+  ],
+  "label": "Hart 2014"
+ },
+ {
+  "authors": "Hides J, Fan T, Stanton W, Stanton P, McMahon K, Wilson S",
+  "year": 2010,
+  "title": "Psoas and quadratus lumborum muscle asymmetry among elite Australian Football League players",
+  "journal": "Br J Sports Med 44(8):563-567",
+  "type": "cohort",
+  "url": "https://europepmc.org/article/MED/18801772",
+  "doi": "10.1136/bjsm.2008.048751",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 54,
+  "evidence": "C",
+  "key_findings": "MRI at three time points (n = 31-43 per time point) in elite AFL players: psoas cross-sectional area was consistently larger on the kicking-leg side and quadratus lumborum larger on the opposite side. Muscle-size asymmetry was not related to number of injuries.",
+  "id": "hides2010-afl-psoas-asymmetry",
+  "sports": [
+   "afl"
+  ],
+  "topics": [
+   "asymmetry",
+   "kicking",
+   "trunk",
+   "muscle size",
+   "injury"
+  ],
+  "label": "Hides 2010"
+ },
+ {
+  "authors": "Prendergast N, Hopper D, Finucane M, Grisbrook TL",
+  "year": 2016,
+  "title": "Hip adduction and abduction strength profiles in elite, sub-elite and amateur Australian footballers",
+  "journal": "J Sci Med Sport 19(9):766-770",
+  "type": "cross-sectional",
+  "url": "https://europepmc.org/article/MED/26777723",
+  "doi": "10.1016/j.jsams.2015.12.005",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 73,
+  "evidence": "C",
+  "key_findings": "36 elite, 19 sub-elite and 18 amateur Australian footballers, belt-fixed handheld dynamometer. No difference between preferred and non-preferred kicking legs in isometric hip adduction (p = 0.262), abduction (p = 0.934) or adduction:abduction ratio (p = 0.163) at any level. Elite players were stronger than sub-elite and amateur.",
+  "id": "prendergast2016-afl-hip-kicking-leg",
+  "sports": [
+   "afl"
+  ],
+  "topics": [
+   "asymmetry",
+   "adductor",
+   "groin",
+   "kicking"
+  ],
+  "label": "Prendergast 2016"
+ },
+ {
+  "authors": "Lutz FD, Cleary CJ, Moffatt HM, Sullivan VE, LaRoche DP, Cook SB",
+  "year": 2023,
+  "title": "Comparison of the H:Q Ratio Between the Dominant and Nondominant Legs of Soccer Players: A Meta-analysis",
+  "journal": "Sports Health 15(4):486-496",
+  "type": "meta-analysis",
+  "url": "https://europepmc.org/article/MED/35619586",
+  "doi": "10.1177/19417381221095096",
+  "read": "abstract",
+  "studies_pooled": 17,
+  "participants_pooled": null,
+  "evidence": "A",
+  "key_findings": "17 studies (38 cohorts) of male soccer players. Conventional isokinetic H:Q ratio did not differ between dominant and non-dominant legs: 59.8 vs 58.6% at low, 64.2 vs 63.6% at intermediate and 71.9 vs 72.8% at high velocity (effects 0.13, 0.10, -0.06).",
+  "id": "lutz2023-hq-dominant-soccer-ma",
+  "sports": [
+   "soccer"
+  ],
+  "topics": [
+   "asymmetry",
+   "hamstring",
+   "quadriceps",
+   "isokinetic",
+   "limb dominance"
+  ],
+  "label": "Lutz 2023"
+ },
+ {
+  "authors": "Nicholson G, Bennett T, Thomas A, Pollitt L, Hopkinson M, Crespo R, Robinson T, Price RJ",
+  "year": 2022,
+  "title": "Inter-limb asymmetries and kicking limb preference in English premier league soccer players",
+  "journal": "Front Sports Act Living 4:982796",
+  "type": "cross-sectional",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9428458",
+  "doi": "10.3389/fspor.2022.982796",
+  "read": "full text",
+  "studies_pooled": null,
+  "participants_pooled": 22,
+  "evidence": "C",
+  "key_findings": "22 EPL outfield players (21.8 y). Largest asymmetries were isokinetic (5.9-12.7%), smaller for single-leg jumps (0.9-7.0%), 505-type change of direction (1.9-3.5%) and treadmill gait (1.6-7.7%). Kicking leg was usually stronger for knee flexors (eccentric flexor ~9.7%, ~75% of players) while the support (non-kicking) leg was usually stronger for knee extensors (~5.8-7.2%, ~70-75% of players); jump, CoD and gait direction was mixed.",
+  "id": "nicholson2022-epl-kicking-limb-asymmetry",
+  "sports": [
+   "soccer"
+  ],
+  "topics": [
+   "asymmetry",
+   "kicking",
+   "isokinetic",
+   "jump",
+   "change of direction",
+   "gait"
+  ],
+  "label": "Nicholson 2022"
+ },
+ {
+  "authors": "DeLang MD, Salamh PA, Farooq A, Tabben M, Whiteley R, van Dyk N, Chamari K",
+  "year": 2021,
+  "title": "The dominant leg is more likely to get injured in soccer players: systematic review and meta-analysis",
+  "journal": "Biol Sport 38(3):397-435",
+  "type": "meta-analysis",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8329968",
+  "doi": "10.5114/biolsport.2021.100265",
+  "read": "abstract",
+  "studies_pooled": 74,
+  "participants_pooled": null,
+  "evidence": "A",
+  "key_findings": "74 studies (36 meta-analysed). In prospective studies soccer players had 1.6 times the risk of injury to the dominant (kicking) leg (95% CI 1.3-1.8); hamstring RR 1.3 (1.1-1.4), hip/groin RR 1.9 (1.3-2.7). Held for youths (RR 1.5), amateurs (2.6), professionals (1.3), males and females (both 1.5).",
+  "id": "delang2021-dominant-leg-injury-soccer-ma",
+  "sports": [
+   "soccer"
+  ],
+  "topics": [
+   "limb dominance",
+   "injury",
+   "hamstring",
+   "groin"
+  ],
+  "label": "DeLang 2021"
+ },
+ {
+  "authors": "Croisier JL, Ganteaume S, Binet J, Genty M, Ferret JM",
+  "year": 2008,
+  "title": "Strength imbalances and prevention of hamstring injury in professional soccer players: a prospective study",
+  "journal": "Am J Sports Med 36(8):1469-1475",
+  "type": "cohort",
+  "url": "https://europepmc.org/article/MED/18448578",
+  "doi": "10.1177/0363546508316764",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 462,
+  "evidence": "B",
+  "key_findings": "687 professional players tested isokinetically pre-season, 462 followed, 35 hamstring strains. Untreated strength imbalance raised hamstring injury risk (RR 4.66, 95% CI 2.01-10.8). Players whose imbalance was corrected and re-tested as normal had risk similar to players with no imbalance (RR 1.43, 0.44-4.71). 'Imbalance' combined bilateral and H:Q criteria (bilateral cut-off reported elsewhere as >=15%; not confirmed in abstract).",
+  "id": "croisier2008-imbalance-hamstring-soccer",
+  "sports": [
+   "soccer"
+  ],
+  "topics": [
+   "asymmetry",
+   "hamstring",
+   "injury",
+   "isokinetic",
+   "intervention"
+  ],
+  "label": "Croisier 2008"
+ },
+ {
+  "authors": "Cabarkapa D, Cabarkapa DV, Fry AC",
+  "year": 2025,
+  "title": "Inter-limb asymmetries in professional male basketball and volleyball players: bilateral vs. unilateral jump comparison",
+  "journal": "Int Biomech 12(1):28-34",
+  "type": "cross-sectional",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12409869",
+  "doi": "10.1080/23335432.2025.2554589",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 70,
+  "evidence": "C",
+  "key_findings": "70 professional basketball and volleyball players on dual force plates. Peak take-off force asymmetry averaged 7.2% in bilateral CMJ vs 1.0% in single-leg jumps; peak landing force asymmetry 3.3% (CMJ) vs 6.8% (single-leg). The two tests are not interchangeable.",
+  "id": "cabarkapa2025-basketball-cmj-slj-asymmetry",
+  "sports": [
+   "basketball"
+  ],
+  "topics": [
+   "asymmetry",
+   "CMJ",
+   "single-leg jump",
+   "landing"
+  ],
+  "label": "Cabarkapa 2025"
+ },
+ {
+  "authors": "Boccia G, Paurini G, Villano D, Marocco R, Ungureanu AN, Beratto L, Brustio PR, Rainoldi A, Lupo C",
+  "year": 2026,
+  "title": "Biological Maturation Is Associated with Single-Leg Jump Performance, but Not with the Magnitude of Inter-Limb Asymmetry",
+  "journal": "Sports (Basel) 14(4):163",
+  "type": "cross-sectional",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13120169",
+  "doi": "10.3390/sports14040163",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 100,
+  "evidence": "C",
+  "key_findings": "100 elite male youth basketballers (U13-U19; 19 pre-, 29 circa-, 52 post-PHV), five single-leg hop/jump tests. Asymmetry size did not differ across maturity groups (except single hop). Limb dominance did not affect jump performance, and direction agreement between tests was slight to fair (kappa <= 0.29). Authors suggest asymmetries are set before PHV.",
+  "id": "boccia2026-youth-basketball-maturation-asymmetry",
+  "sports": [
+   "basketball"
+  ],
+  "topics": [
+   "asymmetry",
+   "maturation",
+   "youth",
+   "single-leg jump",
+   "limb dominance"
+  ],
+  "label": "Boccia 2026"
+ },
+ {
+  "authors": "Clark NC, Mullally EM",
+  "year": 2019,
+  "title": "Prevalence and magnitude of preseason clinically-significant single-leg balance and hop test asymmetries in an English adult netball club",
+  "journal": "Phys Ther Sport 40:44-52",
+  "type": "cross-sectional",
+  "url": "https://europepmc.org/article/MED/31476697",
+  "doi": "10.1016/j.ptsp.2019.08.008",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 23,
+  "evidence": "C",
+  "key_findings": "23 community-level adult female netballers. No group-level right-left differences. Using a >10% cut-off, 91.3% had a 'significant' asymmetry in eyes-closed balance, 52.2% in vertical hop, 8.7% in triple hop and 8.7% in single hop for distance. No injury follow-up.",
+  "id": "clark2019-netball-hop-asymmetry",
+  "sports": [
+   "netball"
+  ],
+  "topics": [
+   "asymmetry",
+   "hop test",
+   "balance"
+  ],
+  "label": "Clark 2019"
+ },
+ {
+  "authors": "Clark NC, Clacher LH",
+  "year": 2020,
+  "title": "Lower-limb motor-performance asymmetries in English community-level female field hockey players: Implications for knee and ankle injury prevention",
+  "journal": "Phys Ther Sport 43:43-51",
+  "type": "cross-sectional",
+  "url": "https://europepmc.org/article/MED/32066108",
+  "doi": "10.1016/j.ptsp.2020.02.001",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 30,
+  "evidence": "C",
+  "key_findings": "30 community-level female hockey players. No right-left group differences despite left-leg preferential use. Mean absolute asymmetry: eyes-closed balance 28.7%, anterior reach 3.5%, triple hop 3.5%, 6 m timed hop 6.1%; >10% in 70%, 3.3%, 6.7% and 26.7% of players. Left side better in ~47-53% of players, i.e. no consistent hockey 'side'.",
+  "id": "clark2020-hockey-hop-asymmetry",
+  "sports": [
+   "hockey"
+  ],
+  "topics": [
+   "asymmetry",
+   "hop test",
+   "balance"
+  ],
+  "label": "Clark 2020"
+ },
+ {
+  "authors": "Krzykała M, Leszczyński P, Grześkowiak M, Podgórski T, Woźniewicz-Dobrzyńska M, Konarska A, Strzelczyk R, Lewandowski J, Konarski JM",
+  "year": 2018,
+  "title": "Does field hockey increase morphofunctional asymmetry? A pilot study",
+  "journal": "Homo 69(1-2):43-49",
+  "type": "cross-sectional",
+  "url": "https://europepmc.org/article/MED/29747907",
+  "doi": "10.1016/j.jchb.2018.03.003",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 29,
+  "evidence": "C",
+  "key_findings": "15 male Polish youth national-team hockey players vs 14 students (DXA, spine range of motion). Left-right differences in bone, fat and lean mass were much larger in hockey players. Side-bending asymmetry rose from cervical 2.7% to thoracic 7.8% to lumbar 16.5% in players. Pilot, small sample.",
+  "id": "krzykala2018-field-hockey-asymmetry",
+  "sports": [
+   "hockey"
+  ],
+  "topics": [
+   "asymmetry",
+   "trunk",
+   "body composition",
+   "youth"
+  ],
+  "label": "Krzykała 2018"
+ },
+ {
+  "authors": "Exell T, Irwin G, Gittoes M, Kerwin D",
+  "year": 2017,
+  "title": "Strength and performance asymmetry during maximal velocity sprint running",
+  "journal": "Scand J Med Sci Sports 27(11):1273-1282",
+  "type": "cross-sectional",
+  "url": "https://europepmc.org/article/MED/27671707",
+  "doi": "10.1111/sms.12759",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 8,
+  "evidence": "C",
+  "key_findings": "8 sprinters at ~9 m/s. Step characteristics asymmetry was small (max 1.68%), kinematics up to 6.68%, some kinetic variables >90%. Sprint performance was not related to overall asymmetry; strength imbalances were joint- and task-specific and athletes were not 'limb dominant'.",
+  "id": "exell2017-sprint-strength-asymmetry",
+  "sports": [
+   "sprinting"
+  ],
+  "topics": [
+   "asymmetry",
+   "sprint",
+   "kinetics"
+  ],
+  "label": "Exell 2017"
+ },
+ {
+  "authors": "D'Hondt J, Chapelle L, Van Handenhoven J, Stalmans J, Aerenhouts D",
+  "year": 2026,
+  "title": "The Relationship Between Inter-limb Asymmetry and Sprinting Performance in Sprint Athletes: A Systematic Review",
+  "journal": "Sports Med Open 12(1):146",
+  "type": "systematic review",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13631215",
+  "doi": "10.1186/s40798-026-01082-1",
+  "read": "abstract",
+  "studies_pooled": 10,
+  "participants_pooled": null,
+  "evidence": "A",
+  "key_findings": "10 studies of healthy sprint athletes. Generally limited associations between functional, morphological, kinetic or kinematic asymmetry and sprint performance; some task- and metric-specific links in single studies. Evidence mixed; cannot say asymmetry reduces sprint performance.",
+  "id": "dhondt2026-sprint-asymmetry-sr",
+  "sports": [
+   "sprinting"
+  ],
+  "topics": [
+   "asymmetry",
+   "sprint",
+   "performance"
+  ],
+  "label": "D'Hondt 2026"
+ },
+ {
+  "authors": "Girard O",
+  "year": 2025,
+  "title": "Asymmetry in sprinting: The myth of perfection and the reality of performance",
+  "journal": "J Sport Health Sci 14:101025",
+  "type": "review",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11925537",
+  "doi": "10.1016/j.jshs.2025.101025",
+  "read": "full text",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "D",
+  "key_findings": "Editorial. Elite sprinters show low-to-moderate asymmetry that does not clearly affect performance; cites 2017 world-final data (touchdown asymmetry 30.0 +/- 26.4%, toe-off 2.2 +/- 1.8%). Argues against fixed % cut-offs; correct modifiable strength deficits, accept structural ones, and watch raw values so symmetry isn't 'achieved' by the strong side getting weaker.",
+  "id": "girard2025-sprint-asymmetry-editorial",
+  "sports": [
+   "sprinting"
+  ],
+  "topics": [
+   "asymmetry",
+   "sprint",
+   "thresholds"
+  ],
+  "label": "Girard 2025"
+ },
+ {
+  "authors": "Gonzalez MP, Montalvo S, Dietze-Hermosa M, Gomez M, Dorgo S",
+  "year": 2023,
+  "title": "A Comparison of Morphological, Jump, and Sprint Kinematic Asymmetries in Division I Track and Field Athletes",
+  "journal": "Int J Exerc Sci 16(1):1306-1319",
+  "type": "cross-sectional",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10824295",
+  "doi": "10.70252/tfbn4736",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 46,
+  "evidence": "C",
+  "key_findings": "46 NCAA Division I sprinters, distance runners, throwers and jumpers. No group differences in vertical jump, broad jump or 30 m fly sprint asymmetry; groups differed only in some DXA mass asymmetries (mainly arms and leg fat). 'Asymmetric' events (jumps, throws) did not show bigger leg-function asymmetry than running events.",
+  "id": "gonzalez2023-track-event-asymmetry",
+  "sports": [
+   "sprinting",
+   "middle-distance",
+   "jumps"
+  ],
+  "topics": [
+   "asymmetry",
+   "jump",
+   "sprint",
+   "body composition"
+  ],
+  "label": "Gonzalez 2023"
+ },
+ {
+  "authors": "Chaitidou V, Panoutsakopoulos V",
+  "year": 2023,
+  "title": "Long Jump Performance Is Not Related to Inter-Limb Asymmetry in Force Application in Isometric and Vertical Jump Tests",
+  "journal": "Biomechanics 3(3):389-400",
+  "type": "cross-sectional",
+  "url": "https://www.mdpi.com/2673-7078/3/3/32",
+  "doi": "10.3390/biomechanics3030032",
+  "read": "full text",
+  "studies_pooled": null,
+  "participants_pooled": 9,
+  "evidence": "C",
+  "key_findings": "9 male long jumpers (PB 6.50-8.05 m). Take-off vs swing leg differences were small and non-significant: bilateral jump force within about -1.2 to +0.5%, single-leg CMJ height -0.5%, peak force +1.3%, peak power +3.1%, isometric leg press peak force +2.2% (positive = take-off leg).",
+  "id": "chaitidou2023-long-jump-asymmetry",
+  "sports": [
+   "jumps"
+  ],
+  "topics": [
+   "asymmetry",
+   "take-off leg",
+   "isometric",
+   "CMJ"
+  ],
+  "label": "Chaitidou 2023"
+ },
+ {
+  "authors": "Kobayashi Y, Kubo J, Matsuo A, Matsubayashi T, Kobayashi K, Ishii N",
+  "year": 2010,
+  "title": "Bilateral asymmetry in joint torque during squat exercise performed by long jumpers",
+  "journal": "J Strength Cond Res 24(10):2826-2830",
+  "type": "cross-sectional",
+  "url": "https://europepmc.org/article/MED/20571445",
+  "doi": "10.1519/JSC.0b013e3181c64387",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 18,
+  "evidence": "C",
+  "key_findings": "18 long jumpers squatting at 50-90% 3RM on two force plates. Vertical and horizontal ground reaction forces did not differ between take-off and non-take-off legs, but hip angle/torque differed and ankle torque was higher in the take-off leg at 90% 3RM.",
+  "id": "kobayashi2010-long-jumper-squat-asymmetry",
+  "sports": [
+   "jumps"
+  ],
+  "topics": [
+   "asymmetry",
+   "take-off leg",
+   "squat"
+  ],
+  "label": "Kobayashi 2010"
+ },
+ {
+  "authors": "D'Hondt J, Chapelle L, Bishop C, Aerenhouts D, De Pauw K, Clarys P, D'Hondt E",
+  "year": 2024,
+  "title": "Association Between Inter-Limb Asymmetry and Determinants of Middle- and Long-distance Running Performance in Healthy Populations: A Systematic Review",
+  "journal": "Sports Med Open 10:127",
+  "type": "systematic review",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11599690",
+  "doi": "10.1186/s40798-024-00790-w",
+  "read": "full text",
+  "studies_pooled": 8,
+  "participants_pooled": 181,
+  "evidence": "A",
+  "key_findings": "8 studies, 181 runners. Of 47 associations, 16 were negative (more asymmetry, worse performance or economy), 1 positive, 30 not significant. Kinetic asymmetry was most often negative (7 of 10 metrics). Small, heterogeneous studies.",
+  "id": "dhondt2024-distance-running-asymmetry-sr",
+  "sports": [
+   "middle-distance",
+   "distance running"
+  ],
+  "topics": [
+   "asymmetry",
+   "running economy",
+   "performance"
+  ],
+  "label": "D'Hondt 2024"
+ },
+ {
+  "authors": "Malisoux L, Gette P, Delattre N, Urhausen A, Theisen D",
+  "year": 2024,
+  "title": "Gait asymmetry in spatiotemporal and kinetic variables does not increase running-related injury risk in lower limbs: a secondary analysis of a randomised trial including 800+ recreational runners",
+  "journal": "BMJ Open Sport Exerc Med 10(1):e001787",
+  "type": "cohort",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10773390",
+  "doi": "10.1136/bmjsem-2023-001787",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 836,
+  "evidence": "B",
+  "key_findings": "836 recreational runners on an instrumented treadmill, followed 6 months, 107 injured. Gait asymmetry did not raise injury risk; greater flight-time and braking-force asymmetry were linked to slightly lower risk (HR 0.80 and 0.96). Injured runners showed no baseline difference between injured and uninjured leg.",
+  "id": "malisoux2024-gait-asymmetry-injury",
+  "sports": [
+   "distance running"
+  ],
+  "topics": [
+   "asymmetry",
+   "gait",
+   "injury"
+  ],
+  "label": "Malisoux 2024"
+ },
+ {
+  "authors": "Wayner RA, Robinson R, Simon JE",
+  "year": 2023,
+  "title": "Gait asymmetry and running-related injury in female collegiate cross-country runners",
+  "journal": "Phys Ther Sport 59:1-6",
+  "type": "cohort",
+  "url": "https://europepmc.org/article/MED/36442351",
+  "doi": "10.1016/j.ptsp.2022.11.001",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 22,
+  "evidence": "C",
+  "key_findings": "22 female collegiate cross-country runners, 3D gait at four speeds, 12-week season (7 injured). Running was highly symmetrical, speed did not change asymmetry, and pre-season asymmetry did not differ between injured and uninjured runners.",
+  "id": "wayner2023-xc-gait-asymmetry-injury",
+  "sports": [
+   "distance running",
+   "middle-distance"
+  ],
+  "topics": [
+   "asymmetry",
+   "gait",
+   "injury"
+  ],
+  "label": "Wayner 2023"
+ },
+ {
+  "authors": "Fox KT, Pearson LT, Hicks KM",
+  "year": 2023,
+  "title": "The effect of lower inter-limb asymmetries on athletic performance: A systematic review and meta-analysis",
+  "journal": "PLoS One 18(6):e0286942",
+  "type": "meta-analysis",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10249853",
+  "doi": "10.1371/journal.pone.0286942",
+  "read": "abstract",
+  "studies_pooled": 11,
+  "participants_pooled": null,
+  "evidence": "A",
+  "key_findings": "11 studies of adult sports players, asymmetry from unilateral jumps. No link with vertical jump (r = 0.05); weak links with worse change of direction (r = 0.24) and sprint (r = 0.20).",
+  "id": "fox2023-asymmetry-performance-ma",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "asymmetry",
+   "performance",
+   "sprint",
+   "change of direction"
+  ],
+  "label": "Fox 2023"
+ },
+ {
+  "authors": "Atkins SJ, Bentley I, Hurst HT, Sinclair JK, Hesketh C",
+  "year": 2016,
+  "title": "The Presence of Bilateral Imbalance of the Lower Limbs in Elite Youth Soccer Players of Different Ages",
+  "journal": "J Strength Cond Res 30(4):1007-1013",
+  "type": "cross-sectional",
+  "url": "https://europepmc.org/article/MED/23698076",
+  "doi": "10.1519/JSC.0b013e3182987044",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 74,
+  "evidence": "C",
+  "key_findings": "74 elite youth soccer players (U13-U17), overhead deep squat on twin force plates. Right-left peak force differences were significant in U14-U16 but not U13 or U17; the non-dominant side showed the higher force in all groups. Authors describe a 'trigger point' in early adolescence with imbalances easing later.",
+  "id": "atkins2016-youth-soccer-squat-asymmetry",
+  "sports": [
+   "soccer"
+  ],
+  "topics": [
+   "asymmetry",
+   "youth",
+   "maturation",
+   "squat"
+  ],
+  "label": "Atkins 2016"
+ },
+ {
+  "authors": "Marzouki H, Cherni B, Sassi AE, Bouassida A, Bouhlel E, Chen YS, Chamari K",
+  "year": 2026,
+  "title": "Inter-limb asymmetry across multiple soccer tasks varies with maturity status in young players: a cross-sectional study",
+  "journal": "Biol Sport 43:369-378",
+  "type": "cross-sectional",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12884880",
+  "doi": "10.5114/biolsport.2026.154159",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 83,
+  "evidence": "C",
+  "key_findings": "83 young male soccer players (42 pre-, 30 circa-, 11 post-PHV). Pre-PHV players had greater asymmetry in dribbling sprint and dribbling change-of-direction tasks; post-PHV had greater balance asymmetry. Asymmetry was task-specific.",
+  "id": "marzouki2026-youth-soccer-maturity-asymmetry",
+  "sports": [
+   "soccer"
+  ],
+  "topics": [
+   "asymmetry",
+   "youth",
+   "maturation",
+   "change of direction"
+  ],
+  "label": "Marzouki 2026"
+ },
+ {
+  "authors": "Wang J, Jiang D, Bishop C, Zhou C, Lyu M, Zheng H, Tang Y, Bi Z, Li Y",
+  "year": 2026,
+  "title": "Characterization of eccentric hamstring strength and inter-limb asymmetry profiles in national-level youth male soccer players",
+  "journal": "BMC Sports Sci Med Rehabil 18(1):416",
+  "type": "cross-sectional",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13576348",
+  "doi": "10.1186/s13102-026-01980-7",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 63,
+  "evidence": "C",
+  "key_findings": "35 U12 and 28 U18 national-level soccer players, Nordic test. Asymmetry was small and lower in U18 (3.3 +/- 2.8%) than U12 (4.5 +/- 2.3%). The stronger side was consistent across trials in U12 (kappa 0.86) but not in U18 (kappa -0.14).",
+  "id": "wang2026-youth-nordic-asymmetry",
+  "sports": [
+   "soccer"
+  ],
+  "topics": [
+   "asymmetry",
+   "youth",
+   "hamstring",
+   "Nordic"
+  ],
+  "label": "Wang 2026"
+ },
+ {
+  "authors": "Bartusevičius D, Stanislovaitienė J, Conte D",
+  "year": 2027,
+  "title": "Balancing the Game: The Relationship of Lower-Limb Asymmetry With Youth Soccer (Football) Performance - Laboratory vs. Field Insights",
+  "journal": "J Strength Cond Res 41(1):e37-e44",
+  "type": "cross-sectional",
+  "url": "https://europepmc.org/article/MED/42328927",
+  "doi": "10.1519/JSC.0000000000005570",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 29,
+  "evidence": "C",
+  "key_findings": "29 male youth soccer players (14.9 y, maturity offset +1.6 y). Lab (isokinetic) and field (hop, jump, Y-balance) limb symmetry indexes barely agreed, and neither related meaningfully to sprint, jump or ball-kicking velocity. Kicking velocity tracked jump power (r ~0.5-0.65) not symmetry.",
+  "id": "bartusevicius2027-youth-soccer-lsi-kicking",
+  "sports": [
+   "soccer"
+  ],
+  "topics": [
+   "asymmetry",
+   "youth",
+   "kicking",
+   "performance"
+  ],
+  "label": "Bartusevičius 2027"
+ },
+ {
+  "authors": "Paz-Paz EO, Pérez-Soriano P, Encarnación-Martínez A",
+  "year": 2025,
+  "title": "Evaluating acceleration impact asymmetries during sprinting: Analyzing leg and track lane disparities among national athletes",
+  "journal": "Eur J Sport Sci 25(1):e12232",
+  "type": "cross-sectional",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11693402",
+  "doi": "10.1002/ejsc.12232",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 8,
+  "evidence": "C",
+  "key_findings": "8 youth sprinters (16.3 y) with tibial accelerometers. Bend sprinting produced higher impacts on the outside (right) leg than the inside leg and more asymmetry than straight sprinting; lane radius did not change the split.",
+  "id": "pazpaz2025-bend-sprint-impact-asymmetry",
+  "sports": [
+   "sprinting"
+  ],
+  "topics": [
+   "asymmetry",
+   "bend running",
+   "impact"
+  ],
+  "label": "Paz-Paz 2025"
+ },
+ {
+  "authors": "Akyüz F, Yıldırım S, Özşengezer N, Ekin MA, Buru K, Akyüz M",
+  "year": 2026,
+  "title": "Comparative analysis of isolated eccentric hamstring asymmetry and dynamic landing force asymmetry in professional soccer players",
+  "journal": "Front Physiol 17:1957845",
+  "type": "cross-sectional",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13785250",
+  "doi": "10.3389/fphys.2026.1957845",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 31,
+  "evidence": "C",
+  "key_findings": "31 professional male soccer players. Dominant vs non-dominant Nordic force was trivially different (4.59 vs 4.45 N/kg, d = 0.17) as was CMJ landing force. Mean Nordic asymmetry 9.0 +/- 6.2% and landing asymmetry 11.5 +/- 7.8% were unrelated (rho = 0.03).",
+  "id": "akyuz2026-soccer-nordic-landing-asymmetry",
+  "sports": [
+   "soccer"
+  ],
+  "topics": [
+   "asymmetry",
+   "hamstring",
+   "Nordic",
+   "landing"
+  ],
+  "label": "Akyüz 2026"
+ },
+ {
+  "authors": "Villarroel López P, Agudo-Ortega A, Juárez Santos-García D",
+  "year": 2025,
+  "title": "Characterization of the Profile of Hyrox© Athletes",
+  "journal": "Appl Sci 15(21):11693",
+  "type": "cross-sectional",
+  "url": "https://www.mdpi.com/2076-3417/15/21/11693",
+  "doi": "10.3390/app152111693",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 80,
+  "evidence": "D",
+  "key_findings": "Questionnaire of 80 Hyrox athletes (37.5 y): about 5.5 sessions/week, mostly functional or endurance backgrounds, >40% without a recovery plan. No asymmetry or injury-risk measures.",
+  "id": "villarroellopez2025-hyrox-profile",
+  "sports": [
+   "hyrox"
+  ],
+  "topics": [
+   "hyrox",
+   "athlete profile"
+  ],
+  "label": "Villarroel López 2025"
+ },
+ {
+  "authors": "Afonso J, Peña J, Sá M, Virgile A, García-de-Alcaraz A, Bishop C",
+  "year": 2022,
+  "title": "Why sports should embrace bilateral asymmetry: a narrative review",
+  "journal": "Symmetry 14(10):1993",
+  "type": "review",
+  "url": "https://doi.org/10.3390/sym14101993",
+  "doi": "10.3390/sym14101993",
+  "read": "full text",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "D",
+  "key_findings": "Bilateral asymmetries are common in sport, do not clearly impair performance, and there is no evidence that pre-existing asymmetries raise injury risk. Programs that reduced asymmetry (e.g. balance training in tennis, 6-week soccer program) rarely improved sport performance, and no study showed that reducing asymmetry lowers injury.",
+  "id": "afonso2022-embrace-asymmetry",
+  "sports": [
+   "general",
+   "tennis",
+   "soccer",
+   "cricket"
+  ],
+  "topics": [
+   "asymmetry",
+   "injury risk",
+   "performance"
+  ],
+  "label": "Afonso 2022"
+ },
+ {
+  "authors": "Bishop C, Lake JP, Loturco I, Papadopoulos K, Turner A, Read P",
+  "year": 2021,
+  "title": "Interlimb asymmetries: the need for an individual approach to data analysis",
+  "journal": "Journal of Strength and Conditioning Research 35(3):695-701",
+  "type": "cross-sectional",
+  "url": "https://doi.org/10.1519/JSC.0000000000002729",
+  "doi": "10.1519/JSC.0000000000002729",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 28,
+  "evidence": "C",
+  "key_findings": "28 recreational athletes: mean asymmetries were small (≤5.3%) but individuals varied widely. Jumps favoured the left limb while the isometric squat favoured the right; agreement in direction between tests was slight to substantial (kappa <0.01-0.79) and asymmetry was rarely on the same side across tests.",
+  "id": "bishop2021-asymmetry-individual-approach",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "asymmetry",
+   "direction",
+   "testing"
+  ],
+  "label": "Bishop 2021"
+ },
+ {
+  "authors": "Helme M, Tee J, Emmonds S, Low C",
+  "year": 2021,
+  "title": "Does lower-limb asymmetry increase injury risk in sport? A systematic review",
+  "journal": "Physical Therapy in Sport 49:204-213",
+  "type": "systematic review",
+  "url": "https://doi.org/10.1016/j.ptsp.2021.03.001",
+  "doi": "10.1016/j.ptsp.2021.03.001",
+  "read": "abstract",
+  "studies_pooled": 31,
+  "participants_pooled": 6228,
+  "evidence": "A",
+  "key_findings": "31 studies (6,228 participants, mostly soccer): 8 found no link between lower-limb functional asymmetry and injury, 10 partial and 10 significant links. Moderate-to-low quality evidence; a relationship cannot be ruled out but needs standardised methods.",
+  "id": "helme2021-asymmetry-injury-sr",
+  "sports": [
+   "general",
+   "soccer"
+  ],
+  "topics": [
+   "asymmetry",
+   "injury risk"
+  ],
+  "label": "Helme 2021"
+ },
+ {
+  "authors": "Hepping AM, Ploegmakers JJW, Geertzen JHB, Bulstra SK, Stevens M",
+  "year": 2015,
+  "title": "The influence of hand preference on grip strength in children and adolescents; a cross-sectional study of 2284 children and adolescents",
+  "journal": "PLoS One 10(11):e0143476",
+  "type": "cross-sectional",
+  "url": "https://doi.org/10.1371/journal.pone.0143476",
+  "doi": "10.1371/journal.pone.0143476",
+  "read": "full text",
+  "studies_pooled": null,
+  "participants_pooled": 2284,
+  "evidence": "B",
+  "key_findings": "Dutch children 4-17 y: preferred hand stronger by 9.5% (right-preferent boys) and 10.1% (right-preferent girls), range by age 8-14%; left-preferent boys -0.4% (no difference), left-preferent girls 3.0%. About 16% of right-preferent and 36-41% of left-preferent children were stronger with the non-preferred hand. The 10% rule fits right-handers only.",
+  "id": "hepping2015-grip-hand-preference-children",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "asymmetry",
+   "grip strength",
+   "juniors",
+   "norms"
+  ],
+  "label": "Hepping 2015"
+ },
+ {
+  "authors": "Armstrong CA, Oldham JA",
+  "year": 1999,
+  "title": "A comparison of dominant and non-dominant hand strengths",
+  "journal": "Journal of Hand Surgery (British) 24(4):421-425",
+  "type": "cross-sectional",
+  "url": "https://doi.org/10.1054/jhsb.1999.0236",
+  "doi": "10.1054/jhsb.1999.0236",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "C",
+  "key_findings": "Left-handers showed no dominant/non-dominant difference in power grip, pinch or first dorsal interosseous strength; right-handers showed only 0.1-3% differences, with large individual variation. Caution with the '10% rule'.",
+  "id": "armstrong1999-hand-dominance-strength",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "asymmetry",
+   "grip strength"
+  ],
+  "label": "Armstrong 1999"
+ },
+ {
+  "authors": "Madruga-Parera M, Romero-Rodríguez D, Bishop C, Beltran-Valls MR, Latinjak AT, Beato M, Fort-Vanmeerhaeghe A",
+  "year": 2019,
+  "title": "Effects of maturation on lower limb neuromuscular asymmetries in elite youth tennis players",
+  "journal": "Sports (Basel) 7(5):106",
+  "type": "cross-sectional",
+  "url": "https://doi.org/10.3390/sports7050106",
+  "doi": "10.3390/sports7050106",
+  "read": "full text",
+  "studies_pooled": null,
+  "participants_pooled": 41,
+  "evidence": "C",
+  "key_findings": "41 elite youth tennis players: single-leg CMJ asymmetry 14.5% pre-PHV, 19.3% circa-PHV, 12.5% post-PHV (not significantly different); Y-balance composite 6.1% pre-PHV vs 3.0% post-PHV; 505 time asymmetry 1-3%. SLCMJ showed the largest asymmetries; small groups (pre-PHV n=8).",
+  "id": "madrugaparera2019-tennis-maturation-asymmetry",
+  "sports": [
+   "tennis"
+  ],
+  "topics": [
+   "asymmetry",
+   "juniors",
+   "maturation",
+   "single-leg CMJ",
+   "change of direction"
+  ],
+  "label": "Madruga-Parera 2019"
+ },
+ {
+  "authors": "Chapelle L, Bishop C, Clarys P, D'Hondt E",
+  "year": 2021,
+  "title": "No relationship between lean mass and functional asymmetry in high-level female tennis players",
+  "journal": "International Journal of Environmental Research and Public Health 18(22):11928",
+  "type": "cross-sectional",
+  "url": "https://doi.org/10.3390/ijerph182211928",
+  "doi": "10.3390/ijerph182211928",
+  "read": "full text",
+  "studies_pooled": null,
+  "participants_pooled": 22,
+  "evidence": "C",
+  "key_findings": "22 high-level female players (17-27 y): handgrip asymmetry 13.2 ± 8.3%, seated shot-put 9.5 ± 5.0%, plate tapping 11.1%, single-leg CMJ 8.4 ± 6.3%, hops 3.6-4.8%, 505 time 1.9%. Upper-limb dominance was perfectly consistent across tests (kappa 1.00), lower-limb dominance was not (kappa 0.00-0.21). Lean mass asymmetry did not relate to functional asymmetry.",
+  "id": "chapelle2021-tennis-lean-mass-functional-asymmetry",
+  "sports": [
+   "tennis"
+  ],
+  "topics": [
+   "asymmetry",
+   "grip strength",
+   "single-leg CMJ",
+   "direction"
+  ],
+  "label": "Chapelle 2021"
+ },
+ {
+  "authors": "Chapelle L, Bishop C, Clarys P, D'Hondt E",
+  "year": 2022,
+  "title": "International vs. national female tennis players: a comparison of upper and lower extremity functional asymmetries",
+  "journal": "Journal of Sports Medicine and Physical Fitness 62(7):944-952",
+  "type": "cross-sectional",
+  "url": "https://doi.org/10.23736/S0022-4707.21.12482-X",
+  "doi": "10.23736/S0022-4707.21.12482-X",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 22,
+  "evidence": "C",
+  "key_findings": "10 international vs 12 national female players: significant asymmetries on every upper and lower test; only single-leg forward hop differed (national 6.3% vs international 2.9%). Upper-limb dominant side was consistent across tests (kappa 1.00), lower-limb was not (kappa -0.07 to 0.17).",
+  "id": "chapelle2022-tennis-level-asymmetry",
+  "sports": [
+   "tennis"
+  ],
+  "topics": [
+   "asymmetry",
+   "direction",
+   "performance"
+  ],
+  "label": "Chapelle 2022"
+ },
+ {
+  "authors": "Chapelle L, Rommers N, Clarys P, D'Hondt E, Taeymans J",
+  "year": 2019,
+  "title": "Upper extremity bone mineral content asymmetries in tennis players: a systematic review and meta-analysis",
+  "journal": "Journal of Sports Sciences 37(9):988-997",
+  "type": "meta-analysis",
+  "url": "https://doi.org/10.1080/02640414.2018.1537173",
+  "doi": "10.1080/02640414.2018.1537173",
+  "read": "abstract",
+  "studies_pooled": 15,
+  "participants_pooled": null,
+  "evidence": "A",
+  "key_findings": "15 studies (24 effect sizes): dominant-arm bone mineral content clearly higher than non-dominant (SMD 0.85, 95% CI 0.67-1.03). Effect of training volume and playing years not yet examined.",
+  "id": "chapelle2019-tennis-bone-asymmetry-ma",
+  "sports": [
+   "tennis"
+  ],
+  "topics": [
+   "asymmetry",
+   "bone",
+   "upper limb"
+  ],
+  "label": "Chapelle 2019"
+ },
+ {
+  "authors": "Palaiothodorou D, Vagenas G",
+  "year": 2024,
+  "title": "Inter-arm bone mass and size asymmetries in children tennis players are maturity status specific: a 9-month study on the effects of training time across pubertal change and somatic growth",
+  "journal": "European Journal of Applied Physiology 124(7):2081-2092",
+  "type": "cohort",
+  "url": "https://doi.org/10.1007/s00421-024-05425-2",
+  "doi": "10.1007/s00421-024-05425-2",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 46,
+  "evidence": "C",
+  "key_findings": "46 tennis players 7-14 y: large arm bone asymmetries in all groups (BMC 9-21% girls, 17-23% boys). Asymmetry gains peaked pre-puberty in girls and early puberty in boys; predicted by baseline asymmetry, change in training time and pubertal stage.",
+  "id": "palaiothodorou2024-tennis-bone-asymmetry-maturity",
+  "sports": [
+   "tennis"
+  ],
+  "topics": [
+   "asymmetry",
+   "juniors",
+   "maturation",
+   "bone"
+  ],
+  "label": "Palaiothodorou 2024"
+ },
+ {
+  "authors": "Válek T, Agricola A, Konečný P, Vysoký R, Zháněl J",
+  "year": 2024,
+  "title": "Handgrip strength asymmetry in elite young Czech male tennis players: implications for injury prevention",
+  "journal": "Studia Sportiva 18(1)",
+  "type": "cross-sectional",
+  "url": "https://journals.muni.cz/studiasportiva/article/view/37641",
+  "doi": "10.5817/StS2024-1-19",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 232,
+  "evidence": "C",
+  "key_findings": "232 elite male players under 14 (12.5% left-handed): grip clearly higher in the dominant hand in right-handers, no significant difference in left-handers. 5.6% had >15% and 1.3% had >20% dominant-over-non-dominant difference (injury-risk labels are the authors', not tested).",
+  "id": "valek2024-grip-asymmetry-junior-tennis",
+  "sports": [
+   "tennis"
+  ],
+  "topics": [
+   "asymmetry",
+   "grip strength",
+   "juniors"
+  ],
+  "label": "Válek 2024"
+ },
+ {
+  "authors": "Pereira HM, Menacho MO, Takahashi RH, Cardoso JR",
+  "year": 2011,
+  "title": "Handgrip strength evaluation on tennis players using different recommendations",
+  "journal": "Revista Brasileira de Medicina do Esporte 17(3)",
+  "type": "cross-sectional",
+  "url": "https://doi.org/10.1590/S1517-86922011000300007",
+  "doi": "10.1590/S1517-86922011000300007",
+  "read": "full text",
+  "studies_pooled": null,
+  "participants_pooled": 182,
+  "evidence": "C",
+  "key_findings": "182 Brazilian junior players 8-18 y: dominant hand significantly stronger in boys from 14 y (not at 10 or 12 y); no significant side difference in girls at any age (smaller sample, possible type II error).",
+  "id": "pereira2011-grip-junior-tennis",
+  "sports": [
+   "tennis"
+  ],
+  "topics": [
+   "asymmetry",
+   "grip strength",
+   "juniors"
+  ],
+  "label": "Pereira 2011"
+ },
+ {
+  "authors": "Engstrom CM, Walker DG, Kippers V, Mehnert AJ",
+  "year": 2007,
+  "title": "Quadratus lumborum asymmetry and L4 pars injury in fast bowlers: a prospective MR study",
+  "journal": "Medicine and Science in Sports and Exercise 39(6):910-917",
+  "type": "cohort",
+  "url": "https://doi.org/10.1249/mss.0b013e3180408e25",
+  "doi": "10.1249/mss.0b013e3180408e25",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 69,
+  "evidence": "C",
+  "key_findings": "51 adolescent fast bowlers vs 18 swimmers: QL (dominant/non-dominant) 110.5% in bowlers vs 96.6% in swimmers. Bowlers with unilateral L4 pars lesions (n=11, all opposite the bowling arm) had 124.3% vs 106.7% without; QL asymmetry predicted L4 lesions (AUC 0.89).",
+  "id": "engstrom2007-ql-asymmetry-pars-bowlers",
+  "sports": [
+   "cricket"
+  ],
+  "topics": [
+   "asymmetry",
+   "trunk",
+   "lumbar stress injury",
+   "juniors"
+  ],
+  "label": "Engstrom 2007"
+ },
+ {
+  "authors": "Kountouris A, Portus M, Cook J",
+  "year": 2012,
+  "title": "Quadratus lumborum asymmetry is not isolated to the dominant side in junior cricket fast bowlers",
+  "journal": "British Journal of Sports Medicine 46(4):264-267",
+  "type": "cross-sectional",
+  "url": "https://doi.org/10.1136/bjsm.2010.077453",
+  "doi": "10.1136/bjsm.2010.077453",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 38,
+  "evidence": "C",
+  "key_findings": "38 junior fast bowlers (MRI): mean QL asymmetry 13%, 55% had >10%. Asymmetry occurred on either side; dominant-side asymmetries averaged 10.5% vs 16.4% when the non-dominant side was larger.",
+  "id": "kountouris2012-ql-asymmetry-junior-bowlers",
+  "sports": [
+   "cricket"
+  ],
+  "topics": [
+   "asymmetry",
+   "trunk",
+   "juniors",
+   "direction"
+  ],
+  "label": "Kountouris 2012"
+ },
+ {
+  "authors": "Kountouris A, Portus M, Cook J",
+  "year": 2012,
+  "title": "Quadratus lumborum asymmetry and lumbar spine injury in cricket fast bowlers",
+  "journal": "Journal of Science and Medicine in Sport 15(5):393-397",
+  "type": "cohort",
+  "url": "https://doi.org/10.1016/j.jsams.2012.03.012",
+  "doi": "10.1016/j.jsams.2012.03.012",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 38,
+  "evidence": "C",
+  "key_findings": "Prospective, 38 adolescent fast bowlers: 21% had lumbar bone stress injury in the season; pre-season QL size/asymmetry was not related to lumbar injury.",
+  "id": "kountouris2012-ql-injury-adolescent-bowlers",
+  "sports": [
+   "cricket"
+  ],
+  "topics": [
+   "asymmetry",
+   "trunk",
+   "lumbar stress injury",
+   "juniors"
+  ],
+  "label": "Kountouris 2012b"
+ },
+ {
+  "authors": "Kountouris A, Portus M, Cook J",
+  "year": 2013,
+  "title": "Cricket fast bowlers without low back pain have larger quadratus lumborum asymmetry than injured bowlers",
+  "journal": "Clinical Journal of Sport Medicine 23(4):300-304",
+  "type": "cohort",
+  "url": "https://doi.org/10.1097/JSM.0b013e318280ac88",
+  "doi": "10.1097/JSM.0b013e318280ac88",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 23,
+  "evidence": "C",
+  "key_findings": "23 elite adult fast bowlers: 65% of QL asymmetries favoured the bowling-arm side. Uninjured bowlers had larger QL asymmetry than the 4 who developed lumbar stress fractures.",
+  "id": "kountouris2013-ql-asymmetry-elite-bowlers",
+  "sports": [
+   "cricket"
+  ],
+  "topics": [
+   "asymmetry",
+   "trunk",
+   "lumbar stress injury"
+  ],
+  "label": "Kountouris 2013"
+ },
+ {
+  "authors": "Crewe H, Campbell A, Elliott B, Alderson J",
+  "year": 2013,
+  "title": "Lumbo-pelvic biomechanics and quadratus lumborum asymmetry in cricket fast bowlers",
+  "journal": "Medicine and Science in Sports and Exercise 45(4):778-783",
+  "type": "cross-sectional",
+  "url": "https://doi.org/10.1249/MSS.0b013e31827973d1",
+  "doi": "10.1249/MSS.0b013e31827973d1",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 39,
+  "evidence": "C",
+  "key_findings": "39 junior fast bowlers: 26 had >10% QL asymmetry; they showed more peak lumbo-pelvic lateral flexion (21.6° vs 18.1°) and faster lateral flexion (315 vs 244 °/s) than those <10%. Asymmetry reflects bowling technique.",
+  "id": "crewe2013-ql-asymmetry-lumbopelvic",
+  "sports": [
+   "cricket"
+  ],
+  "topics": [
+   "asymmetry",
+   "trunk",
+   "technique",
+   "juniors"
+  ],
+  "label": "Crewe 2013"
+ },
+ {
+  "authors": "Gray J, Aginsky KD, Derman W, Vaughan CL, Hodges PW",
+  "year": 2016,
+  "title": "Symmetry, not asymmetry, of abdominal muscle morphology is associated with low back pain in cricket fast bowlers",
+  "journal": "Journal of Science and Medicine in Sport 19(3):222-226",
+  "type": "cross-sectional",
+  "url": "https://doi.org/10.1016/j.jsams.2015.04.009",
+  "doi": "10.1016/j.jsams.2015.04.009",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 25,
+  "evidence": "C",
+  "key_findings": "25 adolescent fast bowlers (ultrasound): pain-free bowlers had thicker lateral abdominals on the non-dominant side; bowlers with low back pain were symmetrical and had thinner internal oblique. Asymmetry looks like a normal adaptation to bowling.",
+  "id": "gray2016-abdominal-symmetry-lbp-bowlers",
+  "sports": [
+   "cricket"
+  ],
+  "topics": [
+   "asymmetry",
+   "trunk",
+   "low back pain",
+   "juniors"
+  ],
+  "label": "Gray 2016"
+ },
+ {
+  "authors": "de Visser H, Adam CJ, Crozier S, Pearcy MJ",
+  "year": 2007,
+  "title": "The role of quadratus lumborum asymmetry in the occurrence of lesions in the lumbar vertebrae of cricket fast bowlers",
+  "journal": "Medical Engineering and Physics 29(8):877-885",
+  "type": "other",
+  "url": "https://doi.org/10.1016/j.medengphy.2006.09.010",
+  "doi": "10.1016/j.medengphy.2006.09.010",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "D",
+  "key_findings": "Computer model of six bowling postures: a 30% larger right QL changed pars stress only slightly at high loads; QL asymmetry is unlikely to cause pars stress fractures.",
+  "id": "devisser2007-ql-asymmetry-model",
+  "sports": [
+   "cricket"
+  ],
+  "topics": [
+   "asymmetry",
+   "trunk",
+   "lumbar stress injury"
+  ],
+  "label": "de Visser 2007"
+ },
+ {
+  "authors": "Bishop C, Read P, Brazier J, Jarvis P, Chavda S, Bromley T, Turner A",
+  "year": 2021,
+  "title": "Effects of interlimb asymmetries on acceleration and change of direction speed: a between-sport comparison of professional soccer and cricket athletes",
+  "journal": "Journal of Strength and Conditioning Research 35(8):2095-2101",
+  "type": "cross-sectional",
+  "url": "https://doi.org/10.1519/JSC.0000000000003135",
+  "doi": "10.1519/JSC.0000000000003135",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 41,
+  "evidence": "C",
+  "key_findings": "23 professional cricketers vs 18 soccer players: single-leg CMJ height asymmetry 11.5% vs 6.5% and drop-jump RSI asymmetry 10.4% vs 6.0%. In cricketers only, larger asymmetry related to slower 505 times (r 0.56-0.74).",
+  "id": "bishop2021-cricket-soccer-asymmetry",
+  "sports": [
+   "cricket",
+   "soccer"
+  ],
+  "topics": [
+   "asymmetry",
+   "single-leg CMJ",
+   "change of direction",
+   "performance"
+  ],
+  "label": "Bishop 2021b"
+ },
+ {
+  "authors": "Maloney SJ",
+  "year": 2019,
+  "title": "The relationship between asymmetry and athletic performance: a critical review",
+  "journal": "Journal of Strength and Conditioning Research 33(9):2579-2593",
+  "type": "review",
+  "url": "https://doi.org/10.1519/JSC.0000000000002608",
+  "doi": "10.1519/JSC.0000000000002608",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": null,
+  "evidence": "D",
+  "key_findings": "Separates 'fluctuating' asymmetries from 'sporting' asymmetries driven by limb dominance and long-term sport participation. Sporting asymmetries have no clear influence on performance; evidence that asymmetry harms performance is not fully supported.",
+  "id": "maloney2019-asymmetry-performance-review",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "asymmetry",
+   "performance"
+  ],
+  "label": "Maloney 2019"
+ },
+ {
+  "authors": "McGrath TM, Waddington G, Scarvell JM, Ball NB, Creer R, Woods K, Smith D",
+  "year": 2016,
+  "title": "The effect of limb dominance on lower limb functional performance: a systematic review",
+  "journal": "Journal of Sports Sciences 34(4):289-302",
+  "type": "meta-analysis",
+  "url": "https://doi.org/10.1080/02640414.2015.1050601",
+  "doi": "10.1080/02640414.2015.1050601",
+  "read": "abstract",
+  "studies_pooled": 11,
+  "participants_pooled": null,
+  "evidence": "A",
+  "key_findings": "11 studies in active adults: no significant effect of limb dominance on isokinetic strength, hop, vertical jump or vertical ground reaction force; pooled symmetry 94.6-99.6%.",
+  "id": "mcgrath2016-limb-dominance-sr",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "asymmetry",
+   "limb dominance"
+  ],
+  "label": "McGrath 2016"
+ },
+ {
+  "authors": "McFadden C, Daniels KAJ, Strike S",
+  "year": 2022,
+  "title": "Six methods for classifying lower-limb dominance are not associated with asymmetries during a change of direction task",
+  "journal": "Scandinavian Journal of Medicine and Science in Sports 32(1):106-115",
+  "type": "cross-sectional",
+  "url": "https://doi.org/10.1111/sms.14054",
+  "doi": "10.1111/sms.14054",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 50,
+  "evidence": "C",
+  "key_findings": "50 participants: dominance by kicking leg, jump height, hop distance, landing leg, knee extensor strength or turning velocity did not agree with each other and none gave consistent change-of-direction asymmetry; labelling a 'dominant' leg was close to picking one at random.",
+  "id": "mcfadden2022-limb-dominance-classification",
+  "sports": [
+   "general"
+  ],
+  "topics": [
+   "asymmetry",
+   "limb dominance",
+   "change of direction"
+  ],
+  "label": "McFadden 2022"
+ },
+ {
+  "authors": "Zemková E, Poór O, Jeleň M",
+  "year": 2019,
+  "title": "Between-side differences in trunk rotational power in athletes trained in asymmetric sports",
+  "journal": "Journal of Back and Musculoskeletal Rehabilitation 32(4):529-537",
+  "type": "cross-sectional",
+  "url": "https://doi.org/10.3233/BMR-181131",
+  "doi": "10.3233/BMR-181131",
+  "read": "abstract",
+  "studies_pooled": null,
+  "participants_pooled": 94,
+  "evidence": "C",
+  "key_findings": "Standing loaded trunk rotations: dominant side 14-19% more power than non-dominant in golfers, ice-hockey and tennis players (D/ND ratios 1.12-1.19); fit controls <10% (not significant). Link to back pain unproven.",
+  "id": "zemkova2019-trunk-rotation-power-asymmetry",
+  "sports": [
+   "tennis",
+   "general"
+  ],
+  "topics": [
+   "asymmetry",
+   "rotation",
+   "trunk",
+   "power"
+  ],
+  "label": "Zemková 2019"
+ },
+ {
+  "authors": "Kalata M, Maly T, Hank M, Michalek J, Bujnovsky D, Kunzmann E, Zahalka F",
+  "year": 2020,
+  "title": "Unilateral and bilateral strength asymmetry among young elite athletes of various sports",
+  "journal": "Medicina (Kaunas) 56(12):683",
+  "type": "cross-sectional",
+  "url": "https://doi.org/10.3390/medicina56120683",
+  "doi": "10.3390/medicina56120683",
+  "read": "full text",
+  "studies_pooled": null,
+  "participants_pooled": 50,
+  "evidence": "C",
+  "key_findings": "50 youth athletes ~15 y, isokinetic knee 60°/s: knee-extensor asymmetry 9.4% in asymmetric sports (tennis, volleyball) vs 5.4% symmetric (triathlon, aerobics) and 5.5% soccer (p=0.01); knee-flexor asymmetry 7-12%, not different between groups.",
+  "id": "kalata2020-asymmetric-vs-symmetric-sports",
+  "sports": [
+   "tennis",
+   "soccer",
+   "general"
+  ],
+  "topics": [
+   "asymmetry",
+   "knee strength",
+   "juniors"
+  ],
+  "label": "Kalata 2020"
+ }
+]
