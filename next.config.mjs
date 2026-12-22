@@ -7,6 +7,7 @@ const nextConfig = {
     outputFileTracingIncludes: {
       "/api/studio/slide": ["./assets/**/*"],
       "/api/studio/reel-overlay": ["./assets/**/*"],
+      "/api/studio/reel-hook": ["./assets/**/*"],
       "/api/studio/infographic": ["./assets/**/*"],
       // Carousel Reels are rendered on the server with ffmpeg (lib/reelRender.ts).
       "/api/studio/reel-worker": ["./assets/**/*", "./node_modules/ffmpeg-static/ffmpeg"],

@@ -1,8 +1,10 @@
 "use client";
 
 import { upload } from "@vercel/blob/client";
+import HookEditor from "@/components/HookEditor";
 import RecordingPanel from "@/components/RecordingPanel";
 import { useCallback, useEffect, useRef, useState } from "react";
+import { HOOK_MAX, HOOK_MIN, HOOK_STYLES, missingPictures, type Hook } from "@/lib/hookStyles";
 import type { Beat, Chart, Overlay, OverlayKind, OverlayPos, Reel } from "@/lib/reel";
 
 interface Props {
@@ -13,12 +15,15 @@ interface Props {
 }
 type Summary = { id: string; created: string; scope: string; topic: string; title: string; length: string; hasVideo: boolean; saved_at?: string };
 type LibItem = { id: string; title: string; topic: string; sport: string; saved_at: string; has_export: boolean };
-type Busy = "" | "write" | "script" | "upload" | "transcribe" | "place" | "overlay" | "image" | "render" | "save";
+type Busy = "" | "write" | "script" | "upload" | "transcribe" | "place" | "overlay" | "image" | "render" | "save" | "hooks" | "hook-revise" | "hook-image";
 
 const W = 1080;
 const H = 1920;
 const mediaUrl = (p: string) => `/api/studio/reels/media?p=${encodeURIComponent(p)}`;
 const overlayUrl = (r: Reel, o: Overlay) => `/api/studio/reel-overlay?id=${r.id}&o=${o.id}&v=${encodeURIComponent(r.updated)}`;
+const hookUrl = (r: Reel) => `/api/studio/reel-hook?id=${r.id}&v=${encodeURIComponent(r.updated)}`;
+/** Marks the hook as the selected block on the timeline. */
+const HOOK = "hook";
 const words = (s: string) => s.split(/\s+/).filter(Boolean).length;
 const fmtT = (s: number) => `${Math.floor(s / 60)}:${(s % 60).toFixed(1).padStart(4, "0")}`;
 const KIND_LABEL: Record<OverlayKind, string> = { study: "Study", chart: "Chart", illustration: "Illustration", text: "Text" };
@@ -75,6 +80,7 @@ function loadImg(src: string): Promise<HTMLImageElement> {
 async function renderReel(src: string, r: Reel, onProgress: (p: number) => void): Promise<Blob> {
   const imgs = new Map<string, HTMLImageElement>();
   for (const o of r.overlays) imgs.set(o.id, await loadImg(overlayUrl(r, o)));
+  const hook = r.hook ? { img: await loadImg(hookUrl(r)), end: r.hook.seconds } : null;
   const v = document.createElement("video");
   v.src = src; v.playsInline = true; v.preload = "auto";
   await new Promise<void>((res, rej) => { v.oncanplay = () => res(); v.onerror = () => rej(new Error("The video couldn't be loaded for rendering.")); });
@@ -96,7 +102,14 @@ async function renderReel(src: string, r: Reel, onProgress: (p: number) => void)
     const s = Math.max(W / v.videoWidth, H / v.videoHeight);
     g.fillStyle = "#000"; g.fillRect(0, 0, W, H);
     g.drawImage(v, (W - v.videoWidth * s) / 2, (H - v.videoHeight * s) / 2, v.videoWidth * s, v.videoHeight * s);
-    for (const o of r.overlays) {
+    if (hook && t < hook.end) {
+      // Fully visible from the first frame (it is also the cover), with a quick settle for movement; fades at the end.
+      const k = 1 + 0.06 * (1 - Math.min(1, t / 0.25)) ** 2;
+      g.save();
+      g.globalAlpha = Math.min(1, (hook.end - t) / 0.2);
+      g.drawImage(hook.img, (W - W * k) / 2, (H - H * k) / 2, W * k, H * k);
+      g.restore();
+    } else for (const o of r.overlays) {
       if (t < o.start || t > o.end) continue;
       const a = Math.min(1, (t - o.start) / 0.25, (o.end - t) / 0.25);
       const b = box(o.position);
@@ -172,6 +185,9 @@ export default function ReelStudio({ scopes, topics, lengths, sources }: Props) 
   const [sel, setSel] = useState<string | null>(null);
   const [ovPrompt, setOvPrompt] = useState("");
   const videoRef = useRef<HTMLVideoElement>(null);
+  const [frame, setFrame] = useState<string | null>(null); // first frame of the video, behind the hook previews
+  const pending = useRef<{ overlays?: Overlay[]; hook?: Hook | null }>({}); // edits not sent yet
+  const queue = useRef<Promise<unknown>>(Promise.resolve()); // saves run one at a time
   const saveTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
   const label = (s: string) => (s === "general" ? "General training" : scopes.find((x) => x.slug === s)?.title ?? s);
 
@@ -185,7 +201,7 @@ export default function ReelStudio({ scopes, topics, lengths, sources }: Props) 
   /** The recording app's video was processed: show the reel with its new video and overlays. */
   const onRecorded = useCallback((j: Reel) => { setLocalVideo(null); show(j); }, [show]);
   const open = useCallback(async (id: string) => {
-    setErr(""); setNote(""); setRendered(null); setLocalVideo(null); setSel(null);
+    setErr(""); setNote(""); setRendered(null); setLocalVideo(null); setSel(null); setFrame(null); setNow(0);
     const x = await fetch(`/api/studio/reels/${id}`);
     if (!x.ok) return setErr("Couldn't open that reel.");
     show(await x.json());
@@ -208,19 +224,38 @@ export default function ReelStudio({ scopes, topics, lengths, sources }: Props) 
     if (!r) return null;
     setBusy(what); setErr("");
     try {
+      await flush();
       const x = await fetch(`/api/studio/reels/${r.id}`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
       const j = await x.json().catch(() => ({ error: `The server stopped responding (${x.status}).` }));
       if (!x.ok || j.error) throw new Error(j.error);
-      show(j);
+      if (what.startsWith("hook")) setR({ ...j, ...pending.current }); // leaves unsaved script edits alone
+      else show(j);
       return j;
     } catch (e: any) { setErr(e.message); return null; } finally { setBusy(""); }
   }
-  async function put(body: object): Promise<Reel | null> {
+  /** Sends waiting overlay and hook edits now. */
+  async function flush(): Promise<void> {
+    if (saveTimer.current) { clearTimeout(saveTimer.current); saveTimer.current = null; }
+    const p = pending.current;
+    pending.current = {};
+    if (Object.keys(p).length) await put(p); else await queue.current;
+  }
+  function saveSoon(p: { overlays?: Overlay[]; hook?: Hook | null }, immediate = false) {
+    pending.current = { ...pending.current, ...p };
+    if (saveTimer.current) clearTimeout(saveTimer.current);
+    saveTimer.current = setTimeout(() => { flush(); }, immediate ? 0 : 700);
+  }
+  function put(body: object): Promise<Reel | null> {
+    const run = queue.current.then(() => send(body));
+    queue.current = run.catch(() => {});
+    return run;
+  }
+  async function send(body: object): Promise<Reel | null> {
     if (!r) return null;
     const x = await fetch(`/api/studio/reels/${r.id}`, { method: "PUT", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
     if (!x.ok) { setErr("Couldn't save."); return null; }
     const { db_status, ...j } = await x.json();
-    setR(j as Reel);
+    setR({ ...(j as Reel), ...pending.current }); // keeps what was typed while this was saving
     if (db_status) setNote(db_status === "saved" ? "Saved to the content library as Info Reel (Founder Led)." : `Saved to the content library (${db_status}).`);
     return j as Reel;
   }
@@ -284,8 +319,47 @@ export default function ReelStudio({ scopes, topics, lengths, sources }: Props) 
   function setOverlays(next: Overlay[], immediate = false) {
     if (!r) return;
     setR({ ...r, overlays: next });
-    if (saveTimer.current) clearTimeout(saveTimer.current);
-    saveTimer.current = setTimeout(() => { put({ overlays: next }); }, immediate ? 0 : 700);
+    saveSoon({ overlays: next }, immediate);
+  }
+  function setHook(h: Hook | null) {
+    if (!r) return;
+    const changed = h?.style !== r.hook?.style;
+    setR({ ...r, hook: h });
+    saveSoon({ hook: h }, changed);
+    if (changed && videoRef.current) videoRef.current.currentTime = 0;
+  }
+  function openHook() {
+    setSel(HOOK);
+    if (videoRef.current) videoRef.current.currentTime = 0;
+    if (r && !r.hook_ideas && !busy) call({ action: "hook-ideas" }, "hooks");
+  }
+  /** Grabs the first frame once, so the hook previews sit on the real video. */
+  function grab(v: HTMLVideoElement) {
+    if (frame || !v.videoWidth || v.currentTime > 1) return;
+    try {
+      const c = document.createElement("canvas");
+      c.width = 270; c.height = 480;
+      const s = Math.max(270 / v.videoWidth, 480 / v.videoHeight);
+      const g = c.getContext("2d")!;
+      g.drawImage(v, (270 - v.videoWidth * s) / 2, (480 - v.videoHeight * s) / 2, v.videoWidth * s, v.videoHeight * s);
+      if (!g.getImageData(0, 0, 270, 480).data.some((x, i) => i % 4 < 3 && x > 16)) return; // not painted yet: try again on the next event
+      setFrame(c.toDataURL("image/jpeg", 0.8));
+    } catch { /* previews stay on a plain background */ }
+  }
+  function dragHook(e: React.PointerEvent) {
+    if (!r?.video || !r.hook) return;
+    e.stopPropagation(); e.preventDefault();
+    const rect = tlRef.current!.getBoundingClientRect();
+    const dur = r.video.duration;
+    const h = r.hook, x0 = e.clientX;
+    let last = h;
+    const move = (ev: PointerEvent) => {
+      last = { ...h, seconds: +Math.max(HOOK_MIN, Math.min(HOOK_MAX, dur, h.seconds + ((ev.clientX - x0) / rect.width) * dur)).toFixed(1) };
+      setR({ ...r, hook: last });
+    };
+    const up = () => { window.removeEventListener("pointermove", move); window.removeEventListener("pointerup", up); setHook(last); };
+    window.addEventListener("pointermove", move);
+    window.addEventListener("pointerup", up);
   }
   const patch = (id: string, p: Partial<Overlay>) => r && setOverlays(r.overlays.map((o) => (o.id === id ? { ...o, ...p } : o)));
   function addOverlay(kind: OverlayKind) {
@@ -327,10 +401,11 @@ export default function ReelStudio({ scopes, topics, lengths, sources }: Props) 
 
   async function render() {
     if (!r?.video) return;
-    if (saveTimer.current) { clearTimeout(saveTimer.current); await put({ overlays: r.overlays }); }
+    if (r.hook && missingPictures(r.hook)) { setSel(HOOK); return setErr("Your hook needs a picture. Make one, use your own photo, or pick a text style."); }
     setBusy("render"); setErr(""); setNote("");
     try {
-      const blob = await renderReel(localVideo ?? mediaUrl(r.video.path), r, (p) => setProgress(`Rendering… ${Math.round(p * 100)}% (plays in real time; keep this tab open and visible)`));
+      await flush();
+      const blob = await renderReel(localVideo ?? mediaUrl(r.video.path), { ...r, updated: `${r.updated}-${Date.now()}` }, (p) => setProgress(`Rendering… ${Math.round(p * 100)}% (plays in real time; keep this tab open and visible)`));
       const ext = blob.type.includes("mp4") ? "mp4" : "webm";
       setRendered({ url: URL.createObjectURL(blob), type: blob.type });
       setProgress("Saving the rendered reel…");
@@ -357,7 +432,8 @@ export default function ReelStudio({ scopes, topics, lengths, sources }: Props) 
   const script = beats.map((b) => b.text).join(" ");
   const sec = Math.round(words(script) / 2.5);
   const o = r?.overlays.find((x) => x.id === sel) ?? null;
-  const active = r?.overlays.filter((x) => now >= x.start && now <= x.end) ?? [];
+  const hookOn = !!r?.hook && now < r.hook.seconds;
+  const active = hookOn ? [] : r?.overlays.filter((x) => now >= x.start && now <= x.end) ?? [];
   const dur = r?.video?.duration ?? 1;
   const working = busy === "upload" || busy === "transcribe" || busy === "place" || busy === "render";
 
@@ -457,14 +533,15 @@ export default function ReelStudio({ scopes, topics, lengths, sources }: Props) 
             {r.video && (
               <div className="card" style={{ marginTop: 12 }}>
                 <div className="row" style={{ justifyContent: "space-between", alignItems: "baseline" }}>
-                  <h3 style={{ margin: 0 }}>3 · Overlays on the timeline</h3>
+                  <h3 style={{ margin: 0 }}>3 · Hook and overlays</h3>
                   <div className="row">
                     <button className="btn sm ghost" disabled={!!busy || !r.transcript} onClick={() => call({ action: "place" }, "place")}>{busy === "place" ? `Placing… ${secs}s` : r.overlays.length ? "Re-place all automatically" : "Place overlays"}</button>
                   </div>
                 </div>
                 <div className="reel-edit">
                   <div className="reel-frame">
-                    <video ref={videoRef} src={localVideo ?? mediaUrl(r.video.path)} controls playsInline onTimeUpdate={(e) => setNow(e.currentTarget.currentTime)} onSeeked={(e) => setNow(e.currentTarget.currentTime)} />
+                    <video ref={videoRef} src={localVideo ?? mediaUrl(r.video.path)} controls playsInline onLoadedData={(e) => grab(e.currentTarget)} onTimeUpdate={(e) => { setNow(e.currentTarget.currentTime); grab(e.currentTarget); }} onSeeked={(e) => { setNow(e.currentTarget.currentTime); grab(e.currentTarget); }} />
+                    {hookOn && <div className="reel-ov reel-hook"><img src={hookUrl(r)} alt="" onError={(e) => { e.currentTarget.style.visibility = "hidden"; }} onLoad={(e) => { e.currentTarget.style.visibility = "visible"; }} /></div>}
                     {active.map((x) => {
                       const b = box(x.position);
                       return (
@@ -475,8 +552,16 @@ export default function ReelStudio({ scopes, topics, lengths, sources }: Props) 
                     })}
                   </div>
                   <div className="reel-side">
-                    {!o ? (
+                    {sel === HOOK ? (
+                      <HookEditor r={r} frame={frame} busy={busy} secs={secs} onChange={setHook} onClose={() => setSel(null)} onError={setErr}
+                        onAction={(body) => call(body, ({ "hook-ideas": "hooks", "hook-revise": "hook-revise", "hook-image": "hook-image" } as Record<string, Busy>)[(body as { action: string }).action])} />
+                    ) : !o ? (
                       <div className="stack">
+                        <div className="hook-start">
+                          <strong>Hook at the start</strong>
+                          <p className="muted" style={{ margin: "2px 0 8px", fontSize: 13 }}>{r.hook ? `${HOOK_STYLES[r.hook.style].label}, first ${r.hook.seconds} s.` : "Stops people scrolling: text or a picture over the first few seconds."}</p>
+                          <button className="btn sm" disabled={!!busy} onClick={openHook}>{r.hook ? "Change hook" : "Choose a hook"}</button>
+                        </div>
                         <p className="muted" style={{ margin: 0 }}>Click a block on the timeline to edit it, drag it to move it, drag its right edge to change how long it shows.</p>
                         <div>
                           <strong style={{ fontSize: 13 }}>Add at {fmtT(now)}:</strong>
@@ -496,11 +581,12 @@ export default function ReelStudio({ scopes, topics, lengths, sources }: Props) 
                         onClose={() => setSel(null)}
                         onSeek={() => { if (videoRef.current) videoRef.current.currentTime = o.start; }}
                         onPrompt={(instruction) => call({ action: "revise-overlay", overlayId: o.id, instruction }, "overlay")}
-                        onImage={async (prompt) => { if (saveTimer.current) { clearTimeout(saveTimer.current); await put({ overlays: r.overlays }); } return call({ action: "image", overlayId: o.id, image_prompt: prompt }, "image"); }} />
+                        onImage={async (prompt) => { return call({ action: "image", overlayId: o.id, image_prompt: prompt }, "image"); }} />
                     )}
                   </div>
                 </div>
 
+                {err && <p className="errmsg">{err}</p>}
                 <div className="tl" ref={tlRef} onClick={seek}>
                   <div className="tl-segs">
                     {(r.transcript?.segments ?? []).map((g, i) => (
@@ -508,6 +594,11 @@ export default function ReelStudio({ scopes, topics, lengths, sources }: Props) 
                     ))}
                   </div>
                   <div className="tl-track">
+                    {r.hook && (
+                      <div className={`tl-block hook${sel === HOOK ? " on" : ""}`} style={{ left: 0, width: `${(r.hook.seconds / dur) * 100}%` }} title={`Hook: ${r.hook.headline}`} onClick={(e) => { e.stopPropagation(); if (!busy) openHook(); }}>
+                        <span>Hook</span><i onPointerDown={dragHook} onClick={(e) => e.stopPropagation()} />
+                      </div>
+                    )}
                     {r.overlays.map((x) => (
                       <div key={x.id} className={`tl-block ${x.kind}${sel === x.id ? " on" : ""}`} style={{ left: `${(x.start / dur) * 100}%`, width: `${((x.end - x.start) / dur) * 100}%` }}
                         onPointerDown={(e) => startDrag(e, x, "move")} onClick={(e) => e.stopPropagation()} title={x.why}>
@@ -538,7 +629,7 @@ export default function ReelStudio({ scopes, topics, lengths, sources }: Props) 
                   <h3 style={{ margin: 0 }}>4 · Render and save</h3>
                   {!r.video ? <p className="muted" style={{ margin: 0 }}>Upload your video first.</p> : (
                     <>
-                      <p className="muted" style={{ margin: 0 }}>Renders a 1080 × 1920 video with the overlays. It plays through once in real time, so a 45-second reel takes about 45 seconds.</p>
+                      <p className="muted" style={{ margin: 0 }}>Renders a 1080 × 1920 video with the hook and overlays. It plays through once in real time, so a 45-second reel takes about 45 seconds.</p>
                       <div className="row">
                         <button className="btn" disabled={!!busy} onClick={render}>{busy === "render" ? "Rendering…" : r.export ? "Render again" : "Render video"}</button>
                         {rendered ? <a className="btn ghost" href={rendered.url} download={`${r.id}.${rendered.type.includes("mp4") ? "mp4" : "webm"}`}>Download</a>
