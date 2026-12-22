@@ -132,3 +132,7 @@ tests alongside the treating clinician, not a replacement for one.
 Besides the "Next round" items, each run may take 2–3 existing cards and:
 re-open sources read only as abstracts where the card's numbers depend on them, resolve anything flagged "confirm"
 or "check", and update FINDINGS.md. Note the second pass in the card's header line (`second pass <date>`).
+
+## Scheduled research (briefs and queue)
+- A scheduled job runs daily on the working branch. Each run: the next unticked question in `research/questions-list.md` (brief `research/briefs/questions.md`, output to `research/drafts/`, sources NOT merged into the registry), plus the next 2–4 unticked "Next round" items from the card checklists (briefs `research/briefs/cards-tests.md` and `cards-exercises-injuries.md`, sources merged as usual).
+- Drafts and cards stay "staff review: pending". Nothing changes the philosophy, reports or programs until staff approve it.
