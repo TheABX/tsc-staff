@@ -4,6 +4,10 @@ import { ActivityForm } from "@/components/activity-form";
 import { EmailComposer } from "@/components/email-composer";
 import { ProgramPanel } from "@/components/ProgramPanel";
 import { GrowthPanel } from "@/components/GrowthPanel";
+import { ScreeningPanel } from "@/components/ScreeningPanel";
+import { headers } from "next/headers";
+import { listScreenings, parentHeights } from "@/lib/onboarding";
+import { makeOnboardToken } from "@/lib/onboardToken";
 import { summariseGrowth } from "@/lib/growth";
 import { listGrowth } from "@/lib/growthStore";
 import { ActionForm } from "@/components/forms";
@@ -26,7 +30,10 @@ export default async function AthletePage({ params }: { params: { id: string } }
   const [data, cat, orgs] = await Promise.all([getAthlete(params.id), catalog(), select<{ id: string; name: string }>("crm_orgs", "order=name", "id,name")]);
   if (!data) notFound();
   const { athlete: a, bookings, reports, activities, org } = data;
-  const [programs, growth] = await Promise.all([listPrograms(a.id).catch(() => []), listGrowth(a.id).catch(() => [])]);
+  const [programs, growth, screenings] = await Promise.all([listPrograms(a.id).catch(() => []), listGrowth(a.id).catch(() => []), listScreenings(a.id).catch(() => [])]);
+  const host = headers().get("x-forwarded-host") ?? headers().get("host");
+  let onboardLink: string | null = null;
+  try { onboardLink = `${host?.startsWith("localhost") ? "http" : "https"}://${host}/onboard/${makeOnboardToken(a.id)}`; } catch { onboardLink = null; }
   const s = summarise(bookings).get(a.id);
   const t = today();
   const svc = (sid: string) => cat.services.find((x) => x.id === sid)?.name ?? sid;
@@ -44,13 +51,14 @@ export default async function AthletePage({ params }: { params: { id: string } }
     ...programs.map((p) => ({ at: p.created, key: p.id, icon: "🏋️", title: <a href={`/api/file?p=${encodeURIComponent(p.pdf)}`} target="_blank">Training program · {p.title}</a>, meta: null })),
   ];
   const f = followUpLabel(a.next_follow_up);
-  const g = summariseGrowth(a.dob, a.sex ?? null, growth, t);
+  const g = summariseGrowth(a.dob, a.sex ?? null, growth, t, parentHeights(screenings[0] ?? null));
+  const stopFlag = (screenings[0]?.flags ?? []).some((x) => x.level === "stop");
   const showGrowth = g.applies || growth.length > 0 || !a.dob;
 
   return (
     <>
       <PageHeader back={{ href: "/crm/athletes", label: "Athletes" }}
-        title={<>{fullName(a)} <Badge tone="brand">{ATHLETE_STAGES.find(([k]) => k === a.stage)?.[1]}</Badge>{retestDue(s) && <> <Badge tone="warn">retest due</Badge></>}{g.fast && <> <Badge tone="bad">growth spurt</Badge></>}{g.applies && g.due && <> <Badge tone="warn">growth check due</Badge></>}{a.marketing_opt_in && <> <Badge tone="good">opted in</Badge></>}{a.do_not_contact && <> <Badge tone="bad">do not contact</Badge></>}{f && <> <Badge tone={f.tone}>follow up {f.text}</Badge></>}</>}
+        title={<>{fullName(a)} <Badge tone="brand">{ATHLETE_STAGES.find(([k]) => k === a.stage)?.[1]}</Badge>{retestDue(s) && <> <Badge tone="warn">retest due</Badge></>}{g.fast && <> <Badge tone="bad">growth spurt</Badge></>}{stopFlag && <> <Badge tone="bad">screening: clearance needed</Badge></>}{!screenings.length && <> <Badge tone="warn">no onboarding</Badge></>}{g.applies && g.due && <> <Badge tone="warn">growth check due</Badge></>}{a.marketing_opt_in && <> <Badge tone="good">opted in</Badge></>}{a.do_not_contact && <> <Badge tone="bad">do not contact</Badge></>}{f && <> <Badge tone={f.tone}>follow up {f.text}</Badge></>}</>}
         sub={<>{[a.sport, a.dob ? `age ${ageOn(a.dob, t)}` : null, a.guardian_name ? `parent/guardian ${a.guardian_name}` : null].filter(Boolean).join(" · ")}{org && <> · <Link href={`/crm/clubs/${org.id}`}>{org.name}</Link></>}</>} />
       <div className="stats">
         <Stat label="Tests" value={Math.max(s?.tests ?? 0, reports.length)} />
@@ -63,6 +71,9 @@ export default async function AthletePage({ params }: { params: { id: string } }
           <Panel title="Reports & programs">
             <ProgramPanel athleteId={a.id} programs={programs} phases={PHASES} equipment={EQUIPMENT} hasDob={!!a.dob} hasSport={!!a.sport}
               reports={reports.map((r) => ({ path: r.pdf_path, label: `${r.test_date} · ${r.sport ?? "Test"}` }))} />
+          </Panel>
+          <Panel title="Onboarding & screening">
+            <ScreeningPanel athleteId={a.id} link={onboardLink} rows={screenings} />
           </Panel>
           {showGrowth && (
             <Panel title="Growth & maturation">

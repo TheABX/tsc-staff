@@ -3,6 +3,8 @@
 - Lines marked *(practice)* are coaching judgement built on the evidence. No opened source tests them directly. Example programs and test interpretations are *(practice)* unless a source id is given.
 - Numeric benchmarks appear only when a source reported them. Where no normative data were found, this file says so rather than inventing a cut-off.
 
+**Confidence labels:** strong, moderate, emerging, contested; *(practice)* = coaching judgement.
+
 **Search limits for this review**
 - Four topics were not searched directly in this round: concurrent-training scheduling, masters runners, age of peak performance in 800/1500 m, and plyometric-only meta-analyses in distance runners.
 - Those sections therefore rest on fewer sources and are flagged.
@@ -15,6 +17,7 @@
 - **Calf/soleus load.** The soleus produces about 6.7–8.7 × body weight per step across 3.5–7 m/s ([Dorn 2012](/philosophy/sources#dorn2012)), over thousands of steps per run.
   - Soleus size (r = 0.77) and Achilles tendon size (r = 0.65) correlated with marathon performance, while the gastrocnemii did not ([Kovacs 2020](/philosophy/sources#kovacs2020); n = 10).
 - **Rapid force.** Running economy relates to rapid force (IMTP RFD 0–300 ms) and vertical stiffness, not to peak force or isokinetic joint torque ([Zhang 2022](/philosophy/sources#zhang2022)).
+- Confidence: moderate for the classic determinants (systematic review); emerging for the soleus-load, soleus-size and rapid-force links (small modelling and cross-sectional studies); practice for 800/1500 m.
 
 ## General philosophy (middle-distance)
 | # | Principle | Sources | Confidence |
@@ -39,6 +42,8 @@
 | 5 | Vertical power | CMJ relates to vVO2max (r = 0.52; [Beattie 2014b](/philosophy/sources#beattie2014conf)). CMJ changes tracked TT changes ([Lum 2022](/philosophy/sources#lum2022)). | CMJ, SL-CMJ | CMJ was about 28–31 cm in endurance runners ([Lum 2022](/philosophy/sources#lum2022)). Use SL-CMJ for asymmetry and return to run *(practice)*. |
 | 6 | Hamstring and quadriceps strength | Higher eccentric knee-flexor strength relates to lower BF activation when running ([Zhang 2026](/philosophy/sources#zhang2026)). Hamstrings matter in 800 m kick speeds ([Dorn 2012](/philosophy/sources#dorn2012)). | 90:90 hamstring; knee extension isometric | *(practice)* Baseline and symmetry. Knee extensors support load tolerance (patellofemoral pain) *(not sourced here)*. |
 
+- Confidence: moderate for ranking aerobic qualities first (systematic review); emerging for the strength-test links and runner values (small cross-sectional studies, one small RCT); practice for the ranking below rank 1 and the interpretation notes.
+
 ## Age/stage table (middle-distance)
 
 | Band | Training emphasis | S&C sessions/week | Key focus areas | Challenges / injury risks |
@@ -49,6 +54,8 @@
 | 18–23 | Training II → senior | 2–3 prep / 1–2 comp ([Blagrove 2018](/philosophy/sources#blagrove2018-strength-runners)) | Heavy ≥80% 1RM + plyometrics/explosive ([Llanos-Lagos 2024b](/philosophy/sources#llanoslagos2024perf)) | Bone stress injury recurrence about 6–7× ([Hamstra-Wright 2021](/philosophy/sources#hamstrawright2021)), Achilles tendinopathy ([McAuliffe 2019](/philosophy/sources#mcauliffe2019)) |
 | Open/Senior | Performance; maintain strength in season *(practice)* | 2 prep / 1–2 comp ([Blagrove 2018](/philosophy/sources#blagrove2018-strength-runners)) | Combined methods; long-term programs ([Beattie 2017](/philosophy/sources#beattie2017)) | Achilles and calf injury, bone stress injury, REDs |
 | Masters 35+ | Preserve strength, power and reactive ability, which decline with age ([Jaen-Carrillo 2021](/philosophy/sources#jaencarrillo2021)) | 2 *(practice)* | Heavy strength, calf capacity, low-volume plyometrics | Achilles tendinopathy (mean age about 40 in [Hasani 2021](/philosophy/sources#hasani2021)), calf strains *(practice)*. **Evidence thin.** |
+
+- Confidence: moderate for the race ages and no early specialisation (national guidelines, position stands) and the S&C frequency for 18+ (systematic review); strong for the REDs risk (IOC consensus); practice for S&C sessions in under-18 bands; emerging for masters.
 
 ## Example 1-week programs (middle-distance, general prep, alongside running)
 *(practice)* These are built from dosing ranges in [Blagrove 2018](/philosophy/sources#blagrove2018-strength-runners) (heavy 2–6 × 3–10 at ≥70% 1RM; plyometrics 30–228 contacts per session; 2–3 sessions/week), [Llanos-Lagos 2024a](/philosophy/sources#llanoslagos2024re)/perf (≥80% 1RM; combined methods) and [Lum 2022](/philosophy/sources#lum2022) (isometric work 2×/week for 6 weeks).
@@ -131,8 +138,11 @@ The running week is assumed as: Tue intervals, Thu tempo/threshold, Sat long run
 - About 40–60 contacts
 - Progress plyometric volume slowly *(practice)*
 
+- Confidence: moderate for the dose ranges (heavy ≥80% 1RM, combined methods, 2–3 sessions/week; meta-analyses and a systematic review); practice for the session layouts, exercise choices, contact counts and the 3-hour gap.
+
 ## Key focus areas and common challenges (middle-distance)
 - **Injury burden.** Running-related injury incidence is 17.8 per 1000 h in novices and 7.7 per 1000 h in recreational runners ([Videbaek 2015](/philosophy/sources#videbaek2015)). Load management and progressive mileage are central.
+  - Confidence: moderate for the incidence figures (meta-analysis); practice for how load is progressed.
 - **Bone stress injury and RED-S.**
   - REDs consensus: low energy availability harms health and performance in both sexes ([Mountjoy 2023](/philosophy/sources#mountjoy2023-ioc-reds)).
   - Female runners: osteopenia (OR 4.1) and ≥6 months of amenorrhoea (OR 1.45) are associated with stress fracture ([Johnston 2021](/philosophy/sources#johnston2021)).
@@ -144,13 +154,17 @@ The running week is assumed as: Tue intervals, Thu tempo/threshold, Sat long run
     - Use resistance training and jump-based bone loading in short bouts.
     - Flag athletes with a prior bone stress injury.
     - Refer, rather than treat, suspected REDs.
+  - Confidence: strong for screening energy availability (IOC consensus); emerging for the individual risk factors (cross-sectional and narrative sources); practice for the TSP role.
 - **Achilles/calf.**
   - Tendinopathy brings concentric plantarflexor deficits of about 38–44% and reactive deficits of 16–35% ([McAuliffe 2019](/philosophy/sources#mcauliffe2019)). Side-to-side deficits are about 9–13% ([Hasani 2021](/philosophy/sources#hasani2021)).
   - Isometric tests may miss these deficits ([Quarmby 2023](/philosophy/sources#quarmby2023), [Sara 2023](/philosophy/sources#sara2023)).
   - Soleus findings are mixed ([Fernandes 2023](/philosophy/sources#fernandes2023)).
   - Low plantarflexor endurance preceded MTSS in case reports ([Mattock 2024](/philosophy/sources#mattock2024)).
+  - Confidence: moderate for the tendinopathy deficits and the limits of isometric tests (meta-analyses, systematic review); emerging for the soleus and MTSS findings.
 - **Growth and youth.** Load should follow biological age ([Australian Athletics 2026](/philosophy/sources#aaposition2026)). Use the road-race minimum ages ([Australian Athletics 2025b](/philosophy/sources#aafitroad2025)). Ball sports and strength training appear bone-protective ([Warden 2021](/philosophy/sources#warden2021)).
+  - Confidence: moderate (national guidance and position stand; bone protection from a narrative review).
 - **Female runners.** Bone health, menstrual function, energy availability ([Mountjoy 2023](/philosophy/sources#mountjoy2023-ioc-reds), [Johnston 2021](/philosophy/sources#johnston2021), [Wilwand 2024](/philosophy/sources#wilwand2024)). The heavy-strength evidence base is mostly male ([Blagrove 2018](/philosophy/sources#blagrove2018-strength-runners): 352 M / 96 F; [Llanos-Lagos 2024a](/philosophy/sources#llanoslagos2024re): 472 M / 180 F).
+  - Confidence: strong for energy availability and bone health (IOC consensus); emerging for female-specific training evidence.
 
 ## Where the evidence is weak or contested (middle-distance)
 - **Plyometrics.** Llanos-Lagos 2024 found no significant performance effect and economy benefits only at slow speeds. Denadai 2017 found explosive training as effective as heavy training. Definitions of "explosive" differ.
@@ -174,3 +188,4 @@ The running week is assumed as: Tue intervals, Thu tempo/threshold, Sat long run
   - Limb-deficient athletes need asymmetry-aware testing; do not apply bilateral asymmetry thresholds.
   - Athletes with cerebral palsy need adjustments for spasticity and fatigue.
 - Further sources are needed.
+- Confidence: emerging (one small cohort, n = 15); practice for the impairment adaptations.

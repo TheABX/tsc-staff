@@ -7,7 +7,10 @@
     "build": "next build",
     "start": "next start",
     "test:pipeline": "tsx scripts/test-pipeline.ts",
-    "research:check": "node scripts/research-check.mjs"
+    "research:check": "node scripts/research-check.mjs",
+    "test:onboarding": "tsx scripts/test-onboarding.ts",
+    "test:maturity": "tsx scripts/test-khamis-roche.ts",
+    "test:evidence": "tsx scripts/test-evidence.ts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.20.0",

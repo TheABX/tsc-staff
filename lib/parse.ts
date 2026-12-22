@@ -49,6 +49,8 @@ export interface AthleteData {
   profile?: { sex: "female" | "male" | null; age: number | null } | null;
   /** The athlete's previous report for this sport, for "change since last test". */
   previous?: { date: string; metrics: Record<string, number> } | null;
+  /** Latest onboarding / screening answers, summarised (lib/onboarding.ts screeningBrief). */
+  screening?: { date: string; lines: string[]; flags: { level: string; label: string }[] } | null;
   curves?: Curve[]; // isometric force-time points for the report graphs (from screenshot reads) // junior growth & maturation, from the CRM (lib/growth.ts)
 }
 

@@ -61,9 +61,15 @@ function ProgramDoc({ rec }: { rec: ProgramRecord }) {
     ...(a.growth?.line ? ([["GROWTH", a.growth.line]] as [string, string][]) : []),
   ];
 
+  const draft = !!rec.review?.needed && !rec.review?.approvedAt;
   const Header = () => (
     <>
       <View style={s.bar} fixed />
+      {draft ? (
+        <View fixed style={{ backgroundColor: "#b3261e", paddingVertical: 4, paddingHorizontal: 8, marginBottom: 6 }}>
+          <Text style={{ color: "#ffffff", fontFamily: "Helvetica-Bold", fontSize: 8 }}>DRAFT – AWAITING COACH REVIEW. Not for handing to the athlete until a TSP coach approves it.</Text>
+        </View>
+      ) : null}
       <View style={s.top} fixed>
         <View>
           <Text style={s.brand}>{BRAND.name.toUpperCase()}</Text>

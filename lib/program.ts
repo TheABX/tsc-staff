@@ -41,8 +41,18 @@ export interface ProgramAthlete {
   guardian: string | null;
   /** Growth & maturation brief for juniors (lib/growth.ts growthBrief), with a short line for the PDF. */
   growth?: { brief: string; line: string; fast: boolean } | null;
+  /** From the CRM record. */
+  sex?: "female" | "male" | null;
+  dominantArm?: string | null;
+  kickingLeg?: string | null;
+  /** Latest onboarding / pre-screening answers, summarised (lib/onboarding.ts screeningBrief). */
+  screening?: { date: string; lines: string[]; flags: ScreenFlag[]; reviewed: boolean } | null;
+  /** The athlete's previous program, so this one can progress from it. */
+  previous?: { created: string; title: string; phase: string; weeks: number; summary: string; sessions: string[] } | null;
   test: { date: string; sport: string; rows: Row[]; interp: Interpretation | null; massKg?: number | null } | null;
 }
+
+export interface ScreenFlag { id: string; level: "stop" | "review" | "note"; label: string; effect: string }
 
 export interface Exercise { name: string; sets: string; reps: string; load: string; rest: string; why: string; cues: string }
 export interface Session { name: string; focus: string; duration: string; warmup: string[]; exercises: Exercise[] }
@@ -61,8 +71,13 @@ export interface Program {
   retest: string;
   why_this_way: string;
   evidence: string[];
+  /** For staff only (not printed): parts that rest on practice or weak evidence, or on a screening answer, for a coach to check. */
+  review_points: { item: string; reason: string }[];
   written_by: "claude" | "rules";
 }
+
+/** Coach review: needed when a screening flag, a weak-evidence choice or the template fallback is involved. */
+export interface ProgramReview { needed: boolean; reasons: string[]; approvedAt?: string | null; approvedBy?: string | null }
 
 /** The stored record: inputs, athlete snapshot and the program, saved next to the PDF. */
 export interface ProgramRecord {
@@ -73,6 +88,7 @@ export interface ProgramRecord {
   athlete: ProgramAthlete;
   program: Program;
   pdf: string;
+  review?: ProgramReview;
 }
 
 // ---------------------------------------------------------------- sport matching
@@ -127,6 +143,11 @@ The program is printed as a PDF and handed to the athlete (and their parent or c
 - Prescribe load as %1RM only where the athlete would know it; otherwise use RIR or RPE (1–10), and say which.
 - Don't diagnose or give medical advice. If staff notes mention an injury, program around it conservatively and recommend clearance from their physio or doctor.
 - "evidence" lists 3–8 source ids from <source_ids> that most directly support the program. Use only ids from that list.
+- Use the athlete's sex where the philosophy gives sex-specific guidance (for example ACL-injury prevention and landing work for girls and women, and growth timing).
+- Screening answers (from the athlete's onboarding form) come with flags. "stop": do not prescribe new or harder training for that area until a doctor or physio clears it; write a gentle program that avoids it and say clearly what clearance is needed. "review": program conservatively around it. "note": take it into account. Never mention private health details in the printed program beyond what the athlete needs to act on (e.g. "get clearance from your doctor before starting").
+- Training age matters as much as age: a beginner of any age starts with technique and lighter loads; someone with years of structured training can start further along the development page's progressions.
+- If a previous program is given, progress from it (or change it on purpose and say why) rather than starting again.
+- "review_points" (staff only, not printed): list every part of the program a coach should check before it is handed over: choices that rest on emerging, contested or practice-level guidance, anything shaped by a screening flag, anything where the philosophy was silent and you used judgement, and any dose outside the philosophy's ranges. Give the item and the reason in one line each. Empty only if everything rests on strong or moderate evidence.
 - Keep it to what fits on 3–4 printed pages: summary under 90 words, 3–5 goals, at most 4 sessions of 4–8 exercises, at most 6 recommendations.
 
 Reply with the program only, as JSON matching the schema.`;
@@ -152,17 +173,22 @@ const SCHEMA = obj({
   retest: str,
   why_this_way: str,
   evidence: arr(str),
+  review_points: arr(obj({ item: str, reason: str })),
 });
 
 function brief(a: ProgramAthlete, r: ProgramRequest): string {
   const t = a.test;
   return [
-    `Athlete: ${a.name}. Age: ${a.age ?? "unknown"}. Sport: ${a.sport ?? "not recorded"}.${a.club ? ` Club: ${a.club}.` : ""}`,
+    `Athlete: ${a.name}. Age: ${a.age ?? "unknown"}. Sex: ${a.sex ?? "not recorded"}. Sport: ${a.sport ?? "not recorded"}.${a.club ? ` Club: ${a.club}.` : ""}${a.dominantArm ? ` Dominant arm: ${a.dominantArm}.` : ""}${a.kickingLeg ? ` Kicking leg: ${a.kickingLeg}.` : ""}`,
+    a.screening
+      ? `Onboarding / screening answers (${a.screening.date}${a.screening.reviewed ? ", reviewed by staff" : ", not yet reviewed by staff"}):\n${a.screening.lines.join("\n")}${a.screening.flags.length ? `\nFlags:\n${a.screening.flags.map((f) => `- [${f.level}] ${f.label}: ${f.effect}`).join("\n")}` : "\nNo flags."}`
+      : "No onboarding / screening answers on file: training age, injuries and health history are unknown, so program conservatively and recommend the onboarding form.",
+    a.previous ? `Previous program (${a.previous.created.slice(0, 10)}, ${phaseLabel(a.previous.phase)}, ${a.previous.weeks} weeks): ${a.previous.title}. ${a.previous.summary}\nSessions: ${a.previous.sessions.join(" | ")}` : "",
     `Phase: ${phaseLabel(r.phase)}. Block length: ${r.weeks} weeks. Gym sessions per week: ${r.sessions}. Equipment: ${equipmentLabel(r.equipment)}.`,
     t
       ? [
           `Latest test (${t.date}, ${t.sport}). Body mass: ${t.massKg ?? "unknown"} kg.`,
-          `Scored results: ${JSON.stringify(t.rows.map((x) => ({ measure: x.label, result: x.shown, benchmark: x.benchmark, status: x.status })))}`,
+          `Scored results: ${JSON.stringify(t.rows.map((x) => ({ measure: x.label, result: x.shown, benchmark: x.benchmark, status: x.status, group: x.group, change: x.change?.text })))}`,
           t.interp ? `Report summary: ${t.interp.summary}\nStrengths: ${t.interp.strengths.join("; ")}\nPriorities: ${t.interp.priorities.join("; ")}` : "",
         ].join("\n")
       : "No test results are linked. Program from the sport, age and phase, and recommend a test.",
@@ -188,6 +214,7 @@ function clean(p: any): Program {
     adjust: { progress: list(p.adjust?.progress), hold: list(p.adjust?.hold), pull_back: list(p.adjust?.pull_back) },
     recommendations: list(p.recommendations), retest: s(p.retest), why_this_way: s(p.why_this_way),
     evidence: list(p.evidence).filter((id) => ids.has(id)),
+    review_points: (p.review_points ?? []).map((x: any) => ({ item: s(x.item), reason: s(x.reason) })).filter((x: any) => x.item),
     written_by: "claude",
   };
 }
@@ -275,6 +302,20 @@ export function ruleProgram(a: ProgramAthlete, r: ProgramRequest): Program {
     retest: "Retest in 6–8 weeks to see what has changed.",
     why_this_way: "",
     evidence: ["suchomel2016-importance-strength", "lauersen2014-injury-prevention", "lloyd2014-intl-consensus"].filter((id) => SOURCES.some((s) => s.id === id)),
+    review_points: [],
     written_by: "rules",
   };
+}
+
+/** Whether a coach must check the program before it goes out, and why. */
+export function reviewFor(a: ProgramAthlete, p: Program): ProgramReview {
+  const reasons: string[] = [];
+  const flags = a.screening?.flags ?? [];
+  for (const f of flags.filter((x) => x.level !== "note")) reasons.push(`Screening: ${f.label}`);
+  if (a.screening && !a.screening.reviewed && flags.length) reasons.push("Screening answers not yet reviewed by staff");
+  if (!a.screening) reasons.push("No onboarding / screening answers on file");
+  if (a.growth?.fast) reasons.push("Athlete is in a growth spurt");
+  if (p.written_by === "rules") reasons.push("Written from the standard template (automatic write-up unavailable)");
+  if (p.review_points.length) reasons.push(`${p.review_points.length} choice${p.review_points.length > 1 ? "s" : ""} rest on practice-level or weak evidence`);
+  return { needed: reasons.length > 0, reasons, approvedAt: null, approvedBy: null };
 }

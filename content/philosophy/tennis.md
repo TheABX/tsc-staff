@@ -1,13 +1,7 @@
 
 Evidence grades: **A** = consensus statement, meta-analysis or systematic review. **B** = RCT or large prospective cohort. **C** = narrative review, cross-sectional study, small uncontrolled trial or governing-body guideline.
 
-**Scope note.** These hockey topics were not covered in this round of research:
-- Hockey Australia junior formats
-- hockey-specific strength and power training trials
-- hamstring and ACL prevention trials in hockey
-- female-specific hockey injury data beyond the systematic reviews
-
-Where the hockey sections below cover these topics, the guidance is extrapolated from general team-sport practice and is labelled that way.
+**Confidence labels:** strong, moderate, emerging, contested; *(practice)* = coaching judgement.
 
 **How to read the example programmes.** They are practitioner examples built from the principles. No trial has tested them as written. Each assumes an in-season week with one or two matches.
 
@@ -33,6 +27,7 @@ Where the hockey sections below cover these topics, the guidance is extrapolated
 - **The demand is repeated short accelerations and decelerations, lateral movement and rotational, overhead hitting.**
 - **First serves** average 182 km/h (men) and 156 km/h (women) at international level ([Pluim 2023](/philosophy/sources#pluim-2023-demands-ma)).
 - **Junior academy players train about 650 h/year.** The lumbar spine is the top injury site, followed by the shoulder ([Gescheit 2019](/philosophy/sources#gescheit-2019-junior-injury)).
+- Confidence: strong for the match-play figures (meta-analysis, 42 studies); moderate for the junior injury sites (one academy cohort).
 
 ## General philosophy (tennis)
 | # | Principle | Sources | Confidence |
@@ -58,6 +53,8 @@ Where the hockey sections below cover these topics, the guidance is extrapolated
 | 7 | Calf, soleus and ankle robustness | Sol | Knee-to-wall dorsiflexion |
 | 8 | Trunk and lumbar capacity | None | Trunk extension and rotation endurance or strength |
 
+- Confidence: emerging for the serve-speed predictors and norms (cross-sectional studies, one cohort); practice for the ranking, test mapping and gaps.
+
 ## Age/stage table (tennis)
 | Band | Training emphasis | S&C sessions/week | Key focus areas | Challenges and injury risks |
 |---|---|---|---|---|
@@ -67,6 +64,8 @@ Where the hockey sections below cover these topics, the guidance is extrapolated
 | 18–23 | Maximal strength and power, speed, capacity for the tournament calendar | 2–3 (1–2 in tournament weeks) | Strength maintenance on tour, repeated-sprint capacity, shoulder and back resilience | Volume on tour erodes speed and aerobic fitness. Load spikes. |
 | Open/Senior | Maintain power, strength and mobility | 2 | Serve power, legs, trunk, shoulder | Overuse of elbow, shoulder and back with high club volume (no trial data for club adults) |
 | Masters 35+ | Strength, power and tendon health; calf and Achilles | 2 | Calf/soleus strength, hamstrings, grip and forearm, shoulder | Calf strains, tennis elbow (grip size customisation associated with less lateral epicondylalgia in low-certainty data ([Amor-Salamanca 2025](/philosophy/sources#amor-salamanca-2025-sr))). Masters data are otherwise extrapolated. |
+
+- Confidence: moderate for the junior injury sites, load spikes and delayed specialisation (cohorts, observational); practice for the training emphasis and S&C sessions per band; emerging for masters (low-certainty or extrapolated).
 
 ## Example in-season week per band (tennis)
 These examples assume 3–6 court sessions per week, with neuromuscular work placed before court sessions ([Xiao 2022](/philosophy/sources#xiao-2022-young-tennis-sr)).
@@ -147,17 +146,24 @@ These examples assume 3–6 court sessions per week, with neuromuscular work pla
 - Low pogo 2 × 15
 - Short accelerations 4 × 10 m at 80–90%
 
+- Confidence: moderate for neuromuscular work before court and resistance/multimodal work for serve speed (systematic reviews, meta-analysis); practice for the session layouts and doses.
+
 ## Key focus areas and common challenges (tennis)
 - **Match loads are unpredictable.** Count matches, sets and games, not only minutes ([Verhagen 2020](/philosophy/sources#verhagen-2020-tennis-consensus)).
+  - Confidence: strong (consensus statement).
 - **Lumbar spine** in 14–18-year-olds, the top junior injury site and the one costing the most days ([Gescheit 2019](/philosophy/sources#gescheit-2019-junior-injury)).
+  - Confidence: moderate (one academy cohort).
 - **Shoulder.**
   - Expect a dominant-side IR deficit and ER gain in normal adolescents.
   - Flag asymmetries beyond norm ranges (e.g. pathological GIRD >20°) for physio review. Strength and ROM screens do not predict injury.
+  - Confidence: contested for screens as injury predictors; emerging for the norm ranges and GIRD cut-off (cross-sectional); practice for physio referral.
 - **Female players.**
   - Junior incidence is similar to boys' per hour ([Gescheit 2019](/philosophy/sources#gescheit-2019-junior-injury)).
   - Girls show a rising trunk/abdominal injury trend.
   - Early pro competition limits are linked to longer careers ([Otis 2022](/philosophy/sources#otis-2022-wta-longevity)).
+  - Confidence: moderate (cohorts); the trunk/abdominal trend is unsourced here.
 - **Specialisation.** Most juniors specialise around 10 years old ([Jayanthi 2013](/philosophy/sources#jayanthi-2013-specialisation)). Keep other sports and the athletic programme going.
+  - Confidence: moderate (observational).
 
 ## Where the tennis evidence is weak or contested
 - **GIRD and shoulder strength as risk factors.**

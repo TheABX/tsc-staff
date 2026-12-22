@@ -5,6 +5,13 @@ import { NextRequest, NextResponse } from "next/server";
 export function middleware(req: NextRequest) {
   // The iPhone recording app uses its own API key (checked in lib/recorderAuth.ts), not the staff login.
   if (req.nextUrl.pathname.startsWith("/api/recorder/")) return NextResponse.next();
+  // Athlete onboarding form: opened from a signed per-athlete link (lib/onboardToken.ts), checked on the page itself.
+  if (req.nextUrl.pathname.startsWith("/onboard/")) {
+    // Tell the root layout to leave out the staff header (a client sending this header elsewhere only hides the menu).
+    const h = new Headers(req.headers);
+    h.set("x-tsp-public", "1");
+    return NextResponse.next({ request: { headers: h } });
+  }
   const user = process.env.STAFF_USERNAME;
   const pass = process.env.STAFF_PASSWORD;
   // No login configured: keep the site locked rather than fall back to a default.

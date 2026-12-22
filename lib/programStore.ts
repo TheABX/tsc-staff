@@ -1,7 +1,7 @@
 // Programs live in private Blob storage under programs/<athleteId>/<id>.pdf and .json (no database table needed).
 import { del } from "@vercel/blob";
 import { listAll, readBlob, writeBlob } from "@/lib/blob";
-import type { ProgramRecord } from "@/lib/program";
+import type { ProgramRecord, ProgramReview } from "@/lib/program";
 
 const UUID = /^[0-9a-f-]{36}$/;
 export const PROGRAM_ID = /^\d{4}-\d{2}-\d{2}_[a-z0-9]{6}$/;
@@ -17,8 +17,15 @@ export async function saveProgram(rec: ProgramRecord, pdf: Buffer) {
   await writeBlob(`${b}.json`, JSON.stringify(rec), "application/json");
 }
 
+export async function readProgram(athleteId: string, id: string): Promise<ProgramRecord> {
+  if (!UUID.test(athleteId) || !PROGRAM_ID.test(id)) throw new Error("Not found");
+  return JSON.parse((await readBlob(`${base(athleteId, id)}.json`)).toString("utf8")) as ProgramRecord;
+}
+
+export type ProgramSummary = { id: string; pdf: string; title: string; phase: string; created: string; writtenBy: string; review: ProgramReview | null; reviewPoints: { item: string; reason: string }[] };
+
 /** Summaries of an athlete's programs, newest first. */
-export async function listPrograms(athleteId: string): Promise<{ id: string; pdf: string; title: string; phase: string; created: string; writtenBy: string }[]> {
+export async function listPrograms(athleteId: string): Promise<ProgramSummary[]> {
   if (!UUID.test(athleteId)) return [];
   const blobs = (await listAll(`programs/${athleteId}/`)).filter((b) => b.pathname.endsWith(".json"));
   const recs = await Promise.all(blobs.map(async (b) => {
@@ -26,7 +33,7 @@ export async function listPrograms(athleteId: string): Promise<{ id: string; pdf
   }));
   return recs.filter((r): r is ProgramRecord => !!r)
     .sort((a, b) => b.created.localeCompare(a.created))
-    .map((r) => ({ id: r.id, pdf: r.pdf, title: r.program.title, phase: r.request.phase, created: r.created, writtenBy: r.program.written_by }));
+    .map((r) => ({ id: r.id, pdf: r.pdf, title: r.program.title, phase: r.request.phase, created: r.created, writtenBy: r.program.written_by, review: r.review ?? null, reviewPoints: r.program.review_points ?? [] }));
 }
 
 export async function deleteProgram(athleteId: string, id: string) {

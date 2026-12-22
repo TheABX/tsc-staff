@@ -2,6 +2,8 @@
 // measure standing height, sitting height and body mass every 3 months; growth faster than about 7.2 cm/yr is a
 // load-management flag; maturity offset is only a rough estimate (poor for girls and early/late maturers).
 
+import krData from "@/data/khamis-roche.json";
+
 /** Growth checks run from the 9th birthday until the 18th (covers girls' spurt ~10–14 and boys' ~12–16). */
 export const GROWTH_AGE_FROM = 9;
 export const GROWTH_AGE_TO = 17;
@@ -57,6 +59,31 @@ export function growthRate(rows: GrowthRow[]): GrowthRate | null {
   return { cmPerYear: (cm / days(prev.measured_on, last.measured_on)) * 365.25, from: prev.measured_on, to: last.measured_on, cm };
 }
 
+// ---------------------------------------------------------------- Khamis-Roche predicted adult height
+
+type KRRow = { age: number; b0: number; stature: number; weight: number; midparent: number };
+const KR = krData as unknown as { boys: KRRow[]; girls: KRRow[] };
+
+/** Parents' heights (cm) from the onboarding form; `source` says how they were known. */
+export interface ParentHeights { motherCm: number; fatherCm: number; source: string | null }
+
+/**
+ * Khamis-Roche (1994, weights as corrected by the 1995 erratum) predicted adult height, ages 4–17.5.
+ * Coefficients are interpolated between half-year rows (never rounded up). Inputs and result in cm / kg.
+ */
+export function khamisRoche(sex: Sex, age: number, heightCm: number, massKg: number, p: ParentHeights): number | null {
+  const t = sex === "male" ? KR.boys : KR.girls;
+  if (age < t[0].age || age > t[t.length - 1].age) return null;
+  const i = Math.min(t.length - 2, Math.max(0, Math.floor((age - t[0].age) / 0.5)));
+  const lo = t[i], hi = t[i + 1], f = Math.min(1, Math.max(0, (age - lo.age) / (hi.age - lo.age)));
+  const c = (k: keyof KRRow) => lo[k] + (hi[k] - lo[k]) * f;
+  const inch = c("b0") + c("stature") * (heightCm / 2.54) + c("weight") * (massKg / 0.45359237) + c("midparent") * ((p.motherCm + p.fatherCm) / 2 / 2.54);
+  return inch * 2.54;
+}
+
+/** Maturity band from % of predicted adult height (pre < 88, circa-PHV 88–96, post > 96). */
+export const pahStage = (pct: number): Stage => (pct < 88 ? "pre" : pct <= 96 ? "circa" : "post");
+
 export interface GrowthSummary {
   applies: boolean;           // athlete is in the growth-check age range
   age: number | null;
@@ -67,11 +94,13 @@ export interface GrowthSummary {
   stage: Stage | null;
   due: boolean;               // no check in the last 3 months
   nextDue: string | null;
+  /** Khamis-Roche predicted adult height and % reached (needs parents' heights + mass, ages 4–17.5). */
+  pah: { cm: number; pct: number; stage: Stage; selfReported: boolean } | null;
   flags: string[];            // short warnings for staff
   guidance: string[];         // what to change in training
 }
 
-export function summariseGrowth(dob: string | null, sex: Sex | null, rows: GrowthRow[], today: string): GrowthSummary {
+export function summariseGrowth(dob: string | null, sex: Sex | null, rows: GrowthRow[], today: string, parents?: ParentHeights | null): GrowthSummary {
   const sorted = [...rows].sort((a, b) => a.measured_on.localeCompare(b.measured_on));
   const latest = sorted[sorted.length - 1] ?? null;
   const applies = inGrowthRange(dob, today);
@@ -81,7 +110,12 @@ export function summariseGrowth(dob: string | null, sex: Sex | null, rows: Growt
   const ageAtCheck = latest && dob ? decimalAge(dob, latest.measured_on) : null;
   const offset = latest && ageAtCheck !== null && sex === "male" && ageAtCheck >= OFFSET_AGE_FROM && ageAtCheck < OFFSET_AGE_TO + 1
     ? maturityOffset(sex, ageAtCheck, latest.height_cm, latest.sitting_height_cm) : null;
-  const stage = offset === null ? null : stageOf(offset);
+  const predicted = latest && ageAtCheck !== null && sex && latest.mass_kg && parents ? khamisRoche(sex, ageAtCheck, latest.height_cm, latest.mass_kg, parents) : null;
+  const pah = predicted && predicted > latest!.height_cm * 0.6
+    ? { cm: predicted, pct: Math.min(100, (latest!.height_cm / predicted) * 100), stage: pahStage((latest!.height_cm / predicted) * 100), selfReported: parents?.source !== "both_measured" }
+    : null;
+  // %PAH works for girls and boys over a wider age range, so it leads; Moore's offset is the fallback for boys 13–15.
+  const stage = pah ? pah.stage : offset === null ? null : stageOf(offset);
   const nextDue = latest ? new Date(Date.parse(`${latest.measured_on}T00:00:00Z`) + CHECK_EVERY_DAYS * DAY).toISOString().slice(0, 10) : null;
   const due = applies && (!latest || (nextDue !== null && nextDue <= today));
 
@@ -104,7 +138,10 @@ export function summariseGrowth(dob: string | null, sex: Sex | null, rows: Growt
   if (applies && sorted.length >= 1 && !rate) flags.push("Growth rate needs a second check at least 12 weeks after the first.");
   if (rate && Math.abs(rate.cm) < HEIGHT_NOISE_CM) flags.push(`Height changed ${rate.cm.toFixed(1)} cm between checks, within measurement error (${HEIGHT_NOISE_CM} cm): treat the rate as rough.`);
   if (applies && age !== null && age >= 16 && rate && rate.cmPerYear < 1) flags.push("Growth has nearly stopped (under 1 cm/yr): checks can ease off.");
-  return { applies, age, latest, rate, fast, offset, stage, due, nextDue, flags, guidance };
+  if (pah && fast && pah.stage === "post")
+    flags.push(`Predicted-height stage (${pah.pct.toFixed(0)}%, after the spurt) disagrees with the measured growth rate (${rate!.cmPerYear.toFixed(1)} cm/yr). Trust the growth rate, re-check the measurements and the parents' heights.`);
+  if (applies && latest && !parents) flags.push("No parents' heights on file: maturity can't be estimated from predicted adult height (ask on the onboarding form).");
+  return { applies, age, latest, rate, fast, offset, stage, due, nextDue, pah, flags, guidance };
 }
 
 /** One paragraph for Claude prompts (programs, reports). Empty when growth doesn't apply and nothing is recorded. */
@@ -115,7 +152,8 @@ export function growthBrief(g: GrowthSummary): string {
   else {
     parts.push(`latest height ${g.latest.height_cm} cm${g.latest.sitting_height_cm ? `, sitting height ${g.latest.sitting_height_cm} cm` : ""}${g.latest.mass_kg ? `, mass ${g.latest.mass_kg} kg` : ""} on ${g.latest.measured_on}.`);
     parts.push(g.rate ? `Growth rate ${g.rate.cmPerYear.toFixed(1)} cm/yr (${g.rate.from} to ${g.rate.to})${g.fast ? `: ABOVE the ${FAST_GROWTH_CM_YR} cm/yr flag, so this athlete is in a growth spurt` : ""}.` : "Growth rate not known yet (needs two checks at least 12 weeks apart).");
-    if (g.stage) parts.push(`Estimated maturity: ${STAGE_LABEL[g.stage]}, offset ${g.offset!.toFixed(1)} years from peak height velocity (Moore 2015; a rough estimate, used only for boys 13–15; the growth rate is the main guide).`);
+    if (g.pah) parts.push(`Maturity: ${g.pah.pct.toFixed(1)}% of predicted adult height (${g.pah.cm.toFixed(0)} cm, Khamis-Roche; error about ±5 cm, so treat the stage as approximate${g.pah.selfReported ? "; parents' heights self-reported or guessed, so less precise" : ""}): ${STAGE_LABEL[g.pah.stage]}. Biological age may differ from the calendar age of ${g.age?.toFixed(1) ?? "unknown"}: dose by maturity and growth rate, not birthday.`);
+    else if (g.stage) parts.push(`Estimated maturity: ${STAGE_LABEL[g.stage]}, offset ${g.offset!.toFixed(1)} years from peak height velocity (Moore 2015; a rough estimate, used only for boys 13–15; the growth rate is the main guide).`);
   }
   if (g.guidance.length) parts.push(`Apply: ${g.guidance.join(" ")}`);
   return parts.join(" ");

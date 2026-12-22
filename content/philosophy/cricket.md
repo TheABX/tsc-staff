@@ -1,13 +1,7 @@
 
 Evidence grades: **A** = consensus statement, meta-analysis or systematic review. **B** = RCT or large prospective cohort. **C** = narrative review, cross-sectional study, small uncontrolled trial or governing-body guideline.
 
-**Scope note.** These hockey topics were not covered in this round of research:
-- Hockey Australia junior formats
-- hockey-specific strength and power training trials
-- hamstring and ACL prevention trials in hockey
-- female-specific hockey injury data beyond the systematic reviews
-
-Where the hockey sections below cover these topics, the guidance is extrapolated from general team-sport practice and is labelled that way.
+**Confidence labels:** strong, moderate, emerging, contested; *(practice)* = coaching judgement.
 
 **How to read the example programmes.** They are practitioner examples built from the principles. No trial has tested them as written. Each assumes an in-season week with one or two matches.
 
@@ -37,6 +31,7 @@ Where the hockey sections below cover these topics, the guidance is extrapolated
 - **Each delivery is a high-force event.**
   - Faster run-ups, a braced front knee and sharp deceleration of the body's centre of mass at front-foot contact all go with higher ball speed ([Bhandurge 2024](/philosophy/sources#bhandurge-2024-technique-sr)).
   - Peak front-foot braking force explained about 23% of ball-speed variance in one sample ([Callaghan 2021a](/philosophy/sources#callaghan-2021-ffc-kinetics)).
+- Confidence: moderate for the run-up and front-knee technique links (systematic review); emerging for the GPS figures and braking-force share (single-team or small cross-sectional studies).
 
 ## General philosophy (cricket)
 | # | Principle | Sources | Confidence |
@@ -61,6 +56,8 @@ Where the hockey sections below cover these topics, the guidance is extrapolated
 | 6 | Repeated-sprint ability (batters, fielders) | Running between wickets and fielding | RSA, 505 (turning at the crease) | A 3-run test with turns (e.g. a "run-a-three" timed test) |
 | 7 | Upper-body and rotational power, shoulder (fielders' throwing) | Throwing and bowling arm | Grip | **Missing:** shoulder IR/ER strength (handheld dynamometer), rotational and overhead medicine-ball throws, radar ball speed |
 
+- Confidence: moderate for ranking bowling tissue tolerance first (injury cohorts and reviews); emerging for the sprint and strength links to ball speed (small cross-sectional studies); practice for the test mapping and gaps.
+
 ## Age/stage table (cricket)
 CA match limits are given as max overs per spell / max overs per day. CA's age bands overlap at their edges (13–15, 15–17), so apply the band for the player's competition age group.
 
@@ -72,6 +69,8 @@ CA match limits are given as max overs per spell / max overs per day. CA's age b
 | 18–23 | Maximal strength and power, chronic workload building, speed | 2–3 (in-season 2) | Strength maintenance in-season, spike avoidance, sprint and run-up speed | 17–19: 6/18 in matches, ≤4 bowling days/week, ≤2 consecutive. 8-week pre-season build. Ages 18–22 still have the highest adult LSF incidence (4.9/100/yr). A peak 7-day load of ≥234 deliveries carried OR 11 in professionals (no CA limit after 19). |
 | Open/Senior | Maintain strength and power, manage multi-format load | 2 | Steady chronic bowling load, tendon load management, side-strain prevention (trunk rotation strength, untested) | >20 match overs in the prior week carried RR 1.9 for bowling injury. Format switching (multi-day to T20) causes spikes. |
 | Masters 35+ | Strength and muscle preservation, tendon and joint health, sprint exposure | 2 | Calf and hamstring strength (soft-tissue strains), power maintenance, recovery | Muscle strains when sprinting is irregular. Joint injuries track cumulative workload. Evidence is extrapolated, as no masters cricket data were found. |
+
+- Confidence: strong for the high-LSF-risk age window (systematic review, cohorts); moderate for the bowling-load risks (cohorts); CA limits are expert consensus; practice for the training emphasis and S&C sessions per band; masters extrapolated.
 
 ## Example in-season week per band (cricket)
 Each example assumes a Saturday match. Bowling is counted in the bowling days.
@@ -158,15 +157,22 @@ Each example assumes a Saturday match. Bowling is counted in the bowling days.
   - Low-amplitude pogo 2 × 15
   - Build-up strides to 80–90% 4 × 30 m (regular exposure prevents strains)
 
+- Confidence: practice for the session layouts, doses and exercise choices; moderate for keeping bowling inside the CA caps and avoiding weekly spikes (cohorts; exact ratio thresholds contested).
+
 ## Key focus areas and common challenges (cricket)
 - **Workload logging.** Record balls bowled in training and matches, including nets. Junior club bowlers often exceed limits across school, club and rep cricket at the same time.
+  - Confidence: moderate for logging balls bowled (systematic review); practice for the over-limit observation.
 - **Spikes around transitions** (pre-season to season, format changes, carnival weeks) matter more than absolute volume.
+  - Confidence: moderate for avoiding spikes (cohorts); practice for transitions mattering more than volume.
 - **Back pain in a young fast bowler needs medical review.** Lumbar bone stress can be painless. MRI bone-marrow oedema carried a very high relative risk [[Farhart 2023](/philosophy/sources#farhart-2023-sr), [CA 2026](/philosophy/sources#ca-junior-bowling-2026)].
+  - Confidence: strong that young fast bowlers are at high LSF risk; moderate for the MRI oedema signal (studies mostly at high risk of bias).
 - **Side strain.** It is common in elite surveillance ([Orchard 2002](/philosophy/sources#orchard-2002-firstclass)), but no prevention trial was found. Trunk rotation and lateral-flexion strength work is a reasonable, untested measure.
+  - Confidence: moderate that side strain is common (cohort surveillance); practice for trunk strength work.
 - **Female cricketers.** Data are sparse.
   - Self-reported data show distal lower-limb and spine injuries are common ([Perera 2017](/philosophy/sources#perera-2017-female-cricket)).
   - Seamers do much more high-speed running than other players ([Harland 2023](/philosophy/sources#harland-2023-women-demands)).
   - CA's junior limits apply to girls too.
+  - Confidence: emerging (sparse cross-sectional data).
 
 ## Where the cricket evidence is weak or contested
 - **ACWR thresholds** come from small elite cohorts ([Hulin 2014](/philosophy/sources#hulin-2014-acwr)) and are statistically contested. Constable's review found workload–injury links were measured in only 13–14 of 48 studies.

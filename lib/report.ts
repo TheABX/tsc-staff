@@ -2,6 +2,7 @@
 import Anthropic from "@anthropic-ai/sdk";
 import { logClaude } from "@/lib/costs";
 import type { AthleteData } from "./parse";
+import { context, sportPage } from "./program";
 import { ASYM_ADDRESS, ASYM_METRICS, ASYM_OK, ASYM_REPEAT, ASYM_UNSCORED, REAL_CHANGE, TESTS, asymBenchmark, benchmarkFor, type Benchmark, type SportDef } from "./sports";
 
 export type Status = "strength" | "ok" | "monitor" | "address" | "baseline";
@@ -189,7 +190,8 @@ export async function claudeInterpretation(
     text: [
       `You are writing the interpretation for an athlete testing report from ${"Tasmanian Sports Performance"}, a strength and conditioning testing service.`,
       `Sport: ${sport.name}. Athlete: ${a.name}. Sex: ${a.profile?.sex ?? "unknown"}. Age: ${a.profile?.age ?? "unknown"}. Body mass: ${a.massKg ?? "unknown"} kg. Test date: ${a.date ?? "unknown"}.`,
-      `Coaching model: three layers, 1 movement, 2 strength & power, 3 sport skill & speed.`,
+      `Coaching model: three layers, 1 movement, 2 strength & power, 3 sport skill & speed. TSP's philosophy is in the system prompt: interpret results and make recommendations that agree with it (its doses, its age and maturity guidance, its confidence labels). Don't present practice-level or emerging guidance as proven.`,
+      a.screening ? `Onboarding / screening answers (${a.screening.date}):\n${a.screening.lines.join("\n")}${a.screening.flags.length ? `\nFlags: ${a.screening.flags.map((f) => `[${f.level}] ${f.label}`).join("; ")}` : ""}\nTake these into account (training age, injuries, other sports). For a "stop" flag, recommend clearance before harder training in that area. Don't repeat private health details in the report.` : "",
       `Tests in this sport's battery: ${JSON.stringify(tests)}`,
       `Scored results (status already worked out against benchmarks, asymmetry positive = left side higher): ${JSON.stringify(rows)}`,
       `Other raw metrics: ${JSON.stringify(a.metrics)}`,
@@ -225,6 +227,7 @@ export async function claudeInterpretation(
       betas: ["server-side-fallback-2026-07-01"],
       fallbacks: "default",
       output_config: { effort: "low", format: { type: "json_schema", schema } },
+      system: [{ type: "text", text: context(sportPage(sport.name) ?? sportPage(sport.slug)), cache_control: { type: "ephemeral" } }],
       messages: [{ role: "user", content }],
     } as any);
     const msg: any = await stream.finalMessage();

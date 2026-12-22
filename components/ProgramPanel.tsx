@@ -7,7 +7,7 @@ type Opt = readonly (readonly [string, string])[];
 interface Props {
   athleteId: string;
   reports: { path: string; label: string }[];
-  programs: { id: string; pdf: string; title: string; phase: string; created: string; writtenBy: string }[];
+  programs: { id: string; pdf: string; title: string; phase: string; created: string; writtenBy: string; review: { needed: boolean; reasons: string[]; approvedAt?: string | null; approvedBy?: string | null } | null; reviewPoints: { item: string; reason: string }[] }[];
   phases: Opt;
   equipment: Opt;
   hasDob: boolean;
@@ -49,6 +49,14 @@ export function ProgramPanel({ athleteId, reports, programs, phases, equipment, 
     }
   }
 
+  async function approve(id: string) {
+    const by = prompt("Approved by (your name):", "");
+    if (by === null) return;
+    const res = await fetch("/api/programs", { method: "PATCH", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ athleteId, id, by }) });
+    if (!res.ok) alert("Couldn't approve it.");
+    router.refresh();
+  }
+
   async function remove(id: string) {
     if (!confirm("Delete this program PDF? This can't be undone.")) return;
     const res = await fetch(`/api/programs?athlete=${athleteId}&id=${id}`, { method: "DELETE" });
@@ -72,7 +80,19 @@ export function ProgramPanel({ athleteId, reports, programs, phases, equipment, 
               <li key={p.id}>
                 <a href={fileUrl(p.pdf)} target="_blank">🏋️ {p.title || phaseName(p.phase)}</a>
                 <span className="muted"> · {day(p.created)}{p.writtenBy === "rules" ? " · template" : ""}</span>
+                {p.review?.needed && !p.review.approvedAt ? <span className="badge bad" style={{ marginLeft: 6 }}>needs coach review</span> : null}
+                {p.review?.approvedAt ? <span className="badge good" style={{ marginLeft: 6 }}>approved{p.review.approvedBy ? ` by ${p.review.approvedBy}` : ""}</span> : null}
                 <button type="button" className="chip" style={{ marginLeft: 8 }} onClick={() => remove(p.id)}>Delete</button>
+                {p.review?.needed && !p.review.approvedAt ? (
+                  <details style={{ marginTop: 4 }}>
+                    <summary className="muted" style={{ cursor: "pointer" }}>What to check ({p.review.reasons.length + p.reviewPoints.length})</summary>
+                    <ul style={{ margin: "4px 0 6px 18px", fontSize: 13 }}>
+                      {p.review.reasons.map((x, i) => <li key={`r${i}`}><strong>{x}</strong></li>)}
+                      {p.reviewPoints.map((x, i) => <li key={`p${i}`}>{x.item} <span className="muted">– {x.reason}</span></li>)}
+                    </ul>
+                    <button type="button" className="btn" onClick={() => approve(p.id)}>Approve program (removes the draft banner)</button>
+                  </details>
+                ) : null}
               </li>
             ))}
           </ul>
@@ -99,7 +119,7 @@ export function ProgramPanel({ athleteId, reports, programs, phases, equipment, 
           {busy && <span className="muted"> Usually 1–3 minutes. Keep this page open.</span>}
         </div>
         {err && <p className="errmsg full">{err}</p>}
-        {made && <p className="okmsg full">Program ready: <a href={made.pdf} target="_blank">open the PDF</a>{made.writtenBy === "rules" ? " (written from the standard template; review it before sending)" : ". Check it before you send it to the athlete."}</p>}
+        {made && <p className="okmsg full">Program ready: <a href={made.pdf} target="_blank">open the PDF</a>{made.writtenBy === "rules" ? " (written from the standard template; review it before sending)" : ". Check it before you send it to the athlete."} If it says &quot;needs coach review&quot;, open &quot;What to check&quot; above and approve it once you&apos;re happy.</p>}
       </form>
     </div>
   );

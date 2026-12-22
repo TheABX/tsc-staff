@@ -1,0 +1,1767 @@
+{
+ "version": "tsp-onboarding-v1",
+ "generated": "2026-12-22",
+ "question_count": 64,
+ "conventions": {
+  "select_yes_dont_know_no": "Health readiness items use yes / dont_know / no; dont_know counts as yes for flags (as in the ESSA PSS).",
+  "show_if": "Optional extra key: the question is only shown when the condition holds. 'age' is computed from dob on the form date.",
+  "maps_to": "Optional extra key: the existing CRM/program field this answer fills.",
+  "evidence_grades": "A = systematic review/meta-analysis; B = cohort, case-control or validation study; C = consensus/position statement/guideline; D = tool, licence page, legal guidance or TSP's own philosophy."
+ },
+ "sections": [
+  {
+   "id": "about",
+   "title": "About the athlete",
+   "who": "all",
+   "questions": [
+    {
+     "id": "completed_by",
+     "label": "Who is filling in this form?",
+     "type": "select",
+     "options": [
+      "athlete",
+      "parent_or_guardian",
+      "together"
+     ],
+     "required": true,
+     "help": "If the athlete is under 18, a parent or guardian should fill it in or sit with them.",
+     "source_ids_or_refs": [
+      "practice"
+     ]
+    },
+    {
+     "id": "dob",
+     "label": "Date of birth",
+     "type": "date",
+     "required": true,
+     "help": "Used for age group, growth checks and benchmarks.",
+     "maps_to": "athletes.dob",
+     "source_ids_or_refs": [
+      "practice"
+     ]
+    },
+    {
+     "id": "sex",
+     "label": "Sex",
+     "type": "select",
+     "options": [
+      "female",
+      "male",
+      "prefer_not_to_say"
+     ],
+     "required": false,
+     "help": "Used only to pick the right growth and benchmark tables.",
+     "maps_to": "athletes.sex",
+     "source_ids_or_refs": [
+      "khamis1994-adult-height-prediction"
+     ]
+    },
+    {
+     "id": "main_sport",
+     "label": "Main sport",
+     "type": "select",
+     "options": [
+      "aussie_rules",
+      "soccer",
+      "netball",
+      "basketball",
+      "hockey",
+      "cricket",
+      "tennis",
+      "sprinting",
+      "middle_distance",
+      "hyrox",
+      "other"
+     ],
+     "required": true,
+     "source_ids_or_refs": [
+      "practice"
+     ]
+    },
+    {
+     "id": "level",
+     "label": "Highest level you play at now",
+     "type": "select",
+     "options": [
+      "school_or_club_junior",
+      "regional_or_rep",
+      "state",
+      "national",
+      "open_club",
+      "masters_or_recreational"
+     ],
+     "required": false,
+     "source_ids_or_refs": [
+      "practice"
+     ]
+    },
+    {
+     "id": "key_dates",
+     "label": "Key dates coming up: season start, big events or trials, exams or school camps",
+     "type": "text",
+     "required": false,
+     "help": "Lets us plan the right training phase and lighter weeks.",
+     "source_ids_or_refs": [
+      "tsp-development",
+      "practice"
+     ]
+    },
+    {
+     "id": "goals",
+     "label": "What do you most want from training? Pick up to 3.",
+     "type": "multiselect",
+     "options": [
+      "stronger",
+      "faster",
+      "jump_higher",
+      "fitter",
+      "fewer_injuries",
+      "come_back_from_injury",
+      "make_a_team",
+      "confidence_in_the_gym",
+      "other"
+     ],
+     "required": false,
+     "source_ids_or_refs": [
+      "practice"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "health",
+   "title": "Health check before exercise",
+   "who": "all",
+   "questions": [
+    {
+     "id": "health_heart",
+     "label": "Has a doctor ever said you have a heart problem (including a murmur that needs check-ups)?",
+     "type": "select",
+     "options": [
+      "yes",
+      "dont_know",
+      "no"
+     ],
+     "required": true,
+     "help": "Answer for the athlete. 'Don't know' is fine.",
+     "source_ids_or_refs": [
+      "essa2021-pss-parent",
+      "essa2019-apss",
+      "parq2025"
+     ]
+    },
+    {
+     "id": "health_family_heart",
+     "label": "Has a close relative died suddenly from a heart problem before age 50?",
+     "type": "select",
+     "options": [
+      "yes",
+      "dont_know",
+      "no"
+     ],
+     "required": true,
+     "help": "Parents, brothers, sisters, grandparents, aunts, uncles.",
+     "source_ids_or_refs": [
+      "essa2021-pss-parent",
+      "essa2019-apss"
+     ]
+    },
+    {
+     "id": "health_chest_pain",
+     "label": "Do you ever get chest pain, or feel unusually short of breath, when exercising?",
+     "type": "select",
+     "options": [
+      "yes",
+      "dont_know",
+      "no"
+     ],
+     "required": true,
+     "source_ids_or_refs": [
+      "essa2021-pss-parent",
+      "essa2019-apss",
+      "parq2025"
+     ]
+    },
+    {
+     "id": "health_faint",
+     "label": "Have you ever fainted, blacked out or felt very dizzy during or straight after exercise?",
+     "type": "select",
+     "options": [
+      "yes",
+      "dont_know",
+      "no"
+     ],
+     "required": true,
+     "help": "Not counting the light-headed feeling after an all-out effort that passes in a few seconds.",
+     "source_ids_or_refs": [
+      "essa2021-pss-parent",
+      "essa2019-apss",
+      "parq2025"
+     ]
+    },
+    {
+     "id": "health_seizures",
+     "label": "Do you have epilepsy or seizures that are not fully controlled?",
+     "type": "select",
+     "options": [
+      "yes",
+      "dont_know",
+      "no"
+     ],
+     "required": true,
+     "source_ids_or_refs": [
+      "essa2021-pss-parent",
+      "essa2019-apss"
+     ]
+    },
+    {
+     "id": "health_asthma",
+     "label": "Have you had an asthma attack that needed urgent medical help in the last 12 months?",
+     "type": "select",
+     "options": [
+      "yes",
+      "dont_know",
+      "no"
+     ],
+     "required": true,
+     "source_ids_or_refs": [
+      "essa2021-pss-parent",
+      "essa2019-apss"
+     ]
+    },
+    {
+     "id": "health_diabetes",
+     "label": "Do you have diabetes?",
+     "type": "select",
+     "options": [
+      "yes",
+      "dont_know",
+      "no"
+     ],
+     "required": true,
+     "source_ids_or_refs": [
+      "essa2021-pss-parent",
+      "essa2019-apss"
+     ]
+    },
+    {
+     "id": "health_anaphylaxis",
+     "label": "Have you ever had a severe allergic reaction (anaphylaxis) or been prescribed an EpiPen?",
+     "type": "select",
+     "options": [
+      "yes",
+      "dont_know",
+      "no"
+     ],
+     "required": true,
+     "source_ids_or_refs": [
+      "essa2021-pss-parent",
+      "essa2019-apss"
+     ]
+    },
+    {
+     "id": "surgery_or_hospital",
+     "label": "Any operation or hospital stay in the last 12 months, or ever an operation on a bone, joint or muscle? What and when.",
+     "type": "text",
+     "required": false,
+     "help": "Leave blank if none.",
+     "source_ids_or_refs": [
+      "essa2021-pss-parent",
+      "essa2019-apss",
+      "parq2025"
+     ]
+    },
+    {
+     "id": "health_medications",
+     "label": "Any regular medicines or supplements? List them.",
+     "type": "text",
+     "required": false,
+     "help": "Include puffers, ADHD medicine, the pill, protein or creatine.",
+     "source_ids_or_refs": [
+      "essa2021-pss-parent",
+      "essa2019-apss"
+     ]
+    },
+    {
+     "id": "health_doctor_limit",
+     "label": "Has a doctor or physio told you to avoid or limit any kind of exercise right now?",
+     "type": "select",
+     "options": [
+      "yes",
+      "dont_know",
+      "no"
+     ],
+     "required": true,
+     "source_ids_or_refs": [
+      "parq2025"
+     ]
+    },
+    {
+     "id": "health_other",
+     "label": "Anything else about your health we should know before you train?",
+     "type": "text",
+     "required": false,
+     "source_ids_or_refs": [
+      "essa2021-pss-parent",
+      "essa2019-apss",
+      "essa2019-apss"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "injury",
+   "title": "Pain and injuries",
+   "who": "all",
+   "questions": [
+    {
+     "id": "pain_now",
+     "label": "Do you have any pain or niggles at the moment?",
+     "type": "yesno",
+     "required": true,
+     "source_ids_or_refs": [
+      "parq2025",
+      "essa2021-pss-parent"
+     ]
+    },
+    {
+     "id": "pain_areas",
+     "label": "Where is the pain? Tick all that apply and say left or right.",
+     "type": "multiselect",
+     "options": [
+      "neck",
+      "shoulder",
+      "elbow",
+      "wrist_hand",
+      "upper_back",
+      "lower_back",
+      "hip_groin",
+      "thigh_front",
+      "thigh_back",
+      "knee_front",
+      "knee_other",
+      "shin",
+      "calf_achilles",
+      "heel",
+      "ankle",
+      "foot",
+      "other"
+     ],
+     "required": false,
+     "show_if": "pain_now = yes",
+     "source_ids_or_refs": [
+      "practice"
+     ]
+    },
+    {
+     "id": "pain_score",
+     "label": "How bad is the pain during or after sport this week? (0 = none, 10 = worst ever)",
+     "type": "scale0_10",
+     "required": false,
+     "show_if": "pain_now = yes",
+     "source_ids_or_refs": [
+      "practice"
+     ]
+    },
+    {
+     "id": "pain_changes_movement",
+     "label": "Does the pain make you limp, change how you run or jump, or stop you finishing training?",
+     "type": "yesno",
+     "required": false,
+     "show_if": "pain_now = yes",
+     "source_ids_or_refs": [
+      "tsp-load-3.2"
+     ]
+    },
+    {
+     "id": "injuries_12m",
+     "label": "Injuries in the last 12 months that made you miss training or games",
+     "type": "list",
+     "required": false,
+     "help": "One row each: body part, left/right, what it was (if known), month, how long you missed (days/weeks), who treated it, and whether you are fully back. Include ACL details here.",
+     "source_ids_or_refs": [
+      "friden2023-previous-injury",
+      "practice"
+     ]
+    },
+    {
+     "id": "acl_history",
+     "label": "Have you ever torn an ACL (knee ligament)?",
+     "type": "select",
+     "options": [
+      "no",
+      "yes_left",
+      "yes_right",
+      "yes_both"
+     ],
+     "required": false,
+     "source_ids_or_refs": [
+      "wiggins2016-second-acl"
+     ]
+    },
+    {
+     "id": "concussion_status",
+     "label": "Any concussion (diagnosed or suspected) in the last 3 months?",
+     "type": "select",
+     "options": [
+      "no",
+      "yes_over_21_days_ago_and_back_playing",
+      "yes_within_21_days_or_still_in_return_steps",
+      "yes_still_has_symptoms"
+     ],
+     "required": true,
+     "help": "Australian youth guidelines: at least 14 days without symptoms before contact training and at least 21 days before games.",
+     "source_ids_or_refs": [
+      "ais2024-concussion-guidelines",
+      "patricios2023-cisg-amsterdam",
+      "essa2021-pss-parent"
+     ]
+    },
+    {
+     "id": "growth_pain",
+     "label": "Pain just below the kneecap, or at the back of the heel, that gets worse with running or jumping?",
+     "type": "select",
+     "options": [
+      "never",
+      "in_the_past",
+      "now"
+     ],
+     "required": false,
+     "help": "Common in growing kids (Osgood-Schlatter, Sever's).",
+     "source_ids_or_refs": [
+      "monasterio2024-growth-maturity-injury",
+      "williams2026-apophyseal-cochrane",
+      "tsp-development"
+     ]
+    },
+    {
+     "id": "bone_stress",
+     "label": "Has a doctor ever diagnosed a stress fracture or bone stress injury? Where and when?",
+     "type": "text",
+     "required": false,
+     "help": "e.g. 'shin, March 2025'. Leave blank if never.",
+     "source_ids_or_refs": [
+      "stellingwerff2023-reds-cat2",
+      "mountjoy2023-ioc-reds"
+     ]
+    },
+    {
+     "id": "back_pain_extension",
+     "label": "Do you get low back pain when you arch backwards, bowl, serve or lift?",
+     "type": "select",
+     "options": [
+      "never",
+      "sometimes",
+      "often"
+     ],
+     "required": false,
+     "source_ids_or_refs": [
+      "tsp-development",
+      "faigenbaum2009-nsca-youth-rt"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "training",
+   "title": "Sport and training",
+   "who": "all",
+   "questions": [
+    {
+     "id": "organised_hours_week",
+     "label": "In a normal week right now, how many hours of organised sport do you do in total? (All training and games, all teams, not school PE)",
+     "type": "number",
+     "required": true,
+     "source_ids_or_refs": [
+      "jayanthi2015-specialised-training",
+      "jayanthi2020-specialisation-longitudinal"
+     ]
+    },
+    {
+     "id": "free_play_hours_week",
+     "label": "And how many hours of free play (kick-to-kick, backyard games, riding, skating) per week?",
+     "type": "number",
+     "required": false,
+     "source_ids_or_refs": [
+      "jayanthi2015-specialised-training"
+     ]
+    },
+    {
+     "id": "spec_main_sport",
+     "label": "Can you pick one sport that is much more important to you than the others?",
+     "type": "yesno",
+     "required": false,
+     "help": "Part of a 3-question specialisation scale.",
+     "source_ids_or_refs": [
+      "jayanthi2015-specialised-training"
+     ]
+    },
+    {
+     "id": "spec_quit_other",
+     "label": "Have you quit another sport to focus on your main sport?",
+     "type": "yesno",
+     "required": false,
+     "source_ids_or_refs": [
+      "jayanthi2015-specialised-training"
+     ]
+    },
+    {
+     "id": "main_sport_months",
+     "label": "How many months a year do you train or play your main sport?",
+     "type": "number",
+     "required": false,
+     "source_ids_or_refs": [
+      "jayanthi2015-specialised-training",
+      "asmc2019-ais-specialisation"
+     ]
+    },
+    {
+     "id": "rt_experience",
+     "label": "How long have you done regular, coached strength (gym) training?",
+     "type": "select",
+     "options": [
+      "never",
+      "under_6_months",
+      "6_to_12_months",
+      "1_to_2_years",
+      "2_to_4_years",
+      "over_4_years"
+     ],
+     "required": true,
+     "source_ids_or_refs": [
+      "faigenbaum2009-nsca-youth-rt",
+      "lloyd2014-intl-consensus"
+     ]
+    },
+    {
+     "id": "sessions_available",
+     "label": "How many TSP gym sessions can you do each week?",
+     "type": "number",
+     "required": true,
+     "maps_to": "program.sessions",
+     "source_ids_or_refs": [
+      "practice"
+     ]
+    },
+    {
+     "id": "equipment",
+     "label": "Where will you do most sessions?",
+     "type": "select",
+     "options": [
+      "gym",
+      "club",
+      "minimal"
+     ],
+     "required": true,
+     "maps_to": "program.equipment",
+     "source_ids_or_refs": [
+      "practice"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sides",
+   "title": "Left and right",
+   "who": "all",
+   "questions": [
+    {
+     "id": "dominant_arm",
+     "label": "Which arm do you throw, hit or bowl with?",
+     "type": "select",
+     "options": [
+      "left",
+      "right",
+      "both"
+     ],
+     "required": false,
+     "maps_to": "athletes.dominant_arm",
+     "source_ids_or_refs": [
+      "practice"
+     ]
+    },
+    {
+     "id": "kicking_leg",
+     "label": "Which leg do you kick with?",
+     "type": "select",
+     "options": [
+      "left",
+      "right",
+      "both"
+     ],
+     "required": false,
+     "maps_to": "athletes.kicking_leg",
+     "source_ids_or_refs": [
+      "practice"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "growth",
+   "title": "Growth",
+   "who": "under18",
+   "questions": [
+    {
+     "id": "mother_height_cm",
+     "label": "Biological mother's height (cm)",
+     "type": "number",
+     "required": false,
+     "help": "Used to estimate adult height. Leave blank if unknown.",
+     "source_ids_or_refs": [
+      "khamis1994-adult-height-prediction"
+     ]
+    },
+    {
+     "id": "father_height_cm",
+     "label": "Biological father's height (cm)",
+     "type": "number",
+     "required": false,
+     "source_ids_or_refs": [
+      "khamis1994-adult-height-prediction"
+     ]
+    },
+    {
+     "id": "parent_heights_source",
+     "label": "How do you know these heights?",
+     "type": "select",
+     "options": [
+      "both_measured",
+      "one_or_both_self_reported",
+      "one_or_both_guessed"
+     ],
+     "required": false,
+     "show_if": "mother_height_cm or father_height_cm given",
+     "source_ids_or_refs": [
+      "khamis1994-adult-height-prediction"
+     ]
+    },
+    {
+     "id": "growth_noticed",
+     "label": "In the last 6 months, have you noticed a growth spurt (new shoe or clothes sizes, clumsier than usual)?",
+     "type": "select",
+     "options": [
+      "no",
+      "a_little",
+      "a_lot",
+      "not_sure"
+     ],
+     "required": false,
+     "source_ids_or_refs": [
+      "monasterio2024-growth-maturity-injury",
+      "tsp-development"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "female",
+   "title": "Periods (optional)",
+   "who": "female",
+   "questions": [
+    {
+     "id": "female_consent",
+     "label": "These questions help us spot when training or eating needs a check by a doctor. They are optional. Would you like to answer them?",
+     "type": "select",
+     "options": [
+      "yes",
+      "skip"
+     ],
+     "required": true,
+     "help": "Only staff who write your program see the answers. Under 18: talk it through with a parent if you like.",
+     "source_ids_or_refs": [
+      "mountjoy2023-ioc-reds",
+      "desouza2014-triad-consensus"
+     ]
+    },
+    {
+     "id": "periods_started",
+     "label": "Have your periods started?",
+     "type": "select",
+     "options": [
+      "yes",
+      "not_yet",
+      "prefer_not_to_say"
+     ],
+     "required": false,
+     "show_if": "female_consent = yes",
+     "source_ids_or_refs": [
+      "stellingwerff2023-reds-cat2"
+     ]
+    },
+    {
+     "id": "menarche_age",
+     "label": "How old were you when they started?",
+     "type": "number",
+     "required": false,
+     "help": "Best guess is fine.",
+     "show_if": "periods_started = yes",
+     "source_ids_or_refs": [
+      "desouza2014-triad-consensus"
+     ]
+    },
+    {
+     "id": "periods_12m",
+     "label": "About how many periods have you had in the last 12 months?",
+     "type": "select",
+     "options": [
+      "10_or_more",
+      "6_to_9",
+      "3_to_5",
+      "0_to_2",
+      "not_sure"
+     ],
+     "required": false,
+     "show_if": "periods_started = yes",
+     "source_ids_or_refs": [
+      "desouza2014-triad-consensus",
+      "stellingwerff2023-reds-cat2"
+     ]
+    },
+    {
+     "id": "periods_missed_3",
+     "label": "Have you gone 3 months or more without a period (not because of the pill, implant or pregnancy)?",
+     "type": "yesno",
+     "required": false,
+     "show_if": "periods_started = yes",
+     "source_ids_or_refs": [
+      "stellingwerff2023-reds-cat2"
+     ]
+    },
+    {
+     "id": "hormonal_contraception",
+     "label": "Do you use the pill, an implant, injection or hormonal IUD?",
+     "type": "select",
+     "options": [
+      "no",
+      "yes",
+      "prefer_not_to_say"
+     ],
+     "required": false,
+     "help": "These change periods, so we read the other answers differently.",
+     "show_if": "periods_started = yes",
+     "source_ids_or_refs": [
+      "stellingwerff2023-reds-cat2"
+     ]
+    },
+    {
+     "id": "period_symptoms_training",
+     "label": "Do period symptoms (cramps, fatigue, heavy bleeding) affect your training?",
+     "type": "select",
+     "options": [
+      "never",
+      "sometimes",
+      "often"
+     ],
+     "required": false,
+     "help": "We adjust around symptoms, not the calendar.",
+     "show_if": "periods_started = yes",
+     "source_ids_or_refs": [
+      "tsp-general-8.1"
+     ]
+    },
+    {
+     "id": "pregnant",
+     "label": "Are you pregnant or have you given birth in the last 12 months?",
+     "type": "yesno",
+     "required": false,
+     "help": "Adults only.",
+     "show_if": "age >= 18",
+     "source_ids_or_refs": [
+      "essa2021-pregnancy-screening"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "energy",
+   "title": "Food and energy",
+   "who": "all",
+   "questions": [
+    {
+     "id": "meals_skipped",
+     "label": "How often do you skip meals or go into training without eating?",
+     "type": "select",
+     "options": [
+      "never",
+      "sometimes",
+      "often"
+     ],
+     "required": false,
+     "source_ids_or_refs": [
+      "mountjoy2023-ioc-reds"
+     ]
+    },
+    {
+     "id": "weight_goal",
+     "label": "Are you trying to lose weight or change your body shape?",
+     "type": "select",
+     "options": [
+      "no",
+      "yes_lose",
+      "yes_gain",
+      "prefer_not_to_say"
+     ],
+     "required": false,
+     "source_ids_or_refs": [
+      "desouza2014-triad-consensus",
+      "martinsen2014-bedaq"
+     ]
+    },
+    {
+     "id": "body_worry",
+     "label": "How often do worries about weight or body shape affect what you eat or how you train?",
+     "type": "select",
+     "options": [
+      "never",
+      "sometimes",
+      "often",
+      "prefer_not_to_say"
+     ],
+     "required": false,
+     "source_ids_or_refs": [
+      "martinsen2014-bedaq",
+      "stellingwerff2023-reds-cat2"
+     ]
+    },
+    {
+     "id": "eating_disorder_history",
+     "label": "Has a doctor or psychologist ever talked with you about an eating disorder?",
+     "type": "select",
+     "options": [
+      "no",
+      "yes",
+      "prefer_not_to_say"
+     ],
+     "required": false,
+     "source_ids_or_refs": [
+      "desouza2014-triad-consensus",
+      "stellingwerff2023-reds-cat2"
+     ]
+    },
+    {
+     "id": "low_energy_signs",
+     "label": "Do any of these happen to you often? Tick any.",
+     "type": "multiselect",
+     "options": [
+      "tired_all_the_time",
+      "sick_a_lot",
+      "dizzy_when_standing",
+      "feel_cold",
+      "weight_dropped_without_trying",
+      "slow_recovery",
+      "none"
+     ],
+     "required": false,
+     "source_ids_or_refs": [
+      "stellingwerff2023-reds-cat2",
+      "mountjoy2023-ioc-reds"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wellbeing",
+   "title": "Sleep and how you're going",
+   "who": "all",
+   "questions": [
+    {
+     "id": "sleep_hours",
+     "label": "On school or work nights, about how many hours do you sleep?",
+     "type": "number",
+     "required": false,
+     "help": "Ages 5–13 need 9–11 h, 14–17 need 8–10 h.",
+     "source_ids_or_refs": [
+      "essa2021-pss-parent",
+      "bergeron2015-ioc-youth",
+      "walsh2021-sleep-consensus"
+     ]
+    },
+    {
+     "id": "sleep_trouble",
+     "label": "How often do you have trouble getting to sleep or staying asleep?",
+     "type": "select",
+     "options": [
+      "rarely",
+      "1_to_2_nights_a_week",
+      "3_or_more_nights_a_week"
+     ],
+     "required": false,
+     "source_ids_or_refs": [
+      "walsh2021-sleep-consensus"
+     ]
+    },
+    {
+     "id": "enjoyment",
+     "label": "How much are you enjoying your sport at the moment? (0 = not at all, 10 = love it)",
+     "type": "scale0_10",
+     "required": false,
+     "source_ids_or_refs": [
+      "tsp-development",
+      "brenner2016-aap-specialisation"
+     ]
+    },
+    {
+     "id": "feeling_lately",
+     "label": "Overall, how have you been feeling lately, including school, work and home? (0 = really bad, 10 = great)",
+     "type": "scale0_10",
+     "required": false,
+     "help": "You don't have to explain.",
+     "source_ids_or_refs": [
+      "tsp-load-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "consent",
+   "title": "Consent",
+   "who": "all",
+   "questions": [
+    {
+     "id": "consent_collect",
+     "label": "I agree to TSP storing these answers to plan training and keep me safe, as set out in the privacy notice.",
+     "type": "yesno",
+     "required": true,
+     "help": "Health information is kept private and only seen by staff who need it.",
+     "source_ids_or_refs": [
+      "oaic-app-health-info"
+     ]
+    },
+    {
+     "id": "consent_share_clinician",
+     "label": "TSP may contact my/my child's physio or doctor about these answers if needed.",
+     "type": "yesno",
+     "required": false,
+     "source_ids_or_refs": [
+      "oaic-app-health-info"
+     ]
+    },
+    {
+     "id": "guardian_name",
+     "label": "Parent or guardian name (if the athlete is under 18)",
+     "type": "text",
+     "required": false,
+     "help": "Required when the athlete is under 18.",
+     "show_if": "age < 18",
+     "source_ids_or_refs": [
+      "oaic-app-health-info",
+      "parq2025",
+      "essa2021-pss-parent"
+     ]
+    },
+    {
+     "id": "athlete_agrees",
+     "label": "Athlete: I have read (or been told) what these answers are for and I'm happy to share them.",
+     "type": "yesno",
+     "required": false,
+     "show_if": "age < 18",
+     "source_ids_or_refs": [
+      "oaic-app-health-info"
+     ]
+    }
+   ]
+  }
+ ],
+ "flags": [
+  {
+   "id": "medical_symptoms",
+   "when": "any of health_heart, health_family_heart, health_chest_pain, health_faint, health_seizures, health_doctor_limit = yes OR dont_know",
+   "level": "stop",
+   "meaning": "Possible heart or neurological risk, or a doctor's limit on exercise. ESSA/AUSactive tools say discuss before any exercise; PAR-Q+ says seek further advice.",
+   "program_effect": "Do not generate a program or run max-effort testing. Staff call the family; written clearance from a doctor before starting. Record clearance date in the CRM.",
+   "evidence": "practice",
+   "refs": [
+    "essa2021-pss-parent",
+    "essa2019-apss",
+    "parq2025"
+   ]
+  },
+  {
+   "id": "medical_plan_needed",
+   "when": "any of health_asthma, health_diabetes, health_anaphylaxis = yes OR dont_know",
+   "level": "review",
+   "meaning": "Condition is usually fine with exercise but needs an action plan and medication on hand.",
+   "program_effect": "Program allowed once staff have the action plan and confirm reliever/EpiPen/glucose comes to every session. Add a note to the session sheet.",
+   "evidence": "practice",
+   "refs": [
+    "essa2021-pss-parent"
+   ]
+  },
+  {
+   "id": "recent_hospital_or_surgery",
+   "when": "surgery_or_hospital mentions an operation or admission in the last 3 months, or any bone/joint/muscle operation in the last 12 months",
+   "level": "review",
+   "meaning": "Recent operation or admission.",
+   "program_effect": "Hold program until staff confirm clearance from the treating clinician; exclude the operated region from loading until then.",
+   "evidence": "practice",
+   "refs": [
+    "essa2021-pss-parent",
+    "parq2025"
+   ]
+  },
+  {
+   "id": "concussion_active",
+   "when": "concussion_status = yes_still_has_symptoms",
+   "level": "stop",
+   "meaning": "Current concussion symptoms.",
+   "program_effect": "No program or testing. Refer to GP. Restart only inside the graded return-to-sport steps once symptom-free.",
+   "evidence": "strong",
+   "refs": [
+    "ais2024-concussion-guidelines",
+    "patricios2023-cisg-amsterdam"
+   ]
+  },
+  {
+   "id": "concussion_return",
+   "when": "concussion_status = yes_within_21_days_or_still_in_return_steps",
+   "level": "review",
+   "meaning": "Inside the return-to-sport window. Youth guideline: ≥14 days symptom-free before contact training, ≥21 days before competition.",
+   "program_effect": "Light and moderate aerobic and strength work only as allowed by the current return stage; no max testing, no sprint/jump maximal efforts, no contact drills until cleared.",
+   "evidence": "strong",
+   "refs": [
+    "ais2024-concussion-guidelines",
+    "patricios2023-cisg-amsterdam"
+   ]
+  },
+  {
+   "id": "pain_alters_movement",
+   "when": "pain_changes_movement = yes OR pain_score >= 5",
+   "level": "review",
+   "meaning": "Pain that changes movement or is moderate-severe.",
+   "program_effect": "Refer to physio. Program avoids loading the painful area (swap to pain-free alternatives) until assessed; no testing on that limb.",
+   "evidence": "practice",
+   "refs": [
+    "tsp-load-3.2",
+    "tsp-development"
+   ]
+  },
+  {
+   "id": "pain_mild",
+   "when": "pain_now = yes AND pain_score <= 4 AND pain_changes_movement = no",
+   "level": "note",
+   "meaning": "Mild niggle.",
+   "program_effect": "Keep training; avoid exercises that provoke pain; re-ask at the next session.",
+   "evidence": "practice",
+   "refs": [
+    "tsp-load-3.2"
+   ]
+  },
+  {
+   "id": "growth_pain_now",
+   "when": "growth_pain = now",
+   "level": "review",
+   "meaning": "Likely traction apophysitis (Osgood-Schlatter / Sever's).",
+   "program_effect": "Halve jump and sprint contacts, use low-amplitude plyometrics, keep strength sets with pain-free ranges; refer to physio if pain persists or limits activity.",
+   "evidence": "moderate",
+   "refs": [
+    "monasterio2024-growth-maturity-injury",
+    "williams2026-apophyseal-cochrane",
+    "tsp-development"
+   ]
+  },
+  {
+   "id": "growth_spurt_reported",
+   "when": "growth_noticed = a_lot AND age < 18",
+   "level": "note",
+   "meaning": "Parent/athlete reports a growth spurt.",
+   "program_effect": "Measure height and sitting height at the first session; treat as a possible spurt (lower jump ceiling) until two measurements ≥12 weeks apart give a rate.",
+   "evidence": "moderate",
+   "refs": [
+    "monasterio2024-growth-maturity-injury",
+    "tsp-development"
+   ]
+  },
+  {
+   "id": "parent_heights_available",
+   "when": "mother_height_cm AND father_height_cm given AND age < 18",
+   "level": "note",
+   "meaning": "Allows Khamis-Roche predicted adult height and %PAH.",
+   "program_effect": "Compute %PAH; mark lower confidence when parent_heights_source is self-reported or guessed. Method validated in white American children; treat as an estimate.",
+   "evidence": "moderate",
+   "refs": [
+    "khamis1994-adult-height-prediction",
+    "fragoso2026-khamis-roche-validity",
+    "tsp-development"
+   ]
+  },
+  {
+   "id": "acl_history",
+   "when": "acl_history != no",
+   "level": "review",
+   "meaning": "Past ACL injury. Young athletes who return to sport after ACL reconstruction have about a 1-in-4 second ACL injury rate.",
+   "program_effect": "Check return-to-sport clearance with physio; if not cleared or under 12 months since surgery, program follows physio plan. Always include ACL-focused neuromuscular warm-up and single-leg strength; side-to-side tests become key.",
+   "evidence": "strong",
+   "refs": [
+    "wiggins2016-second-acl",
+    "myer2013-nmt-acl-age-meta"
+   ]
+  },
+  {
+   "id": "female_acl_window",
+   "when": "sex = female AND age between 12 and 18",
+   "level": "note",
+   "meaning": "Highest-benefit window for ACL neuromuscular training.",
+   "program_effect": "Include NMT warm-up 2–3×/wk (10–20 min).",
+   "evidence": "strong",
+   "refs": [
+    "myer2013-nmt-acl-age-meta",
+    "tsp-development"
+   ]
+  },
+  {
+   "id": "back_pain_extension",
+   "when": "back_pain_extension = often OR (back_pain_extension = sometimes AND main_sport = cricket)",
+   "level": "review",
+   "meaning": "Extension-related low back pain (possible bone stress in the lower back, common in young fast bowlers and lifters).",
+   "program_effect": "Refer to physio/doctor; remove loaded spinal extension and heavy axial loading until cleared.",
+   "evidence": "practice",
+   "refs": [
+    "faigenbaum2009-nsca-youth-rt",
+    "tsp-development"
+   ]
+  },
+  {
+   "id": "bone_stress_history",
+   "when": "bone_stress is not blank",
+   "level": "review",
+   "meaning": "Past bone stress injury (a REDs indicator; ≥1 high-risk or ≥2 low-risk in 2 years is a CAT2 primary indicator).",
+   "program_effect": "Staff review with the energy/period answers; progress running and jump volume slowly (≤10%/wk); refer to GP/sports doctor if within 2 years or combined with any REDs flag.",
+   "evidence": "moderate",
+   "refs": [
+    "stellingwerff2023-reds-cat2",
+    "heikura2024-cat2-application",
+    "mountjoy2023-ioc-reds"
+   ]
+  },
+  {
+   "id": "hours_over_age",
+   "when": "organised_hours_week > age in years",
+   "level": "review",
+   "meaning": "More weekly organised sport hours than years of age (associated with injury and overuse injury in young athletes).",
+   "program_effect": "TSP sessions replace, not add, load: cap gym at 2 short sessions and count them in the weekly total; talk to family about total load.",
+   "evidence": "moderate",
+   "refs": [
+    "jayanthi2015-specialised-training",
+    "jayanthi2020-specialisation-longitudinal",
+    "asmc2019-ais-specialisation"
+   ]
+  },
+  {
+   "id": "sport_to_play_ratio",
+   "when": "age < 18 AND organised_hours_week > 2 × free_play_hours_week",
+   "level": "note",
+   "meaning": "Organised sport more than twice free play.",
+   "program_effect": "Mention in the report; prefer playful, varied sessions for under-14s.",
+   "evidence": "moderate",
+   "refs": [
+    "jayanthi2015-specialised-training",
+    "jayanthi2020-specialisation-longitudinal"
+   ]
+  },
+  {
+   "id": "total_over_16h",
+   "when": "organised_hours_week > 16 AND age < 18",
+   "level": "review",
+   "meaning": "Over the 16 h/week total-sport limit used by AIS/ASMC.",
+   "program_effect": "No extra conditioning; gym limited to strength/power maintenance; staff review with family.",
+   "evidence": "emerging",
+   "refs": [
+    "asmc2019-ais-specialisation",
+    "tsp-development"
+   ]
+  },
+  {
+   "id": "early_specialisation",
+   "when": "age < 13 AND (count of yes in spec_main_sport, spec_quit_other, main_sport_months > 8) = 3",
+   "level": "review",
+   "meaning": "Highly specialised before about 12–13.",
+   "program_effect": "Include broad movement skills and variety; watch overuse; recommend a break from the main sport (1–3 months a year, 1–2 days off a week).",
+   "evidence": "moderate",
+   "refs": [
+    "jayanthi2015-specialised-training",
+    "laprade2016-aossm-specialisation",
+    "brenner2016-aap-specialisation",
+    "asmc2019-ais-specialisation"
+   ]
+  },
+  {
+   "id": "training_novice",
+   "when": "rt_experience in (never, under_6_months)",
+   "level": "note",
+   "meaning": "Low training age.",
+   "program_effect": "Technique-first novice block: 1–2 sets of 6–15 reps at light loads, no 1RM testing; progress after technique is sound.",
+   "evidence": "strong",
+   "refs": [
+    "faigenbaum2009-nsca-youth-rt",
+    "lloyd2014-intl-consensus"
+   ]
+  },
+  {
+   "id": "primary_amenorrhoea",
+   "when": "periods_started = not_yet AND age >= 15",
+   "level": "review",
+   "meaning": "No periods by 15 (a severe primary REDs indicator; also needs medical check for other causes).",
+   "program_effect": "Refer to GP. No weight or body-composition goals. Program continues unless a doctor advises otherwise; staff check energy answers.",
+   "evidence": "strong",
+   "refs": [
+    "stellingwerff2023-reds-cat2",
+    "desouza2014-triad-consensus"
+   ]
+  },
+  {
+   "id": "secondary_amenorrhoea",
+   "when": "periods_missed_3 = yes AND hormonal_contraception = no",
+   "level": "review",
+   "meaning": "3+ months without a period (REDs primary indicator if due to low energy).",
+   "program_effect": "Refer to GP/sports doctor; do not increase training volume until seen; staff conversation about fuelling.",
+   "evidence": "strong",
+   "refs": [
+    "stellingwerff2023-reds-cat2",
+    "mountjoy2023-ioc-reds",
+    "desouza2014-triad-consensus"
+   ]
+  },
+  {
+   "id": "oligomenorrhoea",
+   "when": "periods_12m in (3_to_5, 6_to_9) AND hormonal_contraception = no AND years since menarche >= 2",
+   "level": "note",
+   "meaning": "Infrequent periods (REDs secondary indicator; irregular cycles are common in the first ~2 years after menarche).",
+   "program_effect": "Note for staff; combine with energy answers; refer if any other REDs flag.",
+   "evidence": "moderate",
+   "refs": [
+    "stellingwerff2023-reds-cat2",
+    "desouza2014-triad-consensus"
+   ]
+  },
+  {
+   "id": "reds_risk",
+   "when": "count of (meals_skipped = often, weight_goal = yes_lose, body_worry = often, eating_disorder_history = yes, low_energy_signs includes weight_dropped_without_trying, 2+ other low_energy_signs) >= 2 OR any of these with bone_stress_history or amenorrhoea flags",
+   "level": "review",
+   "meaning": "Possible low energy availability. Applies to boys and girls.",
+   "program_effect": "Refer to GP/sports dietitian (REDs CAT2 pathway); no weight-loss or body-composition goals; no body-composition testing under 18; avoid weight talk; keep training moderate until reviewed.",
+   "evidence": "moderate",
+   "refs": [
+    "mountjoy2023-ioc-reds",
+    "stellingwerff2023-reds-cat2",
+    "martinsen2014-bedaq"
+   ]
+  },
+  {
+   "id": "eating_disorder_history",
+   "when": "eating_disorder_history = yes OR body_worry = often",
+   "level": "review",
+   "meaning": "Current or past eating concern.",
+   "program_effect": "Staff lead to contact family (under 18) and ask who is treating; follow the treating team's advice on training; never set weight targets.",
+   "evidence": "moderate",
+   "refs": [
+    "mountjoy2023-ioc-reds",
+    "martinsen2014-bedaq"
+   ]
+  },
+  {
+   "id": "pregnancy",
+   "when": "pregnant = yes",
+   "level": "review",
+   "meaning": "Pregnant or recently given birth.",
+   "program_effect": "Use the ESSA pregnancy screening tool and the Australian pregnancy activity guidelines before programming.",
+   "evidence": "practice",
+   "refs": [
+    "essa2021-pregnancy-screening"
+   ]
+  },
+  {
+   "id": "short_sleep",
+   "when": "sleep_hours < 9 AND age <= 13 OR sleep_hours < 8 AND age >= 14",
+   "level": "note",
+   "meaning": "Less sleep than recommended for age.",
+   "program_effect": "Avoid early-morning sessions where possible; sleep tips in the program notes; lower ceiling on weekly progression.",
+   "evidence": "moderate",
+   "refs": [
+    "essa2021-pss-parent",
+    "bergeron2015-ioc-youth",
+    "walsh2021-sleep-consensus"
+   ]
+  },
+  {
+   "id": "sleep_problem",
+   "when": "sleep_trouble = 3_or_more_nights_a_week",
+   "level": "review",
+   "meaning": "Frequent sleep difficulty.",
+   "program_effect": "Suggest GP review; monitor wellness before sessions.",
+   "evidence": "practice",
+   "refs": [
+    "walsh2021-sleep-consensus"
+   ]
+  },
+  {
+   "id": "low_wellbeing",
+   "when": "feeling_lately <= 3 OR enjoyment <= 3",
+   "level": "review",
+   "meaning": "Low mood, stress or low enjoyment (burnout risk in youth).",
+   "program_effect": "Coach check-in conversation; reduce volume during stressful periods; share help options (GP, headspace, Kids Helpline) where appropriate. Not a diagnosis.",
+   "evidence": "practice",
+   "refs": [
+    "tsp-load-2",
+    "brenner2016-aap-specialisation",
+    "tsp-development"
+   ]
+  },
+  {
+   "id": "medication_note",
+   "when": "health_medications is not blank",
+   "level": "note",
+   "meaning": "Medicines or supplements listed.",
+   "program_effect": "Staff read the list (e.g. stimulants, insulin, beta-agonists); flag any supplement for under-18s for a conversation.",
+   "evidence": "practice",
+   "refs": [
+    "essa2021-pss-parent"
+   ]
+  },
+  {
+   "id": "no_guardian_consent",
+   "when": "age < 18 AND (guardian_name blank OR consent_collect != yes)",
+   "level": "stop",
+   "meaning": "Missing parent/guardian consent for a minor's health information.",
+   "program_effect": "Do not save health answers to the athlete record or generate a program until consent is given.",
+   "evidence": "practice",
+   "refs": [
+    "oaic-app-health-info"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "essa2021-pss-parent",
+   "authors": "Exercise & Sports Science Australia, Sports Medicine Australia, Fitness Australia (AUSactive), Exercise is Medicine",
+   "year": 2021,
+   "title": "Pre-Exercise Screening System for Young People – Parent tool (PSS-Parent) V1 2021; Young Person tool (16–17 y)",
+   "journal": "Screening tool",
+   "doi": null,
+   "url": "https://www.essa.org.au/Public/ABOUT_ESSA/Pre-Exercise_Screening_Systems.aspx",
+   "read": "Full parent form (copy hosted by Shire of Denmark WA); ESSA licence line; Young Person form and User Guide links returned 404",
+   "evidence": "D",
+   "key_findings": "9 Stage 1 yes/don't know/no items for ages 5–15 (heart condition, sudden cardiac death of relative <50, uncontrolled epilepsy, fainting/dizziness with exercise, diabetes, asthma attack needing urgent care in 12 months, anaphylaxis, surgery last month, other). Any yes/don't know → discuss before exercise. Stage 2: medicines, action plans, heat illness, hospital in 12 months, MSK pain, concussion last month, activity, sleep times. Separate 16–17 tool because from 16 young people may choose not to disclose health info to parents. ESSA: free for health professionals to download and use with reference to ESSA, SMA and Fitness Australia."
+  },
+  {
+   "id": "essa2019-apss",
+   "authors": "ESSA, Fitness Australia, SMA, Exercise is Medicine",
+   "year": 2019,
+   "title": "Adult Pre-Exercise Screening System (APSS) V2",
+   "journal": "Screening tool",
+   "doi": null,
+   "url": "https://www.activeandhealthy.nsw.gov.au/assets/pdf/Adult-Pre-Screening-Tool-2021.pdf",
+   "read": "Full Stage 1 form",
+   "evidence": "D",
+   "key_findings": "6 Stage 1 items (heart condition/stroke, unexplained chest pain, faint/dizzy with exercise, asthma attack needing medical attention in 12 months, diabetes poorly controlled in 3 months, other conditions). Any yes → guidance from allied health/medical practitioner before exercise. Same free-use statement as PSS."
+  },
+  {
+   "id": "essa2021-pregnancy-screening",
+   "authors": "ESSA et al.",
+   "year": 2021,
+   "title": "Screening Tool: Physical Activity/Exercise During Pregnancy",
+   "journal": "Screening tool",
+   "doi": null,
+   "url": "https://www.essa.org.au/Public/ABOUT_ESSA/Pre-Exercise_Screening_Systems.aspx",
+   "read": "Listed on ESSA page only; not opened",
+   "evidence": "D",
+   "key_findings": "Exists; referenced for adult pregnant athletes."
+  },
+  {
+   "id": "parq2025",
+   "authors": "PAR-Q+ Collaboration (Warburton, Bredin, Jamnik, Gledhill et al.)",
+   "year": 2025,
+   "title": "PAR-Q+: The Physical Activity Readiness Questionnaire for Everyone (2025 version, dated 01-11-2024) and Terms and Conditions",
+   "journal": "eparmedx.com",
+   "doi": null,
+   "url": "https://eparmedx.com/about/terms-and-conditions/",
+   "read": "Page 1–2 of the official PDF and the full Terms and Conditions page",
+   "evidence": "D",
+   "key_findings": "7 general health questions; any yes → follow-up pages/ePARmed-X+. Under legal age of consent a parent/guardian must also sign; clearance valid 12 months. Terms: free only for unmodified official versions for individual, clinical, educational and non-commercial research use; prior written authorisation needed to modify wording or to incorporate into third-party electronic surveys, websites, apps or automated screening systems; fees may be introduced."
+  },
+  {
+   "id": "bredin2013-parq",
+   "authors": "Bredin SS, Gledhill N, Jamnik VK, Warburton DE",
+   "year": 2013,
+   "title": "PAR-Q+ and ePARmed-X+: new risk stratification and physical activity clearance strategy for physicians and patients alike",
+   "journal": "Can Fam Physician",
+   "doi": null,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3596208",
+   "read": "Metadata only",
+   "evidence": "C",
+   "key_findings": "Describes PAR-Q+ development (not read beyond title)."
+  },
+  {
+   "id": "jayanthi2015-specialised-training",
+   "authors": "Jayanthi NA, LaBella CR, Fischer D, Pasulka J, Dugas LR",
+   "year": 2015,
+   "title": "Sports-specialized intensive training and the risk of injury in young athletes: a clinical case-control study",
+   "journal": "Am J Sports Med 43(4):794–801",
+   "doi": "10.1177/0363546514567298",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25646361/",
+   "read": "Abstract",
+   "evidence": "B",
+   "key_findings": "1190 athletes aged 7–18. Injured athletes older and did more organised sport hours/wk. Specialisation independently linked to injury and serious overuse injury; >2:1 organised sport:free play hours linked to serious overuse injury (OR 1.87, 95% CI 1.26–2.76). Growth rate not related to injury in this sample. Level 3 case-control."
+  },
+  {
+   "id": "jayanthi2020-specialisation-longitudinal",
+   "authors": "Jayanthi N, Kliethermes S, Dugas L, Pasulka J, Iqbal S, LaBella C",
+   "year": 2020,
+   "title": "Risk of injuries associated with sport specialization and intense training patterns in young athletes: a longitudinal clinical case-control study",
+   "journal": "Orthop J Sports Med",
+   "doi": "10.1177/2325967120922764",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7318830",
+   "read": "Abstract",
+   "evidence": "B",
+   "key_findings": "579 athletes followed 3 years. More specialised → more injuries (P=.03) and overuse injuries (P=.02). Training weekly hours above age, or twice free-play hours, linked to injury and overuse injury. Girls at higher risk."
+  },
+  {
+   "id": "brenner2016-aap-specialisation",
+   "authors": "Brenner JS; AAP Council on Sports Medicine and Fitness",
+   "year": 2016,
+   "title": "Sports specialization and intensive training in young athletes",
+   "journal": "Pediatrics",
+   "doi": "10.1542/peds.2016-2148",
+   "url": "https://doi.org/10.1542/peds.2016-2148",
+   "read": "Abstract",
+   "evidence": "C",
+   "key_findings": "Early specialisation can harm body and mind; intensive training (specialised or not) also carries risk. Clinical report for counselling families."
+  },
+  {
+   "id": "asmc2019-ais-specialisation",
+   "authors": "AIS / Australasian College of Sport and Exercise Physicians (ASMC)",
+   "year": 2019,
+   "title": "Position statement: Sport specialisation in young athletes",
+   "journal": "AIS",
+   "doi": null,
+   "url": "https://www.ais.gov.au/__data/assets/pdf_file/0005/716747/Sport-Specialisation-in-Young-Athletes-Position-Statement.pdf",
+   "read": "Via TSP philosophy (development.md P7); not re-read this round",
+   "evidence": "C",
+   "key_findings": "Australian limits used by TSP: organised hours ≤ age; total ≤16 h/wk; organised:free play ≤2:1; flag >8 months/yr in one sport."
+  },
+  {
+   "id": "laprade2016-aossm-specialisation",
+   "authors": "LaPrade RF et al.",
+   "year": 2016,
+   "title": "AOSSM early sport specialization consensus statement",
+   "journal": "Orthop J Sports Med",
+   "doi": "10.1177/2325967116644241",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4853833",
+   "read": "Via TSP philosophy; not re-read",
+   "evidence": "C",
+   "key_findings": "Specialisation before puberty generally not needed for success in most sports; consensus."
+  },
+  {
+   "id": "mountjoy2023-ioc-reds",
+   "authors": "Mountjoy M, Ackerman KE, Bailey DM, Burke LM, et al.",
+   "year": 2023,
+   "title": "2023 International Olympic Committee's (IOC) consensus statement on Relative Energy Deficiency in Sport (REDs)",
+   "journal": "Br J Sports Med 57:1073",
+   "doi": "10.1136/bjsports-2023-106994",
+   "url": "https://bjsm.bmj.com/content/57/17/1073",
+   "read": "Abstract (+ TSP philosophy summary)",
+   "evidence": "C",
+   "key_findings": "REDs affects females and males; mental health interplay; new CAT2 for severity/risk stratification; guidance on safe body-composition assessment (TSP: avoid routine testing under 18)."
+  },
+  {
+   "id": "stellingwerff2023-reds-cat2",
+   "authors": "Stellingwerff T, Mountjoy M, McCluskey WT, Ackerman KE, Verhagen E, Heikura IA",
+   "year": 2023,
+   "title": "Review of the scientific rationale, development and validation of the IOC REDs Clinical Assessment Tool V.2 (IOC REDs CAT2); and the CAT2 tool itself (BJSM 2023, doi 10.1136/bjsports-2023-107549)",
+   "journal": "Br J Sports Med",
+   "doi": "10.1136/bjsports-2023-106914",
+   "url": "https://doi.org/10.1136/bjsports-2023-106914",
+   "read": "Abstract of rationale paper; indicator table of the CAT2 from a third-party-hosted PDF copy",
+   "evidence": "C",
+   "key_findings": "Three steps: screening (questionnaire or interview) → severity/risk with primary/secondary indicators → physician diagnosis. Severe primary: primary amenorrhoea (no menarche by 15, or 14 without secondary sex characteristics), ≥12 missed cycles. Primary: 3–11 missed cycles; ≥1 high-risk or ≥2 low-risk BSI in 2 years; EDE-Q elevated/ED diagnosis; deviation from growth trajectory in youth. Secondary: oligomenorrhoea >35 days, 1 low-risk BSI. Potential: psychological symptoms, sleep disturbance, etc. Tool says alterations or reproduction require IOC/BJSM permission."
+  },
+  {
+   "id": "heikura2024-cat2-application",
+   "authors": "Heikura IA, McCluskey WTP, Tsai MC, et al.",
+   "year": 2024,
+   "title": "Application of the IOC REDs CAT2 across 200+ elite athletes",
+   "journal": "Br J Sports Med",
+   "doi": "10.1136/bjsports-2024-108121",
+   "url": "https://doi.org/10.1136/bjsports-2024-108121",
+   "read": "Abstract",
+   "evidence": "B",
+   "key_findings": "213 elite adults: 55% green, 36% yellow, 5% orange, 4% red. Higher CAT2 severity linked to future self-reported BSI (orange vs green OR 7.71). Adults only."
+  },
+  {
+   "id": "rogers2021-leafq-mixed",
+   "authors": "Rogers MA, Drew MK, Appaneal R, et al.",
+   "year": 2021,
+   "title": "The utility of the LEAF-Q to detect markers consistent with LEA-related conditions in a mixed-sport cohort",
+   "journal": "Int J Sport Nutr Exerc Metab",
+   "doi": "10.1123/ijsnem.2020-0233",
+   "url": "https://doi.org/10.1123/ijsnem.2020-0233",
+   "read": "Abstract",
+   "evidence": "B",
+   "key_findings": "75 Australian female athletes aged 18–32. LEAF-Q cannot classify 'high risk' (low specificity); high negative predictive values (76–100%) so useful only to rule out risk."
+  },
+  {
+   "id": "dasa2023-leafq-football",
+   "authors": "Dasa MS, Friborg O, Kristoffersen M, et al.",
+   "year": 2023,
+   "title": "Evaluating the suitability of the LEAF-Q for female football players",
+   "journal": "Sports Med Open",
+   "doi": "10.1186/s40798-023-00605-4",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10344853",
+   "read": "Abstract",
+   "evidence": "B",
+   "key_findings": "60 professional female footballers: only the menstrual component had acceptable accuracy; findings do not support LEAF-Q for detecting LEA/Triad in this group."
+  },
+  {
+   "id": "melin2014-leafq",
+   "authors": "Melin A, Tornberg ÅB, Skouby S, et al.",
+   "year": 2014,
+   "title": "The LEAF questionnaire: a screening tool for the identification of female athletes at risk for the female athlete triad",
+   "journal": "Br J Sports Med",
+   "doi": "10.1136/bjsports-2013-093240",
+   "url": "https://doi.org/10.1136/bjsports-2013-093240",
+   "read": "[DOI from memory, not verified this round] Not opened; known via citing studies (validated in adult endurance athletes/dancers, ~78% sensitivity, 90% specificity per secondary summary)",
+   "evidence": "B",
+   "key_findings": "Original validation in adult (18–39) endurance athletes and dancers. No adolescent validation found."
+  },
+  {
+   "id": "martinsen2014-bedaq",
+   "authors": "Martinsen M, Holme I, Pensgaard AM, Torstveit MK, Sundgot-Borgen J",
+   "year": 2014,
+   "title": "The development of the Brief Eating Disorder in Athletes Questionnaire",
+   "journal": "Med Sci Sports Exerc",
+   "doi": "10.1249/MSS.0000000000000276",
+   "url": "https://doi.org/10.1249/MSS.0000000000000276",
+   "read": "Abstract",
+   "evidence": "B",
+   "key_findings": "Developed in adolescent elite female athletes; 9-item version (body dissatisfaction, drive for thinness, dieting, perfectionism) AUC 0.86 for ED. Items derive from the copyrighted EDI-2, so TSP paraphrases two concepts rather than using BEDA-Q."
+  },
+  {
+   "id": "desouza2014-triad-consensus",
+   "authors": "De Souza MJ, Nattiv A, Joy E, et al.",
+   "year": 2014,
+   "title": "2014 Female Athlete Triad Coalition consensus statement on treatment and return to play of the Female Athlete Triad",
+   "journal": "Br J Sports Med",
+   "doi": "10.1136/bjsports-2013-093218",
+   "url": "https://doi.org/10.1136/bjsports-2013-093218",
+   "read": "Abstract",
+   "evidence": "C",
+   "key_findings": "Triad = low energy availability ± disordered eating, menstrual dysfunction, low BMD; early intervention essential; risk-stratification points for clearance. (Its screening questions on menarche age, periods in last 12 months, weight concerns, diets, stress fractures were not opened this round.)"
+  },
+  {
+   "id": "patricios2023-cisg-amsterdam",
+   "authors": "Patricios JS, Schneider KJ, Dvorak J, et al.",
+   "year": 2023,
+   "title": "Consensus statement on concussion in sport: the 6th International Conference on Concussion in Sport – Amsterdam, October 2022",
+   "journal": "Br J Sports Med",
+   "doi": "10.1136/bjsports-2023-106898",
+   "url": "https://doi.org/10.1136/bjsports-2023-106898",
+   "read": "Abstract",
+   "evidence": "C",
+   "key_findings": "Revised tools (CRT6, SCAT6, Child SCAT6, SCOAT6); evidence-informed principles of prevention, assessment, management and return to sport."
+  },
+  {
+   "id": "ais2024-concussion-guidelines",
+   "authors": "Australian Institute of Sport, SMA, ACSEP and partners",
+   "year": 2024,
+   "title": "Concussion and brain health position statement / Australian Concussion Guidelines for Youth and Community Sport",
+   "journal": "AIS",
+   "doi": null,
+   "url": "https://www.ausport.gov.au/concussion",
+   "read": "AIS web page (not the full PDF)",
+   "evidence": "C",
+   "key_findings": "Applies to under-19s and community sport: 14 days symptom-free at rest before contact training; minimum 21 days before competitive contact; 'If in doubt, sit them out'; return to learn/work before sport."
+  },
+  {
+   "id": "wiggins2016-second-acl",
+   "authors": "Wiggins AJ, Grandhi RK, Schneider DK, Stanfield D, Webster KE, Myer GD",
+   "year": 2016,
+   "title": "Risk of secondary injury in younger athletes after ACL reconstruction: a systematic review and meta-analysis",
+   "journal": "Am J Sports Med",
+   "doi": "10.1177/0363546515621554",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5501245",
+   "read": "Abstract",
+   "evidence": "A",
+   "key_findings": "19 studies. Second ACL injury 15% overall; 21% under 25; 23% under 25 who return to sport (about 30–40× uninjured adolescents), often early after return. Supports NMT and careful return."
+  },
+  {
+   "id": "myer2013-nmt-acl-age-meta",
+   "authors": "Myer GD, Sugimoto D, Thomas S, Hewett TE",
+   "year": 2013,
+   "title": "The influence of age on the effectiveness of neuromuscular training to reduce ACL injury in female athletes: a meta-analysis",
+   "journal": "Am J Sports Med",
+   "doi": "10.1177/0363546512460637",
+   "url": "https://doi.org/10.1177/0363546512460637",
+   "read": "[DOI from memory, not verified this round] Via TSP philosophy (P9); not re-read",
+   "evidence": "A",
+   "key_findings": "NMT reduces ACL injury most in early–mid teens (OR 0.28 at 14–18 y)."
+  },
+  {
+   "id": "khamis1994-adult-height-prediction",
+   "authors": "Khamis HJ, Roche AF",
+   "year": 1994,
+   "title": "Predicting adult stature without using skeletal age: the Khamis-Roche method",
+   "journal": "Pediatrics 94(4):504",
+   "doi": "10.1542/peds.94.4.504",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/7936860/",
+   "read": "Abstract",
+   "evidence": "B",
+   "key_findings": "Predicts adult height from current height, weight and mid-parent height; errors only slightly larger than skeletal-age method; developed in white American children (Fels study) – applicability limited to that population."
+  },
+  {
+   "id": "fragoso2026-khamis-roche-validity",
+   "authors": "Fragoso I, Albuquerque J, Teles J, et al.",
+   "year": 2026,
+   "title": "Validity of the Khamis-Roche method, relative to bone age, in Portuguese children and adolescents from 11 to 15 years",
+   "journal": "J Pediatr (Rio J)",
+   "doi": "10.1016/j.jped.2026.101578",
+   "url": "https://doi.org/10.1016/j.jped.2026.101578",
+   "read": "Abstract",
+   "evidence": "B",
+   "key_findings": "371 children 11–15: KR %PAH vs bone-age %PAH mean difference ≈0 (±2%), ICC >0.91; supports group-level use outside the US."
+  },
+  {
+   "id": "monasterio2024-growth-maturity-injury",
+   "authors": "Monasterio X, et al.",
+   "year": 2024,
+   "title": "The combined effects of growth and maturity status on injury risk in an elite football academy",
+   "journal": "Biol Sport",
+   "doi": "10.5114/biolsport.2024.129472",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10765440/",
+   "read": "Via TSP philosophy (P6); not re-read",
+   "evidence": "B",
+   "key_findings": "Growth >~7.2 cm/yr roughly doubles growth-related injuries (Osgood-Schlatter, apophysitis); male academy data."
+  },
+  {
+   "id": "williams2026-apophyseal-cochrane",
+   "authors": "Williams CM, Krommes K, Paterson KL, Haines T, Caserta A, Thorborg K",
+   "year": 2026,
+   "title": "Non-surgical treatment for lower limb apophyseal injuries",
+   "journal": "Cochrane Database Syst Rev",
+   "doi": "10.1002/14651858.CD015156.pub2",
+   "url": "https://doi.org/10.1002/14651858.CD015156.pub2",
+   "read": "Abstract (background/objectives only)",
+   "evidence": "A",
+   "key_findings": "Tibial tubercle (Osgood-Schlatter) and calcaneal (Sever's) apophysitis are the most common lower-limb apophyseal injuries in children. Treatment conclusions not read."
+  },
+  {
+   "id": "friden2023-previous-injury",
+   "authors": "Fridén C, Ekenros L, von Rosen P",
+   "year": 2023,
+   "title": "Previous injury, sex and well-being are associated with injury profiles in 422 adolescent elite athletes aged 15–16 years",
+   "journal": "BMJ Open Sport Exerc Med",
+   "doi": "10.1136/bmjsem-2022-001485",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9835953",
+   "read": "Abstract",
+   "evidence": "B",
+   "key_findings": "Prospective 20-week study: previous injury, sex and well-being associated with higher injury prevalence in adolescent elite athletes."
+  },
+  {
+   "id": "faigenbaum2009-nsca-youth-rt",
+   "authors": "Faigenbaum AD, et al.",
+   "year": 2009,
+   "title": "Youth resistance training: updated position statement paper from the NSCA",
+   "journal": "J Strength Cond Res",
+   "doi": null,
+   "url": "https://dxpprod.nsca.com/globalassets/about/position-statements/position_stand_youth_resistance_training---2009.pdf",
+   "read": "Via TSP philosophy; not re-read",
+   "evidence": "C",
+   "key_findings": "Supervised, technique-first RT safe for youth; novice loading; back pain in lifters is a red flag."
+  },
+  {
+   "id": "lloyd2014-intl-consensus",
+   "authors": "Lloyd RS, et al.",
+   "year": 2014,
+   "title": "Position statement on youth resistance training: the 2014 International Consensus",
+   "journal": "Br J Sports Med",
+   "doi": "10.1136/bjsports-2013-092952",
+   "url": "https://doi.org/10.1136/bjsports-2013-092952",
+   "read": "Via TSP philosophy; not re-read",
+   "evidence": "C",
+   "key_findings": "No minimum age; progress by technical competence; novice 1–2 sets at light-moderate load."
+  },
+  {
+   "id": "bergeron2015-ioc-youth",
+   "authors": "Bergeron MF, et al.",
+   "year": 2015,
+   "title": "International Olympic Committee consensus statement on youth athletic development",
+   "journal": "Br J Sports Med",
+   "doi": "10.1136/bjsports-2015-094962",
+   "url": "https://bjsm.bmj.com/content/49/13/843.full",
+   "read": "[DOI from memory, not verified this round] Via TSP philosophy; not re-read",
+   "evidence": "C",
+   "key_findings": "Youth need 8.5–9.5 h sleep; screen for RED-S; avoid overload and early specialisation."
+  },
+  {
+   "id": "walsh2021-sleep-consensus",
+   "authors": "Walsh NP, et al.",
+   "year": 2021,
+   "title": "Sleep and the athlete: narrative review and 2021 expert consensus recommendations",
+   "journal": "Br J Sports Med",
+   "doi": "10.1136/bjsports-2020-102025",
+   "url": "https://doi.org/10.1136/bjsports-2020-102025",
+   "read": "[DOI from memory, not verified this round] Via TSP philosophy (general.md); not re-read",
+   "evidence": "C",
+   "key_findings": "Screen sleep with an athlete-validated questionnaire and refer problems; individualise targets."
+  },
+  {
+   "id": "oaic-app-health-info",
+   "authors": "Office of the Australian Information Commissioner",
+   "year": 2022,
+   "title": "Australian Privacy Principles guidelines, Chapter B (key concepts: sensitive/health information, consent, capacity of under-18s); Children's Online Privacy Code (2026)",
+   "journal": "OAIC",
+   "doi": null,
+   "url": "https://www.oaic.gov.au/privacy/your-privacy-rights/more-privacy-rights/children-and-young-people",
+   "read": "Search-result summaries only (OAIC site returned 403 to fetches)",
+   "evidence": "D",
+   "key_findings": "Health information is sensitive information: collect only with consent and when reasonably necessary. Capacity of under-18s is assessed case by case; where impractical, APP guidance allows presuming capacity from 15 (to confirm). A Children's Online Privacy Code has been registered for 2026 – check whether it applies."
+  },
+  {
+   "id": "tsp-development",
+   "authors": "TSP",
+   "year": 2026,
+   "title": "content/philosophy/development.md",
+   "journal": "TSP philosophy",
+   "doi": null,
+   "url": "/philosophy/development",
+   "read": "Read (P5–P7, P14, band table, red flags)",
+   "evidence": "D",
+   "key_findings": "Growth >7.2 cm/yr: halve jump contacts; Osgood/Sever's red flags; specialisation limits; RED-S screening; sleep 8.5–9.5 h; back pain in lifters; multiple teams, exam stress."
+  },
+  {
+   "id": "tsp-load-2",
+   "authors": "TSP",
+   "year": 2026,
+   "title": "content/philosophy/load.md §2 (wellness 1–5 ratings vs own baseline)",
+   "journal": "TSP philosophy",
+   "doi": null,
+   "url": "/philosophy/load",
+   "read": "Read",
+   "evidence": "D",
+   "key_findings": "Self-reported fatigue, sleep, soreness, stress and mood track load better than objective markers; compare with own baseline; short club forms rarely validated."
+  },
+  {
+   "id": "tsp-load-3.2",
+   "authors": "TSP",
+   "year": 2026,
+   "title": "content/philosophy/load.md §3.2",
+   "journal": "TSP philosophy",
+   "doi": null,
+   "url": "/philosophy/load",
+   "read": "Read",
+   "evidence": "D",
+   "key_findings": "If pain changes how the athlete moves: swap to easy aerobic or mobility, or rest."
+  },
+  {
+   "id": "tsp-general-8.1",
+   "authors": "TSP",
+   "year": 2026,
+   "title": "content/philosophy/general.md §8.1–8.3",
+   "journal": "TSP philosophy",
+   "doi": null,
+   "url": "/philosophy/general",
+   "read": "Read",
+   "evidence": "D",
+   "key_findings": "Don't programme by cycle phase; individualise around symptoms; screen REDs in both sexes via CAT2 pathway; no routine body composition under 18."
+  }
+ ]
+}

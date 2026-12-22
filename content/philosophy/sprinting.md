@@ -3,6 +3,8 @@
 - Lines marked *(practice)* are coaching judgement built on the evidence. No opened source tests them directly. Example programs and test interpretations are *(practice)* unless a source id is given.
 - Numeric benchmarks appear only when a source reported them. Where no normative data were found, this file says so rather than inventing a cut-off.
 
+**Confidence labels:** strong, moderate, emerging, contested; *(practice)* = coaching judgement.
+
 **Search limits for this review**
 - Four topics were not searched directly in this round: concurrent-training scheduling, masters runners, age of peak performance in 800/1500 m, and plyometric-only meta-analyses in distance runners.
 - Those sections therefore rest on fewer sources and are flagged.
@@ -17,6 +19,7 @@
   - This is why hamstring injury concentrates in sprinting. ([Edouard 2022](/philosophy/sources#edouard2022), [Dorn 2012](/philosophy/sources#dorn2012))
 - Contacts are short. Elite contacts at maximal velocity are about 100 ms or less, and elite plyometric drills target similar contact times. ([Haugen 2019](/philosophy/sources#haugen2019-sprint-review))
 - 200–400 m adds speed-endurance demands. Best practice is speed-endurance reps of 60–80 m and sprint-specific endurance reps of 80–150 m at 90% or more of maximum velocity. ([Haugen 2019](/philosophy/sources#haugen2019-sprint-review))
+- Confidence: moderate for the determinants and rep guidance (best-practice review); emerging for the muscle-force and contact-time figures (small modelling and cross-sectional studies)
 
 ## General philosophy (sprinting)
 | # | Principle | Sources | Confidence |
@@ -41,6 +44,8 @@
 | 5 | Hamstring eccentric strength and long-length capacity | Eccentric weakness and short fascicles predict injury ([Timmins 2016](/philosophy/sources#timmins2016)) | 90:90 isometric hamstring; knee extension isometric (for ratio and context) | *(practice)* Track limb symmetry and change from the athlete's own baseline. A drop after a race block flags fatigue. No sprinter cut-offs were found. The Timmins 337 N threshold is a Nordic-device eccentric value in soccer players and is **not** transferable to a 90:90 isometric. |
 | 6 | Calf/soleus strength | Plantarflexors carry 7–9 BW up to 7 m/s ([Dorn 2012](/philosophy/sources#dorn2012)) | Isometric soleus (bent knee) | *(practice)* Monitor relative to body weight and asymmetry. Important in the 200/400 m and in younger athletes. |
 
+Confidence: moderate for the ranking and why each quality matters (best-practice review, one exploratory correlation meta-analysis, one cohort); emerging for the jump/IMTP–sprint correlations and the CMJ figure (small cross-sectional samples); practice for the interpretation column.
+
 ## Age/stage table (sprinting)
 
 | Band | Training emphasis | S&C sessions/week | Key focus areas | Challenges / injury risks |
@@ -51,6 +56,8 @@
 | 18–23 | Training II into senior: specialisation ([Australian Athletics 2025a](/philosophy/sources#aafit2025), [Haugen 2019](/philosophy/sources#haugen2019-sprint-review)) | 2–3 prep / 1–2 comp ([Haugen 2019](/philosophy/sources#haugen2019-sprint-review)) | Max strength and power blocks (4–6 wk), ballistic loads up to about 60% 1RM, short-contact plyometrics, hamstring long-length eccentrics | Hamstring injuries at the prep-to-comp transition ([Haugen 2019](/philosophy/sources#haugen2019-sprint-review)). Achilles load from demanding plyometrics ([Haugen 2019](/philosophy/sources#haugen2019-sprint-review)). |
 | Open/Senior | Maintain strength, maximise power and speed ([Haugen 2019](/philosophy/sources#haugen2019-sprint-review)) | 2–3 prep / 1–2 comp; taper volume 40–60% over 2–3 wk ([Haugen 2019](/philosophy/sources#haugen2019-sprint-review)) | Individualise by test profile; maintain Nordic/eccentric exposure in season ([Timmins 2017](/philosophy/sources#timmins2017)) | Hamstring recurrence; career prevalence about 72% in elite male sprinters ([Edouard 2022](/philosophy/sources#edouard2022)). |
 | Masters 35+ | Preserve maximum velocity and power; reactive ability declines with age ([Jaen-Carrillo 2021](/philosophy/sources#jaencarrillo2021), limited) | 2 *(practice)* | Heavy strength plus low-volume plyometrics; longer recovery between max-speed sessions *(practice)* | Calf and hamstring strains; tendon capacity *(practice)*. **Evidence thin.** No masters-sprinter source was opened. |
+
+Confidence: moderate for the band emphases and the specialisation guidance (Australian Athletics guideline, AIS position) and the senior doses (best-practice review); practice for the junior and masters session counts; emerging for masters (no masters-sprinter source).
 
 ## Example 1-week programs (sprinting, general prep, alongside existing track sessions)
 *(practice)* These are templates built from the dosing ranges in the sources ([Haugen 2019](/philosophy/sources#haugen2019-sprint-review), [Alcaraz 2018](/philosophy/sources#alcaraz2018), [Blagrove 2018](/philosophy/sources#blagrove2018-strength-runners), [van Dyk 2019](/philosophy/sources#vandyk2019-nordic), [Guex 2016](/philosophy/sources#guex2016)). Adjust to each athlete's test profile.
@@ -133,6 +140,7 @@ The track week is assumed as: Mon accel/speed, Tue tempo, Wed max velocity, Thu 
 - Low hurdle hops 3 × 4
 - About 40–60 contacts
 - Two max-speed exposures per week with ≥72 h between them *(practice)*
+- Confidence: practice for all example programs above (exercise choices and session layouts); the dosing ranges come from the cited sources (best-practice review and meta-analyses, moderate)
 
 ## Key focus areas and common challenges (sprinting)
 - **Hamstring strain.** This is the dominant injury: 48% of elite athletics athletes report a career hamstring injury, and about 72% of elite male sprinters ([Edouard 2022](/philosophy/sources#edouard2022)).
@@ -143,6 +151,7 @@ The track week is assumed as: Mon accel/speed, Tue tempo, Wed max velocity, Thu 
 - **Achilles/calf.** Demanding plyometrics carry Achilles risk ([Haugen 2019](/philosophy/sources#haugen2019-sprint-review)). Plantarflexors bear 7–9 BW ([Dorn 2012](/philosophy/sources#dorn2012)). Progress plyometric intensity before volume *(practice)*.
 - **REDs/bone.** These apply to sprinters too, especially lean 400 m and female athletes ([Mountjoy 2023](/philosophy/sources#mountjoy2023-ioc-reds)).
 - **Growth.** Coordination and apophyseal issues around peak height velocity. Guide load by biological, not chronological, age ([Australian Athletics 2026](/philosophy/sources#aaposition2026)).
+- Confidence: moderate for hamstring injury burden (one championship cohort); strong for Nordic programmes in team sports, moderate when extrapolated to sprinters; strong for REDs screening (IOC consensus); moderate for growth guidance (position stand); practice for the in-season dose and plyometric progression
 
 ## Where the evidence is weak or contested (sprinting)
 - **Population mismatch.** Most strength-to-sprint meta-analyses use team-sport or recreational athletes ([Seitz 2014](/philosophy/sources#seitz2014), [Nicholson 2020](/philosophy/sources#nicholson2020-short-sprint)/long, [Alcaraz 2018](/philosophy/sources#alcaraz2018), [van Dyk 2019](/philosophy/sources#vandyk2019-nordic)). Few controlled trials exist in trained track sprinters.
@@ -164,3 +173,4 @@ The track week is assumed as: Mon accel/speed, Tue tempo, Wed max velocity, Thu 
   - Limb-deficient athletes need asymmetry-aware testing; do not apply bilateral asymmetry thresholds.
   - Athletes with cerebral palsy need adjustments for spasticity and fatigue.
 - Further sources are needed.
+- Confidence: emerging (one small cohort in VI sprinters); practice for the impairment-class adaptations

@@ -1,6 +1,8 @@
 
 Evidence grades: **A** = consensus statement, meta-analysis or systematic review. **B** = RCT or large prospective cohort. **C** = narrative review, cross-sectional study, small uncontrolled trial or governing-body guideline.
 
+**Confidence labels:** strong, moderate, emerging, contested; *(practice)* = coaching judgement.
+
 **Scope note.** These hockey topics were not covered in this round of research:
 - Hockey Australia junior formats
 - hockey-specific strength and power training trials
@@ -38,6 +40,7 @@ Where the hockey sections below cover these topics, the guidance is extrapolated
 - **Physiological load.** Heart rate sits above 85% HRmax for about 60% of playing time ([Noblett 2023](/philosophy/sources#noblett-2023-men-domestic)).
 - **Crouched, flexed, rotated posture.** Drag-flicking is associated with low back pain ([Dobbin 2024](/philosophy/sources#dobbin-2024-hockey-lbp)).
 - **Comparing studies is hard.** GPS speed bands and sampling rates are not standardised ([Lim 2021](/philosophy/sources#lim-2021-wearables-scoping)).
+- Confidence: moderate for the running and peak-intensity figures (consistent cross-sectional GPS studies; speed bands not standardised); emerging for the drag-flick–back pain link (one cross-sectional study).
 
 ## General philosophy (hockey)
 | # | Principle | Sources | Confidence |
@@ -63,6 +66,8 @@ Where the hockey sections below cover these topics, the guidance is extrapolated
 | 8 | Ankle robustness | Sol, Land | Knee-to-wall dorsiflexion, single-leg balance |
 | 9 | Grip and forearm (stick work) | Grip | None |
 
+- Confidence: emerging for the sprint and jump benchmarks (one small cross-sectional study); practice for the ranking, test mapping and gaps.
+
 ## Age/stage table (hockey)
 Hockey Australia junior formats were not covered in this round of research. The bands below are based on general long-term athlete development principles.
 
@@ -74,6 +79,8 @@ Hockey Australia junior formats were not covered in this round of research. The 
 | 18–23 | Maximal strength and power, conditioning to peak demands | 2–3 (in-season 2) | Speed, RSA, worst-case conditioning, strength maintenance | Drag-flick back load. Hamstrings. Ankle sprains. |
 | Open/Senior | Maintain strength, power and RSA | 2 | Conditioning to positional peaks, trunk, lower-limb robustness | Preseason injury peak. Morning-after back stiffness flags LBP risk. |
 | Masters 35+ | Strength preservation, tendon/calf/hamstring health | 2 | Calf, Achilles and hamstring strength, sprint exposure | Soft-tissue strains (extrapolated). No masters hockey data reviewed. |
+
+- Confidence: practice (general long-term development principles; no hockey junior pathway reviewed); emerging for the ED and adolescent back-pain figures (narrative review, one small sample); female ACL and masters risks are extrapolated.
 
 ## Example in-season week per band (hockey)
 These examples assume a weekend match and two team trainings.
@@ -149,14 +156,21 @@ These examples assume a weekend match and two team trainings.
 - Side plank 2 × 20 s
 - Strides 4 × 30 m at 80–90%
 
+- Confidence: practice for the session layouts and doses (strength and power content extrapolated from team-sport evidence); moderate for conditioning to worst-case demands (observational data).
+
 ## Key focus areas and common challenges (hockey)
 - **Conditioning to positional peak intensities** while managing playing time. Longer stints lower average speed (r = −0.64) ([James 2021](/philosophy/sources#james-2021-men-hockey-demands)).
+  - Confidence: moderate for training to positional peaks (consistent GPS data); emerging for the stint-length link (one team).
 - **Preseason.** Adult preseason practice carries the highest practice injury rate and the hamstring-injury peak ([Cornelissen 2020](/philosophy/sources#cornelissen-2020-rec-hockey-sr)). Build up gradually.
+  - Confidence: moderate for the preseason injury peak (systematic review); practice for how to build up.
 - **Low back pain** is highly prevalent. Drag-flickers and players with morning stiffness are the ones to watch.
+  - Confidence: contested (prevalence is high; the link to hockey is disputed).
 - **Head, face and hand injuries** are common and not addressed by S&C. Protective equipment is the measure.
+  - Confidence: moderate that they are common (systematic reviews); emerging for protective equipment (older narrative review).
 - **Female players.**
   - Head injuries were the most frequent site for women at major tournaments ([Barboza 2018](/philosophy/sources#barboza-2018-hockey-sr)).
   - Most recreational incidence data are from female US school and college players ([Cornelissen 2020](/philosophy/sources#cornelissen-2020-rec-hockey-sr)).
+  - Confidence: moderate (systematic reviews; descriptive).
 
 ## Where the hockey evidence is weak or contested
 - **No hockey-specific injury-prevention programme with proven efficacy.** The only trial was non-significant [[Cornelissen 2020](/philosophy/sources#cornelissen-2020-rec-hockey-sr), [Barboza 2018](/philosophy/sources#barboza-2018-hockey-sr)].

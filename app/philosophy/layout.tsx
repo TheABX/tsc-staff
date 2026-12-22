@@ -16,6 +16,7 @@ export default function PhilosophyLayout({ children }: { children: React.ReactNo
         <div className="philo-nav-h">Evidence</div>
         <Link href="/philosophy/sources">Source database</Link>
         <Link href="/philosophy/library">Research library</Link>
+        <Link href="/philosophy/evidence">Evidence strength</Link>
         {group("extra").map((p) => <Link key={p.slug} href={`/philosophy/${p.slug}`}>{p.title}</Link>)}
       </aside>
       <div className="philo-main">{children}</div>
