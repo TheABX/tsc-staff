@@ -29,7 +29,7 @@ export default function LibraryKindPage({ params }: { params: { kind: string } }
               <strong>{c.title}</strong>
               {c.summary && <p className="muted" style={{ margin: "6px 0 0" }}>{c.summary.length > 260 ? c.summary.slice(0, 257) + "…" : c.summary}</p>}
               <p className="muted" style={{ margin: "6px 0 0", fontSize: 12 }}>
-                {c.researched ? `Researched ${c.researched}` : ""}{c.review ? ` · staff review: ${c.review}` : ""}
+                {c.researched ? `Researched ${c.researched}` : ""}
               </p>
             </Link>
           ))}

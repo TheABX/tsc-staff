@@ -1005,7 +1005,7 @@
    "when": "concussion_status = yes_still_has_symptoms",
    "level": "stop",
    "meaning": "Current concussion symptoms.",
-   "program_effect": "No program or testing. Refer to GP. Restart only inside the graded return-to-sport steps once symptom-free.",
+   "program_effect": "No program or testing. Refer to GP. Restart only inside the graded return-to-sport steps once symptom-free. Get the doctor's letter before TSP runs any return step; TSP runs only the non-contact steps (24 h+ each; symptoms may rise ≤2/10 and must settle within 1 h). Under 19: 14 symptom-free days, then clearance, before contact; no games before day 21. Two concussions in 3 months or three in 12 months: at least 28 days and 6 weeks.",
    "evidence": "strong",
    "refs": [
     "ais2024-concussion-guidelines",
@@ -1017,7 +1017,7 @@
    "when": "concussion_status = yes_within_21_days_or_still_in_return_steps",
    "level": "review",
    "meaning": "Inside the return-to-sport window. Youth guideline: ≥14 days symptom-free before contact training, ≥21 days before competition.",
-   "program_effect": "Light and moderate aerobic and strength work only as allowed by the current return stage; no max testing, no sprint/jump maximal efforts, no contact drills until cleared.",
+   "program_effect": "Light and moderate aerobic and strength work only as allowed by the current return stage; no max testing, no sprint/jump maximal efforts, no contact drills until cleared. Get the doctor's letter before TSP runs any return step; TSP runs only the non-contact steps (24 h+ each; symptoms may rise ≤2/10 and must settle within 1 h). Under 19: 14 symptom-free days, then clearance, before contact; no games before day 21. Two concussions in 3 months or three in 12 months: at least 28 days and 6 weeks.",
    "evidence": "strong",
    "refs": [
     "ais2024-concussion-guidelines",
@@ -1126,7 +1126,7 @@
    "when": "bone_stress is not blank",
    "level": "review",
    "meaning": "Past bone stress injury (a REDs indicator; ≥1 high-risk or ≥2 low-risk in 2 years is a CAT2 primary indicator).",
-   "program_effect": "Staff review with the energy/period answers; progress running and jump volume slowly (≤10%/wk); refer to GP/sports doctor if within 2 years or combined with any REDs flag.",
+   "program_effect": "Staff review with the energy/period answers; progress running and jump volume slowly, by the injury site and symptoms (walk–run on alternate days after a recent injury); do not rely on a fixed \"10% a week\" rule; refer to GP/sports doctor if within 2 years or combined with any REDs flag.",
    "evidence": "moderate",
    "refs": [
     "stellingwerff2023-reds-cat2",

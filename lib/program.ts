@@ -4,6 +4,8 @@ import Anthropic from "@anthropic-ai/sdk";
 import { logClaude } from "@/lib/costs";
 import { PHILOSOPHY_PAGES, SOURCES, readPhilosophyMarkdown } from "@/lib/philosophy";
 import type { Interpretation, Row } from "@/lib/report";
+import { researchDigest } from "@/lib/researchDigest";
+import { SPORTS } from "@/lib/sports";
 
 export const PHASES = [
   ["general", "General preparation (off-season)"],
@@ -219,6 +221,17 @@ function clean(p: any): Program {
   };
 }
 
+/** The research digest for this athlete (cached separately from the philosophy). */
+function research(a: ProgramAthlete) {
+  const battery = a.test ? SPORTS.find((x) => x.name.toLowerCase() === a.test!.sport.toLowerCase() || x.slug === a.test!.sport) : null;
+  const text = researchDigest({
+    sport: battery?.slug ?? sportPage(a.sport),
+    tests: battery ? battery.tests.map((t) => t.id) : [],
+    junior: a.age === null || a.age < 18,
+  });
+  return text ? [{ type: "text" as const, text, cache_control: { type: "ephemeral" as const } }] : [];
+}
+
 export async function writeProgram(a: ProgramAthlete, r: ProgramRequest): Promise<Program> {
   if (!process.env.ANTHROPIC_API_KEY) return ruleProgram(a, r);
   const client = new Anthropic();
@@ -231,6 +244,7 @@ export async function writeProgram(a: ProgramAthlete, r: ProgramRequest): Promis
       output_config: { effort: "medium", format: { type: "json_schema", schema: SCHEMA } },
       system: [
         { type: "text", text: context(sportPage(a.sport)), cache_control: { type: "ephemeral" } },
+        ...research(a),
         { type: "text", text: INSTRUCTIONS },
       ],
       messages: [{ role: "user", content: brief(a, r) }],

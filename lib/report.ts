@@ -3,7 +3,8 @@ import Anthropic from "@anthropic-ai/sdk";
 import { logClaude } from "@/lib/costs";
 import type { AthleteData } from "./parse";
 import { context, sportPage } from "./program";
-import { ASYM_ADDRESS, ASYM_METRICS, ASYM_OK, ASYM_REPEAT, ASYM_UNSCORED, REAL_CHANGE, TESTS, asymBenchmark, benchmarkFor, type Benchmark, type SportDef } from "./sports";
+import { researchDigest } from "./researchDigest";
+import { ASYM_ADDRESS, ASYM_METRICS, ASYM_OK, ASYM_REPEAT, ASYM_UNSCORED, REAL_CHANGE, TESTS, asymBenchmark, benchmarkFor, sportAsym, type Benchmark, type SportDef } from "./sports";
 
 export type Status = "strength" | "ok" | "monitor" | "address" | "baseline";
 export const STATUS_LABEL: Record<Status, string> = { strength: "Strength", ok: "On benchmark", monitor: "Monitor", address: "Address", baseline: "Baseline" };
@@ -113,12 +114,19 @@ export function buildRows(a: AthleteData, sport: SportDef): Row[] {
       st = "monitor";
       group = `Same side lower at the last test (${Math.abs(prev).toFixed(0)}% ${prev > 0 ? "L" : "R"})`;
     }
+    // Sport context (kicking leg, preferred hand): can raise "ok" to "monitor", never lowers a status.
+    const ctx = sportAsym(id, v, sport.slug, a.profile);
+    if (ctx) {
+      if (ctx.monitor && st === "ok") st = "monitor";
+      group = group ? `${group}; ${ctx.note}` : ctx.note;
+    }
     rows.push({ id, label: b.label, value: v, shown, benchmark: `< ${ASYM_OK}%`, source: b.source, status: st, group });
   }
   return rows;
 }
 
 // ---------------- rule-based fallback ----------------
+const REC_CMJ_STRENGTH_FIRST = "Strength first (it is also low): build squat and deadlift strength 2×/week, with low-volume jumps; add more plyometrics once strength improves.";
 const REC: Record<string, string> = {
   cmj: "Plyometrics and jump training with maximal intent, 2×/week.",
   dj: "Short-contact plyometrics (pogo hops, hurdle hops, low drop jumps), building contacts gradually.",
@@ -126,7 +134,7 @@ const REC: Record<string, string> = {
   soleus: "Heavy seated and single-leg calf raises, 3×/week.",
   hamstring: "Nordic curls, single-leg RDLs and isometric bridge holds, 2–3×/week.",
   slcmj: "Single-leg strength and landing work (step-ups, split squats, hop-and-stick), weaker side first.",
-  grip: "General strength work; recheck grip as a recovery marker.",
+  grip: "General strength work first, then carries and holds.",
   knee_ext: "Quad strength work (split squats, leg extension holds, Spanish squats), weaker leg first.",
   sprint: "Acceleration drills and short sprints (10–20 m) with full recovery.",
   fly: "Max-velocity work: flying 20–30 m runs with full recovery.",
@@ -154,7 +162,9 @@ export function ruleInterpretation(a: AthleteData, sport: SportDef, rows: Row[])
       : " Since the last test, every change is within normal test-to-test variation."
     : "";
   const summaryWithChange = summary + changeLine;
-  let recs = Array.from(new Set(bad.map((r) => REC[testOf(r.id)]).filter(Boolean)));
+  // Low jump with low strength: strength first (test cards cmj/imtp; general philosophy), plyometrics once strength is up.
+  const lowStrength = bad.some((r) => ["imtp", "iso_squat"].includes(testOf(r.id)));
+  let recs = Array.from(new Set(bad.map((r) => (testOf(r.id) === "cmj" && lowStrength ? REC_CMJ_STRENGTH_FIRST : REC[testOf(r.id)])).filter(Boolean)));
   // In a growth spurt: no heavy plyometrics; growth advice first.
   const spurt = /growth spurt/.test(a.growth?.brief ?? "");
   if (spurt) recs = ["Growing fast right now: halve jump and plyometric work and keep jumps low; keep the strength work. Tell your coach about knee or heel pain.", ...recs.filter((x) => !/plyometric|jump training/i.test(x))];
@@ -179,6 +189,8 @@ export async function claudeInterpretation(
   if (!process.env.ANTHROPIC_API_KEY) return fallback;
 
   const client = new Anthropic();
+  // Same text for every athlete of this sport (and age group) in a session, so it stays cached.
+  const digest = researchDigest({ sport: sport.slug, tests: sport.tests.map((t) => t.id), junior: a.profile?.age == null || a.profile.age < 18 });
   const tests = sport.tests.map((t) => ({ id: t.id, name: TESTS[t.id].name, why: t.why }));
   const content: any[] = [];
   for (const img of images.slice(0, 12)) {
@@ -199,7 +211,8 @@ export async function claudeInterpretation(
       a.growth?.brief ? `${a.growth.brief}\nFactor growth into the interpretation: during a spurt or around peak growth, treat dips in jump, sprint or coordination as expected, and put the growth advice in the recommendations.` : "",
       "Each scored result was compared with a benchmark for the athlete's own sex and age group where published data exist (the row's 'group'); otherwise it is a baseline. Never compare a junior or a female athlete with adult male numbers.",
       a.previous ? `Previous test: ${a.previous.date}. Each row's 'change' says whether the change since then is bigger than the test's normal test-to-test variation ('real'). Only call a result improved or dropped when change.real is true; describe smaller changes as steady or within normal variation.` : "This is the athlete's first test for this sport here: describe results as the baseline to retest against.",
-      "Asymmetry: under 15% is normal (healthy juniors average about 11% and the weaker side often swaps between tests); 15–20% monitor; 20%+ address. CMJ landing asymmetry is too variable to score.",
+      "Asymmetry: under 15% is normal (healthy juniors average about 11% and the weaker side often swaps between tests); 15–20% monitor; 20%+ address. CMJ landing asymmetry is too variable to score. Some sports have an expected stronger side (kicking leg for hamstrings, support leg for quads, preferred hand for grip): the row's 'group' says when that applies; follow it. Asymmetry does not predict injury on its own: describe it as something to watch or train, not a risk diagnosis.",
+      `Dominant arm: ${a.profile?.dominantArm ?? "not recorded"}. Kicking leg: ${a.profile?.kickingLeg ?? "not recorded"}.`,
       "Use the screenshots to read any values the scored results miss and to comment on curve shape or left–right differences, but never contradict the scored numbers.",
       "Write for the athlete, a parent or a coach: plain Australian English, short sentences, no jargon without a brief explanation.",
       "Do not diagnose injuries or give medical advice; frame findings as strength screening that supports injury prevention. Mention provisional benchmarks with appropriate caution. Results with status 'baseline' have no benchmark yet: describe them as the starting point to retest against, never as good or poor.",
@@ -227,7 +240,10 @@ export async function claudeInterpretation(
       betas: ["server-side-fallback-2026-07-01"],
       fallbacks: "default",
       output_config: { effort: "low", format: { type: "json_schema", schema } },
-      system: [{ type: "text", text: context(sportPage(sport.name) ?? sportPage(sport.slug)), cache_control: { type: "ephemeral" } }],
+      system: [
+        { type: "text", text: context(sportPage(sport.name) ?? sportPage(sport.slug)), cache_control: { type: "ephemeral" } },
+        ...(digest ? [{ type: "text", text: digest, cache_control: { type: "ephemeral" } }] : []),
+      ],
       messages: [{ role: "user", content }],
     } as any);
     const msg: any = await stream.finalMessage();

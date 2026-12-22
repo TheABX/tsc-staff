@@ -12,7 +12,7 @@ RESEARCH: Use WebSearch and WebFetch (PubMed, PMC full text, journal pages). Ope
 CITATIONS in cards: `[Label](/philosophy/sources#id)`, same style as content/philosophy/sprinting.md. Mark coaching judgement *(practice)*. Plain Australian English, short sentences.
 
 OUTPUT:
-1. One card per test: /home/user/tsc-staff/research/tests/<test id>.md (test id exactly as in lib/sports.ts). Header line: `> Library: tests · id \`<id>\` · researched 2026-12-19 · <n> sources · staff review: pending`.
+1. One card per test: /home/user/tsc-staff/research/tests/<test id>.md (test id exactly as in lib/sports.ts). Header line: `> Library: tests · id \`<id>\` · researched 2026-12-19 · <n> sources · applied (see research/APPLIED.md)`.
 2. New sources (only ones not already in the registry) as a JSON array in /home/user/tsc-staff/research/_incoming/<YOUR-BATCH-NAME>.json, each object with exactly the fields in RESEARCH.md (authors, year, title, journal, type, url, doi, read, studies_pooled, participants_pooled, evidence, key_findings, id, sports, topics, label). ids: lowercase `surname<year>-short-topic`, unique. Validate the file with `python3 -c "import json;json.load(open('<file>'))"`.
 3. Your final reply: list the cards written, the new source ids, any existing ids reused, and the 3–5 most important findings for TSP (especially where TSP's provisional benchmarks look wrong, and the "real change" threshold per main metric). Keep it under 400 words.
 

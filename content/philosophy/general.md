@@ -309,7 +309,7 @@ Female-specific injury-prevention evidence: see 7.2 (weak Nordic evidence in wom
 
 **10.3 CMJ for neuromuscular fatigue.**
 - CMJ is the standard test.
-- Jump height alone can be noisy between days (CV about 12% in one study). Force- and time-based metrics (mean force, FT:CT or RSI-modified) are more sensitive and more reliable.
+- Jump height on a force plate is reliable between days (CV about 4–5% in direct reliability studies); RSI-modified is a little noisier (about 8%) but often moves first with fatigue. TSP's real-change lines follow this: 8% for jump height, 16% for RSI-modified (CMJ test card). *(Updated Dec 2026: this point used to say jump height was the noisy one, from a single study.)*
 - Average several jumps rather than taking the best (cited meta-analysis).
 - Standardise arm action: hands on hips is more reliable.
 - Source: [Alba-Jimenez 2022](/philosophy/sources#albajimenez2022-nm-fatigue)
@@ -322,6 +322,23 @@ Female-specific injury-prevention evidence: see 7.2 (weak Nordic evidence in wom
 - Report asymmetry descriptively, with the test's own noise and the direction of the difference. Track it within each athlete. Do not label athletes "at risk" from a single cut-off.
 - Sources: [Guan 2022](/philosophy/sources#guan2022-asymmetry-injury), [Parkinson 2021](/philosophy/sources#parkinson2021-asymmetry-thresholds)
 - Confidence: strong (that thresholds are not supported)
+
+**10.5 Asymmetry by sport: when a gap is expected.** Full review: research/drafts/asymmetry-by-sport.md.
+- One-sided sports make athletes more lopsided, and that is mostly normal: youth knee-extensor gaps were about 9% in tennis and volleyball vs about 5.5% in soccer; professional cricketers had about 11.5% single-leg jump gaps vs 6.5% in soccer. Sources: [Nicholson 2022](/philosophy/sources#nicholson2022-epl-kicking-limb-asymmetry), [Fox 2023](/philosophy/sources#fox2023-asymmetry-performance-ma)
+- Confidence: moderate
+- **Arms have a clear expected side; legs mostly don't.** The throwing, racket or bowling arm is stronger on every arm test. Which leg is "better" changes between tests and sessions. Sources: [Bishop 2019](/philosophy/sources#bishop2019-unilateral-asymmetry-reliability), [Hepping 2015](/philosophy/sources#hepping2015-grip-hand-preference-children)
+- Confidence: moderate
+- **Kicking sports (AFL, soccer):** the kicking leg is usually up to about 10% stronger for hamstrings and the support leg for quads (soccer data). A kicking leg that is 10%+ weaker on hamstrings, or a support leg 10%+ weaker on quads, is worth watching. Hip adductor strength shows no kicking-leg difference, so a groin gap is not explained by kicking. In AFL, low absolute hamstring strength, not a left–right gap, raised strain risk. Sources: [Nicholson 2022](/philosophy/sources#nicholson2022-epl-kicking-limb-asymmetry), [Prendergast 2016](/philosophy/sources#prendergast2016-afl-hip-kicking-leg), [Opar 2015](/philosophy/sources#opar2015-nordbord-afl)
+- Confidence: practice (direction from soccer studies; the 10% line is judgement)
+- **Grip:** right-handers are usually up to 10–15% stronger in the preferred hand; about a third of left-handers are stronger with the other hand, so don't flag them. Racket players: about 13%. A right-hander whose non-preferred hand is 10%+ stronger: re-test. Sources: [Hepping 2015](/philosophy/sources#hepping2015-grip-hand-preference-children), [Armstrong 1999](/philosophy/sources#armstrong1999-hand-dominance-strength), [Valek 2024](/philosophy/sources#valek2024-grip-asymmetry-junior-tennis)
+- Confidence: strong for children's handedness; practice for the 10% line
+- **Throwing and racket shoulders:** less internal rotation and more external rotation on the playing arm is normal. Warning signs are a loss of total rotation, or weak external rotation on the playing side.
+- Confidence: moderate
+- **Fast bowlers:** trunk asymmetry is common (junior mean about 13%) and studies conflict on whether it matters. Don't try to "correct" it.
+- Confidence: contested
+- **Sprinting, distance running, netball, basketball, hockey, Hyrox:** no expected side; the standard rule applies (under 15% normal, 15–20% monitor, 20%+ address, or 10–15% on the same side twice).
+- Confidence: moderate
+- **In TSP reports:** the kicking-leg and grip rules run when the CRM has the athlete's kicking leg and dominant arm (lib/sports.ts `RESEARCH_RULES`). They only add a note or move "ok" to "monitor"; they never lower a status.
 
 ## Position stands and consensus statements
 

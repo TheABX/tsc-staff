@@ -88,7 +88,7 @@ export const TESTS: Record<string, TestDef> = {
   },
   grip: {
     id: "grip", name: "Grip strength", layer: "strength", equipment: ["Grip dynamometer"], code: "GRIP",
-    measures: "A quick marker of overall strength and recovery, each hand.",
+    measures: "A quick marker of overall strength, each hand (scored against age-and-sex norms where they exist).",
   },
   sprint: {
     id: "sprint", name: "Acceleration sprint (0–10–20–30 m)", layer: "skill", equipment: ["Timing gates"], code: "SPR",
@@ -164,7 +164,8 @@ export interface Benchmark {
   bands?: Band[];
 }
 
-export interface Profile { sex: Sex | null; age: number | null }
+export type Side = "left" | "right" | "both";
+export interface Profile { sex: Sex | null; age: number | null; dominantArm?: Side | null; kickingLeg?: Side | null }
 
 /** The benchmark that applies to this athlete, with the group it was taken from. */
 export function benchmarkFor(b: Benchmark, p: Profile | null | undefined): Benchmark & { group?: string; why?: string } {
@@ -276,7 +277,7 @@ export const SPORTS: SportDef[] = [
       { id: "imtp", why: "Maximal strength underpins acceleration." },
       { id: "hamstring", why: "Hamstring strains are the most common sprint injury." },
       { id: "soleus", why: "The calf carries the biggest load at top speed." },
-      { id: "grip", why: "A quick marker of overall strength and recovery." },
+      { id: "grip", why: "A quick marker of overall strength." },
       { id: "sprint", why: "Acceleration over 10, 20 and 30 m." },
       { id: "fly", why: "Maximum velocity." },
       { id: "sprint60", why: "Holding speed to the line." },
@@ -314,7 +315,7 @@ export const SPORTS: SportDef[] = [
       { id: "hops", why: "Ankle stiffness over repeated contacts, like running." },
       { id: "imtp", why: "A strength base for finishing speed and hills." },
       { id: "soleus", why: "The calf takes the biggest load in distance running." },
-      { id: "grip", why: "A simple marker of overall strength and recovery." },
+      { id: "grip", why: "A simple marker of overall strength." },
       { id: "speed_reserve", why: "Top speed relative to race pace." },
     ],
     benchmarks: {
@@ -436,4 +437,46 @@ export function asymBenchmark(id: string): Benchmark {
 
 export function getSport(slug: string) {
   return SPORTS.find((s) => s.slug === slug);
+}
+
+// ---------------------------------------------------------------- asymmetry by sport (research/drafts/asymmetry-by-sport.md)
+
+/**
+ * Research rules applied pending the owner's decisions in research/APPLIED.md. Both are practice-level
+ * (built from soccer, grip and handedness studies, not tested as cut-offs). Set one to false to turn it off.
+ */
+export const RESEARCH_RULES = {
+  /** AFL: hamstrings usually stronger on the kicking leg, knee extensors on the support leg (soccer data, ~7–10%). */
+  kickingLegAsym: true,
+  /** Grip: the preferred hand is usually up to ~10–15% stronger in right-handers; a third of left-handers are stronger on the other hand. */
+  gripHandedness: true,
+};
+const KICKING_SPORTS = new Set(["afl"]);
+export const ASYM_SPORT_GAP = 10;
+
+/** Sport context for one asymmetry result: a note, and "monitor" when the usually-stronger side is clearly weaker. */
+export function sportAsym(id: string, v: number, sport: string, p: Profile | null | undefined): { monitor: boolean; note: string } | null {
+  if (!v) return null;
+  const weaker = v > 0 ? "right" : "left";
+  const stronger = weaker === "left" ? "right" : "left";
+  const gap = Math.abs(v);
+  const kick = p?.kickingLeg;
+  if (RESEARCH_RULES.kickingLegAsym && KICKING_SPORTS.has(sport) && (kick === "left" || kick === "right")) {
+    const support = kick === "left" ? "right" : "left";
+    if (id === "ham_asym") {
+      if (weaker === kick && gap >= ASYM_SPORT_GAP) return { monitor: true, note: `Kicking leg ${gap.toFixed(0)}% weaker: in kicking sports it is usually the stronger hamstring` };
+      if (stronger === kick) return { monitor: false, note: "Kicking leg stronger: usual in kicking sports" };
+    }
+    if (id === "knee_asym") {
+      if (weaker === support && gap >= ASYM_SPORT_GAP) return { monitor: true, note: `Support leg ${gap.toFixed(0)}% weaker: in kicking sports it is usually the stronger quad` };
+      if (stronger === support) return { monitor: false, note: "Support leg stronger: usual in kicking sports" };
+    }
+  }
+  const arm = p?.dominantArm;
+  if (RESEARCH_RULES.gripHandedness && id === "grip_asym" && (arm === "left" || arm === "right")) {
+    if (stronger === arm) return { monitor: false, note: `Preferred (${arm}) hand stronger: usual` };
+    if (arm === "right" && gap > ASYM_SPORT_GAP) return { monitor: true, note: `Non-preferred hand ${gap.toFixed(0)}% stronger: unusual in right-handers, re-test` };
+    if (arm === "left") return { monitor: false, note: "Right hand stronger in a left-hander: common (about a third)" };
+  }
+  return null;
 }

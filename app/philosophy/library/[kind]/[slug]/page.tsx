@@ -31,7 +31,7 @@ export default function LibraryCardPage({ params }: { params: { kind: string; sl
       <h1>{card.title}</h1>
       <div className="card readme">
         <strong>Reading this card.</strong> {list.length} sources cited ({grade("A")} grade A, {grade("B")} grade B, {grade("C")} grade C).
-        Lines marked <em>(practice)</em> are coaching judgement. {card.review && card.review !== "approved" && <>Staff review: <strong>{card.review}</strong>. Not yet used by reports or programs.</>}
+        Lines marked <em>(practice)</em> are coaching judgement. Programs and report write-ups use this card&apos;s key sections (lib/researchDigest.ts); what it changes is summarised for approval in research/APPLIED.md.
         {missing.length > 0 && <> <span style={{ color: "var(--bad)" }}>Missing from the source database: {missing.join(", ")}.</span></>}
       </div>
       {headings.filter((h) => h.level === 2).length > 3 && (

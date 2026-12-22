@@ -36,7 +36,7 @@ export async function POST(req: Request) {
   // Sex and age pick the benchmark group; without them, banded results are reported as baselines.
   const testDate = (a.date ?? new Date().toISOString()).slice(0, 10);
   const age = crm?.dob ? Math.floor((Date.parse(`${testDate}T00:00:00Z`) - Date.parse(`${crm.dob}T00:00:00Z`)) / (365.25 * 86_400_000)) : null;
-  a.profile = { sex: crm?.sex ?? null, age };
+  a.profile = { sex: crm?.sex ?? null, age, dominantArm: crm?.dominant_arm ?? null, kickingLeg: crm?.kicking_leg ?? null };
   if (!crm?.sex || age === null)
     a.notes.push(crm ? "Add date of birth and sex in the CRM so results are compared with the right age and sex group." : "No CRM record found for this name, so results with age- and sex-specific benchmarks are shown as baselines.");
   // The last report for this sport, so the report can say which changes are real.

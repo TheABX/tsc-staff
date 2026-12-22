@@ -14,7 +14,7 @@ OUTPUT 1 – sources: research/drafts/<slug>.sources.json, a JSON list; each ite
 
 OUTPUT 2 – draft: research/drafts/<slug>.md
 - First line: `# <Question title> – DRAFT for staff review`
-- Second line: `> Draft · researched <date> · <n> sources · staff review: pending`
+- Second line: `> Draft · researched <date> · <n> sources · applied (see research/APPLIED.md)`
 - `## Summary for staff` – 5–10 numbered plain-English findings, each ending with *Confidence: strong / moderate / emerging / contested / practice*.
 - `## What this means for TSP` – concrete changes to programs, reports, the onboarding form or the philosophy, each tagged **automate** (strong enough to apply by rule) or **coach review** (needs a coach to decide), with the reason.
 - Body sections as the question needs, plain short sentences, Australian English, citations as [Surname YEAR](/philosophy/sources#id); judgement marked *(practice)*.

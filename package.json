@@ -10,7 +10,8 @@
     "research:check": "node scripts/research-check.mjs",
     "test:onboarding": "tsx scripts/test-onboarding.ts",
     "test:maturity": "tsx scripts/test-khamis-roche.ts",
-    "test:evidence": "tsx scripts/test-evidence.ts"
+    "test:evidence": "tsx scripts/test-evidence.ts",
+    "test:asymmetry": "tsx scripts/test-asymmetry.ts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.20.0",

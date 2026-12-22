@@ -11,9 +11,9 @@ const nextConfig = {
       // Carousel Reels are rendered on the server with ffmpeg (lib/reelRender.ts).
       "/api/studio/reel-worker": ["./assets/**/*", "./node_modules/ffmpeg-static/ffmpeg"],
       "/api/studio/reels/recording-worker": ["./node_modules/ffmpeg-static/ffmpeg"],
-      "/api/process": ["./node_modules/pdfkit/js/standard-fonts/**/*"],
-      "/api/samples": ["./node_modules/pdfkit/js/standard-fonts/**/*"],
-      "/api/programs": ["./node_modules/pdfkit/js/standard-fonts/**/*"],
+      "/api/process": ["./node_modules/pdfkit/js/standard-fonts/**/*", "./research/**/*.md", "./content/**/*"],
+      "/api/samples": ["./node_modules/pdfkit/js/standard-fonts/**/*", "./research/**/*.md", "./content/**/*"],
+      "/api/programs": ["./node_modules/pdfkit/js/standard-fonts/**/*", "./research/**/*.md", "./content/**/*"],
     },
   },
 };

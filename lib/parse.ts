@@ -46,7 +46,7 @@ export interface AthleteData {
   notes: string[]; // data-quality notes found while parsing
   growth?: { brief: string; line: string } | null;
   /** Sex and whole-year age at the test date, from the CRM: picks the benchmark group (lib/sports.ts benchmarkFor). */
-  profile?: { sex: "female" | "male" | null; age: number | null } | null;
+  profile?: { sex: "female" | "male" | null; age: number | null; dominantArm?: "left" | "right" | "both" | null; kickingLeg?: "left" | "right" | "both" | null } | null;
   /** The athlete's previous report for this sport, for "change since last test". */
   previous?: { date: string; metrics: Record<string, number> } | null;
   /** Latest onboarding / screening answers, summarised (lib/onboarding.ts screeningBrief). */
