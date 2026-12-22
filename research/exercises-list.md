@@ -1,5 +1,7 @@
 # Exercises library – checklist
 
+**Order:** unticked items are taken in research/PRIORITY.md order (`npm run research:priority`), by who TSP actually tests.
+
 Exercises TSP programs use most (from the philosophy pages and `lib/program.ts`). Slug = file name.
 
 ## Lower-body strength

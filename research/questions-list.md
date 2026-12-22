@@ -1,8 +1,10 @@
 # Open research questions
 
-Worked through by the scheduled research job, one question per run (two agents split it), using research/briefs/questions.md. Output goes to research/drafts/<slug>.md + <slug>.sources.json, "staff review: pending". Nothing here changes the philosophy, reports or programs until staff approve it. Tick with the date and source count when done.
+Worked through by the scheduled research runs (two agents split each question), using research/briefs/questions.md. Output goes to research/drafts/<slug>.md + <slug>.sources.json, then is applied as research/RESEARCH.md "Applying findings" says and summarised in research/APPLIED.md for the owner. Tick with the date and source count when done.
 
-## Queue (in order)
+**Order:** take items in research/PRIORITY.md order (run `npm run research:priority` first), not top to bottom.
+
+## Queue
 - [ ] maturity-in-programming – Biological vs chronological age: best non-invasive maturity methods for 9–17-year-olds (accuracy by sex), bio-banding, and how training should differ for early, on-time and late maturers (load, plyometrics, speed, injury risk around PHV). What should be automated from %PAH and growth rate, and what needs a coach.
 - [ ] training-age – How starting loads, exercise choice and progression should differ between beginners and experienced juniors and adults (training age vs chronological age); how to measure training age simply.
 - [ ] female-acl-prevention – Neuromuscular / ACL prevention programs for girls and women: which components and doses work (sessions/week, minutes, compliance), best age to start, sport-specific evidence (netball, AFLW, soccer, basketball, hockey).

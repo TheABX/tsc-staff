@@ -1,5 +1,7 @@
 # Injuries & return to play – checklist
 
+**Order:** unticked items are taken in research/PRIORITY.md order (`npm run research:priority`), by who TSP actually tests.
+
 Injuries that matter most in TSP's sports (AFL, soccer, netball, basketball, hockey, cricket, tennis, sprinting,
 middle distance) and in juniors.
 

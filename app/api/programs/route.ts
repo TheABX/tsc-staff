@@ -17,6 +17,7 @@ async function growthFor(id: string, dob: string | null, sex: Sex | null, parent
 }
 import { costScope } from "@/lib/costs";
 import { latestScreening, parentHeights, screeningBrief } from "@/lib/onboarding";
+import { checkProgram } from "@/lib/programCheck";
 import { EQUIPMENT, PHASES, reviewFor, writeProgram, type Phase, type ProgramAthlete, type ProgramRecord, type ProgramRequest } from "@/lib/program";
 import { renderProgram } from "@/lib/programPdf";
 import { deleteProgram, listPrograms, newProgramId, readProgram, saveProgram } from "@/lib/programStore";
@@ -83,9 +84,13 @@ export async function POST(req: Request) {
 
   try {
     const id = newProgramId(today());
-    const program = await costScope({ ref: id, label: athlete.name }, () => writeProgram(athlete, request));
+    const { program, check } = await costScope({ ref: id, label: athlete.name }, async () => {
+      const program = await writeProgram(athlete, request);
+      // Checked against the philosophy for this sport and age before the PDF is made; issues go to "What to check".
+      return { program, check: await checkProgram(athlete, request, program) };
+    });
     const pdf = `programs/${athleteId}/${id}.pdf`;
-    const rec: ProgramRecord = { id, athleteId, created: new Date().toISOString(), request, athlete, program, pdf, review: reviewFor(athlete, program) };
+    const rec: ProgramRecord = { id, athleteId, created: new Date().toISOString(), request, athlete, program, pdf, check, review: reviewFor(athlete, program, check) };
     await saveProgram(rec, await renderProgram(rec));
     await insert("crm_activities", { athlete_id: athleteId, org_id: null, kind: "note", subject: `Training program created: ${program.title}`, body: null }).catch(() => {});
     return NextResponse.json({ ok: true, id, pdf: `/api/file?p=${encodeURIComponent(pdf)}`, writtenBy: program.written_by, review: rec.review });

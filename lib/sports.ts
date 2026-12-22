@@ -442,14 +442,16 @@ export function getSport(slug: string) {
 // ---------------------------------------------------------------- asymmetry by sport (research/drafts/asymmetry-by-sport.md)
 
 /**
- * Research rules applied pending the owner's decisions in research/APPLIED.md. Both are practice-level
- * (built from soccer, grip and handedness studies, not tested as cut-offs). Set one to false to turn it off.
+ * Practice-level research rules (research/APPLIED.md items 1–2). Under the owner's rule for applying findings
+ * (research/RESEARCH.md), practice-level items wait for approval, so both are OFF until approved: set the default to
+ * true here once approved, or turn one on for testing with env RESEARCH_RULES=kicking,grip.
  */
+const ruleOn = (name: string, approved: boolean) => approved || (process.env.RESEARCH_RULES ?? "").split(",").map((x) => x.trim()).includes(name);
 export const RESEARCH_RULES = {
   /** AFL: hamstrings usually stronger on the kicking leg, knee extensors on the support leg (soccer data, ~7–10%). */
-  kickingLegAsym: true,
+  get kickingLegAsym() { return ruleOn("kicking", false); },
   /** Grip: the preferred hand is usually up to ~10–15% stronger in right-handers; a third of left-handers are stronger on the other hand. */
-  gripHandedness: true,
+  get gripHandedness() { return ruleOn("grip", false); },
 };
 const KICKING_SPORTS = new Set(["afl"]);
 export const ASYM_SPORT_GAP = 10;

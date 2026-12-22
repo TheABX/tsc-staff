@@ -1,7 +1,7 @@
 // Programs live in private Blob storage under programs/<athleteId>/<id>.pdf and .json (no database table needed).
 import { del } from "@vercel/blob";
 import { listAll, readBlob, writeBlob } from "@/lib/blob";
-import type { ProgramRecord, ProgramReview } from "@/lib/program";
+import type { CheckIssue, ProgramRecord, ProgramReview } from "@/lib/program";
 
 const UUID = /^[0-9a-f-]{36}$/;
 export const PROGRAM_ID = /^\d{4}-\d{2}-\d{2}_[a-z0-9]{6}$/;
@@ -22,7 +22,7 @@ export async function readProgram(athleteId: string, id: string): Promise<Progra
   return JSON.parse((await readBlob(`${base(athleteId, id)}.json`)).toString("utf8")) as ProgramRecord;
 }
 
-export type ProgramSummary = { id: string; pdf: string; title: string; phase: string; created: string; writtenBy: string; review: ProgramReview | null; reviewPoints: { item: string; reason: string }[] };
+export type ProgramSummary = { id: string; pdf: string; title: string; phase: string; created: string; writtenBy: string; review: ProgramReview | null; reviewPoints: { item: string; reason: string }[]; checkIssues: CheckIssue[] };
 
 /** Summaries of an athlete's programs, newest first. */
 export async function listPrograms(athleteId: string): Promise<ProgramSummary[]> {
@@ -33,7 +33,7 @@ export async function listPrograms(athleteId: string): Promise<ProgramSummary[]>
   }));
   return recs.filter((r): r is ProgramRecord => !!r)
     .sort((a, b) => b.created.localeCompare(a.created))
-    .map((r) => ({ id: r.id, pdf: r.pdf, title: r.program.title, phase: r.request.phase, created: r.created, writtenBy: r.program.written_by, review: r.review ?? null, reviewPoints: r.program.review_points ?? [] }));
+    .map((r) => ({ id: r.id, pdf: r.pdf, title: r.program.title, phase: r.request.phase, created: r.created, writtenBy: r.program.written_by, review: r.review ?? null, reviewPoints: r.program.review_points ?? [], checkIssues: r.check?.issues ?? [] }));
 }
 
 export async function deleteProgram(athleteId: string, id: string) {

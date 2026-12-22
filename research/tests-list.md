@@ -1,7 +1,8 @@
 # Tests library – checklist
 
+**Order:** unticked items are taken in research/PRIORITY.md order (`npm run research:priority`), by who TSP actually tests.
+
 One card per test in `lib/sports.ts` (`TESTS`). Tick with date and source count when the card is written.
-Order = most used first.
 
 ## Jumps (force plates)
 - [x] cmj – Countermovement jump (CMJ)

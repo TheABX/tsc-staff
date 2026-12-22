@@ -82,7 +82,7 @@ Marks: **[strong]** consensus, meta-analyses or several good trials · **[modera
 - **Asymmetry depends on the sport** (now in the philosophy, general 10.5):
   - AFL: the kicking leg is usually the stronger hamstring and the support leg the stronger quad. A kicking leg 10%+ weaker on hamstrings, or a support leg 10%+ weaker on quads, now shows as "monitor".
   - Grip: the preferred hand is usually stronger. A right-hander whose other hand is 10%+ stronger is flagged "re-test". Left-handers aren't flagged.
-  - These rules run only when the CRM has the athlete's kicking leg and dominant arm. They add a note or move "ok" to "monitor"; they never lower a status. [practice: built from soccer and handedness studies]
+  - Both rules are built and tested but **switched off until you approve them** (decision items 1–2), because they are practice-level. Once on, they run only when the CRM has the athlete's kicking leg and dominant arm, and they only add a note or move "ok" to "monitor"; they never lower a status. [practice: built from soccer and handedness studies]
 - **IMTP early force** (100–300 ms) is described, not scored: TSP's load cell can't measure it reliably. [moderate]
 - **CMJ:** jump height is the reliable number; RSImod moves more. The general philosophy page had this backwards and is now fixed. [moderate]
 
@@ -100,9 +100,9 @@ Marks: **[strong]** consensus, meta-analyses or several good trials · **[modera
 
 ## 4. Weak or practice-based – yours to decide
 
-These are applied as guidance now. Claude can use them, but every program that relies on one lists it under "What to check". Tell me any to switch off, or to make firm rules.
+Under your rule for applying findings, none of these is written into the philosophy or the code as a rule until you approve it. The research cards still mention them, with their evidence label, so Claude may lean on one as guidance; when it does, the program lists it under "What to check" and stays a DRAFT until a coach approves it. Say "approve 3, 5, 12" (or "all", or "none") and I'll make those firm.
 
-**Report rules (in the code, each with its own switch)**
+**Report rules (built, switched off until you approve)**
 1. AFL kicking-leg asymmetry rule (10% line). Built on one soccer squad of 22, and 10% is close to test noise.
 2. Grip handedness rule (right-hander's other hand 10%+ stronger = re-test).
 
@@ -140,7 +140,25 @@ These are applied as guidance now. Claude can use them, but every program that r
 26. The 7.2 cm/yr growth-spurt flag used for girls (it comes from boys' data).
 27. Every first episode of junior knee or heel growth pain confirmed by a physio (onboarding currently refers only if it persists).
 
-## 5. Where the research and current settings disagree (my call, change it if you like)
+## 5. How research is chosen, applied and checked (new)
+
+- **Priority order:** research now goes to the sports, ages and sexes TSP actually tests. Each run first ranks every open item by how many tested athletes it applies to, using the CRM (athletes, reports and bookings from the last 12 months), and writes the ranking to research/PRIORITY.md. The CRM has no athletes yet, so for now it uses a stated default mix: AFL first, then middle-distance and sprinting, then Hyrox and the other sports, juniors weighted above adults. Next up: AFL and other sports' asymmetry gaps, flywheel training, repeated-sprint training, and strength plus endurance training together.
+- **Applying findings:** strong or moderate evidence is applied by itself: philosophy points, sources and small code changes, listed for you under "Applied". Emerging, contested or practice-based items wait, one line each, under "Waiting for your decision", and nothing about them changes until you approve. No run may delete a philosophy point, loosen a safety rule or put anything live.
+- **Program check:** every new program is now checked against the philosophy for the athlete's sport and age before the PDF is made.
+  - **Fixed rules:**
+    - no sleds under 12
+    - in a growth spurt, no drop jumps, loaded jumps or new maximums
+    - no max lifts or sets to failure under 16
+    - lifting technique only under 13
+    - drop-jump box heights, and the Nordic dose
+    - landing work for girls in cutting sports
+    - calf work for runners, and shoulder work for overhead sports
+    - every "address" test result answered in the program
+    - sources that exist, and screening stop flags cleared
+  - **A second Claude pass** reads the program against the same philosophy pages, which are cached, so the extra cost is small.
+  - Anything found shows under "What to check", marked fix or check, and the program stays a DRAFT until a coach approves it.
+
+## 6. Where the research and current settings disagree (my call, change it if you like)
 
 - **Nordic volume for 16+:** cards build to 3 × 8–10; the philosophy says 2–3 × 4–6. **Kept the philosophy.** The higher dose is a pre-season option only if you approve it.
 - **Spurt squat load:** one card cuts load 10–20%, development says keep the sets and hold the load. **Kept development.**
@@ -149,13 +167,15 @@ These are applied as guidance now. Claude can use them, but every program that r
 - **Female ACL warm-up age:** onboarding says 12–18; the card says all females from 12; general says no effect over 20. **Kept 12–18** in onboarding; programs for older women still get it as practice.
 - **Tennis shoulder:** the tennis page flags an internal-rotation loss over 20°; the shoulder card flags a total-rotation loss of about 15°. **Not changed yet.** TSP has no shoulder test, so it doesn't affect reports.
 
-## 6. Questions only you can answer
+## 7. Questions only you can answer
 
 1. **Knee extension numbers.** The sample captures read about 17 kg peak (about 3 N/kg). Published strap tests are about 10–15 N/kg. Is the knee test set up with a lever or strap position that reads low? If so, benchmarks for it need TSP's own norms.
 2. **Timing gates.** Dual-beam or single-beam? Single-beam needs a 6% real change at 10 m, not 3%.
 3. **Extra side data.** Should the CRM record take-off leg, bowling arm (separate from throwing arm) and bowlers' front leg? The asymmetry rules for jumpers and bowlers need them.
 4. **New tests.** Several cards point to tests TSP doesn't run: adductor squeeze, shoulder rotation, rotational med-ball throw and heel-raise endurance. They are useful for AFL, cricket and tennis. Add any?
 
-## Pending approval (added by the daily research run)
+## Pending approval (added by the research runs)
 
-_Nothing yet. Each run adds a dated entry here._
+Each run adds a dated entry here with two parts: **Applied** (strong or moderate evidence, already in the philosophy on the branch) and **Waiting for your decision** (emerging, contested or practice-based items, not applied until you approve them).
+
+_Nothing yet._

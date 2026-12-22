@@ -91,7 +91,12 @@ export interface ProgramRecord {
   program: Program;
   pdf: string;
   review?: ProgramReview;
+  /** Philosophy check run on the finished program before the PDF is made (lib/programCheck.ts). */
+  check?: ProgramCheck | null;
 }
+
+export interface CheckIssue { issue: string; rule: string; level: "fix" | "check"; by: "rules" | "claude" }
+export interface ProgramCheck { issues: CheckIssue[]; by: string; at: string }
 
 // ---------------------------------------------------------------- sport matching
 
@@ -232,6 +237,11 @@ function research(a: ProgramAthlete) {
   return text ? [{ type: "text" as const, text, cache_control: { type: "ephemeral" as const } }] : [];
 }
 
+/** The cached philosophy + research blocks for this athlete (shared by the writer and the program check, so the check reads from cache). */
+export function philosophyBlocks(a: ProgramAthlete) {
+  return [{ type: "text" as const, text: context(sportPage(a.sport)), cache_control: { type: "ephemeral" as const } }, ...research(a)];
+}
+
 export async function writeProgram(a: ProgramAthlete, r: ProgramRequest): Promise<Program> {
   if (!process.env.ANTHROPIC_API_KEY) return ruleProgram(a, r);
   const client = new Anthropic();
@@ -242,11 +252,7 @@ export async function writeProgram(a: ProgramAthlete, r: ProgramRequest): Promis
       betas: ["server-side-fallback-2026-07-01"],
       fallbacks: "default",
       output_config: { effort: "medium", format: { type: "json_schema", schema: SCHEMA } },
-      system: [
-        { type: "text", text: context(sportPage(a.sport)), cache_control: { type: "ephemeral" } },
-        ...research(a),
-        { type: "text", text: INSTRUCTIONS },
-      ],
+      system: [...philosophyBlocks(a), { type: "text", text: INSTRUCTIONS }],
       messages: [{ role: "user", content: brief(a, r) }],
     } as any);
     const msg: any = await stream.finalMessage();
@@ -322,8 +328,11 @@ export function ruleProgram(a: ProgramAthlete, r: ProgramRequest): Program {
 }
 
 /** Whether a coach must check the program before it goes out, and why. */
-export function reviewFor(a: ProgramAthlete, p: Program): ProgramReview {
+export function reviewFor(a: ProgramAthlete, p: Program, check?: ProgramCheck | null): ProgramReview {
   const reasons: string[] = [];
+  const fixes = (check?.issues ?? []).filter((x) => x.level === "fix").length, checks = (check?.issues ?? []).length - fixes;
+  if (fixes) reasons.push(`Philosophy check: ${fixes} thing${fixes > 1 ? "s" : ""} to fix before it goes out`);
+  if (checks) reasons.push(`Philosophy check: ${checks} thing${checks > 1 ? "s" : ""} to look at`);
   const flags = a.screening?.flags ?? [];
   for (const f of flags.filter((x) => x.level !== "note")) reasons.push(`Screening: ${f.label}`);
   if (a.screening && !a.screening.reviewed && flags.length) reasons.push("Screening answers not yet reviewed by staff");

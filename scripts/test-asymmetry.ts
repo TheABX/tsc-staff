@@ -1,6 +1,11 @@
 // Checks the sport-specific asymmetry rules (lib/sports.ts sportAsym). Run: npx tsx scripts/test-asymmetry.ts
 // Sign: (L - R) / max x 100, positive = left higher.
-import { sportAsym } from "../lib/sports";
+import { RESEARCH_RULES, sportAsym } from "../lib/sports";
+const was = process.env.RESEARCH_RULES;
+delete process.env.RESEARCH_RULES;
+const offByDefault = !RESEARCH_RULES.kickingLegAsym && !RESEARCH_RULES.gripHandedness;
+console.log(`${offByDefault ? "ok  " : "FAIL"} both practice-level rules are off until approved`);
+process.env.RESEARCH_RULES = was ?? "kicking,grip"; // turn both on to test the rules themselves
 let bad = 0;
 const t = (name: string, got: ReturnType<typeof sportAsym>, monitor: boolean | null) => {
   const ok = monitor === null ? got === null : !!got && got.monitor === monitor;
@@ -17,5 +22,6 @@ t("Grip right-hander, left 12% stronger", sportAsym("grip_asym", 12, "sprinting"
 t("Grip right-hander, right 12% stronger", sportAsym("grip_asym", -12, "sprinting", kickL), false);
 t("Grip left-hander, right 14% stronger", sportAsym("grip_asym", -14, "afl", { sex: null, age: 15, dominantArm: "left" }), false);
 t("Grip, hand not recorded", sportAsym("grip_asym", 12, "afl", { sex: null, age: 15 }), null);
+if (!offByDefault) bad++;
 if (bad) { console.error(`${bad} failed`); process.exit(1); }
 console.log("All good.");

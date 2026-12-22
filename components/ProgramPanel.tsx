@@ -7,7 +7,7 @@ type Opt = readonly (readonly [string, string])[];
 interface Props {
   athleteId: string;
   reports: { path: string; label: string }[];
-  programs: { id: string; pdf: string; title: string; phase: string; created: string; writtenBy: string; review: { needed: boolean; reasons: string[]; approvedAt?: string | null; approvedBy?: string | null } | null; reviewPoints: { item: string; reason: string }[] }[];
+  programs: { id: string; pdf: string; title: string; phase: string; created: string; writtenBy: string; review: { needed: boolean; reasons: string[]; approvedAt?: string | null; approvedBy?: string | null } | null; reviewPoints: { item: string; reason: string }[]; checkIssues?: { issue: string; rule: string; level: "fix" | "check"; by: string }[] }[];
   phases: Opt;
   equipment: Opt;
   hasDob: boolean;
@@ -85,9 +85,10 @@ export function ProgramPanel({ athleteId, reports, programs, phases, equipment, 
                 <button type="button" className="chip" style={{ marginLeft: 8 }} onClick={() => remove(p.id)}>Delete</button>
                 {p.review?.needed && !p.review.approvedAt ? (
                   <details style={{ marginTop: 4 }}>
-                    <summary className="muted" style={{ cursor: "pointer" }}>What to check ({p.review.reasons.length + p.reviewPoints.length})</summary>
+                    <summary className="muted" style={{ cursor: "pointer" }}>What to check ({p.review.reasons.length + p.reviewPoints.length + (p.checkIssues?.length ?? 0)})</summary>
                     <ul style={{ margin: "4px 0 6px 18px", fontSize: 13 }}>
                       {p.review.reasons.map((x, i) => <li key={`r${i}`}><strong>{x}</strong></li>)}
+                      {(p.checkIssues ?? []).map((x, i) => <li key={`c${i}`}><span className={`badge ${x.level === "fix" ? "bad" : "warn"}`}>{x.level === "fix" ? "fix" : "check"}</span> {x.issue}{x.rule ? <span className="muted"> – {x.rule}</span> : null}</li>)}
                       {p.reviewPoints.map((x, i) => <li key={`p${i}`}>{x.item} <span className="muted">– {x.reason}</span></li>)}
                     </ul>
                     <button type="button" className="btn" onClick={() => approve(p.id)}>Approve program (removes the draft banner)</button>

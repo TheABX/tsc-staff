@@ -11,7 +11,9 @@
     "test:onboarding": "tsx scripts/test-onboarding.ts",
     "test:maturity": "tsx scripts/test-khamis-roche.ts",
     "test:evidence": "tsx scripts/test-evidence.ts",
-    "test:asymmetry": "tsx scripts/test-asymmetry.ts"
+    "test:asymmetry": "tsx scripts/test-asymmetry.ts",
+    "test:program-check": "tsx scripts/test-program-check.ts",
+    "research:priority": "tsx scripts/research-priority.ts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.20.0",
