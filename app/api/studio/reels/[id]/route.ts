@@ -3,6 +3,7 @@ import { readBlob } from "@/lib/blob";
 import { costScope } from "@/lib/costs";
 import { cleanOverlay, placeOverlays, reviseOverlay, reviseScript, scriptText, tidy, transcribe, type Beat, type Overlay, type Reel } from "@/lib/reel";
 import { illustrate } from "@/lib/reelIllustrate";
+import { cleanHook, hookPicture, reviseHook, writeHooks } from "@/lib/reelHookWrite";
 import { approveForRecording, recordingForReel, withdrawRecording } from "@/lib/recordings";
 import { REEL_MEDIA, deleteReel, getReel, saveReel, saveReelImage } from "@/lib/reelStore";
 import { recordReelInLibrary, removeFromLibrary } from "@/lib/studioLibrary";
@@ -43,6 +44,10 @@ export async function PUT(req: Request, { params }: { params: { id: string } }) 
     }), r.video?.duration ?? 600);
     r.export = null; // overlays changed, so the rendered video is out of date
   }
+  if (b.hook !== undefined) {
+    r.hook = cleanHook(b.hook, r);
+    r.export = null;
+  }
   if (b.library) r.saved_at = new Date().toISOString();
   r.updated = new Date().toISOString();
   await saveReel(r);
@@ -50,7 +55,7 @@ export async function PUT(req: Request, { params }: { params: { id: string } }) 
   return NextResponse.json({ ...r, db_status });
 }
 
-// Actions: revise-script {instruction} · transcribe · place · revise-overlay {overlayId?, at, instruction} · image {overlayId}
+// Actions: hook-ideas · hook-revise {instruction} · hook-image {slot, upload?: JPEG data URL} · revise-script {instruction} · transcribe · place · revise-overlay {overlayId?, at, instruction} · image {overlayId}
 export async function POST(req: Request, { params }: { params: { id: string } }) {
   const r = await getReel(params.id);
   if (!r) return NextResponse.json({ error: "Not found." }, { status: 404 });
@@ -71,6 +76,12 @@ export async function POST(req: Request, { params }: { params: { id: string } })
   }
   return costScope({ ref: r.id, label: r.topic.slice(0, 60) }, async () => {
     try {
+      if (String(b.action).startsWith("hook-")) {
+        const saved = await hookAction(r, b);
+        if (!saved) return NextResponse.json({ error: "Choose a hook style first." }, { status: 400 });
+        if (saved.saved_at) await recordReelInLibrary(saved);
+        return NextResponse.json(saved);
+      }
       if (b.action === "revise-script") {
         const instruction = t(b.instruction, 2000).trim();
         if (!instruction) return NextResponse.json({ error: "Say what to change." }, { status: 400 });
@@ -110,6 +121,42 @@ export async function POST(req: Request, { params }: { params: { id: string } })
     if (r.saved_at) await recordReelInLibrary(r);
     return NextResponse.json(r);
   });
+}
+
+/** Hook actions take a while, so the reel is read again before saving to keep edits made meanwhile. */
+async function hookAction(r: Reel, b: any): Promise<Reel | null> {
+  let change: (x: Reel) => void;
+  if (b.action === "hook-ideas") {
+    const ideas = await writeHooks(r);
+    change = (x) => { x.hook_ideas = ideas; };
+  } else {
+    if (!r.hook) return null;
+    if (b.action === "hook-revise") {
+      const instruction = t(b.instruction, 2000).trim();
+      if (!instruction) throw new Error("Say what to change.");
+      const next = await reviseHook(r, r.hook, instruction);
+      change = (x) => { x.hook = next; x.export = null; };
+    } else if (b.action === "hook-image") {
+      const slot = b.slot === "b" ? "b" : "a";
+      let path: string;
+      if (b.upload !== undefined) {
+        const m = /^data:image\/jpeg;base64,([A-Za-z0-9+/=]+)$/.exec(String(b.upload));
+        const buf = m && Buffer.from(m[1], "base64");
+        if (!buf || buf[0] !== 0xff || buf[1] !== 0xd8) throw new Error("That picture couldn't be read.");
+        path = await saveReelImage(r.id, `hook${slot}`, buf);
+      } else {
+        const prompt = slot === "b" ? r.hook.image_prompt_b : r.hook.image_prompt;
+        if (!prompt) throw new Error("Describe the picture first.");
+        path = await hookPicture(r, slot, prompt);
+      }
+      change = (x) => { if (x.hook) x.hook[slot === "b" ? "image_b" : "image"] = path; x.export = null; };
+    } else throw new Error("Unknown action.");
+  }
+  const fresh = (await getReel(r.id)) ?? r;
+  change(fresh);
+  fresh.updated = new Date().toISOString();
+  await saveReel(fresh);
+  return fresh;
 }
 
 export async function DELETE(_req: Request, { params }: { params: { id: string } }) {

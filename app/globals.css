@@ -298,3 +298,22 @@ details.pchat-status{padding:0}details.pchat-status summary{cursor:pointer}detai
 .ig-item { display: grid; grid-template-columns: 1fr 90px 100px; gap: 6px; border-top: 1px solid var(--line); padding-top: 8px; }
 .ig-item textarea { grid-column: 1 / -1; }
 @media (max-width: 800px) { .ig-wrap { flex-direction: column; } .ig-preview { max-width: 100%; width: 100%; } }
+/* Info Reel hooks */
+.reel-hook img { width: 100%; height: 100%; border-radius: 0; box-shadow: none; animation: hook-in .25s ease-out; }
+@keyframes hook-in { from { transform: scale(1.06); } to { transform: none; } }
+.hook-group { display: block; font-size: 12px; font-weight: 600; color: var(--grey); margin-bottom: 4px; }
+.hook-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); gap: 8px; }
+.hook-card { display: flex; flex-direction: column; gap: 4px; padding: 4px; border: 2px solid var(--line); border-radius: 10px; background: #fff; font: inherit; font-size: 12px; font-weight: 600; cursor: pointer; text-align: center; }
+.hook-card:hover:not(:disabled), .hook-card.on { border-color: var(--brand); }
+.hook-card.on { background: var(--brand-2); }
+.hook-card:disabled { opacity: .6; cursor: default; }
+.hook-thumb { position: relative; display: block; aspect-ratio: 9 / 16; border-radius: 6px; overflow: hidden; background: #64748b center / cover; }
+.hook-thumb img { position: absolute; inset: 0; width: 100%; height: 100%; }
+.hook-thumb em { position: absolute; left: 4px; bottom: 4px; font-style: normal; font-size: 10px; font-weight: 700; padding: 2px 6px; border-radius: 5px; background: #fff; color: var(--brand); }
+.hook-start { border: 1px solid var(--line); border-radius: 10px; padding: 12px; background: var(--brand-2); }
+.hook-pic { display: grid; gap: 6px; }
+.hook-opts { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 10px; align-items: start; }
+.hook-dot { width: 28px; height: 28px; border-radius: 50%; border: 2px solid #fff; box-shadow: 0 0 0 1px #c9ced4; cursor: pointer; padding: 0; }
+.hook-dot.on { box-shadow: 0 0 0 3px var(--brand); }
+.tl-block.hook { background: #fef9c3; border-color: #ca8a04; cursor: pointer; padding-left: 6px; z-index: 1; }
+@media (min-width: 801px) { .reel-edit .reel-frame { position: sticky; top: 76px; } }

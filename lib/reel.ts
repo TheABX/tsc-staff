@@ -8,6 +8,7 @@ import Anthropic from "@anthropic-ai/sdk";
 import { logClaude, logCost } from "@/lib/costs";
 import { SOURCES } from "@/lib/philosophy";
 import { context } from "@/lib/program";
+import type { Hook, HookIdeas } from "@/lib/hookStyles";
 import { gatewayToken, scopeLabel } from "@/lib/studio";
 
 export const REEL_CATEGORY = "info-reel-founder";
@@ -61,6 +62,8 @@ export interface Reel {
   audio: string | null;
   transcript: { text: string; segments: Segment[]; model: string } | null;
   overlays: Overlay[];
+  hook?: Hook | null; // shown from the first frame, over everything else
+  hook_ideas?: HookIdeas | null; // Claude's wording for every hook style
   export: { path: string; type: string; made: string } | null;
   saved_at?: string;
 }
@@ -71,10 +74,10 @@ export const blankChart = (): Chart => ({ type: "bar", title: "", unit: "", labe
 
 // ---------------------------------------------------------------- schemas
 
-const str = { type: "string" } as const;
+export const str = { type: "string" } as const;
 const num = { type: "number" } as const;
-const arr = (items: object) => ({ type: "array", items });
-const obj = (properties: Record<string, object>) => ({ type: "object", properties, required: Object.keys(properties), additionalProperties: false });
+export const arr = (items: object) => ({ type: "array", items });
+export const obj = (properties: Record<string, object>) => ({ type: "object", properties, required: Object.keys(properties), additionalProperties: false });
 const CHART = obj({ type: { type: "string", enum: ["bar", "line"] }, title: str, unit: str, labels: arr(str), values: arr(num) });
 const VISUAL = obj({ kind: { type: "string", enum: ["none", "study", "chart", "illustration"] }, source_id: str, finding: str, chart: CHART, image_prompt: str, why: str });
 const SCRIPT = obj({ title: str, beats: arr(obj({ text: str, visual: VISUAL })), caption: str, hashtags: arr(str), evidence: arr(str) });
@@ -121,7 +124,7 @@ Place each worthwhile visual where its point is actually spoken:
 ${VISUAL_RULES}
 Reply with JSON matching the schema only.`;
 
-async function ask(kind: string, schema: object, system: { type: "text"; text: string; cache_control?: object }[], user: string, effort: "low" | "medium") {
+export async function ask(kind: string, schema: object, system: { type: "text"; text: string; cache_control?: object }[], user: string, effort: "low" | "medium") {
   if (!process.env.ANTHROPIC_API_KEY) throw new Error("ANTHROPIC_API_KEY is not set.");
   const client = new Anthropic();
   const stream = client.beta.messages.stream({
@@ -139,7 +142,7 @@ async function ask(kind: string, schema: object, system: { type: "text"; text: s
   return JSON.parse(msg.content.filter((b: any) => b.type === "text").map((b: any) => b.text).join(""));
 }
 
-const sys = (scope: string, instructions: string) => [
+export const sys = (scope: string, instructions: string) => [
   { type: "text" as const, text: context(scope === "general" ? null : scope), cache_control: { type: "ephemeral" } },
   { type: "text" as const, text: instructions },
 ];
@@ -208,7 +211,7 @@ const timed = (segs: Segment[]) => segs.map((g) => `[${g.start.toFixed(1)}–${g
 export async function placeOverlays(r: Reel): Promise<Overlay[]> {
   if (!r.transcript || !r.video) throw new Error("Upload the video first.");
   const p = await ask("Reel overlay placement", PLACEMENT, sys(r.scope, PLACE_INSTRUCTIONS),
-    `Video length: ${r.video.duration.toFixed(1)} s.\n\nScript with planned visuals (JSON):\n${JSON.stringify(r.beats)}\n\nTranscript of the filmed video (${r.transcript.model}):\n${timed(r.transcript.segments)}`, "medium");
+    `Video length: ${r.video.duration.toFixed(1)} s.${r.hook ? ` A hook graphic covers the first ${r.hook.seconds} s: start no overlay before it ends.` : ""}\n\nScript with planned visuals (JSON):\n${JSON.stringify(r.beats)}\n\nTranscript of the filmed video (${r.transcript.model}):\n${timed(r.transcript.segments)}`, "medium");
   return tidy((p.overlays ?? []).map((o: any) => cleanOverlay(o)), r.video.duration);
 }
 
