@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ASYM_OK, LAYERS, SPORTS, TESTS, TIERS, getSport, type Layer } from "@/lib/sports";
+import { ASYM_BANDS, ASYM_METRICS, ASYM_OK, LAYERS, SPORTS, TESTS, TIERS, getSport, type Layer } from "@/lib/sports";
 
 export function generateStaticParams() {
   return SPORTS.map((s) => ({ slug: s.slug }));
@@ -93,9 +93,12 @@ export default function SportPage({ params }: { params: { slug: string } }) {
             ));
           })}
           <tr><td>Left–right asymmetry</td><td>all</td><td>&lt; {ASYM_OK}%</td><td>—</td><td><span className="tag">Common practice</span></td></tr>
+          {Object.entries(ASYM_BANDS).map(([id, t]) => (
+            <tr key={id}><td>{ASYM_METRICS[id]}</td><td>all</td><td>&lt; {t.ok}%</td><td>—</td><td><span className="tag">Provisional</span></td></tr>
+          ))}
         </tbody>
       </table>
-      <p className="muted">Asymmetry: 15–20% monitor, 20% or more address; 10–15% is monitored only when the same side was lower at the last test. CMJ landing asymmetry is shown but not scored. Reports also say whether each change since the last test is bigger than the test&apos;s normal variation. Bands come from the research library (Philosophy → Research library); edit them in <code>lib/sports.ts</code>.</p>
+      <p className="muted">Asymmetry: 15–20% monitor, 20% or more address (hamstring: 5–15% monitor; knee extension: 14–20%; 505: 5–10%, from the research cards); 10–15% is monitored only when the same side was lower at the last test. CMJ landing asymmetry is shown but not scored. Reports also say whether each change since the last test is bigger than the test&apos;s normal variation. Bands come from the research library (Philosophy → Research library); edit them in <code>lib/sports.ts</code>.</p>
     </>
   );
 }

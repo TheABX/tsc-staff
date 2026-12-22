@@ -99,7 +99,7 @@ Marks: **[strong]** consensus, meta-analyses or several good trials · **[modera
 
 ## 4. Weak or practice-based – approved 22 Dec 2026 (all)
 
-**Decision: all approved.** Items 1–2 are switched on in the reports. The rest are approved as programming guidance; they keep their evidence label, so a program that leans on one still lists it under "What to check" for the coach. Where one would change a code number (item 7, per-test asymmetry cut-offs; item 8, the hop junior age; item 6, grip centile scoring), the change is not built yet and is listed as a follow-up below. Under your rule for applying findings, none of these was written into the philosophy or the code as a rule before you approved it. The research cards still mention them, with their evidence label, so Claude may lean on one as guidance; when it does, the program lists it under "What to check" and stays a DRAFT until a coach approves it. Say "approve 3, 5, 12" (or "all", or "none") and I'll make those firm.
+**Decision: all approved.** Items 1–2 are switched on in the reports. The rest are approved as programming guidance; they keep their evidence label, so a program that leans on one still lists it under "What to check" for the coach. The three that change code numbers (items 6–8) are built; see the follow-ups below. Under your rule for applying findings, none of these was written into the philosophy or the code as a rule before you approved it. The research cards still mention them, with their evidence label, so Claude may lean on one as guidance; when it does, the program lists it under "What to check" and stays a DRAFT until a coach approves it. Say "approve 3, 5, 12" (or "all", or "none") and I'll make those firm.
 
 **Report rules (approved, now on)**
 1. AFL kicking-leg asymmetry rule (10% line). Built on one soccer squad of 22, and 10% is close to test noise.
@@ -139,10 +139,10 @@ Marks: **[strong]** consensus, meta-analyses or several good trials · **[modera
 26. The 7.2 cm/yr growth-spurt flag used for girls (it comes from boys' data).
 27. Every first episode of junior knee or heel growth pain confirmed by a physio (onboarding currently refers only if it persists).
 
-### Follow-ups from the approval (not built yet)
-- Item 6: score grip against age-and-sex centiles (P20 / P80).
-- Item 7: per-test asymmetry cut-offs (hamstring about 5%, knee 14 points, 505 5%) instead of the shared 15/20 band.
-- Item 8: hop test junior real-change line, under 15 (card) instead of under 18 (code).
+### Follow-ups from the approval
+- Item 6 (built 22 Dec 2026): reports have a "Grip vs age and sex" row in every sport. Below the 20th percentile is a development area and above the 80th a strength. Juniors 9–17 use the mean of both hands; adults 20–49 use the best hand. Ages 18–19 and 50+ have no norm yet.
+- Item 7 (built 22 Dec 2026): the hamstring is ok under 5% (address at 15%), knee extension under 14 points (address at 20), and a new 505 left–right row is ok under 5% (address at 10%). Other tests keep 15/20. In AFL, a kicking leg up to 10% stronger on the hamstring stays ok.
+- Item 8 (built 22 Dec 2026): hop test, junior real-change line now under 15.
 - Fold the approved practice items into the philosophy pages as labelled points (the research runs can do this under "Applied").
 
 ## 5. How research is chosen, applied and checked (new)

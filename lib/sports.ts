@@ -137,7 +137,7 @@ export const TESTS: Record<string, TestDef> = {
 };
 
 export type Better = "higher" | "lower" | "asym";
-export type BenchmarkSource = "Published · runners" | "Published · athletes" | "Published · Aussie rules" | "Published · AFL (elite ref.)" | "Published · soccer" | "Published · elite academy (ref.)" | "Published · netball" | "Practitioner · field sports" | "Common practice" | "Provisional" | "Baseline";
+export type BenchmarkSource = "Published · runners" | "Published · athletes" | "Published · Aussie rules" | "Published · AFL (elite ref.)" | "Published · soccer" | "Published · elite academy (ref.)" | "Published · netball" | "Practitioner · field sports" | "Common practice" | "Provisional" | "Published · population norms" | "Baseline";
 export type Sex = "female" | "male";
 
 /** A benchmark for one group of athletes (sex and whole-year age at the test date). Research cards: research/tests/<test>.md, section 5. */
@@ -157,7 +157,9 @@ export interface Benchmark {
   better: Better;
   /** No lo or hi: no benchmark yet. The result is reported as a baseline, not scored. */
   lo?: number; // minimum on-benchmark value (higher) or fastest "strength" time (lower)
-  hi?: number; // strength threshold (higher) or slowest on-benchmark time (lower)
+  hi?: number; // strength threshold (higher) or slowest on-benchmark time (lower); asymmetry: under this = ok
+  /** Asymmetry only: at or above this = address (between hi and this = monitor). Default ASYM_ADDRESS. */
+  addressAt?: number;
   source: BenchmarkSource;
   /** Group-specific benchmarks. When present, lo/hi above are NOT used: the athlete is scored against the band for their
    *  sex and age, and reported as a baseline when no band fits (or sex/age are not on file in the CRM). */
@@ -189,13 +191,13 @@ export const REAL_CHANGE: Record<string, { pct?: number; abs?: number; juniorPct
   cmj_jh: { pct: 8 }, cmj_rsi: { pct: 16 }, cmj_wkg: { pct: 9 },
   slcmj_L: { pct: 8 }, slcmj_R: { pct: 8 },
   dj_rsi: { pct: 10, juniorPct: 25, juniorUnder: 14 },
-  hop_rsi: { pct: 12, juniorPct: 20, juniorUnder: 18 },
+  hop_rsi: { pct: 12, juniorPct: 20, juniorUnder: 15 }, // under 15 per the hops card (owner approved, Dec 2026)
   imtp_rel: { pct: 10, juniorPct: 15, juniorUnder: 13 }, imtp_net: { pct: 10, juniorPct: 15, juniorUnder: 13 }, imtp_pf: { pct: 10 },
   isq_rel: { pct: 11 }, ssq_L: { pct: 15 }, ssq_R: { pct: 15 },
   sol_L: { abs: 0.15 }, sol_R: { abs: 0.15 },
   ham_L: { pct: 10, juniorPct: 14, juniorUnder: 18 }, ham_R: { pct: 10, juniorPct: 14, juniorUnder: 18 },
   knee_L: { pct: 15 }, knee_R: { pct: 15 },
-  grip_L: { pct: 11, juniorPct: 15, juniorUnder: 11 }, grip_R: { pct: 11, juniorPct: 15, juniorUnder: 11 },
+  grip_L: { pct: 11, juniorPct: 15, juniorUnder: 11 }, grip_R: { pct: 11, juniorPct: 15, juniorUnder: 11 }, grip_norm: { pct: 11, juniorPct: 15, juniorUnder: 11 },
   vbt_rel: { pct: 10 }, vbt_e1rm: { pct: 10 },
   sprint_10: { pct: 3.2 }, sprint_20: { pct: 3.8 }, sprint_30: { pct: 3.9 },
   fly_20: { pct: 5.8 }, fly30_mss: { pct: 5.8 },
@@ -232,6 +234,48 @@ export interface SportDef {
 }
 
 const ASYM: Benchmark = { label: "", unit: "%", better: "asym", hi: 15, source: "Common practice" };
+
+/**
+ * Grip against population centiles (research/tests/grip.md §5; owner approved Dec 2026): under P20 for age and sex =
+ * development area, over P80 = strength. Youth 9–17: FitBack (Ortega 2023), mean of both hands' best. Adults 20–49:
+ * Tomkinson 2025, best of either hand. `grip_norm` is worked out in buildRows (lib/report.ts) to match each norm.
+ * 18–19 and 50+ have no band (baseline). European/international norms, not Australian.
+ */
+export const GRIP_NORM: Benchmark = {
+  label: "Grip vs age and sex", unit: "kg", better: "higher", source: "Published · population norms",
+  bands: [
+    { sex: "female", ageMin: 9, ageMax: 9, lo: 11.3, hi: 17.3, source: "Published · population norms", group: "girls 9 (P20–P80, mean of both hands)" },
+    { sex: "male", ageMin: 9, ageMax: 9, lo: 12.4, hi: 18.8, source: "Published · population norms", group: "boys 9 (P20–P80, mean of both hands)" },
+    { sex: "female", ageMin: 10, ageMax: 10, lo: 13.0, hi: 20.0, source: "Published · population norms", group: "girls 10 (P20–P80, mean of both hands)" },
+    { sex: "male", ageMin: 10, ageMax: 10, lo: 13.9, hi: 21.3, source: "Published · population norms", group: "boys 10 (P20–P80, mean of both hands)" },
+    { sex: "female", ageMin: 11, ageMax: 11, lo: 15.3, hi: 23.2, source: "Published · population norms", group: "girls 11 (P20–P80, mean of both hands)" },
+    { sex: "male", ageMin: 11, ageMax: 11, lo: 15.9, hi: 24.4, source: "Published · population norms", group: "boys 11 (P20–P80, mean of both hands)" },
+    { sex: "female", ageMin: 12, ageMax: 12, lo: 17.8, hi: 26.4, source: "Published · population norms", group: "girls 12 (P20–P80, mean of both hands)" },
+    { sex: "male", ageMin: 12, ageMax: 12, lo: 18.5, hi: 28.5, source: "Published · population norms", group: "boys 12 (P20–P80, mean of both hands)" },
+    { sex: "female", ageMin: 13, ageMax: 13, lo: 20.0, hi: 29.2, source: "Published · population norms", group: "girls 13 (P20–P80, mean of both hands)" },
+    { sex: "male", ageMin: 13, ageMax: 13, lo: 22.2, hi: 34.3, source: "Published · population norms", group: "boys 13 (P20–P80, mean of both hands)" },
+    { sex: "female", ageMin: 14, ageMax: 14, lo: 21.8, hi: 31.2, source: "Published · population norms", group: "girls 14 (P20–P80, mean of both hands)" },
+    { sex: "male", ageMin: 14, ageMax: 14, lo: 26.7, hi: 40.8, source: "Published · population norms", group: "boys 14 (P20–P80, mean of both hands)" },
+    { sex: "female", ageMin: 15, ageMax: 15, lo: 22.8, hi: 32.3, source: "Published · population norms", group: "girls 15 (P20–P80, mean of both hands)" },
+    { sex: "male", ageMin: 15, ageMax: 15, lo: 30.9, hi: 46.3, source: "Published · population norms", group: "boys 15 (P20–P80, mean of both hands)" },
+    { sex: "female", ageMin: 16, ageMax: 16, lo: 23.4, hi: 32.9, source: "Published · population norms", group: "girls 16 (P20–P80, mean of both hands)" },
+    { sex: "male", ageMin: 16, ageMax: 16, lo: 34.1, hi: 50.1, source: "Published · population norms", group: "boys 16 (P20–P80, mean of both hands)" },
+    { sex: "female", ageMin: 17, ageMax: 17, lo: 23.9, hi: 33.4, source: "Published · population norms", group: "girls 17 (P20–P80, mean of both hands)" },
+    { sex: "male", ageMin: 17, ageMax: 17, lo: 36.7, hi: 52.9, source: "Published · population norms", group: "boys 17 (P20–P80, mean of both hands)" },
+    { sex: "male", ageMin: 20, ageMax: 24, lo: 40.5, hi: 56.0, source: "Published · population norms", group: "men 20–24 (P20–P80, best hand)" },
+    { sex: "female", ageMin: 20, ageMax: 24, lo: 24.0, hi: 33.6, source: "Published · population norms", group: "women 20–24 (P20–P80, best hand)" },
+    { sex: "male", ageMin: 25, ageMax: 29, lo: 42.1, hi: 56.7, source: "Published · population norms", group: "men 25–29 (P20–P80, best hand)" },
+    { sex: "female", ageMin: 25, ageMax: 29, lo: 24.5, hi: 34.6, source: "Published · population norms", group: "women 25–29 (P20–P80, best hand)" },
+    { sex: "male", ageMin: 30, ageMax: 34, lo: 42.2, hi: 57.4, source: "Published · population norms", group: "men 30–34 (P20–P80, best hand)" },
+    { sex: "female", ageMin: 30, ageMax: 34, lo: 24.4, hi: 35.2, source: "Published · population norms", group: "women 30–34 (P20–P80, best hand)" },
+    { sex: "male", ageMin: 35, ageMax: 39, lo: 41.5, hi: 57.5, source: "Published · population norms", group: "men 35–39 (P20–P80, best hand)" },
+    { sex: "female", ageMin: 35, ageMax: 39, lo: 24.1, hi: 35.4, source: "Published · population norms", group: "women 35–39 (P20–P80, best hand)" },
+    { sex: "male", ageMin: 40, ageMax: 44, lo: 40.4, hi: 57.1, source: "Published · population norms", group: "men 40–44 (P20–P80, best hand)" },
+    { sex: "female", ageMin: 40, ageMax: 44, lo: 23.7, hi: 35.2, source: "Published · population norms", group: "women 40–44 (P20–P80, best hand)" },
+    { sex: "male", ageMin: 45, ageMax: 49, lo: 39.0, hi: 56.2, source: "Published · population norms", group: "men 45–49 (P20–P80, best hand)" },
+    { sex: "female", ageMin: 45, ageMax: 49, lo: 23.1, hi: 34.8, source: "Published · population norms", group: "women 45–49 (P20–P80, best hand)" },
+  ],
+};
 
 // Group benchmarks, from the research cards (research/tests/<test>.md, section 5; summary in research/FINDINGS.md).
 // Rule: a band is mean − 1 SD (on benchmark) to mean + 1 SD (strength) of a published group as close to TSP's athletes
@@ -283,6 +327,7 @@ export const SPORTS: SportDef[] = [
       { id: "sprint60", why: "Holding speed to the line." },
     ],
     benchmarks: {
+      grip_norm: GRIP_NORM,
       // Senior men only: no published junior or female sprinter norms (research/tests/cmj.md, dj.md).
       cmj_jh: { label: "CMJ jump height", unit: "cm", better: "higher", source: "Provisional", bands: [{ sex: "male", ageMin: 18, lo: 35, hi: 50, source: "Provisional", group: "men 18+" }] },
       cmj_rsi: { label: "CMJ RSI-modified", unit: "", better: "higher", source: "Provisional", bands: [{ sex: "male", ageMin: 18, lo: 0.45, hi: 0.7, source: "Provisional", group: "men 18+" }] },
@@ -319,6 +364,7 @@ export const SPORTS: SportDef[] = [
       { id: "speed_reserve", why: "Top speed relative to race pace." },
     ],
     benchmarks: {
+      grip_norm: GRIP_NORM,
       // Adult men only; RSImod 0.30–0.45 ≈ 10th–60th centile of male college athletes (Sole 2018), women 0.20–0.43 (10th–90th).
       cmj_jh: { label: "CMJ jump height", unit: "cm", better: "higher", source: "Provisional", bands: [{ sex: "male", ageMin: 18, lo: 25, hi: 35, source: "Provisional", group: "men 18+" }] },
       cmj_rsi: { label: "CMJ RSI-modified", unit: "", better: "higher", source: "Published · athletes", bands: [
@@ -354,6 +400,7 @@ export const SPORTS: SportDef[] = [
       { id: "rsa", why: "Repeat-effort ability in a game." },
     ],
     benchmarks: {
+      grip_norm: GRIP_NORM,
       // Sub-elite Australian football, mean ± 1 SD (Edwards 2025): men 36.0 ± 5.2 cm, RSImod 0.52 ± 0.11; women 25.9 ± 4.2 cm, 0.39 ± 0.09.
       // No force-plate norms for junior footballers: under 18s are baselines.
       cmj_jh: { label: "CMJ jump height", unit: "cm", better: "higher", source: "Published · Aussie rules", bands: [
@@ -393,6 +440,7 @@ export const SPORTS: SportDef[] = [
     ],
     // No Hyrox benchmarks yet: results are reported as baselines and compared with the athlete's own retests.
     benchmarks: {
+      grip_norm: GRIP_NORM,
       cmj_jh: { label: "CMJ jump height", unit: "cm", better: "higher", source: "Baseline" },
       cmj_wkg: { label: "CMJ peak power", unit: "W/kg", better: "higher", source: "Baseline" },
       imtp_rel: { label: "Mid-thigh pull, relative", unit: "×BW", better: "higher", source: "Baseline" },
@@ -430,9 +478,20 @@ export const ASYM_METRICS: Record<string, string> = {
   grip_asym: "Grip asymmetry",
   isq_asym: "Isometric squat asymmetry",
   ssq_asym: "Split squat asymmetry",
+  cod_asym: "505 asymmetry",
+};
+/**
+ * Per-test asymmetry cut-offs (owner approved Dec 2026, research cards; practice-level), used instead of the shared
+ * 15/20 band where a test's own evidence differs. ok = under this; addressAt = at or above this.
+ */
+export const ASYM_BANDS: Record<string, { ok: number; addressAt: number; why: string }> = {
+  ham_asym: { ok: 5, addressAt: 15, why: "Hamstring 90:90: under about 5% is normal (hamstring card, Sundh 2026)" },
+  knee_asym: { ok: 14, addressAt: 20, why: "Knee extension: a gap under 14 points on one test is within test noise (knee card, Zöger 2025)" },
+  cod_asym: { ok: 5, addressAt: 10, why: "505: about twice the test's noise; retest before acting (505 card)" },
 };
 export function asymBenchmark(id: string): Benchmark {
-  return { ...ASYM, label: ASYM_METRICS[id] ?? id };
+  const t = ASYM_BANDS[id];
+  return t ? { ...ASYM, label: ASYM_METRICS[id] ?? id, hi: t.ok, addressAt: t.addressAt, source: "Provisional" } : { ...ASYM, label: ASYM_METRICS[id] ?? id };
 }
 
 export function getSport(slug: string) {
@@ -456,7 +515,9 @@ const KICKING_SPORTS = new Set(["afl"]);
 export const ASYM_SPORT_GAP = 10;
 
 /** Sport context for one asymmetry result: a note, and "monitor" when the usually-stronger side is clearly weaker. */
-export function sportAsym(id: string, v: number, sport: string, p: Profile | null | undefined): { monitor: boolean; note: string } | null {
+/** `expected`: the gap is the usual sporting pattern (kicking leg up to ASYM_SPORT_GAP stronger on the hamstring test), so the
+ *  report keeps it "ok" even though it is over the hamstring's own 5% cut-off. Otherwise a rule never lowers a status. */
+export function sportAsym(id: string, v: number, sport: string, p: Profile | null | undefined): { monitor: boolean; note: string; expected?: boolean } | null {
   if (!v) return null;
   const weaker = v > 0 ? "right" : "left";
   const stronger = weaker === "left" ? "right" : "left";
@@ -466,7 +527,7 @@ export function sportAsym(id: string, v: number, sport: string, p: Profile | nul
     const support = kick === "left" ? "right" : "left";
     if (id === "ham_asym") {
       if (weaker === kick && gap >= ASYM_SPORT_GAP) return { monitor: true, note: `Kicking leg ${gap.toFixed(0)}% weaker: in kicking sports it is usually the stronger hamstring` };
-      if (stronger === kick) return { monitor: false, note: "Kicking leg stronger: usual in kicking sports" };
+      if (stronger === kick) return { monitor: false, note: "Kicking leg stronger: usual in kicking sports", expected: gap < ASYM_SPORT_GAP };
     }
     if (id === "knee_asym") {
       if (weaker === support && gap >= ASYM_SPORT_GAP) return { monitor: true, note: `Support leg ${gap.toFixed(0)}% weaker: in kicking sports it is usually the stronger quad` };

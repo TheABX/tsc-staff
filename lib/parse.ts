@@ -272,7 +272,7 @@ export function addIsoPeak(a: AthleteData, test: string, side: "L" | "R" | undef
 
 export function updateAsymmetry(map: Map<string, AthleteData>) {
   for (const a of Array.from(map.values()))
-    for (const p of ["sol", "ham", "grip", "knee", "isq", "ssq"])
+    for (const p of ["sol", "ham", "grip", "knee", "isq", "ssq", "cod"])
       if (a.metrics[`${p}_L`] && a.metrics[`${p}_R`]) a.metrics[`${p}_asym`] = asym(a.metrics[`${p}_L`], a.metrics[`${p}_R`]);
 }
 
@@ -294,7 +294,7 @@ export function parseManualCsv(text: string, map: Map<string, AthleteData>) {
   // VBT estimated 1RM (kg) entered by hand: also report it relative to body mass.
   for (const a of Array.from(map.values())) if (a.metrics.vbt_e1rm && a.massKg) a.metrics.vbt_rel = a.metrics.vbt_e1rm / a.massKg;
   for (const a of Array.from(map.values()))
-    for (const p of ["sol", "ham", "grip", "knee", "isq", "ssq"])
+    for (const p of ["sol", "ham", "grip", "knee", "isq", "ssq", "cod"])
       if (a.metrics[`${p}_L`] && a.metrics[`${p}_R`]) a.metrics[`${p}_asym`] = asym(a.metrics[`${p}_L`], a.metrics[`${p}_R`]);
 }
 

@@ -4,7 +4,7 @@ import { logClaude } from "@/lib/costs";
 import type { AthleteData } from "./parse";
 import { context, sportPage } from "./program";
 import { researchDigest } from "./researchDigest";
-import { ASYM_ADDRESS, ASYM_METRICS, ASYM_OK, ASYM_REPEAT, ASYM_UNSCORED, REAL_CHANGE, TESTS, asymBenchmark, benchmarkFor, sportAsym, type Benchmark, type SportDef } from "./sports";
+import { ASYM_ADDRESS, ASYM_BANDS, ASYM_METRICS, ASYM_OK, ASYM_REPEAT, ASYM_UNSCORED, REAL_CHANGE, TESTS, asymBenchmark, benchmarkFor, sportAsym, type Benchmark, type SportDef } from "./sports";
 
 export type Status = "strength" | "ok" | "monitor" | "address" | "baseline";
 export const STATUS_LABEL: Record<Status, string> = { strength: "Strength", ok: "On benchmark", monitor: "Monitor", address: "Address", baseline: "Baseline" };
@@ -49,7 +49,7 @@ export function status(b: Benchmark, v: number): Status {
   if (b.better !== "asym" && b.lo === undefined && b.hi === undefined) return "baseline";
   if (b.better === "asym") {
     const a = Math.abs(v);
-    return a < ASYM_OK ? "ok" : a < ASYM_ADDRESS ? "monitor" : "address";
+    return a < (b.hi ?? ASYM_OK) ? "ok" : a < (b.addressAt ?? ASYM_ADDRESS) ? "monitor" : "address";
   }
   if (b.better === "lower") {
     if (b.lo !== undefined && v <= b.lo) return "strength";
@@ -86,6 +86,10 @@ export function changeFor(id: string, b: Benchmark, v: number, a: AthleteData): 
 
 export function buildRows(a: AthleteData, sport: SportDef): Row[] {
   const rows: Row[] = [];
+  // Grip vs population norms: youth norms use the mean of both hands, adult norms the best hand (research/tests/grip.md).
+  const gl = a.metrics.grip_L, gr = a.metrics.grip_R;
+  if (a.metrics.grip_norm === undefined && gl !== undefined && gr !== undefined && !Number.isNaN(gl) && !Number.isNaN(gr))
+    a.metrics.grip_norm = a.profile?.age != null && a.profile.age < 18 ? (gl + gr) / 2 : Math.max(gl, gr);
   for (const [id, base] of Object.entries(sport.benchmarks)) {
     const v = a.metrics[id];
     if (v === undefined || Number.isNaN(v)) continue;
@@ -101,26 +105,29 @@ export function buildRows(a: AthleteData, sport: SportDef): Row[] {
     const v = a.metrics[id];
     if (v === undefined || Number.isNaN(v)) continue;
     const b = asymBenchmark(id);
-    const shown = `${Math.floor(Math.abs(v))}% ${v > 0 ? "L" : "R"}`;
+    // 505 is a time (lower = better), so a positive value means the left turn is slower.
+    const shown = id === "cod_asym" ? `${Math.floor(Math.abs(v))}% ${v > 0 ? "L" : "R"} slower` : `${Math.floor(Math.abs(v))}% ${v > 0 ? "L" : "R"}`;
     if (ASYM_UNSCORED.has(id)) {
       rows.push({ id, label: b.label, value: v, shown, benchmark: "Not scored", source: "Too variable between tests to score", status: "baseline" });
       continue;
     }
     let st = status(b, v);
-    let group: string | undefined;
+    let group: string | undefined = ASYM_BANDS[id] ? `Test-specific cut-off: ${ASYM_BANDS[id].why}` : undefined;
     // 10–15%: only worth watching when the same side was also clearly lower at the last test.
     const prev = a.previous?.metrics[id];
     if (st === "ok" && Math.abs(v) >= ASYM_REPEAT && prev !== undefined && Math.abs(prev) >= ASYM_REPEAT && Math.sign(prev) === Math.sign(v)) {
       st = "monitor";
-      group = `Same side lower at the last test (${Math.abs(prev).toFixed(0)}% ${prev > 0 ? "L" : "R"})`;
+      group = `${group ? `${group}; ` : ""}Same side lower at the last test (${Math.abs(prev).toFixed(0)}% ${prev > 0 ? "L" : "R"})`;
     }
     // Sport context (kicking leg, preferred hand): can raise "ok" to "monitor", never lowers a status.
     const ctx = sportAsym(id, v, sport.slug, a.profile);
     if (ctx) {
       if (ctx.monitor && st === "ok") st = "monitor";
+      // Kicking leg stronger by under 10% on the hamstring: the usual AFL pattern, not a gap to work on.
+      if (ctx.expected && st === "monitor" && !(prev !== undefined && Math.abs(prev) >= ASYM_REPEAT && Math.sign(prev) === Math.sign(v) && Math.abs(v) >= ASYM_REPEAT)) st = "ok";
       group = group ? `${group}; ${ctx.note}` : ctx.note;
     }
-    rows.push({ id, label: b.label, value: v, shown, benchmark: `< ${ASYM_OK}%`, source: b.source, status: st, group });
+    rows.push({ id, label: b.label, value: v, shown, benchmark: `< ${b.hi ?? ASYM_OK}%`, source: b.source, status: st, group });
   }
   return rows;
 }
