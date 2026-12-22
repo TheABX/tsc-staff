@@ -1,7 +1,6 @@
 # Research applied to programs and reports – summary for approval
 
-> Prepared 22 December 2026. Approve this summary as a whole; you don't need to review cards one by one.
-> **Nothing here is live yet.** It all sits on the working branch until you approve and it is merged.
+> Prepared 22 December 2026. **Approved by the owner on 22 December 2026: the whole summary and all 27 flagged items ("Approve all and merge").** Merged to main the same day.
 > Detail behind each section: research/applied/tests.md, exercises.md and injuries.md.
 
 ## How it works now
@@ -82,7 +81,7 @@ Marks: **[strong]** consensus, meta-analyses or several good trials · **[modera
 - **Asymmetry depends on the sport** (now in the philosophy, general 10.5):
   - AFL: the kicking leg is usually the stronger hamstring and the support leg the stronger quad. A kicking leg 10%+ weaker on hamstrings, or a support leg 10%+ weaker on quads, now shows as "monitor".
   - Grip: the preferred hand is usually stronger. A right-hander whose other hand is 10%+ stronger is flagged "re-test". Left-handers aren't flagged.
-  - Both rules are built and tested but **switched off until you approve them** (decision items 1–2), because they are practice-level. Once on, they run only when the CRM has the athlete's kicking leg and dominant arm, and they only add a note or move "ok" to "monitor"; they never lower a status. [practice: built from soccer and handedness studies]
+  - Both rules were approved (items 1–2) and are on. They run only when the CRM has the athlete's kicking leg and dominant arm, and they only add a note or move "ok" to "monitor"; they never lower a status. [practice: built from soccer and handedness studies]
 - **IMTP early force** (100–300 ms) is described, not scored: TSP's load cell can't measure it reliably. [moderate]
 - **CMJ:** jump height is the reliable number; RSImod moves more. The general philosophy page had this backwards and is now fixed. [moderate]
 
@@ -98,11 +97,11 @@ Marks: **[strong]** consensus, meta-analyses or several good trials · **[modera
   - the concussion flags now need a doctor's letter and include the AIS repeat-concussion rule
 - Research cards no longer show "staff review: pending"; this summary replaces that step.
 
-## 4. Weak or practice-based – yours to decide
+## 4. Weak or practice-based – approved 22 Dec 2026 (all)
 
-Under your rule for applying findings, none of these is written into the philosophy or the code as a rule until you approve it. The research cards still mention them, with their evidence label, so Claude may lean on one as guidance; when it does, the program lists it under "What to check" and stays a DRAFT until a coach approves it. Say "approve 3, 5, 12" (or "all", or "none") and I'll make those firm.
+**Decision: all approved.** Items 1–2 are switched on in the reports. The rest are approved as programming guidance; they keep their evidence label, so a program that leans on one still lists it under "What to check" for the coach. Where one would change a code number (item 7, per-test asymmetry cut-offs; item 8, the hop junior age; item 6, grip centile scoring), the change is not built yet and is listed as a follow-up below. Under your rule for applying findings, none of these was written into the philosophy or the code as a rule before you approved it. The research cards still mention them, with their evidence label, so Claude may lean on one as guidance; when it does, the program lists it under "What to check" and stays a DRAFT until a coach approves it. Say "approve 3, 5, 12" (or "all", or "none") and I'll make those firm.
 
-**Report rules (built, switched off until you approve)**
+**Report rules (approved, now on)**
 1. AFL kicking-leg asymmetry rule (10% line). Built on one soccer squad of 22, and 10% is close to test noise.
 2. Grip handedness rule (right-hander's other hand 10%+ stronger = re-test).
 
@@ -139,6 +138,12 @@ Under your rule for applying findings, none of these is written into the philoso
 25. Refer any back pain in a junior fast bowler; refer a junior whose growth or weight gain stalls (possible under-fuelling).
 26. The 7.2 cm/yr growth-spurt flag used for girls (it comes from boys' data).
 27. Every first episode of junior knee or heel growth pain confirmed by a physio (onboarding currently refers only if it persists).
+
+### Follow-ups from the approval (not built yet)
+- Item 6: score grip against age-and-sex centiles (P20 / P80).
+- Item 7: per-test asymmetry cut-offs (hamstring about 5%, knee 14 points, 505 5%) instead of the shared 15/20 band.
+- Item 8: hop test junior real-change line, under 15 (card) instead of under 18 (code).
+- Fold the approved practice items into the philosophy pages as labelled points (the research runs can do this under "Applied").
 
 ## 5. How research is chosen, applied and checked (new)
 

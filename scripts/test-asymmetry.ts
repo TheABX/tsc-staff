@@ -3,8 +3,8 @@
 import { RESEARCH_RULES, sportAsym } from "../lib/sports";
 const was = process.env.RESEARCH_RULES;
 delete process.env.RESEARCH_RULES;
-const offByDefault = !RESEARCH_RULES.kickingLegAsym && !RESEARCH_RULES.gripHandedness;
-console.log(`${offByDefault ? "ok  " : "FAIL"} both practice-level rules are off until approved`);
+const offByDefault = RESEARCH_RULES.kickingLegAsym && RESEARCH_RULES.gripHandedness; // approved 22 Dec 2026: on by default
+console.log(`${offByDefault ? "ok  " : "FAIL"} both approved rules are on by default`);
 process.env.RESEARCH_RULES = was ?? "kicking,grip"; // turn both on to test the rules themselves
 let bad = 0;
 const t = (name: string, got: ReturnType<typeof sportAsym>, monitor: boolean | null) => {
